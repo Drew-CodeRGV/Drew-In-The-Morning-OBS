@@ -30,3 +30,6 @@ Format: date · name or handle · channel · topic · status
 
 ## 2026-11-28
 - No new listener call-in requests or topic submissions. Checked read-only (last 1-2 days): drew@drewlentz.com incl. mail to ditm@drewlentz.com, TikTok/DM notification searches (none new), and drew@politiquera.com (one Instagram stories recap only).
+
+## 2026-11-29
+- No new listener call-in requests or topic submissions. Checked read-only: newest inbox mail and to:ditm@drewlentz.com / call-in / DM-notification searches (last 2 days) in drew@drewlentz.com; newest inbox in drew@politiquera.com (nothing new).

@@ -213,6 +213,7 @@ Used-on-show log: `used-items.json` is NOT in Drew-CodeRGV/Drew-In-The-Morning-O
 - 2026-11-25 · Break-in at William and Kate's Anmer Hall · https://www.cbsnews.com/news/prince-william-kate-country-home-broken-into-british-media/ · news · Trending
 - 2026-11-25 · Tidal deleting 27M AI tracks Dec 9 · https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/ · news · Trending / Family-Digital
 - 2026-11-25 · AI toys and kids (U.S. PIRG test) · https://www.cbsnews.com/news/some-ai-toys-may-not-be-safe-kids-what-experts-want-parents-to-know/ · news · Family-Digital · Kids topic
+- 2026-11-25 · TECH · New York five-year ban on AI chatbot toys (Hochul signed Nov 24; takes effect Feb 22, 2027) · https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/ · TechCrunch via r/technology (https://www.reddit.com/r/technology/comments/1y62cm6/new_york_just_banned_talking_toys_that_run_on_ai/) · Tech / Family-Digital · Drew requested 2026-11-26; law not in force this holiday season
 - LEAD 2026-11-25 · RGV.me (Facebook): Peruvian "Eboca Restaurant" build-out at Palms Crossing, McAllen · (no permalink; titles only) · Facebook · Econ dev / new business · community chatter, CONFIRM BEFORE AIR
 - LEAD 2026-11-25 · RGV.me (Facebook): first Starbucks for (La) Joya, $400K build-out per state permits, 2027 · (no permalink) · Facebook · Econ dev · community chatter, CONFIRM BEFORE AIR (city unclear)
 - LEAD 2026-11-25 · Things To Do In The RGV (Facebook group): REIGN Women's Athletic Club; Alamo bird walk; Tacos with Santa Dec 5 Edinburg · (no permalink) · Facebook · Community · CONFIRM BEFORE AIR
@@ -339,3 +340,31 @@ Used-on-show log: `used-items.json` is NOT in Drew-CodeRGV/Drew-In-The-Morning-O
 - LEAD 2026-11-28 · Nomorecheezmeh (Facebook): Frank Mar seeks RGV shops for custom 1980s Jaguar XJS build · https://www.facebook.com/nomorecheezmeh · Facebook · Local · community chatter, date unknown
 - LEAD 2026-11-28 · Things To Do In The RGV (Facebook group): Double Cut December schedule, Space Monkey Arcade, Park Place Estates happy hour · https://www.facebook.com/groups/5774642885929554/ · Facebook · Events · promos only
 - NOTE 2026-11-28: Fast Company Daily not found (both Gmail accounts). Social scan partial: Reddit OK; Facebook feeds partly loaded (few URLs/counts); Instagram no posts. ValleyCentral blocks our reader (feed summaries used). Google News RSS 503. No new Pharr/broadband/UTRGV tech items in the last 24 h.
+
+## 2026-11-29
+- 2026-11-29 · La Villa (12-1) to face undefeated Bremond (13-0) in Region IV-2A DII final; first regional final in program history · https://truesideline.com/2026-11-28-la-villa-first-regional-final/ · news · Local · Valley's last team alive; date/site TBA
+- 2026-11-29 · John Allen Rubio executed in Huntsville for 2003 Brownsville killings of his three children · https://www.krgv.com/news/john-allen-rubio-executed-for-killing-his-three-children-in-brownsville · news · Local · Developing/serious tone; do not name children
+- 2026-11-29 · Santa Ana refuge border wall rally today 11 AM · https://myrgv.com/alerts-mcm/2026/11/28/event-protesting-border-wall-construction-at-wildlife-refuge-set-for-sunday/ · news · Local · Politics/controversy
+- 2026-11-29 · Harlingen to repave ~15 miles of streets starting December · https://www.krgv.com/news/harlingen-plans-to-repave-nearly-15-miles-of-neighborhood-streets · news · Local · City council/public works
+- 2026-11-29 · Hidalgo County $900K school-zone intersection project in San Carlos · https://www.krgv.com/news/work-begins-on-intersection-improvement-project-near-rural-hidalgo-county-schools · news · Local · Parents/school safety
+- 2026-11-29 · Weslaco passes Blue Zones readiness; Valley young-adult well-being declining · https://www.riograndeguardian.com/stories/buettner-jr-weslaco-passes-readiness-assessment-with-flying-colors-for-landmark-blue-zones,92014 · news · Local · Economic development/health/parenting
+- 2026-11-29 · Bob Vackar nominated for TIME Dealer of the Year · https://www.valleycentral.com/news/local-news/bob-vackar-honored-by-time-magazine/ · news · Local · Local win (ValleyCentral blocked; details from MyRGV Oct 16)
+- 2026-11-29 · Alamo wrong-way crash kills 65-year-old; 3 fatal Upper Valley crashes this week · https://myrgv.com/local-news/2026/11/28/65-year-old-alamo-man-killed-in-wrong-way-crash/ · news · Local · Somber
+- 2026-11-29 · Express-News editorial: Cameron County's SpaceX data center tax-break rejection portends change · https://www.expressnews.com/opinion/commentary/article/spacex-data-center-cameron-county-tax-breaks-22547982.php · news · RGV Tech · Starbase/Cameron abatements (opinion)
+- 2026-11-29 · COSTEP: advanced manufacturing (Valeo McAllen, Saronic Brownsville) key to closing income gap · https://riograndeguardian.com/stories/costep-leader-advanced-manufacturing-value-added-logistics-key-to-closing-south-texas-income-gap,92016 · news · RGV Tech · Economic development
+- 2026-11-29 · Texas Tech vs. No. 2 Utah for Big 12 title Dec 4 · https://apnews.com/article/texas-tech-tcu-score-c62fc2185ef2d69b1b284eb2815d4b79 · news · Statewide · Sports
+- 2026-11-29 · Texifornia vs. New Texas satirical map · https://x.com/i/trending/2126922236972195968 · X News · Statewide/Trending · CONFIRM, satire
+- 2026-11-29 · United Fidelity Bank closed; 7th U.S. bank failure this year · https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens · news · National
+- 2026-11-29 · COP31 talks collapse over fossil-fuel language · https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart · news · National
+- 2026-11-29 · ACLU sues over grand jury subpoenas to unmask ICE critics online · https://www.krgv.com/news/aclu-seeks-court-order-blocking-trump-administration-s-efforts-to-unmask-ice-critics-on-social-media · news · National · Border angle
+- 2026-11-29 · States weigh expanding voting access after Democratic gains · https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats · news · National
+- 2026-11-29 · Beach Boys co-founder Mike Love dies at 85 · https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit · news · Trending
+- 2026-11-29 · Pentagon records: 2009 UFO bunker plan · https://x.com/i/trending/2126018090987352418 · X News · Trending · CONFIRM
+- 2026-11-29 · Shrek 5 new-look backlash · https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look · news · Trending
+- 2026-11-29 · Over-40 gamers uneasy with GTA VI · https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime · news · Family/kids
+- 2026-11-29 · Iran reportedly used Starlink (TechCrunch citing WaPo) · https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/ · wires · Tech
+- 2026-11-29 · Terafab Tesla/SpaceX chip campus, Grimes County · https://x.com/i/trending/2126827323320103364 · X News · Tech · CONFIRM
+- 2026-11-29 · Anthropic denies Claude 'trained to sabotage work' · https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/ · wires · Tech
+- LEAD 2026-11-29 · r/texas: "Texas AG-elect won't defend Ten Commandments classroom law" (1,200 upvotes) · https://www.reddit.com/r/texas/comments/1y7mnf6/ · Reddit · Statewide · community chatter, CONFIRM
+- LEAD 2026-11-29 · r/RioGrandeValley: Sebastian Pottery closing after 29 years (123 upvotes) · https://www.reddit.com/r/RioGrandeValley/comments/1y4npev/ · Reddit · Local · CONFIRM BEFORE AIR (older than 72h)
+- NOTE 2026-11-29: Fast Company Daily not found (both Gmail accounts); wires used. Facebook login-walled (only KRGV Harlingen repaving post seen). Instagram no posts. Reddit via capture only. ValleyCentral/Border Report/RGG blocked some page reads.
