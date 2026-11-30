@@ -33,3 +33,9 @@ Format: date · name or handle · channel · topic · status
 
 ## 2026-11-29
 - No new listener call-in requests or topic submissions. Checked read-only: newest inbox mail and to:ditm@drewlentz.com / call-in / DM-notification searches (last 2 days) in drew@drewlentz.com; newest inbox in drew@politiquera.com (nothing new).
+
+## 2026-11-30
+- 2026-11-29 · Marlin Huang (LinkedIn) · LinkedIn message notifications (Nov 29, 10:16 AM-1:10 PM CT, four digests) · topic unknown (digest only; may not be show-related) · new
+- 2026-11-28 · Keith Parsons (LinkedIn) · LinkedIn message notification (Nov 28, 11:26 AM CT) · topic unknown (digest only; may not be show-related) · new
+- 2026-11-28 · Jeffrey DeCoux (LinkedIn) · LinkedIn message notification (Nov 28, 9:21 AM CT) · topic unknown (digest only; may not be show-related) · new
+- Also checked read-only (last 3 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (only a Restream storage notice for "Drew and Jess in the Morning" recording expiring in 3 days, Nov 29 3:29 PM CT; not a submission), Instagram/TikTok notification emails (recaps and likes only, no DMs). No listener call-in requests or topic submissions.
