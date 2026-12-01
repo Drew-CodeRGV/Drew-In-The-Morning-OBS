@@ -39,3 +39,7 @@ Format: date · name or handle · channel · topic · status
 - 2026-11-28 · Keith Parsons (LinkedIn) · LinkedIn message notification (Nov 28, 11:26 AM CT) · topic unknown (digest only; may not be show-related) · new
 - 2026-11-28 · Jeffrey DeCoux (LinkedIn) · LinkedIn message notification (Nov 28, 9:21 AM CT) · topic unknown (digest only; may not be show-related) · new
 - Also checked read-only (last 3 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (only a Restream storage notice for "Drew and Jess in the Morning" recording expiring in 3 days, Nov 29 3:29 PM CT; not a submission), Instagram/TikTok notification emails (recaps and likes only, no DMs). No listener call-in requests or topic submissions.
+
+## 2026-12-01
+- 2026-11-30 · Priscilla Nevarez (LinkedIn) · LinkedIn message notification (Nov 30, 12:48 PM CT) · topic unknown (digest only; may not be show-related) · new
+- Also checked read-only (last 2 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (Restream notices only: clips ready, analytics, payment failed; not submissions), Instagram/TikTok notification emails (recaps, likes, login alerts; no DMs); drew@politiquera.com (no matches). No listener call-in requests or topic submissions.
