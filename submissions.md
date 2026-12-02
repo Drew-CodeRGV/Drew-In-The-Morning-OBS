@@ -43,3 +43,7 @@ Format: date · name or handle · channel · topic · status
 ## 2026-12-01
 - 2026-11-30 · Priscilla Nevarez (LinkedIn) · LinkedIn message notification (Nov 30, 12:48 PM CT) · topic unknown (digest only; may not be show-related) · new
 - Also checked read-only (last 2 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (Restream notices only: clips ready, analytics, payment failed; not submissions), Instagram/TikTok notification emails (recaps, likes, login alerts; no DMs); drew@politiquera.com (no matches). No listener call-in requests or topic submissions.
+
+## 2026-12-02
+- 2026-12-01 · Monica Guerra (@monguwashacked) · Instagram DM notification to @drewinthemorning (Dec 1, 7:45 AM CT, 1 unread message) · topic unknown (notification only; may not be show-related) · new
+- Also checked read-only (last 2 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (Restream card notices, Instagram/TikTok recaps and suggestions; no other DMs), Fast Company search in both accounts (nothing). No listener call-in requests or topic submissions beyond the above.
