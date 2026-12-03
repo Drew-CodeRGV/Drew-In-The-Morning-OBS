@@ -47,3 +47,6 @@ Format: date · name or handle · channel · topic · status
 ## 2026-12-02
 - 2026-12-01 · Monica Guerra (@monguwashacked) · Instagram DM notification to @drewinthemorning (Dec 1, 7:45 AM CT, 1 unread message) · topic unknown (notification only; may not be show-related) · new
 - Also checked read-only (last 2 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (Restream card notices, Instagram/TikTok recaps and suggestions; no other DMs), Fast Company search in both accounts (nothing). No listener call-in requests or topic submissions beyond the above.
+
+## 2026-12-03
+- Checked read-only (last 1-2 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (Restream payment notice, Buzzsprout newsletter, Instagram/TikTok recaps, verification codes and a login alert; no DMs, no listener mail), drew@politiquera.com (one Instagram recap), Fast Company search in both accounts (nothing). No listener call-in requests or topic submissions today.
