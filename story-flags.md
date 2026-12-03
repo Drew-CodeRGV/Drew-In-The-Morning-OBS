@@ -470,3 +470,39 @@ Used-on-show log: `used-items.json` is NOT in Drew-CodeRGV/Drew-In-The-Morning-O
 - LEAD 2026-12-02 · RGV.ME: Domino's moving into East Mercedes Plaza · https://www.facebook.com/RGV.ME · Facebook · Local · community chatter CONFIRM BEFORE AIR
 - LEAD 2026-12-02 · The Monitor (FB): wetter-than-normal Valley winter · https://www.facebook.com/monitornews/posts/pfbid02j9TPYBAZeR4e9yQBXhakhrPmWKKxDQT7s3K6CSdEG1BunZLU6rhMyWxh32sVPM6wl · Facebook · Local/Weather · CONFIRM (article not read)
 - NOTE 2026-12-02: Fast Company Daily not found (both Gmail accounts); wires used. Browser scan: Reddit loaded (r/RioGrandeValley, r/texas), Facebook partial (2 posts), Instagram skipped; Reddit JSON/RSS 403/429 from box. Chisme 6 items. One Instagram DM notification (see submissions.md). X connectors not used this run. used-items.json not in repo.
+
+## 2026-12-03
+- 2026-12-03 · FBI leads Edinburg/Weslaco mosque fire probe (U.S. Atty Reitz); rebuild fund ~$1M; $20K reward · https://www.krgv.com/news/we-stand-with-you-edinburg-and-weslaco-mayors-issue-statements-as-federal-agencies-investigate-fires-at-islamic-worship-centers · news · Local · LEAD · cause undetermined, CONFIRM
+- 2026-12-03 · Screwworm confirmed in Hidalgo County dog; county an Infested Zone · https://myrgv.com/local-news/2026/12/02/more-cases-of-new-world-screwworm-confirmed-in-hidalgo-county/ · news · Local / Ag · counts vary 17-19 CONFIRM (also RGV.me Facebook lead)
+- 2026-12-03 · Harlingen data center environmental-impact study presented · https://www.valleycentral.com/news/local-news/data-center-study-presented-at-harlingen-city-meeting/ · news · RGV Tech
+- 2026-12-03 · SpaceX $24B Starbase data center moves ahead after county tax rejection; Starbase hearing Dec 9 · https://www.mysanantonio.com/news/local/article/spacex-data-center-brownsville-22524001.php · news · RGV Tech / Starbase
+- 2026-12-03 · BCIC 2027 Startup Texas accelerators (Main Street apps due Jan 1) · https://myrgv.com/local-news/2026/12/02/bcic-announces-opportunities-for-aspiring-established-entrepreneurs/ · news · RGV Tech / Econ Dev
+- 2026-12-03 · McAllen Holiday Parade Sat Dec 5 · https://www.krgv.com/news/city-officials-share-final-details-ahead-of-saturday-s-mcallen-holiday-parade · news · Local / Family
+- 2026-12-03 · CDC: Brownsville 'very high' flu-like illness · https://www.krgv.com/news/cdc-data-puts-brownsville-in-very-high-category-for-flu-like-illness · news · Local / Health
+- 2026-12-03 · Second arrest in Tres Lagos decoration theft · https://www.krgv.com/news/mcallen-police-arrest-second-suspect-in-tres-lagos-holiday-decoration-theft · news · Local
+- 2026-12-03 · TSC turns 100 · https://myrgv.com/local-news/2026/12/02/texas-southmost-college-celebrates-first-100-years-looks-to-next-century/ · news · Local / Education
+- 2026-12-03 · La Villa's historic run; regional final Fri vs Bremond · https://www.krgv.com/news/how-the-la-villa-cardinals-football-team-has-reached-historic-status-in-2026 · news · Local / Sports
+- 2026-12-03 · Tim's Coats tops $25K · https://www.krgv.com/news/viewers-raise-over-25-000-so-far-for-44th-annual-tim-s-coats-campaign · news · Local
+- 2026-12-03 · STC student-parents forum with lawmakers · https://www.krgv.com/news/stc-student-parents-share-child-care-financial-struggles-with-lawmakers-at-mcallen-forum · news · Local / Education
+- 2026-12-03 · Capable Kids toy drive (Dec 13) · https://www.krgv.com/news/capable-kids-seeking-toy-donations-for-children-ahead-of-winter-wonderland-event · news · Local / Family
+- 2026-12-03 · Edinburg Sugar Road wrong-way crash · https://www.krgv.com/news/3-hospitalized-after-wrong-way-crash-temporarily-closes-sugar-road-in-edinburg · news · Local
+- 2026-12-03 · Tribune: South Padre traffic stop, first fatal ICE shooting of Trump's 2nd term · https://www.texastribune.org/2026/12/03/texas-ice-shooting-vehicle-deaths-south-padre/ · news · Statewide / Valley
+- 2026-12-03 · Army sets Sat execution of Fort Hood shooter Nidal Hasan · https://www.texastribune.org/2026/12/02/texas-fort-hood-execution-nidal-hasan-stay-overruled/ · news · Statewide · CONFIRM status
+- 2026-12-03 · TCEQ 'cyber incident' IT outage · https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/ · news · Statewide / Tech
+- 2026-12-03 · USDA school lunch overhaul + ultraprocessed definition · https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food · news · National
+- 2026-12-03 · SCOTUS AR-15 arguments: majority leans against bans · https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois · news · National
+- 2026-12-03 · Record November heat · https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat · news · National
+- 2026-12-03 · Jensen Huang Senate hearing today · https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing · news · National / Tech
+- 2026-12-03 · Dune 3 first reactions · https://www.hollywoodreporter.com/movies/movie-news/dune-3-first-reactions-1236768321/ · news · Trending
+- 2026-12-03 · Chi McBride dies at 65 · https://www.cbsnews.com/news/chi-mcbride-boston-public-hawaii-five-0-actor-dies-age-65/ · news · Trending
+- 2026-12-03 · Maceo Parker dies at 83 · https://apnews.com/article/maceo-parker-dies-75a8bec309fac82eb945a2756194822e · news · Trending
+- 2026-12-03 · Suns trade Jalen Green to Pelicans · https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray · news · Trending / Sports
+- 2026-12-03 · Giants claim Von Miller from Cowboys · https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers · news · Trending / Sports
+- 2026-12-03 · Ford recall 704K Escape/Bronco Sport (CO leak) · https://apnews.com/article/ford-recall-bronco-carbon-monoxide-nhtsa-b7e699e04c274f19ba66128dc5473bd1 · news · Trending / Consumer
+- 2026-12-03 · Spotify Wrapped 'Audio Twin' site · https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/ · wires · Trending
+- 2026-12-03 · Waymo opens robotaxis to teens in 6 more cities · https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/ · wires · Tech / Family-Digital
+- 2026-12-03 · Google Meet 'Capturing' badge · https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed · wires · Tech
+- 2026-12-03 · Court stops Kalshi underage sports betting in NY · https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/ · wires · Tech / Family-Digital
+- LEAD 2026-12-03 · RGV.ME (Facebook): screwworm in Hidalgo County dog (137 reactions, 60 shares) · https://www.facebook.com/RGV.ME · Facebook · Local · confirmed by MyRGV
+- LEAD 2026-12-03 · r/Brownsville: "looking for my spotify twin" (20 upvotes) · https://www.reddit.com/r/Brownsville/comments/1yb9wgz/looking_for_my_spotify_twin/ · Reddit · Local · community chatter CONFIRM BEFORE AIR
+- NOTE 2026-12-03: Fast Company Daily not found (both Gmail accounts); wires used. Browser capture: r/RioGrandeValley and r/Brownsville returned data, r/RGVCircleJerk and r/McAllen no posts; Facebook logged out in box browser (login wall; Things To Do In The RGV group private) so Facebook was mostly skipped. Reddit JSON/RSS 403/429 from box. Chisme 2 items (2 stale dropped). used-items.json not in repo. No new Pharr Connect / broadband item in the last 24 h.

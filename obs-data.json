@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Wednesday, December 2nd, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Two Valley mosques burn hours apart; probe on, plus Pulido, Canales, Salinas, Fallek respond to mosque fires. On the National Desk, SCOTUS hears the AR-15 case. In Trending, Buffett has died. And in How We'd Talk to Our Kids, Jess and I take on Spotify Wrapped / AI 'Home Alone' pranks / 'Jupiter Incident 2011!': Wrapped lands today and kids. It's 63 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Thursday, December 3rd, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with FBI leads Valley mosque fire probe; ~$1M raised, plus Screwworm found in Hidalgo County dog. On the National Desk, School lunch is getting a makeover. In Trending, Dune 3 reactions. And in How We'd Talk to Our Kids, Jess and I take on School lunch overhaul / Spotify Wrapped 'Audio Twin' / screwworm and pets: the USDA wants less. It's 72 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1573,7 +1573,7 @@
     "banner": "3 from the week",
     "script": "Busy week at the Lentz house. We had hip hop class on Tuesday, cotillion on Wednesday, and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Nov 26 – Dec 2, 2026",
+    "window": "Nov 27 – Dec 3, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
@@ -1599,13 +1599,14 @@
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "template": "daily",
     "confirm": [
-      "RGV: Two Valley mosques burn hours apart; probe on",
-      "Trending: Warren Buffett dies at 96"
+      "RGV: FBI leads Valley mosque fire probe; ~$1M raised",
+      "RGV: Screwworm found in Hidalgo County dog",
+      "National Desk: Trump administration proposes new school lunch rules and a definition of ultraprocessed food"
     ],
-    "builtFrom": "DITM-briefing-2026-12-02",
+    "builtFrom": "DITM-briefing-2026-12-03",
     "sample": false
   }
 }
