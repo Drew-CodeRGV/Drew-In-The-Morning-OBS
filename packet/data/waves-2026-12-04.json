@@ -1,0 +1,547 @@
+{
+  "meta": {
+    "date": "2026-12-04",
+    "sample": false,
+    "kicker": "Daily tech briefing",
+    "researchedBy": "Waves daily refresh (first packet, built by hand on 2026-12-04)",
+    "note": "First Waves packet. Stories are Nov 30 to Dec 4, 2026; every page was opened and its date checked."
+  },
+  "lead": "eero-enterprise",
+  "sections": {
+    "wireless": [
+      {
+        "id": "eero-enterprise",
+        "title": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business",
+        "source": "Amazon (About Amazon)",
+        "url": "https://www.aboutamazon.com/news/devices/eero-enterprise-wifi-business",
+        "published": "2026-11-30",
+        "tags": [
+          "Wi-Fi",
+          "Enterprise",
+          "eero"
+        ],
+        "tldr": "Amazon launched eero Enterprise, a cloud-managed Wi-Fi system for medium-sized and larger businesses that combines new and existing eero hardware with connections to AWS. Amazon says the same eero Wi-Fi already keeps thousands of robots connected inside its fulfillment centers. eero CEO Nick Weaver told Network World the hard part at enterprise scale is integrations with tooling, analytics and monitoring, plus managing thousands of sites.",
+        "riff": "Home-mesh simplicity versus enterprise reality: can eero win where integrations (monitoring, analytics, NAC) matter more than client count? Tom's Hardware frames it as a hardware subscription service.",
+        "hook": "eero goes enterprise: Amazon's home mesh brand is now chasing big-business Wi-Fi",
+        "energy": 5,
+        "note": "Disclose on air: Drew was on the eero team until recently.",
+        "confirm": "Pricing and the full hardware lineup were not in the pages read; check before quoting.",
+        "links": [
+          {
+            "label": "Network World: eero targets large enterprise Wi-Fi",
+            "url": "https://www.networkworld.com/article/4254710/amazons-eero-targets-large-enterprise-wi-fi-with-cloud-first-design.html"
+          },
+          {
+            "label": "Tom's Hardware: eero Enterprise hardware subscription",
+            "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks"
+          }
+        ]
+      },
+      {
+        "id": "spacex-800",
+        "title": "SpaceX's Grain spectrum buy under fire from AT&T and Ukrainian groups",
+        "source": "Light Reading",
+        "url": "https://www.lightreading.com/regulatory-politics/spacex-grain-spectrum-buy-under-fire-from-att-and-ukrainian-groups",
+        "published": "2026-12-03",
+        "tags": [
+          "Spectrum",
+          "FCC",
+          "Satellite"
+        ],
+        "tldr": "AT&T asked the FCC for a more thorough review of SpaceX's purchase of Grain Management's nationwide 800 MHz licenses (about 14 MHz paired), which Grain got from T-Mobile this summer. AT&T says SpaceX commits to neither the terrestrial nor the direct-to-device buildout benchmarks and warns of spectrum warehousing; Ukrainian-American groups want the deal blocked. The Wall Street Journal put the price at about $8 billion.",
+        "riff": "This is AT&T admitting SpaceX could become a real cellular competitor. Low-band 800 MHz is the good stuff: range and building penetration.",
+        "hook": "AT&T to the FCC: make SpaceX show its 800 MHz buildout plan before it gets the airwaves",
+        "energy": 4,
+        "confirm": "Outlets differ on Dec 8 (reply deadline vs. comment deadline); the ~$8B price is a WSJ report, not disclosed.",
+        "links": [
+          {
+            "label": "Telecoms.com: AT&T hits out at SpaceX's 800 MHz plans",
+            "url": "https://www.telecoms.com/spectrum/at-t-hits-out-at-spacex-s-woolly-800-mhz-plans"
+          },
+          {
+            "label": "TeslaNorth: AT&T asks FCC to scrutinize SpaceX deal",
+            "url": "https://teslanorth.com/2026/12/03/att-spacex-grain-800mhz-spectrum-fcc/"
+          }
+        ]
+      },
+      {
+        "id": "ncta-6ghz",
+        "title": "Industry Stats: America Is Putting the Wi-Fi Band to Work",
+        "source": "NCTA",
+        "url": "https://www.ncta.com/news/industry-stats-america-putting-the-wi-fi-band-to-work",
+        "published": "2026-12-03",
+        "tags": [
+          "6 GHz",
+          "Wi-Fi",
+          "Spectrum"
+        ],
+        "tldr": "NCTA, citing industry data and Ookla research, says cumulative sales of 6 GHz-capable devices should reach 4.1 billion by the end of 2026, after 1.1 billion compatible Wi-Fi chipsets shipped in 2025. In U.S. homes studied, 6 GHz devices spent half their connected time on the band and sent 57% of their traffic over it; stadiums averaged 382 Mbps on 6 GHz versus 125 Mbps on 5 GHz.",
+        "riff": "Good numbers, but note who's citing them: the cable lobby wants the full 6 GHz band kept unlicensed, while carriers want some of it for mobile.",
+        "hook": "6 GHz is doing the heavy lifting: 57% of home Wi-Fi traffic on capable devices, 3x faster in stadiums",
+        "energy": 4
+      },
+      {
+        "id": "wifi8-tracker",
+        "title": "UPDATED Wi-Fi 8 tracker: Wi-Fi 8 routers reach retail as gFiber and VNPT unveil broadband gateways",
+        "source": "Wi-Fi NOW",
+        "url": "https://wifinowglobal.com/news-blog/updated-wi-fi-8-tracker-wi-fi-8-routers-reach-retail-as-gfiber-and-vnpt-unveil-broadband-gateways/",
+        "published": "2026-12-01",
+        "tags": [
+          "Wi-Fi 8",
+          "802.11bn"
+        ],
+        "tldr": "Wi-Fi NOW's updated tracker lists Draft 2.0-based Wi-Fi 8 routers and mesh systems already shipping in select markets, and seven broadband operators with public Wi-Fi 8 activity. gFiber, Qualcomm and Gemtek showed a quad-band gateway for gFiber's 20 Gig tier, and Vietnam's VNPT unveiled an experimental 10G XGS-PON Wi-Fi 8 gateway with Qualcomm. Wi-Fi Alliance certification is projected for January 2028.",
+        "riff": "Pre-standard gear, again. Worth a minute on what Draft 2.0 does and doesn't promise, and why Wi-Fi 8 is about reliability, not peak speed.",
+        "hook": "Wi-Fi 8 routers are already on store shelves, more than a year before certification",
+        "energy": 4
+      },
+      {
+        "id": "cbrs-google-sas",
+        "title": "CBRS Users Should Plan Early for a Spectrum Manager Switch, Federated Says",
+        "source": "Broadband Breakfast",
+        "url": "https://broadbandbreakfast.com/cbrs-users-should-plan-early-for-a-spectrum-manager-switch-federated-says/",
+        "published": "2026-12-03",
+        "tags": [
+          "CBRS",
+          "Spectrum",
+          "Private wireless"
+        ],
+        "tldr": "Google will stop providing CBRS spectrum access system (SAS) service on June 10, 2027. Federated Wireless, the largest SAS administrator with about 85% of the market in June 2026, is urging Google's customers to plan their switch early, warning that a surge of last-minute requests could disrupt fixed wireless broadband, enterprise private wireless and industrial networks.",
+        "riff": "If you run CBRS (WISPs, private LTE/5G, school and city networks), this is your six-month heads-up. Federated is also the company that wins the most from the switch.",
+        "hook": "Google is exiting CBRS spectrum management in June 2027, and Federated says don't wait to switch",
+        "energy": 4
+      },
+      {
+        "id": "amazon-leo-120",
+        "title": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo satellites",
+        "source": "Amazon (About Amazon)",
+        "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+        "published": "2026-12-03",
+        "tags": [
+          "Satellite",
+          "Amazon Leo",
+          "D2D"
+        ],
+        "tldr": "Amazon signed for 120 more Blue Origin New Glenn launches starting in 2029 to deploy more than 5,000 next-generation Leo satellites, with dedicated launch infrastructure; SpaceNews says it may be the largest commercial launch order ever. The launches support Leo Gen 2, which grows the constellation past 7,000 satellites, and a direct-to-device system for phones. Separately, Allegiant and Sun Country picked Amazon Leo for in-flight Wi-Fi starting in 2028.",
+        "riff": "Kuiper-turned-Leo is now a phone-direct play too, which puts it in the same fight as Starlink Mobile and the carriers' satellite plans.",
+        "hook": "Amazon books 120 New Glenn launches for 5,000+ next-gen Leo satellites, including phone-direct service",
+        "energy": 4,
+        "links": [
+          {
+            "label": "SpaceNews: Amazon orders 120 New Glenn launches",
+            "url": "https://spacenews.com/amazon-orders-120-new-glenn-launches/"
+          },
+          {
+            "label": "Light Reading: Amazon Leo snares 120-launch contract",
+            "url": "https://www.lightreading.com/satellite/amazon-leo-snares-120-launch-contract-with-jeff-bezos-blue-origin"
+          },
+          {
+            "label": "The Verge: Amazon Leo will power Allegiant in-flight Wi-Fi",
+            "url": "https://www.theverge.com/tech/1048758/amazons-starlink-rival-will-power-allegiant-airs-in-flight-internet-too"
+          }
+        ]
+      },
+      {
+        "id": "fcc-thumann-hold",
+        "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+        "published": "2026-12-03",
+        "tags": [
+          "FCC",
+          "Policy"
+        ],
+        "tldr": "Sen. Thom Tillis (R-N.C.) placed a hold on FCC nominee Danielle Thumann, keeping her out of a package of more than 100 Trump nominees headed for fast-track en bloc confirmation. She would now need a separate vote, which delays and could thwart a plan to widen the FCC's Republican majority before Democrats take control of the Senate in January.",
+        "riff": "Who sits on the FCC decides 6 GHz, upper C-band and the SpaceX spectrum deals. Inside-baseball, but it matters for everything else on this list.",
+        "hook": "One senator's hold could keep the FCC's Republican majority from growing before January",
+        "energy": 3
+      },
+      {
+        "id": "tmobile-ai-ran",
+        "title": "T-Mobile Brings AI-RAN to Life on Its Commercial Network",
+        "source": "T-Mobile Newsroom",
+        "url": "https://www.t-mobile.com/news/network/t-mobile-brings-ai-ran-to-life-on-its-commercial-network",
+        "published": "2026-12-03",
+        "tags": [
+          "5G",
+          "AI-RAN",
+          "Nokia",
+          "NVIDIA"
+        ],
+        "tldr": "T-Mobile says it is now carrying real customer traffic on its commercial network with AI-RAN, working with Nokia and powered by NVIDIA's Aerial RAN Computer. It is starting with a handful of sites to evaluate the technology under real network conditions and learn what it will take to scale. The milestone was announced at NVIDIA GTC DC.",
+        "riff": "A handful of sites is a pilot, not a rollout. The question is whether GPUs in the RAN ever pay for themselves.",
+        "hook": "T-Mobile is running live customer traffic on NVIDIA-powered AI-RAN, at a handful of sites",
+        "energy": 3,
+        "links": [
+          {
+            "label": "Network World: AI-RAN gives operators a new product to sell",
+            "url": "https://www.networkworld.com/article/4256481/ai-ran-gives-mobile-operators-something-they-havent-had-in-years-a-new-product-to-sell.html"
+          }
+        ]
+      },
+      {
+        "id": "openlan-wba",
+        "title": "OpenLAN to Move from Telecom Infra Project to Wireless Broadband Alliance",
+        "source": "Wireless Broadband Alliance",
+        "url": "https://wballiance.com/openlan-to-move-from-telecom-infra-project-to-wireless-broadband-alliance/",
+        "published": "2026-12-03",
+        "tags": [
+          "Open Wi-Fi",
+          "Standards",
+          "WBA"
+        ],
+        "tldr": "The Wireless Broadband Alliance and the Telecom Infra Project announced that OpenLAN is moving from TIP to the WBA. From January 1, 2027, the WBA will lead the project's next phase, supporting continued technical development and wider adoption of open, interoperable enterprise networking.",
+        "riff": "Open, disaggregated Wi-Fi gets a new home. Does a move to the WBA give it the vendor and operator pull it never quite had at TIP?",
+        "hook": "OpenLAN moves from TIP to the Wireless Broadband Alliance on Jan. 1",
+        "energy": 3
+      },
+      {
+        "id": "starlink-deorbit",
+        "title": "Starlink Plans 1,000 Deorbits as Safety Precaution",
+        "source": "Converge Digest",
+        "url": "https://convergedigest.com/spacex-starmind-debris-disposal-starlink-deorbits/",
+        "published": "2026-12-02",
+        "tags": [
+          "Satellite",
+          "Starlink"
+        ],
+        "tldr": "Starlink says it is commanding about 1,000 satellites from its broadband fleet into controlled deorbit after tightening its safety rule to require continuous ground contact, with collision avoidance active and reentries targeted over open ocean. Separately, the FCC's Nov. 25 order conditionally authorizing SpaceX's Starmind orbital data-center constellation (up to 1 million satellites) kept atmospheric reentry as the disposal requirement.",
+        "riff": "A thousand satellites is a lot to retire at once. Good space hygiene, and a reminder of how fast LEO fleets turn over.",
+        "hook": "Starlink is pulling about 1,000 satellites out of orbit under a stricter safety rule",
+        "energy": 3,
+        "confirm": "Starlink hasn't said which satellite generations are affected or whether customers will notice."
+      },
+      {
+        "id": "acma-afc",
+        "title": "ACMA proposes automatic frequency coordination for standard-power 6 GHz Wi-Fi",
+        "source": "Best Effort",
+        "url": "https://besteffort.au/editions/2026-12-03/acma-proposes-automatic-frequency-coordination-for-standard-power-6-ghz-wi-fi-47e8",
+        "published": "2026-12-03",
+        "tags": [
+          "6 GHz",
+          "AFC",
+          "Australia"
+        ],
+        "tldr": "Australia's ACMA released a consultation on letting standard-power Wi-Fi 6E and Wi-Fi 7 operate in 5925–6585 MHz at up to 4 W EIRP under automatic frequency coordination run by accredited AFC providers. Uncoordinated 6 GHz use there is now limited to 250 mW indoor and 25 mW very-low-power devices. Submissions close Dec. 18, with commercial AFC deployment expected between Q4 2027 and Q1 2028.",
+        "riff": "Standard power with AFC is how 6 GHz goes outdoors and into fixed wireless. Australia is following the U.S. and U.K. playbook.",
+        "hook": "Australia moves toward 4-watt standard-power 6 GHz Wi-Fi with AFC; comments due Dec. 18",
+        "energy": 3
+      },
+      {
+        "id": "mrss-6g",
+        "title": "6G kitchen menaced by RAT infestation",
+        "source": "Light Reading",
+        "url": "https://www.lightreading.com/6g/6g-kitchen-menaced-by-rat-infestation",
+        "published": "2026-12-03",
+        "tags": [
+          "6G",
+          "Spectrum sharing"
+        ],
+        "tldr": "NGMN operators say multi-RAT spectrum sharing (MRSS), which lets 5G and 6G share the same spectrum, should be the main 6G migration path if it measures up, but say they haven't seen enough on hardware impact and cost to rule out alternatives. Orange envisions launching 6G in the upper 6 GHz band and using MRSS to coexist with 5G; operators strongly expect hardware sold in 2027 to be software-upgradeable to 6G.",
+        "riff": "Note the band Orange names for 6G: upper 6 GHz, the same spectrum Wi-Fi is fighting to keep.",
+        "hook": "Carriers want 5G and 6G to share spectrum, and Orange is eyeing upper 6 GHz for 6G",
+        "energy": 3
+      },
+      {
+        "id": "verizon-subway",
+        "title": "Verizon teams with Boldyn to bring 5G to NYC subway tunnels",
+        "source": "Light Reading (Boldyn press release)",
+        "url": "https://www.lightreading.com/5g/verizon-teams-with-boldyn-to-bring-5g-to-nyc-subway-tunnels",
+        "published": "2026-12-02",
+        "tags": [
+          "5G",
+          "DAS",
+          "Neutral host"
+        ],
+        "tldr": "Verizon is live on Boldyn Networks' neutral-host 5G DAS in sections of the New York City subway: the 4/5 lines between Borough Hall and Fulton Street, and the G line between Court Square and Hoyt-Schermerhorn Streets. Verizon is using its full C-band spectrum on the shared system.",
+        "riff": "Neutral-host DAS keeps winning the hard venues. Tunnels are the toughest RF there is.",
+        "hook": "Verizon 5G is now live in parts of the NYC subway tunnels on Boldyn's shared DAS",
+        "energy": 2
+      }
+    ],
+    "networking": [
+      {
+        "id": "hpe-cx7300",
+        "title": "HPE Unveils Agentic Access Switch CX7300 Series",
+        "source": "Telecom Gazette",
+        "url": "https://telecomgazette.com/articles/hpe-claims-industry-s-first-agentic-access-switch-at-discover-barcelona",
+        "published": "2026-12-03",
+        "tags": [
+          "HPE",
+          "Juniper Mist",
+          "Aruba",
+          "AI networking"
+        ],
+        "tldr": "At HPE Discover Barcelona, HPE launched the CX7300 access switch, which it calls the industry's first agentic access switch: small language models run on the switch using a new Vision ASIC (VSN400) to analyze users, devices and sessions and take actions like packet captures and identity-based policy. HPE also introduced a 'harness' architecture, available in Aruba Central and Mist, that turns Marvis AI into a multi-tasking network agent.",
+        "riff": "Juniper's Mist and Marvis now steering Aruba switches is the first real access-layer proof of the HPE-Juniper deal. Even Rami Rahim admitted 'agentic switch' sounds like marketing.",
+        "hook": "HPE says its new CX7300 is the first 'agentic' access switch, with AI models running on the switch itself",
+        "energy": 4,
+        "links": [
+          {
+            "label": "Network World: HPE extends autonomous networking",
+            "url": "https://www.networkworld.com/article/4255962/hpe-extends-autonomous-networking-options-with-marvis-update-new-access-switch.html"
+          },
+          {
+            "label": "Converge Digest: Marvis harness and CX7300",
+            "url": "https://convergedigest.com/hpe-marvis-agentic-harness-cx7300-access-switch/"
+          }
+        ]
+      },
+      {
+        "id": "juniper-ssr-cve",
+        "title": "Attackers exploit Juniper Networks Session Smart Conductor command injection flaw",
+        "source": "Five Nines",
+        "url": "https://www.thefivenines.com/security/attackers-exploit-juniper-networks-session-smart-conductor-command-injection",
+        "published": "2026-12-03",
+        "tags": [
+          "Security",
+          "SD-WAN",
+          "Juniper"
+        ],
+        "tldr": "Juniper confirms attackers have exploited CVE-2026-103406, a CVSS 9.8 command-injection flaw in Session Smart Conductor that lets an unauthenticated remote attacker run commands as root by sending a malformed Salt minion ID. There's no workaround; fixes are in releases 7.0.5, 7.1.7 and 7.2.3, and CISA added the flaw to its Known Exploited Vulnerabilities catalog.",
+        "riff": "Patch-now PSA for anyone running Session Smart SD-WAN. A 9.8 with no workaround means this week, not next quarter.",
+        "hook": "Patch now: attackers are exploiting a 9.8 root-level flaw in Juniper Session Smart Conductor",
+        "energy": 4
+      },
+      {
+        "id": "aws-nitro-v7",
+        "title": "AWS launches seventh generation Nitro card",
+        "source": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/aws-launches-seventh-generation-nitro-card/",
+        "published": "2026-12-01",
+        "tags": [
+          "AWS",
+          "re:Invent",
+          "Data center"
+        ],
+        "tldr": "At re:Invent, AWS launched Nitro v7, its seventh-generation offload card, which CEO Matt Garman said supports up to 1.6 Tbps of bandwidth, four times Nitro v6, with 50% higher packet-per-second performance and a 10x higher message rate for ML networks. The first Nitro v7 instance is the Graviton5-based C9gn, now in preview.",
+        "riff": "1.6 Tbps per card is a data-center networking story as much as a compute story: AI clusters live or die on the network.",
+        "hook": "AWS's Nitro v7 card pushes 1.6 Tbps, four times the last generation",
+        "energy": 3,
+        "links": [
+          {
+            "label": "AWS: EC2 C9gn instances in preview",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/"
+          }
+        ]
+      },
+      {
+        "id": "permitting-law",
+        "title": "Trump Signs Bill to Speed Up Permitting for Energy and Broadband Projects",
+        "source": "Broadband Breakfast (AP)",
+        "url": "https://broadbandbreakfast.com/trump-signs-bill-to-speed-up-permitting-for-energy-and-broadband-projects/",
+        "published": "2026-12-03",
+        "tags": [
+          "Policy",
+          "Broadband",
+          "Permitting"
+        ],
+        "tldr": "President Trump signed a bipartisan bill to speed up federal approval of energy and infrastructure projects and to ensure new AI data centers don't raise consumer electricity bills. Administration officials say the permitting overhaul could unlock $1.5 trillion in new energy investment; Broadband Breakfast reports the telecom and tech industries welcomed the law.",
+        "riff": "Permitting is the slowest part of any fiber or tower build. The question for listeners: does this actually shorten pole and right-of-way timelines?",
+        "hook": "Permitting overhaul signed: faster federal approvals for energy and broadband builds",
+        "energy": 3,
+        "confirm": "The broadband-specific provisions weren't detailed in the text read; check before quoting specifics."
+      },
+      {
+        "id": "ntt-apn",
+        "title": "NTT, 1Finity, NEC to build optical network controllers in 2027",
+        "source": "Light Reading",
+        "url": "https://www.lightreading.com/optical-networking/ntt-1finity-and-nec-to-develop-commercial-open-apn-controller-in-2027",
+        "published": "2026-12-01",
+        "tags": [
+          "Optical",
+          "Open networking"
+        ],
+        "tldr": "NTT, 1Finity and NEC plan to build commercial open all-photonic network (APN) controller systems in 2027 after a trial that managed 1 million optical paths across multivendor equipment. They say the controller cut disaster-recovery workload by 50% compared with manual operations, and lets carriers adopt open APN in phases on existing hardware.",
+        "riff": "Multivendor optical orchestration at a million paths is the kind of plumbing AI-era backbones need.",
+        "hook": "One controller, a million optical paths, many vendors: NTT's open photonic network goes commercial in 2027",
+        "energy": 2
+      },
+      {
+        "id": "virginia-bead",
+        "title": "Virginia Delays Second BEAD Round Due to 'Technical Difficulties'",
+        "source": "Communications Daily",
+        "url": "https://communicationsdaily.com/news/2026/12/02/Virginia-Delays-Second-BEAD-Round-Due-to-Technical-Difficulties-2612010049",
+        "published": "2026-12-02",
+        "tags": [
+          "BEAD",
+          "Broadband"
+        ],
+        "tldr": "Virginia delayed the launch of its supplemental BEAD deployment round, citing 'technical difficulties on launching the portal.' The round's challenge process lets entities contest the eligibility of locations NTIA said qualify for second-round funding; the state expected it to begin later that week.",
+        "riff": "BEAD round two is starting state by state. Texas listeners: watch for our own challenge window.",
+        "hook": "BEAD round two hits a portal glitch in Virginia",
+        "energy": 2,
+        "confirm": "Check whether Virginia's challenge window has opened since Dec. 2."
+      }
+    ],
+    "tech": [
+      {
+        "id": "nsa-pqc",
+        "title": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
+        "source": "Network World",
+        "url": "https://www.networkworld.com/article/4256431/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+        "published": "2026-12-03",
+        "tags": [
+          "Security",
+          "AI",
+          "Post-quantum"
+        ],
+        "tldr": "The NSA told owners, operators and vendors of national security systems to 'immediately accelerate' their move to post-quantum cryptography, citing discoveries frontier AI companies disclosed that affect some cryptographic systems in use today; it named neither the companies nor the algorithms. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing faster adoption of NIST's post-quantum standards.",
+        "riff": "Every VPN, Wi-Fi controller and router management plane runs on this crypto. 'Upgrade to PQC' just moved from roadmap slide to this year's to-do list.",
+        "hook": "The NSA says move to post-quantum crypto now, after AI labs reported cryptography breakthroughs",
+        "energy": 5,
+        "confirm": "Which algorithms are affected is not public; FT reports RSA-2048 was not compromised. Don't overstate it.",
+        "links": [
+          {
+            "label": "Joint statement on post-quantum cryptography (OpenAI)",
+            "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+          },
+          {
+            "label": "Joint statement (Anthropic copy)",
+            "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+          }
+        ]
+      },
+      {
+        "id": "doordash-breach",
+        "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+        "published": "2026-12-03",
+        "tags": [
+          "Security",
+          "AI"
+        ],
+        "tldr": "DoorDash is notifying users that attackers used automated AI tools to exploit a vulnerability and steal customer information; they probed its systems between Oct. 22 and Nov. 25, 2026. Exposed data is mostly names, emails, phone numbers, delivery addresses and drop-off locations; DoorDash says passwords and full bank details weren't exposed.",
+        "riff": "AI-automated vulnerability hunting is here for the bad guys too, which ties straight back to the NSA crypto story.",
+        "hook": "DoorDash says attackers used automated AI tools to break in and take customer contact data",
+        "energy": 3,
+        "links": [
+          {
+            "label": "DoorDash Help Center: security incident FAQ",
+            "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+          }
+        ]
+      },
+      {
+        "id": "huang-hearing",
+        "title": "9 big moments from Jensen Huang's hearing",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+        "published": "2026-12-03",
+        "tags": [
+          "Nvidia",
+          "Policy",
+          "AI chips"
+        ],
+        "tldr": "Nvidia CEO Jensen Huang spent about three hours before the Senate Banking Committee, where lawmakers grilled him about AI chip smuggling to China and about his personal affairs.",
+        "riff": "Keep it to the chips: export controls shape who gets AI hardware, and AI hardware is what's driving data-center networking spend.",
+        "hook": "Jensen Huang faced three hours of Senate questions on chip smuggling and his personal life",
+        "energy": 3,
+        "confirm": "Personal-life details are sensitive; stick to what the senators asked on the record."
+      },
+      {
+        "id": "meta-eu-scam-ads",
+        "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+        "published": "2026-12-04",
+        "tags": [
+          "Meta",
+          "Policy",
+          "Scams"
+        ],
+        "tldr": "The European Commission warned Meta it could face a fine of up to 6% of its worldwide annual turnover for failing to protect Facebook and Instagram users from millions of scam ads with billions of impressions. The Commission says Meta didn't block scam ads even after identifying them, including AI-generated ads impersonating public figures.",
+        "riff": "Preliminary finding, not a fine yet. But 6% of global turnover gets attention.",
+        "hook": "EU warns Meta: fix AI scam ads on Facebook and Instagram or face a fine of up to 6% of turnover",
+        "energy": 3,
+        "confirm": "Preliminary DSA finding; no fine has been issued."
+      }
+    ],
+    "community": [
+      {
+        "id": "waves-ai0013",
+        "title": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+        "source": "Waves with Wireless Nerd (latest episode)",
+        "url": "https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail-telepost-ai",
+        "published": "2026-12-01",
+        "tags": [
+          "Waves",
+          "Episode"
+        ],
+        "tldr": "The latest episode: Hidalgo County built a free rural Wi-Fi network with COVID money, then let it sit for roughly three years without maintenance, and now it's off. Drew walks through why the failure is contractual and organizational rather than technical, and what it would take to switch it back on, starting with a pole audit.",
+        "riff": "Callback for new listeners, and a natural tie-in to the BEAD and permitting stories: who budgets for year four?",
+        "hook": "Last episode: Hidalgo County's free Wi-Fi went dark, and nobody budgeted for year four",
+        "energy": 3
+      },
+      {
+        "id": "wifinow-awards",
+        "title": "11th WiFi NOW Awards finalists announced",
+        "source": "Wi-Fi NOW",
+        "url": "https://wifinowglobal.com/news-blog/11th-wifi-now-awards-finalists-announced-find-out-who-they-are-here/",
+        "published": "2026-12-03",
+        "tags": [
+          "Awards",
+          "Industry"
+        ],
+        "tldr": "Wi-Fi NOW announced the finalists for its 11th WiFi NOW Awards. Winners will be revealed at its Awards Gala Christmas Special on December 22.",
+        "riff": "Run through any finalists listeners will know, and plug the Dec. 22 reveal.",
+        "hook": "WiFi NOW Awards finalists are out; winners revealed Dec. 22",
+        "energy": 2,
+        "confirm": "The finalist list itself wasn't read; open the page before naming finalists."
+      }
+    ]
+  },
+  "rundown": [
+    {
+      "letter": "A",
+      "title": "Cold open",
+      "minutes": 1,
+      "notes": "Hook from the lead, then: what's new, what's now, what's next."
+    },
+    {
+      "letter": "B",
+      "title": "Lead story",
+      "minutes": 6,
+      "section": "lead",
+      "notes": "eero Enterprise. Disclose: Drew was on the eero team until recently."
+    },
+    {
+      "letter": "C",
+      "title": "Wireless & Wi-Fi",
+      "minutes": 8,
+      "section": "wireless",
+      "picks": 4,
+      "notes": "Spectrum fights (SpaceX 800 MHz, 6 GHz), Wi-Fi 8 gear, CBRS SAS switch."
+    },
+    {
+      "letter": "D",
+      "title": "Networking tech",
+      "minutes": 5,
+      "section": "networking",
+      "picks": 3,
+      "notes": "HPE agentic switch, Juniper patch-now, AWS Nitro v7."
+    },
+    {
+      "letter": "E",
+      "title": "Overall tech",
+      "minutes": 4,
+      "section": "tech",
+      "picks": 2,
+      "notes": "Post-quantum push and the AI-assisted DoorDash breach."
+    },
+    {
+      "letter": "F",
+      "title": "Community & close",
+      "minutes": 1,
+      "section": "community",
+      "picks": 2,
+      "notes": "Last episode callback, where to listen: thewirelesspodcast.com, YouTube @WirelessNerd."
+    }
+  ],
+  "gaps": [
+    "Fierce Network, Telecompetitor, Telecoms.com and RCR Wireless block the box (403); their stories were read through search results or other outlets.",
+    "No Wi-Fi Alliance or IEEE 802.11 news dated this week turned up.",
+    "No listener mail or fan-mail items were read (no inbox source is set up for Waves yet)."
+  ]
+}

@@ -1,0 +1,64 @@
+# Waves (The Wireless Podcast) candidate feeds. Read by tools/tech_wires.py:
+#   python3 tools/tech_wires.py --feeds waves-feeds.yml --hours 72 --limit 80 --text
+# The script only LISTS candidates (title, link, outlet, time, feed summary). It never writes a packet.
+# Feeds marked enabled: false answered 403/404 from the box on 2026-12-04; read those sites by web search instead.
+tech_feeds:
+  - id: wifinow
+    name: Wi-Fi NOW
+    url: https://wifinowglobal.com/feed/
+  - id: wifi-alliance
+    name: Wi-Fi Alliance
+    url: https://www.wi-fi.org/rss.xml
+  - id: wba
+    name: Wireless Broadband Alliance
+    url: https://wballiance.com/feed/
+  - id: lightreading
+    name: Light Reading
+    url: https://www.lightreading.com/rss.xml
+  - id: fierce
+    name: Fierce Network
+    url: https://www.fierce-network.com/rss/xml
+  - id: networkworld
+    name: Network World
+    url: https://www.networkworld.com/feed/
+  - id: mobileworldlive
+    name: Mobile World Live
+    url: https://www.mobileworldlive.com/feed/
+    enabled: false   # HTTP 403 from the box on 2026-12-04
+  - id: broadbandbreakfast
+    name: Broadband Breakfast
+    url: https://broadbandbreakfast.com/rss/
+  - id: convergedigest
+    name: Converge Digest
+    url: https://convergedigest.com/feed/
+  - id: dcd
+    name: DatacenterDynamics
+    url: https://www.datacenterdynamics.com/en/rss/
+  - id: bleepingcomputer
+    name: BleepingComputer
+    url: https://www.bleepingcomputer.com/feed/
+  - id: verge
+    name: The Verge
+    url: https://www.theverge.com/rss/index.xml
+  - id: techcrunch
+    name: TechCrunch
+    url: https://techcrunch.com/feed/
+  - id: ars
+    name: Ars Technica
+    url: https://feeds.arstechnica.com/arstechnica/index
+  - id: telecompetitor
+    name: Telecompetitor
+    url: https://www.telecompetitor.com/feed/
+    enabled: false
+  - id: telecoms
+    name: Telecoms.com
+    url: https://www.telecoms.com/feed
+    enabled: false
+  - id: rcr
+    name: RCR Wireless News
+    url: https://www.rcrwireless.com/feed
+    enabled: false
+  - id: sdxcentral
+    name: SDxCentral
+    url: https://www.sdxcentral.com/feed/
+    enabled: false

@@ -3131,6 +3131,28 @@ $('brkref').onclick=load;load();setInterval(load,POLL);setInterval(function(){if
 """
 
 import hashlib
+# ---- program selector (under the logo on every studio page): Drew in the Morning | Waves, same site, same repo
+PROGRAMS = (("ditm", "Drew in the Morning", "/"), ("waves", "Waves", "/waves/"))
+PROGSEL_CSS = """
+.mc-idw{display:flex;flex-direction:column;align-items:flex-start;gap:4px;flex:0 0 auto;min-width:0}
+.progsel{display:inline-flex;align-items:stretch;border:1px solid #3a4656;border-radius:999px;background:#1a222d;padding:2px;gap:2px;max-width:100%}
+.progsel a{background:transparent;border:0;display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:0 12px;border-radius:999px;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#cfd8e3;text-decoration:none;white-space:nowrap}
+.progsel a:hover{background:#2a3340;color:#fff;text-decoration:none}
+.progsel a[aria-current=page]{background:#f4f6f8;color:#0b1017}
+.progsel a.ps-waves[aria-current=page]{background:#B01010;color:#fff}
+.progsel a.ps-ditm[aria-current=page]{background:#e4572e;color:#fff}
+@media (max-width:520px){.progsel a{padding:0 9px;font-size:.66rem}}
+@media print{.progsel{display:none}}
+"""
+
+def program_selector_html(active="ditm"):
+    """Segmented pill that switches between the programs on ros.drewinthemorning.com. Root-relative links (custom domain)."""
+    out = []
+    for key, label, href in PROGRAMS:
+        cur = ' aria-current="page"' if key == active else ""
+        out.append(f'<a class="ps-{key}" href="{href}"{cur}>{esc(label)}</a>')
+    return f'<div class="progsel" role="navigation" aria-label="Program selector">{"".join(out)}</div>'
+
 UPTO_SEC = "What I've Been Up To"
 # ---- "send to chyron": the dashboard sends only an id; the words live in docs/chyron-items.json (built here, with the packet)
 CHY_ITEMS = {}
@@ -3634,7 +3656,7 @@ def studio_html(data, archive_href=None):
     )
     mcbar = (
         f'<div id="mc">'
-        f'<div class="mc-id"><img src="{logo}" alt="Drew in the Morning"><div class="mc-brand"><b>DREW IN THE MORNING</b><span id="mc-sub">{esc(m["dateLabel"])}</span></div></div>'
+        f'<div class="mc-idw"><div class="mc-id"><img src="{logo}" alt="Drew in the Morning"><div class="mc-brand"><b>DREW IN THE MORNING</b><span id="mc-sub">{esc(m["dateLabel"])}</span></div></div>{program_selector_html("ditm")}</div>'
         f'<div id="minibar" class="mc-status"><span id="mc-pill" class="mcp stand">STANDBY</span><b id="mb-time">--:--</b>'
         f'<span id="sslive" aria-live="off"></span><span id="ssind" aria-live="polite">Planned start 8:00 AM</span><span id="chst" aria-live="polite"></span><span id="mb-next"></span></div>'
         f'<div id="chy" class="mc-ops">'
@@ -3663,7 +3685,7 @@ def studio_html(data, archive_href=None):
            f'<div id="brklist" aria-live="polite"></div></section>')
     arch = f'<p><a href="{esc(archive_href)}">All past packets and briefings</a></p>' if archive_href else ""
     chk = data.get("linkCheck")
-    html_out = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self' https://api.weather.gov https://ntfy.sh http://127.0.0.1:*"><title>{esc(m["emailSubject"])} · Studio</title><style>{STUDIO_CSS}{STUDIO_CSS2}</style></head><body data-showdate="{esc(m["date"])}">
+    html_out = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self' https://api.weather.gov https://ntfy.sh http://127.0.0.1:*"><title>{esc(m["emailSubject"])} · Studio</title><style>{STUDIO_CSS}{STUDIO_CSS2}{PROGSEL_CSS}</style></head><body data-showdate="{esc(m["date"])}">
 <div id="pin">{mcbar}
 <div id="find"><label class="sr-only" for="q">Search stories and keywords</label><input id="q" type="search" placeholder="Search stories and keywords" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" inputmode="search"><button id="q-x" type="button" hidden aria-label="Clear search">Clear</button><span id="q-n" aria-live="polite"></span></div>
 <div class="clock pre" id="tl" role="img" aria-label="60 minute show timeline, blocks A to L">{clockbar}<div id="phw"><div id="ph" aria-hidden="true"></div></div></div></div>
