@@ -274,11 +274,13 @@ The page re-reads `chyron.json` and `chyron-items.json` beside it. `python3 pack
 
 ### Studio controls
 
-On the iPad, open the Waves studio once with the control code in the address:
+On any device, open https://ros.drewinthemorning.com/waves/ and tap **Take control**. Type the studio password. The page derives a key (PBKDF2-SHA-256, 600,000 iterations) and decrypts the control topic that is already embedded as ciphertext. The topic is then stored on that device as `waves-chyron-topic-v1`, the same key a `?wctl=` link uses. **Release control** forgets it on that device only.
 
-`https://ros.drewinthemorning.com/waves/?wctl=<same-secret>`
+The password and the topic are not in this repo. The OBS browser source is already pointed at the topic. Do not change that URL to match a new one, and do not paste the topic or the password into a commit, a doc, or a chat log.
 
-That code is stored on the device as `waves-chyron-topic-v1` and then removed from the address bar. A morning-show link that uses `?ctl=` does not link this page and cannot publish onto the morning-show topic from here.
+A `?wctl=` link still works if you already have the code: `https://ros.drewinthemorning.com/waves/?wctl=<secret>`. A morning-show link that uses `?ctl=` does not link this page.
+
+Take control is one step, `window.wavesAuth.unlock(credential)`, whose only job is to yield the topic. The password prompt is that step today. A later Google login replaces that script and leaves the rest of the studio page alone.
 
 The strip has Show Start, Hold/Resume, Stop, Prev, Next, Clear, Guest, Caller, and Logo. Each story has a Chyron button. The words for those buttons live in `chyron-items.json`. The message on the wire is an id, plus guest and caller text, which are length-capped.
 
