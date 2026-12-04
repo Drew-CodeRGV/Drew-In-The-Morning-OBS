@@ -50,3 +50,6 @@ Format: date · name or handle · channel · topic · status
 
 ## 2026-12-03
 - Checked read-only (last 1-2 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (Restream payment notice, Buzzsprout newsletter, Instagram/TikTok recaps, verification codes and a login alert; no DMs, no listener mail), drew@politiquera.com (one Instagram recap), Fast Company search in both accounts (nothing). No listener call-in requests or topic submissions today.
+
+## 2026-12-04
+- Checked read-only (last 2-3 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (Instagram DM notification from Monica Guerra (@monguwashacked), Dec 3, 12:25 PM CT, topic unknown, already logged Dec 2 as new; plus Instagram recaps, Restream card notice, Buzzsprout; Reddit reply notices on a jafo.live post in r/RTLSDR are not show submissions), drew@politiquera.com (Instagram recaps only), Fast Company search in both accounts (nothing). No listener call-in requests or topic submissions today.
