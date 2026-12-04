@@ -85,3 +85,50 @@ News has to be re-verified **Sunday night before the Monday show**. The last che
 `social-calendar.md` is a draft calendar. Do not post from it until it is approved. `research.md` stays as context. It is not loaded on screen.
 
 Schema v3 blocks are **flex** (trim or stretch), not a skippable/core split. `goto A` still jumps by letter. `skip` only jumps a block when `obs-data.json` still marks it `skippable`.
+
+## Waves program
+
+Waves is the daily tech briefing for **Waves with Wireless Nerd** (The Wireless Podcast). It covers three areas: wireless and Wi-Fi, networking, and overall tech. Its studio page runs on the same site as Drew in the Morning: https://ros.drewinthemorning.com/waves/. A program selector pill under the logo on both pages switches between `/` (Drew in the Morning) and `/waves/` (Waves).
+
+`packet/waves.py` sits beside `packet/build_packet.py` and imports it, reusing the studio CSS/JS and story helpers. It never sends email and never touches DITM files.
+
+**Inputs**
+- `packet/data/waves-YYYY-MM-DD.json` is the day's packet: `meta.date`, `lead` (a story id), and `sections.wireless`, `sections.networking`, `sections.tech`, `sections.community` (optional, for listener mail or the latest episode). Optional extras: `rundown` (segment clock; the default is about 25 minutes, A–F) and `gaps`. Each story has `id`, `title`, `source`, `published` (ISO date), `url`, `tldr` (2–3 sentences, from the article), `riff`, `hook` (120 characters or fewer), `energy` (1–5), and an optional `confirm` (shows **CONFIRM BEFORE AIR**). A story with no link gets flagged automatically.
+- `waves-sources.md` is the source list. `waves-feeds.yml` holds the feeds that `tools/tech_wires.py` can list.
+- `packet/assets/WAVES_logo.png` is the logo, cropped from the official cover art at wirelessnerd.net.
+
+**Commands**
+
+```bash
+python3 tools/tech_wires.py --feeds waves-feeds.yml --hours 72 --limit 80 --text   # list candidates (read-only)
+python3 packet/waves.py packet/data/waves-YYYY-MM-DD.json --check-links            # build into packet/out/
+python3 packet/waves.py packet/data/waves-YYYY-MM-DD.json --check-links --publish  # build, then sync docs/waves/
+python3 -m unittest discover -s tests -p "test_*.py"
+node tools/ui_test_waves.js docs/waves/index.html docs/index.html                  # headless UI check (puppeteer-core + Chrome)
+```
+
+**Outputs**
+- `packet/out/WAVES-briefing-<date>.{json,txt,-sources.txt,-email.html,-email-preview.html,-studio.html,-link-check.json}`
+- `docs/waves/index.html` (studio), `latest.json`, `latest.txt`, `packets/index.html`, and `packets/<date>/` (studio, txt, email preview, meta.json)
+
+**Studio.** The studio is the same as DITM's:
+- the last 7 days of `waves-*.json` merged, deduped with the newest copy winning
+- red-X remove and restore
+- search
+- Show's done (aired/expired)
+- used toggles
+- collapsed full-width section bars
+- phone and iPad layouts
+
+Device state lives in `waves-*` localStorage keys, kept separate from DITM's `ditm-*`. Logging used stories to the repo uses the `waves-used-on-show` issue label.
+
+**Email.** The email goes to `drew@drewlentz.com` only, never Jess. The subject is `Waves: Daily tech briefing, <Weekday, Month D, YYYY>`. The builder only writes `-email.html` (logo as `cid:waves-logo`) and a preview, and someone else sends it.
+
+**Publish steps**
+1. Pull the latest `main`.
+2. Write `packet/data/waves-<date>.json` from fresh stories you have actually read. Run the build with `--check-links --publish`.
+3. Commit `packet/waves.py` changes (if any), `packet/data/waves-<date>.json`, and `docs/waves/`. Open a PR and merge it to `main`.
+4. Never commit `docs/breaking.json`, `state/seen.json`, `docs/CNAME`, or secrets.
+5. Pages serves the result at `/waves/`.
+
+To add the selector to an older, already-published DITM page without rebuilding it, run `python3 tools/add_progsel.py docs/index.html`. New DITM builds include the selector automatically.
