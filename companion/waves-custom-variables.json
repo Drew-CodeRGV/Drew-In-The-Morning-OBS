@@ -1,0 +1,32 @@
+{
+  "waves_block_index": {
+    "description": "Current Waves block index. Arrow keys wrap.",
+    "defaultValue": "0",
+    "persistCurrentValue": false
+  },
+  "waves_block": {
+    "description": "Current block letter.",
+    "defaultValue": "A",
+    "persistCurrentValue": false
+  },
+  "waves_title": {
+    "description": "Current segment title.",
+    "defaultValue": "Cold open",
+    "persistCurrentValue": false
+  },
+  "waves_headline": {
+    "description": "Current headline.",
+    "defaultValue": "What's new? What's now? What's next?",
+    "persistCurrentValue": false
+  },
+  "waves_chyron": {
+    "description": "Current chyron, primary then secondary.",
+    "defaultValue": "What's new? What's now? What's next?\nThe Wireless Podcast",
+    "persistCurrentValue": false
+  },
+  "waves_scene": {
+    "description": "The Waves scene.",
+    "defaultValue": "Waves",
+    "persistCurrentValue": false
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "show": {
+    "title": "Waves",
+    "chyrons": [
+      {
+        "id": "host",
+        "file": "waves-live/chyrons/show-host.txt"
+      },
+      {
+        "id": "socials",
+        "file": "waves-live/chyrons/show-socials.txt"
+      }
+    ],
+    "callChyrons": [
+      {
+        "id": "call-topic",
+        "file": "waves-live/chyrons/call-call-topic.txt"
+      },
+      {
+        "id": "call-mail",
+        "file": "waves-live/chyrons/call-call-mail.txt"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "order": 0,
+      "letter": "A",
+      "id": "waves-a",
+      "title": "Cold open",
+      "titleFile": "waves-live/segment-titles/00-a.txt",
+      "headlines": [
+        "waves-live/headlines/00-a-01.txt"
+      ],
+      "chyrons": [
+        "waves-live/chyrons/00-a-block.txt"
+      ],
+      "chyronIds": [
+        "block"
+      ],
+      "skippable": false,
+      "durationMinutes": 1,
+      "jessDropIn": false
+    },
+    {
+      "order": 1,
+      "letter": "B",
+      "id": "waves-b",
+      "title": "Lead story",
+      "titleFile": "waves-live/segment-titles/01-b.txt",
+      "headlines": [
+        "waves-live/headlines/01-b-01.txt"
+      ],
+      "chyrons": [
+        "waves-live/chyrons/01-b-block.txt",
+        "waves-live/chyrons/01-b-s1.txt"
+      ],
+      "chyronIds": [
+        "block",
+        "s1"
+      ],
+      "skippable": false,
+      "durationMinutes": 6,
+      "jessDropIn": false
+    },
+    {
+      "order": 2,
+      "letter": "C",
+      "id": "waves-c",
+      "title": "Wireless & Wi-Fi",
+      "titleFile": "waves-live/segment-titles/02-c.txt",
+      "headlines": [
+        "waves-live/headlines/02-c-01.txt",
+        "waves-live/headlines/02-c-02.txt",
+        "waves-live/headlines/02-c-03.txt",
+        "waves-live/headlines/02-c-04.txt"
+      ],
+      "chyrons": [
+        "waves-live/chyrons/02-c-block.txt",
+        "waves-live/chyrons/02-c-s1.txt",
+        "waves-live/chyrons/02-c-s2.txt",
+        "waves-live/chyrons/02-c-s3.txt",
+        "waves-live/chyrons/02-c-s4.txt"
+      ],
+      "chyronIds": [
+        "block",
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "skippable": false,
+      "durationMinutes": 8,
+      "jessDropIn": false
+    },
+    {
+      "order": 3,
+      "letter": "D",
+      "id": "waves-d",
+      "title": "Networking tech",
+      "titleFile": "waves-live/segment-titles/03-d.txt",
+      "headlines": [
+        "waves-live/headlines/03-d-01.txt",
+        "waves-live/headlines/03-d-02.txt",
+        "waves-live/headlines/03-d-03.txt"
+      ],
+      "chyrons": [
+        "waves-live/chyrons/03-d-block.txt",
+        "waves-live/chyrons/03-d-s1.txt",
+        "waves-live/chyrons/03-d-s2.txt",
+        "waves-live/chyrons/03-d-s3.txt"
+      ],
+      "chyronIds": [
+        "block",
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "skippable": false,
+      "durationMinutes": 5,
+      "jessDropIn": false
+    },
+    {
+      "order": 4,
+      "letter": "E",
+      "id": "waves-e",
+      "title": "Overall tech",
+      "titleFile": "waves-live/segment-titles/04-e.txt",
+      "headlines": [
+        "waves-live/headlines/04-e-01.txt",
+        "waves-live/headlines/04-e-02.txt"
+      ],
+      "chyrons": [
+        "waves-live/chyrons/04-e-block.txt",
+        "waves-live/chyrons/04-e-s1.txt",
+        "waves-live/chyrons/04-e-s2.txt"
+      ],
+      "chyronIds": [
+        "block",
+        "s1",
+        "s2"
+      ],
+      "skippable": false,
+      "durationMinutes": 4,
+      "jessDropIn": false
+    },
+    {
+      "order": 5,
+      "letter": "F",
+      "id": "waves-f",
+      "title": "Community & close",
+      "titleFile": "waves-live/segment-titles/05-f.txt",
+      "headlines": [
+        "waves-live/headlines/05-f-01.txt",
+        "waves-live/headlines/05-f-02.txt"
+      ],
+      "chyrons": [
+        "waves-live/chyrons/05-f-block.txt",
+        "waves-live/chyrons/05-f-s1.txt",
+        "waves-live/chyrons/05-f-s2.txt"
+      ],
+      "chyronIds": [
+        "block",
+        "s1",
+        "s2"
+      ],
+      "skippable": false,
+      "durationMinutes": 1,
+      "jessDropIn": false
+    }
+  ],
+  "source": "/agent/repos/Drew-In-The-Morning-OBS/packet/data/waves-2026-12-04.json"
+}

@@ -1,0 +1,324 @@
+{
+  "note": "OBS WebSocket v5 request bodies for Waves. Password is not included. Source names are not the DITM names. Block requests assume the scene collection named waves is already active. They never switch collections.",
+  "sceneCollection": {
+    "requestType": "SetCurrentSceneCollection",
+    "requestData": {
+      "sceneCollectionName": "waves"
+    },
+    "comment": "One-shot. OBS reloads when the collection changes, so do not put this on a block key. It names only the waves collection."
+  },
+  "blocks": [
+    {
+      "letter": "A",
+      "index": 0,
+      "requests": [
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Chyron",
+            "inputSettings": {
+              "text": "What's new? What's now? What's next?\nThe Wireless Podcast"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Headline",
+            "inputSettings": {
+              "text": "What's new? What's now? What's next?"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Segment Title",
+            "inputSettings": {
+              "text": "Cold open"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Block Letter",
+            "inputSettings": {
+              "text": "A"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetCurrentProgramScene",
+          "requestData": {
+            "sceneName": "Waves"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "index": 1,
+      "requests": [
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Chyron",
+            "inputSettings": {
+              "text": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\nAmazon (About Amazon) \u00b7 CONFIRM BEFORE AIR"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Headline",
+            "inputSettings": {
+              "text": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Segment Title",
+            "inputSettings": {
+              "text": "Lead story"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Block Letter",
+            "inputSettings": {
+              "text": "B"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetCurrentProgramScene",
+          "requestData": {
+            "sceneName": "Waves"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "index": 2,
+      "requests": [
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Chyron",
+            "inputSettings": {
+              "text": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\nAmazon (About Amazon)"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Headline",
+            "inputSettings": {
+              "text": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Segment Title",
+            "inputSettings": {
+              "text": "Wireless & Wi-Fi"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Block Letter",
+            "inputSettings": {
+              "text": "C"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetCurrentProgramScene",
+          "requestData": {
+            "sceneName": "Waves"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "index": 3,
+      "requests": [
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Chyron",
+            "inputSettings": {
+              "text": "Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\nFive Nines"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Headline",
+            "inputSettings": {
+              "text": "Attackers exploit Juniper Networks Session Smart Conductor command injection flaw"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Segment Title",
+            "inputSettings": {
+              "text": "Networking tech"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Block Letter",
+            "inputSettings": {
+              "text": "D"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetCurrentProgramScene",
+          "requestData": {
+            "sceneName": "Waves"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "index": 4,
+      "requests": [
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Chyron",
+            "inputSettings": {
+              "text": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\nNetwork World \u00b7 CONFIRM BEFORE AIR"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Headline",
+            "inputSettings": {
+              "text": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Segment Title",
+            "inputSettings": {
+              "text": "Overall tech"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Block Letter",
+            "inputSettings": {
+              "text": "E"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetCurrentProgramScene",
+          "requestData": {
+            "sceneName": "Waves"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "index": 5,
+      "requests": [
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Chyron",
+            "inputSettings": {
+              "text": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\nWaves with Wireless Nerd (latest episode)"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Headline",
+            "inputSettings": {
+              "text": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Segment Title",
+            "inputSettings": {
+              "text": "Community & close"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetInputSettings",
+          "requestData": {
+            "inputName": "WAVES Block Letter",
+            "inputSettings": {
+              "text": "F"
+            },
+            "overlay": true
+          }
+        },
+        {
+          "requestType": "SetCurrentProgramScene",
+          "requestData": {
+            "sceneName": "Waves"
+          }
+        }
+      ]
+    }
+  ]
+}

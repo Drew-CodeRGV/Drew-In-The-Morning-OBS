@@ -3,22 +3,28 @@
 from __future__ import annotations
 
 import json
-import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "companion"))
+import build_companion  # noqa: E402
 
 
 class CompanionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
-        subprocess.check_call([sys.executable, str(ROOT / "companion" / "build_companion.py")], cwd=ROOT)
+        # Build into a temp dir. The generator stamps a new id on every button, so running it
+        # against companion/ would dirty the tracked DITM config on every test run.
+        cls.tmp = Path(tempfile.mkdtemp())
+        data = json.loads((ROOT / "obs-data.json").read_text(encoding="utf-8"))
+        build_companion.write_outputs(cls.tmp, data)
 
     def test_blocks_follow_the_show_json(self) -> None:
         data = json.loads((ROOT / "obs-data.json").read_text(encoding="utf-8"))
-        document = json.loads((ROOT / "companion" / "blocks.json").read_text(encoding="utf-8"))
+        document = json.loads((self.tmp / "blocks.json").read_text(encoding="utf-8"))
         blocks = document["blocks"]
         segments = sorted(data["segments"], key=lambda item: item["order"])
         self.assertEqual(len(blocks), 12)
@@ -35,7 +41,7 @@ class CompanionTests(unittest.TestCase):
             self.assertEqual(block["headline"], segment["headlines"][0])
 
     def test_config_is_version_six_and_has_no_password(self) -> None:
-        config = json.loads((ROOT / "companion" / "ditm-showblocks.companionconfig").read_text(encoding="utf-8"))
+        config = json.loads((self.tmp / "ditm-showblocks.companionconfig").read_text(encoding="utf-8"))
         self.assertEqual(config["type"], "full")
         self.assertEqual(config["version"], 6)
         password = config["instances"]["obs"]["config"]["password"]
@@ -51,7 +57,7 @@ class CompanionTests(unittest.TestCase):
         self.assertIn("ditm_block", variables)
 
     def test_requests_use_overlay_and_named_sources(self) -> None:
-        payload = json.loads((ROOT / "companion" / "obs-websocket-requests.json").read_text(encoding="utf-8"))
+        payload = json.loads((self.tmp / "obs-websocket-requests.json").read_text(encoding="utf-8"))
         first = payload["blocks"][0]["requests"]
         text = [item for item in first if item["requestType"] == "SetInputSettings"]
         self.assertEqual(len(text), 4)

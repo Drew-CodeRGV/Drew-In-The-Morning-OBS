@@ -5,7 +5,11 @@ A sibling of build_packet.py (Drew in the Morning). It reuses that builder's sto
 synopsis trimming, remove ids, link check) and the studio CSS/JS (search, red-X remove, Show's done
 aired/expired, used toggles, collapsed full-width section bars), with its own localStorage keys (waves-*)
 so Waves state never collides with DITM state on the same site. DITM-only blocks (family calendar,
-obituaries, chisme, RGV local, Jess, chyron, breaking watch, weather) are not part of Waves.
+obituaries, chisme, RGV local, Jess, breaking watch, weather) are not part of Waves.
+
+The Waves chyron is part of this build. It is a separate page (docs/waves/chyron.html) with Waves colors,
+a Waves logo, waves-* storage keys, a 'waves' browser event, and a ?wctl= studio link. It never writes
+docs/chyron.html, docs/chyron*.json, docs/breaking.json, state/seen.json, docs/CNAME, or the DITM Companion file.
 
     python3 packet/waves.py packet/data/waves-YYYY-MM-DD.json --check-links --publish
 
@@ -73,6 +77,18 @@ def waves_js(js: str) -> str:
     # "Log to repo" files a separate issue label/title so the DITM post-show job never picks up Waves items.
     js = js.replace("encodeURIComponent('used-on-show')", "encodeURIComponent('waves-used-on-show')")
     js = js.replace("encodeURIComponent('Used on show '+today())", "encodeURIComponent('Waves used on show '+today())")
+    return js
+
+
+def waves_control_js(js: str) -> str:
+    """Studio control script for Waves. Storage keys are waves-*, and the link param is ?wctl= (never ?ctl=),
+    so a DITM control link opened here cannot publish onto the DITM chyron topic."""
+    js = waves_js(js)
+    js = js.replace("window.ditmRos", "window.wavesRos")
+    js = js.replace("window.ditmChy", "window.wavesChy")
+    js = js.replace("window.ditmRemove", "window.wavesRemove")
+    js = js.replace("window.ditmShowDone", "window.wavesShowDone")
+    js = js.replace("ctl=", "wctl=")
     return js
 
 
@@ -201,8 +217,138 @@ WAVES_CSS = """
 .rd-list li .rt{font-weight:800}.rd-list li .rm{color:var(--mut);font-weight:700;font-size:.85rem;margin-left:6px}
 .rd-list li p{margin:4px 0 0;color:var(--mut);font-size:.9rem}
 .rd-list li .rs{margin:4px 0 0;padding-left:18px;font-size:.9rem}
+.rd-list li.islive{box-shadow:0 0 0 3px #1f9d55}
 .wv-notes{font-size:.9rem;color:var(--mut)}
 """
+
+# Show clock for the Waves rundown. Same contract CHY_JS expects (window.wavesRos hold/resume/adopt/snap)
+# but the length is data-showmin (the rundown), not a hard-wired 60-minute / 8:00 AM morning show.
+WAVES_SHOW_JS = r"""
+(function(){var b=document.getElementById('ssbtn');if(!b)return;
+var SD=b.dataset.showdate,KEY='waves-showstart-v1:'+SD,mem={},$=function(i){return document.getElementById(i)};
+var TOTAL=parseInt(document.body.getAttribute('data-showmin')||b.getAttribute('data-showmin')||'25',10)||25;
+var store={get:function(k){try{var v=localStorage.getItem(k);return v===null?(mem[k]===undefined?null:mem[k]):v}catch(e){return mem[k]===undefined?null:mem[k]}},
+ set:function(k,v){mem[k]=v;try{localStorage.setItem(k,v)}catch(e){}},del:function(k){delete mem[k];try{localStorage.removeItem(k)}catch(e){}}};
+var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',hourCycle:'h23',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+function ct(){var o={};parts.formatToParts(new Date()).forEach(function(p){if(p.type!=='literal')o[p.type]=parseInt(p.value,10)});return{h:o.hour%24,m:o.minute,s:o.second}}
+function fmtp(m){m=Math.floor(m);var h=Math.floor(m/60)%24,mm=m%60;return (h%12||12)+':'+(mm<10?'0':'')+mm+' '+(h<12?'AM':'PM')}
+var rows=[].slice.call(document.querySelectorAll('#rundown .rd-list li[data-off]')),start=null,holdS=0,heldAt=null,idle=false;
+try{var o=JSON.parse(store.get(KEY)||'null');if(o){if(typeof o.startMin==='number')start=o.startMin;if(typeof o.holdS==='number')holdS=o.holdS;if(typeof o.heldAt==='number')heldAt=o.heldAt;if(o.idle)idle=true}}catch(e){}
+function persist(){if(start===null&&heldAt===null&&!holdS&&!idle)store.del(KEY);else store.set(KEY,JSON.stringify({startMin:start,holdS:holdS,heldAt:heldAt,idle:!!idle}))}
+var api=window.wavesRos={held:function(){return heldAt!==null},idle:function(){return !!idle},hold:function(at){if(heldAt===null){heldAt=at||Date.now();persist();paint()}},
+ resume:function(at){if(heldAt!==null){holdS+=Math.round(((at||Date.now())-heldAt)/1000);heldAt=null;persist();paint()}},
+ adopt:function(a){start=a.startMin;holdS=Math.round(a.holdS||0);heldAt=a.heldAt||null;if(a.idle)idle=true;else if(a.startMin!=null)idle=false;persist();paint()},
+ snap:function(){return{start:start,holdS:holdS,heldAt:heldAt,idle:!!idle}},onStart:null,onStop:null,onChange:null};
+function elSec(){if(start===null||idle)return null;var n=ct(),nowS=n.h*3600+n.m*60+n.s,el=nowS-start*60-holdS;if(heldAt!==null)el-=Math.floor((Date.now()-heldAt)/1000);return el}
+function paint(){var el=elSec(),T=TOTAL*60,hit=null,left=0,active=el!==null;
+ if(active){rows.forEach(function(r){var off=+r.dataset.off*60,dur=+r.dataset.dur*60;if(el>=off&&el<off+dur){hit=r;left=off+dur-el}})}
+ rows.forEach(function(r){var on=r===hit;r.classList.toggle('islive',on);var d=r.closest('details');if(d&&on)d.classList.add('live');else if(d&&d.querySelectorAll('li.islive').length===0)d.classList.remove('live')});
+ var ind=$('ssind'),lv=$('sslive');
+ if(ind)ind.textContent=idle?'Stopped \u00B7 0:00':(start===null?'Not started':'Started '+fmtp(start))+(heldAt!==null&&!idle?' \u00B7 HELD':'');
+ if(lv)lv.textContent=hit?((heldAt!==null?'HELD: ':'LIVE: ')+hit.dataset.letter+' \u00B7 '+hit.dataset.name+' \u00B7 '+Math.floor(left/60)+':'+('0'+left%60).slice(-2)+' left'):(active&&el>=T?'Show time is up ('+TOTAL+' min).':'');
+ if(api.onChange)api.onChange()}
+b.onclick=function(){var n=ct();start=n.h*60+n.m;holdS=0;heldAt=null;idle=false;persist();paint();if(api.onStart)api.onStart();
+ var t=$('toast');if(t){t.textContent='Show start set to '+fmtp(start);t.className='on';setTimeout(function(){t.className=''},1800)}};
+function openStop(){var d=$('stop-dlg');if(!d)return;if(d.showModal){try{d.showModal()}catch(e){d.setAttribute('open','')}}else d.setAttribute('open','')}
+function closeStop(){var d=$('stop-dlg');if(!d)return;if(d.close){try{d.close()}catch(e){d.removeAttribute('open')}}else d.removeAttribute('open')}
+function stopReset(){idle=true;start=null;holdS=0;heldAt=null;store.del(KEY);
+ rows.forEach(function(r){r.classList.remove('islive')});var rd=$('rundown');if(rd)rd.classList.remove('live');
+ var pill=$('mc-pill');if(pill){pill.textContent='STANDBY';pill.className='mcp stand'}
+ persist();paint();if(api.onStop)api.onStop();
+ var t=$('toast');if(t){t.textContent='Show stopped \u00B7 reset to 0:00';t.className='on';setTimeout(function(){t.className=''},1800)}}
+if($('ssstop'))$('ssstop').onclick=openStop;
+if($('stop-go'))$('stop-go').onclick=function(){closeStop();stopReset()};
+if($('stop-no'))$('stop-no').onclick=closeStop;
+if($('stop-dlg'))$('stop-dlg').addEventListener('cancel',function(e){e.preventDefault();closeStop()});
+paint();setInterval(paint,1000);
+})();
+"""
+
+
+def rundown_picks(stories: dict, lead, block: dict) -> list:
+    sk = block.get("section")
+    if sk == "lead" and lead:
+        return [lead]
+    if sk in stories:
+        return [i for i in stories[sk] if not i.get("_lead")][: int(block.get("picks") or 3)]
+    return []
+
+
+def chyron_blocks(data: dict, week: dict) -> list:
+    """One lower-third plate per rundown block. Offsets are applied later by chyron_from_blocks."""
+    stories = week["stories"]
+    lead = pick_lead(data, week)
+    if lead:
+        lead["_lead"] = True
+    blocks = []
+    for r in data["rundown"]:
+        picks = rundown_picks(stories, lead, r)
+        if picks:
+            it = picks[0]
+            headline = it.get("title") or r.get("title") or ""
+            kicker = "LEAD" if r.get("section") == "lead" else (r.get("title") or "WAVES")
+            bits = [it.get("source") or ""]
+            if _conf(it):
+                bits.append("CONFIRM BEFORE AIR")
+            sub = " · ".join(x for x in bits if x)
+        elif not r.get("section"):
+            headline = BRAND["promise"]
+            kicker = "WAVES"
+            sub = BRAND["tagline"]
+        else:
+            headline = r.get("title") or "WAVES"
+            kicker = "WAVES"
+            sub = r.get("notes") or BRAND["tagline"]
+        blocks.append({
+            "letter": r.get("letter") or "?",
+            "color": r.get("color") or "#15171A",
+            "dur": int(r.get("minutes") or 0),
+            "headline": bp.chy_trim(headline, 100) or (r.get("title") or "WAVES"),
+            "kicker": bp.chy_trim(kicker, 44) or "WAVES",
+            "sub": bp.chy_trim(sub, 118),
+        })
+    return blocks
+
+
+def register_chyron_item(items: dict, sec: str, it: dict) -> str:
+    """Id-only chyron item. Words live in chyron-items.json; the id is namespaced so it is not a DITM id."""
+    title = it.get("title") or ""
+    url = it.get("url") or bp._story_url(it) or ""
+    tldr = bp.story_synopsis(it)
+    unconf = bool(_conf(it))
+    hl = bp.chy_trim(title, 100) or "Item"
+    cid = bp.chy_id("waves|" + sec, title or hl, url)
+    items[cid] = {
+        "headline": hl,
+        "line": bp.chy_line(tldr, it.get("source") or "", unconf),
+        "kicker": bp.chy_trim((sec or "WAVES").upper(), 44),
+    }
+    return cid
+
+
+def companion_blocks(data: dict, week: dict) -> list:
+    """Stream Deck rows for Waves. Source names are applied by companion/build_waves_companion.py."""
+    plates = chyron_blocks(data, week)
+    titles = {r.get("letter"): r.get("title") or "" for r in data["rundown"]}
+    out = []
+    for i, b in enumerate(plates):
+        title = titles.get(b["letter"]) or b["kicker"]
+        secondary = b["sub"]
+        chyron = b["headline"] if not secondary else f"{b['headline']}\n{secondary}"
+        color = b["color"]
+        out.append({
+            "index": i,
+            "letter": b["letter"],
+            "id": f"waves-{b['letter'].lower()}",
+            "title": title,
+            "short": title.split(":", 1)[0][:14],
+            "color": color,
+            "colorInt": int(color.lstrip("#"), 16),
+            "chyron": chyron,
+            "headline": b["headline"],
+            "scene": "Waves",
+        })
+    return out
 
 HH_JS = r"""(function(){var pin=document.getElementById('pin');function hh(){document.documentElement.style.setProperty('--hh',(pin?pin.offsetHeight:0)+'px')}hh();addEventListener('resize',hh);if(window.ResizeObserver&&pin)new ResizeObserver(hh).observe(pin)})();"""
 
@@ -242,6 +388,7 @@ def studio_html(data: dict, week: dict | None = None, archive_href: str | None =
     logo = bp.b64(os.path.join(HERE, "assets", "WAVES_logo.png"), "image/png")
     A = lambda url, text: f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(text)}</a>'
     CP = lambda url, label="Copy link": f'<button class="cp" type="button" data-url="{esc(url)}" title="{label}" aria-label="{label}">{label}</button>'
+    chy_items: dict = {}
 
     def card(it, sec_name, k):
         url = it.get("url") or bp._story_url(it)
@@ -259,7 +406,8 @@ def studio_html(data: dict, week: dict | None = None, archive_href: str | None =
         extra = (f'<ul class="wv-notes">{extra_links}</ul>' if extra_links else "") + (f'<p class="wv-notes"><b>Note:</b> {esc(it["note"])}</p>' if it.get("note") else "")
         hay = " ".join(x for x in (hook, it.get("title", ""), meta, tldr, riff, conf, sec_name, " ".join(it.get("tags") or [])) if x)
         cls = "item trn tc" + ((" " + pc["cls"]) if pc["cls"] else "")
-        acts = (CP(url) if url else "") + bp.use_btn(sec_name, it.get("title", ""), url, rmid)
+        cid = register_chyron_item(chy_items, sec_name, it)
+        acts = bp.chy_btn(cid, it.get("title") or "") + (CP(url) if url else "") + bp.use_btn(sec_name, it.get("title", ""), url, rmid)
         head = A(url, it.get("title", "")) if url else esc(it.get("title", ""))
         hk = f'<p class="hook">{esc(hook)}</p>' if hook and hook.strip().lower() != (it.get("title") or "").strip().lower() else ""
         cf = f' <span class="cf">CONFIRM BEFORE AIR</span><span class="src">{esc(conf)}</span>' if conf else ""
@@ -295,19 +443,16 @@ def studio_html(data: dict, week: dict | None = None, archive_href: str | None =
 
     # rundown / segment clock
     rd = data["rundown"]
-    total = sum(int(r.get("minutes") or 0) for r in rd) or 1
+    show_min = sum(int(r.get("minutes") or 0) for r in rd)
+    total = show_min or 1
     off, rows, bar = 0, [], []
     for r in rd:
         mins = int(r.get("minutes") or 0)
         bar.append(f'<span style="width:{mins / total * 100:.3f}%;background:{r["color"]}" title="{esc(r["title"])} · {mins}m">{esc(r["letter"])}</span>')
-        picks = []
-        sk = r.get("section")
-        if sk == "lead" and lead:
-            picks = [lead]
-        elif sk in stories:
-            picks = [i for i in stories[sk] if not i.get("_lead")][: int(r.get("picks") or 3)]
+        picks = rundown_picks(stories, lead, r)
         pl = "".join(f'<li>{esc(i.get("title", ""))}{" (CONFIRM)" if i.get("confirm") else ""}</li>' for i in picks)
-        rows.append(f'<li><b class="rl" style="background:{r["color"]}">{esc(r["letter"])}</b><span class="rt">{esc(r["title"])}</span>'
+        rows.append(f'<li data-off="{off}" data-dur="{mins}" data-letter="{esc(r["letter"])}" data-name="{esc(r["title"])}" data-color="{esc(r["color"])}">'
+                    f'<b class="rl" style="background:{r["color"]}">{esc(r["letter"])}</b><span class="rt">{esc(r["title"])}</span>'
                     f'<span class="rm">{off}:00–{off + mins}:00 · {mins} min</span>' + (f'<p>{esc(r["notes"])}</p>' if r.get("notes") else "")
                     + (f'<ol class="rs">{pl}</ol>' if pl else "") + "</li>")
         off += mins
@@ -330,20 +475,51 @@ def studio_html(data: dict, week: dict | None = None, archive_href: str | None =
 
     nav = "".join(f'<a href="#{i}" data-jump="{i}">{esc(t)}</a>' for i, t in
                   (("lead", "Lead"), ("rundown", "Rundown")) + tuple((s[0], s[4]) for s in SECTIONS) + (("used", "Used list"), ("aired", "Aired"), ("expired", "Expired")))
-    dialogs = ('<dialog id="done-dlg" class="dlg" aria-labelledby="done-ttl" aria-describedby="done-msg"><div class="dlg-h"><h3 id="done-ttl">Show\'s done?</h3>'
-               '<button id="done-x" class="dlg-x" type="button" aria-label="Cancel">×</button></div><div class="dlg-b">'
-               '<p id="done-msg">Mark ticked stories as Aired and every other story still on the board as Expired? You can undo.</p>'
-               '<div class="dlg-a"><button id="done-go" type="button">Show\'s done</button><button id="done-no" type="button">Cancel</button></div></div></dialog>')
+    dialogs = (
+        '<div id="gp">'
+        '<dialog id="g-dlg" class="dlg" aria-labelledby="g-ttl"><div class="dlg-h"><h3 id="g-ttl">Guest on the chyron</h3><button id="g-x" class="dlg-x" type="button" aria-label="Close">×</button></div><div class="dlg-b">'
+        '<label>Name<input id="g-name" type="text" maxlength="60" autocomplete="off" placeholder="Guest name"></label>'
+        '<label>Title<input id="g-title" type="text" maxlength="80" autocomplete="off" placeholder="Title or role"></label>'
+        '<label>Blurb<input id="g-blurb" type="text" maxlength="140" autocomplete="off" placeholder="One line about them"></label>'
+        '<div class="dlg-a"><button id="g-show" type="button">Show guest on chyron</button><button id="g-hide" type="button">Hide</button></div>'
+        '<p id="gp-msg" class="gpm" aria-live="polite"></p></div></dialog>'
+        '<dialog id="c-dlg" class="dlg" aria-labelledby="c-ttl"><div class="dlg-h"><h3 id="c-ttl">On the phone</h3><button id="c-x" class="dlg-x" type="button" aria-label="Close">×</button></div><div class="dlg-b">'
+        '<label>Name<input id="c-name" type="text" maxlength="60" autocomplete="off" placeholder="Caller name"></label>'
+        '<label>Title<input id="c-title" type="text" maxlength="80" autocomplete="off" placeholder="Title or where they are"></label>'
+        '<label>Photo link<input id="c-photo" type="url" maxlength="1000" autocomplete="off" placeholder="https://…"></label>'
+        '<div class="dlg-a"><label class="upl">Upload photo<input id="c-file" type="file" accept="image/*"></label><img id="c-prev" alt="" hidden><span id="c-up" class="gpm"></span></div>'
+        '<div class="dlg-a"><button id="c-go" type="button">Bring caller on</button><button id="c-show" type="button">Show</button><button id="c-hide" type="button">Hide caller</button></div>'
+        '<p id="c-msg" class="gpm" aria-live="polite"></p></div></dialog>'
+        '<dialog id="link-dlg" class="dlg" aria-labelledby="link-ttl"><div class="dlg-h"><h3 id="link-ttl">Link this device</h3><button id="link-x" class="dlg-x" type="button" aria-label="Close">×</button></div><div class="dlg-b">'
+        '<p>This device isn\u2019t linked to the Waves chyron yet. Open the studio once from the Waves control link (the address with <code>?wctl=</code> in it) and this device will remember it. A Drew in the Morning <code>?ctl=</code> link does not link this page. You can also paste the Waves link code here.</p>'
+        '<label>Link code<input id="link-code" type="text" autocomplete="off" spellcheck="false" placeholder="Paste the Waves link code"></label>'
+        '<div class="dlg-a"><button id="link-go" type="button">Link</button></div></div></dialog>'
+        '<dialog id="stop-dlg" class="dlg" aria-labelledby="stop-ttl" aria-describedby="stop-msg"><div class="dlg-h"><h3 id="stop-ttl">Stop the show?</h3><button id="stop-x" class="dlg-x" type="button" aria-label="Cancel">×</button></div><div class="dlg-b">'
+        '<p id="stop-msg">Stop the show and reset to 0:00?</p>'
+        '<div class="dlg-a"><button id="stop-go" type="button">Stop &amp; reset</button><button id="stop-no" type="button">Cancel</button></div></div></dialog>'
+        '<dialog id="done-dlg" class="dlg" aria-labelledby="done-ttl" aria-describedby="done-msg"><div class="dlg-h"><h3 id="done-ttl">Show\'s done?</h3>'
+        '<button id="done-x" class="dlg-x" type="button" aria-label="Cancel">×</button></div><div class="dlg-b">'
+        '<p id="done-msg">Mark ticked stories as Aired and every other story still on the board as Expired? You can undo.</p>'
+        '<div class="dlg-a"><button id="done-go" type="button">Show\'s done</button><button id="done-no" type="button">Cancel</button></div></div></dialog></div>'
+    )
     mcbar = (f'<div id="mc"><div class="mc-idw"><div class="mc-id"><img src="{logo}" alt="Waves, the Wireless Podcast"><div class="mc-brand"><b>WAVES · THE WIRELESS PODCAST</b>'
              f'<span id="mc-sub">{esc(m["dateLabel"])}</span></div></div>{bp.program_selector_html(PROGRAM)}</div>'
-             '<div id="chy" class="mc-ops">'
-             '<button id="showdone" type="button" title="Mark ticked stories as Aired and the rest as Expired" aria-label="Show is done" aria-haspopup="dialog" aria-controls="done-dlg">Show\'s done</button>'
-             '<details id="mc-more"><summary aria-label="More controls">More</summary><div class="mc-more-p">'
-             '<button id="theme" type="button" title="Toggle dark/light">Dark / Light</button><button id="smaller" type="button">A−</button><button id="bigger" type="button">A+</button>'
-             '<button id="expand" type="button">Expand all</button><button id="collapse" type="button">Collapse all</button>'
-             '<button id="sortbtn" type="button" title="Order stories by energy, newest, or editorial order">Sort: Energy</button>'
-             '<button id="rm-show" type="button">Show removed (0)</button><button id="rm-restore" type="button">Restore all</button>'
-             '<a href="#top" data-jump="top" aria-label="Back to top">Top ↑</a></div></details></div></div>')
+             f'<div id="minibar" class="mc-status"><span id="mc-pill" class="mcp stand">STANDBY</span>'
+             f'<span id="sslive" aria-live="off"></span><span id="ssind" aria-live="polite">Not started</span><span id="chst" aria-live="polite"></span></div>'
+             f'<div id="chy" class="mc-ops">'
+             f'<button id="ssbtn" type="button" data-showdate="{esc(m["date"])}" data-showmin="{show_min}" aria-label="Set show start to now">Start</button>'
+             f'<button id="chhold" type="button" aria-pressed="false" title="Hold freezes the current topic and the show clock; Resume carries on and pushes the later topics back">Hold</button>'
+             f'<button id="ssstop" type="button" title="Stop the show and reset to 0:00" aria-label="Stop the show and reset to 0:00" aria-haspopup="dialog" aria-controls="stop-dlg">Stop</button>'
+             f'<button id="chprev" type="button">Prev</button><button id="chnext" type="button">Next</button><button id="chclr" type="button">Clear</button>'
+             f'<button id="mc-guest" type="button">Guest</button><button id="mc-caller" type="button">Caller</button><button id="mc-logo" type="button">Logo</button>'
+             f'<button id="showdone" type="button" title="Mark ticked stories as Aired and the rest as Expired" aria-label="Show is done" aria-haspopup="dialog" aria-controls="done-dlg">Show\'s done</button>'
+             f'<details id="mc-more"><summary aria-label="More controls">More</summary><div class="mc-more-p">'
+             f'<button id="theme" type="button" title="Toggle dark/light">Dark / Light</button><button id="smaller" type="button">A−</button><button id="bigger" type="button">A+</button>'
+             f'<button id="expand" type="button">Expand all</button><button id="collapse" type="button">Collapse all</button>'
+             f'<button id="sortbtn" type="button" title="Order stories by energy, newest, or editorial order">Sort: Energy</button>'
+             f'<button id="rm-show" type="button">Show removed (0)</button><button id="rm-restore" type="button">Restore all</button>'
+             f'<button id="chlink" type="button" class="chlink" title="Link this page to the Waves OBS chyron">Link chyron</button>'
+             f'<a href="#top" data-jump="top" aria-label="Back to top">Top ↑</a></div></details></div></div>')
     usedbar = (f'<div id="usedbar" data-repo="{bp.REPO}"><span class="ubl">Used today <b id="ucount">0</b></span><span id="ustatus"></span>'
                '<span class="ubb"><button id="ulog" type="button">Log to repo</button><button id="ucopy" type="button">Copy list</button><button id="uclear" type="button">Clear</button></span></div>')
     wk = week
@@ -353,14 +529,21 @@ def studio_html(data: dict, week: dict | None = None, archive_href: str | None =
     chk = data.get("linkCheck")
     ident = (f'<header id="top" class="wv-ident"><div class="k">Studio page · {esc(m["kicker"])}{(" · " + esc(m.get("sampleLabel") or "SAMPLE")) if m.get("sample") else ""}</div>'
              f'<div class="t">{esc(BRAND["full"])} · {esc(BRAND["promise"])} · Stories from {esc(win)} (7-day board) · {links}</div></header>')
-    js = "".join(f"<script>{waves_js(s)}</script>" for s in (bp.STUDIO_JS, bp.SEARCH_JS, bp.REMOVE_JS, bp.SHOWDONE_JS, bp.TLDR_JS)) + f"<script>{HH_JS}</script>"
+    # Show clock first (window.wavesRos), then the chyron link. wctl= is the only topic param this page reads.
+    js = (f"<script>{waves_control_js(bp.STUDIO_JS)}</script><script>{waves_control_js(bp.SEARCH_JS)}</script>"
+          f"<script>{WAVES_SHOW_JS}</script><script>{waves_control_js(bp.CHY_JS)}</script>"
+          f"<script>{waves_control_js(bp.REMOVE_JS)}</script><script>{waves_control_js(bp.SHOWDONE_JS)}</script>"
+          f"<script>{waves_control_js(bp.TLDR_JS)}</script><script>{HH_JS}</script>")
     foot = (f'<footer>{arch}Every story links to its source and opens in a new tab. CONFIRM BEFORE AIR = verify first. '
-            f'Waves keeps its own marks (waves-* on this device), separate from Drew in the Morning. No trackers, no external scripts or fonts.'
+            f'Waves keeps its own marks (waves-* on this device), separate from Drew in the Morning. '
+            f'The chyron link is <code>?wctl=</code> on this page and <code>?topic=</code> on /waves/chyron.html. '
+            f'No trackers, no external scripts or fonts.'
             + (f' Links checked {esc(chk["date"])}: {chk["ok"]} ok, {chk["blocked"]} bot-blocked, {chk["dead"]} dead.' if chk else "") + "</footer>")
+    data["_wavesChyItems"] = chy_items
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">'
-            f'<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; img-src data: https:; style-src \'unsafe-inline\'; script-src \'unsafe-inline\'; connect-src \'none\'">'
+            f'<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; img-src data: https:; style-src \'unsafe-inline\'; script-src \'unsafe-inline\'; connect-src https://ntfy.sh http://127.0.0.1:*">'
             f'<title>{esc(m["emailSubject"])} · Studio</title><style>{bp.STUDIO_CSS}{bp.STUDIO_CSS2}{bp.PROGSEL_CSS}{WAVES_CSS}</style></head>'
-            f'<body data-program="waves" data-showdate="{esc(m["date"])}"><div id="pin">{mcbar}'
+            f'<body data-program="waves" data-showdate="{esc(m["date"])}" data-showmin="{show_min}"><div id="pin">{mcbar}'
             f'<div id="find"><label class="sr-only" for="q">Search stories and keywords</label><input id="q" type="search" placeholder="Search stories and keywords" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" inputmode="search"><button id="q-x" type="button" hidden aria-label="Clear search">Clear</button><span id="q-n" aria-live="polite"></span></div></div>'
             f'{dialogs}{ident}{usedbar}<nav>{nav}</nav><main>{"".join(body)}</main>{foot}<div id="toast" role="status"></div>{js}</body></html>')
 
@@ -468,6 +651,24 @@ def listing_html(wdocs: str) -> str:
             f'<h1>Waves · all daily tech briefings</h1><p><a href="../index.html">Latest Waves studio page</a> · <a href="/">Drew in the Morning</a></p><ul>{rows}</ul></body></html>')
 
 
+def write_waves_chyron(wdocs: str, data: dict, week: dict) -> list[str]:
+    """Publish the Waves lower third next to the studio page. Never the DITM docs/chyron.html path."""
+    sys.path.insert(0, os.path.join(ROOT, "companion"))
+    import chyron_build
+    if "_wavesChyItems" not in data:
+        studio_html(data, week)
+    blocks = chyron_blocks(data, week)
+    payload = chyron_build.chyron_from_blocks(blocks, data.get("generatedAt") or "")
+    template = chyron_build.brand_waves_template(
+        (chyron_build.HERE / "chyron.template.html").read_text(encoding="utf-8")
+    )
+    return chyron_build.write_show(
+        wdocs, payload, template, chyron_build.waves_bug_png(), "waves-bug.png",
+        data.get("_wavesChyItems") or {},
+        {"date": data["meta"]["date"], "generated": data.get("generatedAt") or ""},
+    )
+
+
 def publish(out: str, stem: str, data: dict, week: dict, force: bool = False) -> str:
     m = data["meta"]
     name = os.path.basename(stem)
@@ -492,6 +693,7 @@ def publish(out: str, stem: str, data: dict, week: dict, force: bool = False) ->
         open(os.path.join(wdocs, "index.html"), "w").write(studio_html(data, week, archive_href="packets/index.html"))
         shutil.copyfile(stem + ".txt", os.path.join(wdocs, "latest.txt"))
         open(os.path.join(out, "WAVES-latest-studio.html"), "w").write(studio_html(data, week))
+    write_waves_chyron(wdocs, data, week)
     return wdocs
 
 
@@ -508,7 +710,7 @@ def sync_docs(src_wdocs: str, repo_docs: str) -> str:
     return dst
 
 
-def build(path: str, out: str, check: bool = False, force: bool = False, publish_docs: str | None = None) -> dict:
+def build(path: str, out: str, check: bool = False, force: bool = False, publish_docs: str | None = None, companion_dir: str | None = None) -> dict:
     data = normalize(json.load(open(path)))
     os.makedirs(out, exist_ok=True)
     stem = os.path.join(out, data["meta"]["fileStem"])
@@ -534,11 +736,15 @@ def build(path: str, out: str, check: bool = False, force: bool = False, publish
     open(stem + "-email.html", "w").write(email_html(data, False))
     open(stem + "-email-preview.html", "w").write(email_html(data, True))
     open(stem + "-studio.html", "w").write(studio_html(data, week))
-    json.dump({k: v for k, v in data.items() if k != "_weekStories"}, open(stem + ".json", "w"), indent=2, ensure_ascii=False, default=str)
+    json.dump({k: v for k, v in data.items() if k not in ("_weekStories", "_wavesChyItems")}, open(stem + ".json", "w"), indent=2, ensure_ascii=False, default=str)
     wdocs = publish(out, stem, data, week, force)
     print("docs:", wdocs)
     if publish_docs:
         print("published:", sync_docs(wdocs, publish_docs))
+    if companion_dir:
+        sys.path.insert(0, os.path.join(ROOT, "companion"))
+        import build_waves_companion
+        print("companion:", build_waves_companion.write(companion_dir, data, week))
     print("built:", stem + ".*")
     print("email subject:", data["meta"]["emailSubject"], "· to:", EMAIL_TO, "(not sent)")
     return data
@@ -553,7 +759,8 @@ def main(argv=None):
     ap.add_argument("--publish", action="store_true", help="also copy out/docs/waves into the repo's docs/waves/")
     ap.add_argument("--docs", default=os.path.join(ROOT, "docs"), help="repo docs dir used by --publish")
     a = ap.parse_args(argv)
-    build(a.data, a.out, a.check_links, a.force_latest, a.docs if a.publish else None)
+    comp = os.path.join(ROOT, "companion") if a.publish else None
+    build(a.data, a.out, a.check_links, a.force_latest, a.docs if a.publish else None, comp)
     return 0
 
 

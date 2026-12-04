@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Waves lower third</title>
+  <link rel="stylesheet" href="/overlay/style.css">
+  <link rel="stylesheet" href="/overlay/waves/theme.css">
+</head>
+<body>
+  <div id="warn">Cannot read the show files. In a terminal, run: python scripts/live.py --show waves serve</div>
+  <header id="bug">
+    <span class="live-pill"><i></i><span data-file="/current/waves/scene-hint.txt">waves</span></span>
+    <div id="clock" data-tz-file="/scenes/timezone.txt" data-zone-file="/scenes/zone-label.txt"></div>
+  </header>
+  <img class="logo-bug" src="/docs/waves/assets/waves-bug.png" alt="">
+  <div id="stack">
+    <div id="headline-bar">
+      <div id="kicker" data-file="/current/waves/segment-title.txt"></div>
+      <div id="headline" data-file="/current/waves/headline.txt" data-hide-empty="1"></div>
+    </div>
+    <div id="lt">
+      <div id="primary" data-file="/current/waves/chyron-primary.txt"></div>
+      <div id="secondary" data-file="/current/waves/chyron-secondary.txt"></div>
+    </div>
+  </div>
+  <div id="ticker" data-file="/current/waves/ticker.txt" data-role="ticker"></div>
+  <script src="/overlay/poll.js"></script>
+</body>
+</html>
