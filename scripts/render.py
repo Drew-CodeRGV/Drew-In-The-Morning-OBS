@@ -212,6 +212,10 @@ def _write_current(root: Path, playlist: dict, state: dict) -> None:
     obsio.atomic_write(current / STATE_NAME, json.dumps(state, indent=2) + "\n")
 
     owned = {(current / name).resolve() for name in obsio.CURRENT_FILES}
+    # Waves keeps its own files in current/waves/. A DITM refresh must not delete them.
+    waves_dir = current / "waves"
+    if waves_dir.is_dir():
+        owned.update(path.resolve() for path in waves_dir.rglob("*") if path.is_file())
     obsio.prune(current, owned)
 
 

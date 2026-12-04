@@ -91,14 +91,24 @@ class TestWavesPage(unittest.TestCase):
             self.assertIn(k, self.html)
 
     def test_no_ditm_only_blocks(self):
-        low = re.sub(r"<(style|script)\b.*?</\1>", "", self.html, flags=re.S | re.I).lower()   # markup only (shared CSS/JS is reused)
-        for bad in ('id="obits"', 'id="chisme"', 'id="brk"', 'id="clockw"', "family calendar", "jess", "ntfy", "icloud"):
+        low = re.sub(r"<(style|script)\b.*?</\1>", "", self.html, flags=re.S | re.I)
+        low = re.sub(r"<meta\b[^>]*>", "", low).lower()   # markup only; CSP may name ntfy.sh
+        for bad in ('id="obits"', 'id="chisme"', 'id="brk"', 'id="clockw"', "family calendar", "jess", "icloud"):
             self.assertNotIn(bad, low)
+        # ntfy is only in the CSP and the control script, not in the visible page copy
+        self.assertNotIn("ntfy", low)
 
     def test_sections_and_studio_controls(self):
-        for sid in ("wireless", "networking", "tech", "community", "q", "showdone", "rm-restore", "usedbar", "aired-box", "expired-box"):
+        for sid in ("wireless", "networking", "tech", "community", "q", "showdone", "rm-restore", "usedbar", "aired-box", "expired-box",
+                    "ssbtn", "chhold", "ssstop", "mc-guest", "mc-caller", "g-dlg", "c-dlg", "link-dlg"):
             self.assertIn(f'id="{sid}"', self.html)
-        self.assertIn("connect-src 'none'", self.html)
+        self.assertIn("https://ntfy.sh", self.html)
+        self.assertIn("http://127.0.0.1:*", self.html)
+        self.assertNotIn("connect-src 'none'", self.html)
+        self.assertIn("?wctl=", self.html)
+        self.assertNotIn("ditm-chyron-topic-v1", self.html)
+        self.assertIn("waves-chyron-topic-v1", self.html)
+        self.assertIn('class="chysend"', self.html)
         self.assertEqual(len(re.findall(r'class="item trn tc', self.html)) >= 5, True)
 
     def test_email_and_text(self):
@@ -124,7 +134,27 @@ class TestPublishLayout(unittest.TestCase):
                 self.assertTrue(os.path.isfile(os.path.join(w, f)), f)
             self.assertEqual(json.load(open(os.path.join(w, "latest.json")))["date"], "2026-12-04")
             self.assertIn("2026-12-04", open(os.path.join(w, "packets", "index.html")).read())
-            self.assertEqual(sorted(os.listdir(docs)), ["waves"])   # never touches other docs files
+            for name in ("chyron.html", "chyron.json", "chyron-items.json", "breaking.json", "CNAME"):
+                sentinel = os.path.join(docs, name)
+                open(sentinel, "w").write("SENTINEL-" + name)
+            waves.build(p, out, publish_docs=docs)
+            for name in ("chyron.html", "chyron.json", "chyron-items.json", "breaking.json", "CNAME"):
+                self.assertEqual(open(os.path.join(docs, name)).read(), "SENTINEL-" + name, name)
+            self.assertEqual(sorted(x for x in os.listdir(docs) if x != "waves"),
+                             ["CNAME", "breaking.json", "chyron-items.json", "chyron.html", "chyron.json"])
+            chy = open(os.path.join(w, "chyron.html"), encoding="utf-8").read()
+            self.assertIn("window.WAVES_DATA=", chy)
+            self.assertNotIn("window.DITM_DATA=", chy)
+            self.assertIn("addEventListener('waves'", chy)
+            self.assertNotIn("addEventListener('ditm'", chy)
+            self.assertIn("waves-chyron-state-v1", chy)
+            self.assertNotIn("ditm-chyron-", chy)
+            data = json.load(open(os.path.join(w, "chyron.json")))
+            self.assertEqual(data["total"], 25)
+            self.assertEqual([b["letter"] for b in data["blocks"]], list("ABCDEF"))
+            items = json.load(open(os.path.join(w, "chyron-items.json")))
+            self.assertGreaterEqual(len(items["items"]), 5)
+            self.assertTrue(os.path.isfile(os.path.join(w, "assets", "waves-bug.png")))
 
 
 class TestDitmSelector(unittest.TestCase):
@@ -150,6 +180,85 @@ class TestDitmSelector(unittest.TestCase):
         h = open(p, encoding="utf-8").read()
         self.assertIn('class="progsel"', h)
         self.assertIn('href="/waves/"', h)
+
+
+class TestWavesChyronIsolation(unittest.TestCase):
+    def test_builder_accepts_a_short_rundown_and_ditm_stays_sixty(self):
+        sys.path.insert(0, os.path.join(ROOT, "companion"))
+        import chyron_build
+        short = chyron_build.chyron_from_blocks([
+            {"letter": "A", "color": "#B01010", "dur": 1, "headline": "Open", "kicker": "WAVES", "sub": "The Wireless Podcast"},
+            {"letter": "B", "color": "#17544F", "dur": 6, "headline": "Lead", "kicker": "LEAD", "sub": "Source"},
+        ], generated="t")
+        self.assertEqual(short["total"], 7)
+        self.assertEqual(short["blocks"][1]["offset"], 1)
+        ditm = chyron_build.chyron_data(json.load(open(os.path.join(ROOT, "obs-data.json"))))
+        self.assertEqual(ditm["total"], 60)
+        committed = json.load(open(os.path.join(ROOT, "docs", "chyron.json")))
+        self.assertEqual(ditm["blocks"], committed["blocks"])
+        self.assertEqual(ditm["total"], committed["total"])
+
+    def test_companion_page_import_and_scene_collection(self):
+        import hashlib
+        ditm_cfg = os.path.join(ROOT, "companion", "ditm-showblocks.companionconfig")
+        before = hashlib.sha256(open(ditm_cfg, "rb").read()).hexdigest()
+        with tempfile.TemporaryDirectory() as tmp:
+            p = os.path.join(tmp, "waves-2026-12-04.json")
+            json.dump(sample(), open(p, "w"))
+            comp = os.path.join(tmp, "companion")
+            waves.build(p, os.path.join(tmp, "out"), companion_dir=comp)
+            cfg = json.load(open(os.path.join(comp, "waves-showblocks.companionconfig")))
+            self.assertEqual(cfg["type"], "page")
+            self.assertEqual(cfg["version"], 6)
+            self.assertEqual(cfg["oldPageNumber"], 1)
+            self.assertEqual(cfg["page"]["name"], "Waves")
+            self.assertNotIn("pages", cfg)
+            self.assertEqual(cfg["instances"]["obs"]["config"]["password"], "")
+            blob = json.dumps(cfg)
+            self.assertNotIn("DITM Chyron", blob)
+            self.assertNotIn("Drew in the Morning", blob)
+            self.assertIn("WAVES Chyron", blob)
+            saw_collection = False
+            for row in cfg["page"]["controls"].values():
+                for btn in row.values():
+                    actions = btn["steps"]["0"]["action_sets"]["down"]
+                    names = [a.get("action") for a in actions]
+                    if "collection" in btn["style"]["text"]:
+                        saw_collection = True
+                        self.assertIn("set_scene_collection", names)
+                        opt = next(a["options"]["scene_collection"] for a in actions if a.get("action") == "set_scene_collection")
+                        self.assertEqual(opt, "waves")
+                    else:
+                        self.assertNotIn("set_scene_collection", names)
+            self.assertTrue(saw_collection)
+            req = json.load(open(os.path.join(comp, "waves-obs-websocket-requests.json")))
+            self.assertEqual(req["sceneCollection"]["requestData"]["sceneCollectionName"], "waves")
+            for block in req["blocks"]:
+                kinds = [r["requestType"] for r in block["requests"]]
+                self.assertNotIn("SetCurrentSceneCollection", kinds)
+                self.assertIn("SetCurrentProgramScene", kinds)
+                scenes = [r["requestData"].get("sceneName") for r in block["requests"] if r["requestType"] == "SetCurrentProgramScene"]
+                self.assertEqual(scenes, ["Waves"])
+        self.assertEqual(hashlib.sha256(open(ditm_cfg, "rb").read()).hexdigest(), before)
+
+    def test_local_switcher_does_not_touch_ditm_current_files(self):
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import live
+        with tempfile.TemporaryDirectory() as tmp:
+            root = os.path.join(tmp, "packet", "data")
+            os.makedirs(root)
+            json.dump(sample(), open(os.path.join(root, "waves-2026-12-04.json"), "w"))
+            planted = os.path.join(tmp, "current", "chyron-primary.txt")
+            os.makedirs(os.path.dirname(planted))
+            open(planted, "w").write("DITM LINE\n")
+            self.assertEqual(live.main(["--root", tmp, "--show", "waves", "reset"]), 0)
+            self.assertEqual(open(planted).read(), "DITM LINE\n")
+            primary = open(os.path.join(tmp, "current", "waves", "chyron-primary.txt")).read()
+            self.assertTrue(primary.strip())
+            self.assertNotIn("DITM LINE", primary)
+            self.assertEqual(open(os.path.join(tmp, "current", "waves", "scene-hint.txt")).read().strip(), "waves")
+            self.assertEqual(live.main(["--root", tmp, "--show", "waves", "goto", "C"]), 0)
+            self.assertIn("Wireless", open(os.path.join(tmp, "current", "waves", "segment-title.txt")).read())
 
 
 if __name__ == "__main__":

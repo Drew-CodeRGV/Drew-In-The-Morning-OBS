@@ -38,22 +38,31 @@ OBS_MODULE = "obs-studio"
 OBS_LABEL = "obs"
 
 
-def main() -> int:
-    data = json.loads(DATA.read_text(encoding="utf-8"))
+def write_outputs(dest: Path, data: dict, docs: Path | None = None) -> list[dict]:
+    """Write the Companion bundle into dest. docs, when set, also receives the DITM chyron page.
+    Tests pass a temp dest so they do not rewrite the tracked Companion files (those files embed fresh ids on every run)."""
     blocks = load_blocks(data)
-    (OUT / "blocks.json").write_text(json.dumps(blocks_document(blocks), indent=2) + "\n", encoding="utf-8")
-    (OUT / "custom-variables.json").write_text(
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / "blocks.json").write_text(json.dumps(blocks_document(blocks), indent=2) + "\n", encoding="utf-8")
+    (dest / "custom-variables.json").write_text(
         json.dumps(custom_variables(blocks), indent=2) + "\n", encoding="utf-8"
     )
-    (OUT / "obs-websocket-requests.json").write_text(
+    (dest / "obs-websocket-requests.json").write_text(
         json.dumps(websocket_requests(blocks), indent=2) + "\n", encoding="utf-8"
     )
-    (OUT / "ditm-showblocks.companionconfig").write_text(
+    (dest / "ditm-showblocks.companionconfig").write_text(
         json.dumps(companion_config(blocks), indent=2) + "\n", encoding="utf-8"
     )
-    (OUT / "button-table.md").write_text(button_table(blocks), encoding="utf-8")
-    import chyron_build
-    chyron_build.write(ROOT / "docs")
+    (dest / "button-table.md").write_text(button_table(blocks), encoding="utf-8")
+    if docs is not None:
+        import chyron_build
+        chyron_build.write(docs)
+    return blocks
+
+
+def main() -> int:
+    data = json.loads(DATA.read_text(encoding="utf-8"))
+    blocks = write_outputs(OUT, data, ROOT / "docs")
     print(f"Wrote {len(blocks)} blocks to {OUT} and docs/chyron.html")
     return 0
 

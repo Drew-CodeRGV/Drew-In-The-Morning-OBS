@@ -12,6 +12,7 @@ Point OBS text sources at current/. Run this during the show:
     python scripts/live.py chyron call
     python scripts/live.py headline next
     python scripts/live.py serve
+    python scripts/live.py --show waves next
 
 The rundown is a menu. `goto` takes a block letter, an order number, or a
 segment id from obs-data.json. `skip` jumps forward to the next block whose
@@ -45,13 +46,19 @@ Usage: python scripts/live.py [--root PATH] <command> [args]
   repl                         Type the commands above until you quit
   serve [--port 8765]          Serve this folder for OBS browser sources
 
+  --show ditm|waves            ditm is the morning show (default). waves uses
+                               current/waves/ and overlay/waves/ and never
+                               writes the DITM current/ text files.
+
 Examples:
   python scripts/live.py goto A
   python scripts/live.py goto 0
   python scripts/live.py chyron call
   python scripts/live.py serve --port 8765
+  python scripts/live.py --show waves reset
 
 OBS browser source: http://127.0.0.1:8765/overlay/lower-third.html
+Waves browser source: http://127.0.0.1:8765/overlay/waves/lower-third.html
 """
 
 
@@ -59,7 +66,14 @@ def main(argv: list[str] | None = None) -> int:
     args = list(sys.argv[1:] if argv is None else argv)
     root_arg = _take_option(args, "--root")
     port_arg = _take_option(args, "--port")
+    show_arg = (_take_option(args, "--show") or "ditm").lower()
     root = obsio.repo_root(root_arg)
+    if show_arg == "waves":
+        import waves_switch
+        return waves_switch.main(root, args, port_arg)
+    if show_arg != "ditm":
+        print(f"ERROR: --show must be ditm or waves, not {show_arg!r}", file=sys.stderr)
+        return 2
     if not args or args[0] in {"-h", "--help", "help"}:
         print(HELP, end="")
         return 0 if args else 2
@@ -162,7 +176,7 @@ def repl(root: Path) -> int:
             continue
 
 
-def serve(root: Path, port: int) -> int:
+def serve(root: Path, port: int, banner: list[str] | None = None) -> int:
     handler = _handler(root)
     try:
         server = ThreadingHTTPServer(("127.0.0.1", port), handler)
@@ -171,11 +185,15 @@ def serve(root: Path, port: int) -> int:
         return 1
     url = f"http://127.0.0.1:{port}/overlay/lower-third.html"
     print(f"Serving {root}")
-    print(f"Lower third: {url}")
-    print(f"Headline card: http://127.0.0.1:{port}/overlay/headline-card.html")
-    print(f"Pre-show: http://127.0.0.1:{port}/overlay/preshow.html")
-    print(f"Outro: http://127.0.0.1:{port}/overlay/outro.html")
-    print(f"BRB: http://127.0.0.1:{port}/overlay/brb.html")
+    if banner:
+        for line in banner:
+            print(line)
+    else:
+        print(f"Lower third: {url}")
+        print(f"Headline card: http://127.0.0.1:{port}/overlay/headline-card.html")
+        print(f"Pre-show: http://127.0.0.1:{port}/overlay/preshow.html")
+        print(f"Outro: http://127.0.0.1:{port}/overlay/outro.html")
+        print(f"BRB: http://127.0.0.1:{port}/overlay/brb.html")
     print("Ctrl-C stops the server.")
     try:
         server.serve_forever()

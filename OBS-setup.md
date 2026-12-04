@@ -251,3 +251,105 @@ Hand-edited files in `chyrons/`, `headlines/`, `segment-titles/`, `ticker/`, `sc
 | You skipped too far | `prev`, or `goto` the order you wanted. `skip` does not delete anything. |
 | The open is showing the closer | A rehearsal left the state there. Run `reset` before the real show. |
 | A line is stale | Change it in `obs-data.json`, run `build.py`. Re-verify Sunday night rather than editing the `.txt`. |
+
+## 11. Waves (The Wireless Podcast)
+
+Waves is a separate show. Its OBS scene collection is named `waves`. Drew in the Morning stays in its own collection. Nothing in the Waves files switches that collection, renames it, or writes the DITM text sources.
+
+The Waves lower third follows the same commands as the morning show (start, stop, hold, resume, next, prev, goto, clear, show, logo, guest, caller, and per-story items). The rundown is the Waves segment clock, about 25 minutes, blocks A–F, not a hard-wired 60-minute hour.
+
+### Browser source (the on-air chyron)
+
+In the `waves` scene collection, add a browser source named `WAVES Chyron Web`:
+
+`https://ros.drewinthemorning.com/waves/chyron.html?topic=<secret>`
+
+Pick a fresh topic. Do not reuse the morning show's topic. Keep it out of this repo, out of chat, and out of the OBS log you paste anywhere public. Width 1920, height 1080, shut off "Shutdown source when not visible" if you want the clock to keep running when the source is hidden, and leave the page transparent. Custom CSS is empty.
+
+The page listens for an obs-browser event named `waves` (not `ditm`). A morning-show emit_event does not drive it. The matching vendor request is obs-websocket `CallVendorRequest`, vendorName `obs-browser`, requestType `emit_event`, requestData `{"event_name":"waves","event_data":{"cmd":"goto","idx":1}}`.
+
+`logo` clears the bar so the scene can show the Waves bug on its own. The same image is published at `docs/waves/assets/waves-bug.png`.
+
+The page re-reads `chyron.json` and `chyron-items.json` beside it. `python3 packet/waves.py packet/data/waves-YYYY-MM-DD.json --publish` rebuilds those with the studio page. It does not write `docs/chyron.html` or the morning-show Companion file.
+
+### Studio controls
+
+On the iPad, open the Waves studio once with the control code in the address:
+
+`https://ros.drewinthemorning.com/waves/?wctl=<same-secret>`
+
+That code is stored on the device as `waves-chyron-topic-v1` and then removed from the address bar. A morning-show link that uses `?ctl=` does not link this page and cannot publish onto the morning-show topic from here.
+
+The strip has Show Start, Hold/Resume, Stop, Prev, Next, Clear, Guest, Caller, and Logo. Each story has a Chyron button. The words for those buttons live in `chyron-items.json`. The message on the wire is an id, plus guest and caller text, which are length-capped.
+
+Hold freezes the current topic and the show clock. Resume continues, and later blocks move back by the time you held.
+
+### Local overlays
+
+These read `current/waves/`, not `current/chyron-primary.txt` and the other morning-show files.
+
+```bash
+python3 scripts/live.py --show waves list
+python3 scripts/live.py --show waves reset
+python3 scripts/live.py --show waves serve
+```
+
+Browser sources, with "Local file" off:
+
+| Overlay | URL |
+|---|---|
+| Lower third | `http://127.0.0.1:8765/overlay/waves/lower-third.html` |
+| Headline card | `http://127.0.0.1:8765/overlay/waves/headline-card.html` |
+| Pre-show | `http://127.0.0.1:8765/overlay/waves/preshow.html` |
+| Outro | `http://127.0.0.1:8765/overlay/waves/outro.html` |
+| Be right back | `http://127.0.0.1:8765/overlay/waves/brb.html` |
+
+`chyron next`, `chyron prev`, `chyron 2`, `chyron host`, `chyron socials`, and `chyron call` work the same way as the morning show, and they only write under `current/waves/` and `waves-live/`.
+
+### Stream Deck
+
+Page 1 in Companion is already the Waves page. The generated file is a **page** export, not a full config, so importing it replaces page 1 and leaves every other page where it is.
+
+From the repo root, after the day's packet exists:
+
+```bash
+python3 packet/waves.py packet/data/waves-YYYY-MM-DD.json --publish
+```
+
+`--publish` also refreshes `companion/waves-showblocks.companionconfig` (page name `Waves`, `oldPageNumber` 1). The manual layout is `companion/waves-button-table.md`. Custom variables, if you add them by hand, are `companion/waves-custom-variables.json`. Raw requests are `companion/waves-obs-websocket-requests.json`.
+
+Import:
+
+1. In Companion, export a backup of the current config first. Do not import this file with the full-config importer.
+2. Use the page importer (Import, and pick the file). Companion will offer the page the file came from, which is page 1.
+3. Set the target page to **page 1**. That page is renamed `Waves` and its buttons are replaced. Other pages are not in the file, so they stay.
+4. When it asks which connection to use for the OBS instance labeled `obs`, choose the OBS connection you already have (`127.0.0.1:4455`). Do not add a second connection. The file has an empty password; type the real one on the existing connection if it is not already set.
+5. If PREV/NEXT show the variable name as literal text, create the variables in `waves-custom-variables.json` (names `waves_block_index`, `waves_block`, `waves_title`, `waves_headline`, `waves_chyron`, `waves_scene`). Some Companion versions want `$(custom:waves_block)` instead of `$(internal:custom_waves_block)`.
+
+The file was not exported by Companion's own Export button. It is version 6, the same envelope as the morning-show file, so current Companion can upgrade it on the way in. If a button comes in empty, build that key from `waves-button-table.md`. Action ids, which you should confirm after import:
+
+| Id | What it should do |
+|---|---|
+| `set_text` | Set source text. Options `source` and `text`. |
+| `set_current_scene` | Cut to the program scene `Waves`. Option `scene`. |
+| `set_source_visibility` | Show `WAVES Lower Third` on that scene. |
+| `set_scene_collection` | Select scene collection `waves`. Option `scene_collection`. Only the collection key sends this. |
+| `custom_variable_set_value` | Internal: set a custom variable. |
+| `custom_variable_set_expression` | Internal: set a custom variable from an expression. |
+
+In the `waves` scene collection, create the program scene `Waves` and these sources. Leave **Read from file** off on the text sources.
+
+| Source name | Type | What a block key writes |
+|---|---|---|
+| `WAVES Chyron` | Text (FreeType 2) | First chyron, primary then secondary |
+| `WAVES Headline` | Text (FreeType 2) | First headline |
+| `WAVES Segment Title` | Text (FreeType 2) | Block title |
+| `WAVES Block Letter` | Text (FreeType 2) | The letter |
+| `WAVES Lower Third` | The browser source or a group, optional | The keys try to show this item |
+| `WAVES Chyron Web` | Browser | The URL above |
+
+One key is labeled `waves collection`. It sends OBS WebSocket `SetCurrentSceneCollection` with `sceneCollectionName` `waves`. OBS reloads the collection when you press it, so press it once before the show, or switch to the `waves` collection yourself in OBS. The block keys do not send that request. They assume the `waves` collection is already the active one, then cut to the scene `Waves`.
+
+Do not point these keys at `DITM Chyron`, `DITM Headline`, or the Drew in the Morning scene. Do not import `ditm-showblocks.companionconfig` while you are fixing Waves, and do not import the Waves page file as a full config.
+
+Still needs a pass on the real machine: the `waves` collection is active, the source names match, the page-1 import landed on page 1 only, the collection key switches collections once, and a block key changes `WAVES Chyron` without touching the morning-show collection.

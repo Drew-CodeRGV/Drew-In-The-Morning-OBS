@@ -90,7 +90,7 @@ Schema v3 blocks are **flex** (trim or stretch), not a skippable/core split. `go
 
 Waves is the daily tech briefing for **Waves with Wireless Nerd** (The Wireless Podcast). It covers three areas: wireless and Wi-Fi, networking, and overall tech. Its studio page runs on the same site as Drew in the Morning: https://ros.drewinthemorning.com/waves/. A program selector pill under the logo on both pages switches between `/` (Drew in the Morning) and `/waves/` (Waves).
 
-`packet/waves.py` sits beside `packet/build_packet.py` and imports it, reusing the studio CSS/JS and story helpers. It never sends email and never touches DITM files.
+`packet/waves.py` sits beside `packet/build_packet.py` and imports it, reusing the studio CSS/JS and story helpers. It never sends email. It never writes the morning-show chyron page, `docs/breaking.json`, `state/seen.json`, `docs/CNAME`, or `companion/ditm-showblocks.companionconfig`.
 
 **Inputs**
 - `packet/data/waves-YYYY-MM-DD.json` is the day's packet: `meta.date`, `lead` (a story id), and `sections.wireless`, `sections.networking`, `sections.tech`, `sections.community` (optional, for listener mail or the latest episode). Optional extras: `rundown` (segment clock; the default is about 25 minutes, A–F) and `gaps`. Each story has `id`, `title`, `source`, `published` (ISO date), `url`, `tldr` (2–3 sentences, from the article), `riff`, `hook` (120 characters or fewer), `energy` (1–5), and an optional `confirm` (shows **CONFIRM BEFORE AIR**). A story with no link gets flagged automatically.
@@ -102,14 +102,17 @@ Waves is the daily tech briefing for **Waves with Wireless Nerd** (The Wireless 
 ```bash
 python3 tools/tech_wires.py --feeds waves-feeds.yml --hours 72 --limit 80 --text   # list candidates (read-only)
 python3 packet/waves.py packet/data/waves-YYYY-MM-DD.json --check-links            # build into packet/out/
-python3 packet/waves.py packet/data/waves-YYYY-MM-DD.json --check-links --publish  # build, then sync docs/waves/
+python3 packet/waves.py packet/data/waves-YYYY-MM-DD.json --check-links --publish  # build, sync docs/waves/, refresh the Waves Companion page
+python3 scripts/live.py --show waves reset                                        # local plates in current/waves/
 python3 -m unittest discover -s tests -p "test_*.py"
 node tools/ui_test_waves.js docs/waves/index.html docs/index.html                  # headless UI check (puppeteer-core + Chrome)
+node tools/ui_test_waves_chyron.js docs/waves/chyron.html docs/waves/index.html docs/waves/chyron-items.json
 ```
 
 **Outputs**
 - `packet/out/WAVES-briefing-<date>.{json,txt,-sources.txt,-email.html,-email-preview.html,-studio.html,-link-check.json}`
-- `docs/waves/index.html` (studio), `latest.json`, `latest.txt`, `packets/index.html`, and `packets/<date>/` (studio, txt, email preview, meta.json)
+- `docs/waves/index.html` (studio), `chyron.html`, `chyron.json`, `chyron-items.json`, `assets/waves-bug.png`, `latest.json`, `latest.txt`, `packets/index.html`, and `packets/<date>/`
+- `companion/waves-showblocks.companionconfig` (page 1 only), plus `waves-blocks.json`, `waves-button-table.md`, and `waves-obs-websocket-requests.json`
 
 **Studio.** The studio is the same as DITM's:
 - the last 7 days of `waves-*.json` merged, deduped with the newest copy winning
@@ -121,6 +124,8 @@ node tools/ui_test_waves.js docs/waves/index.html docs/index.html               
 - phone and iPad layouts
 
 Device state lives in `waves-*` localStorage keys, kept separate from DITM's `ditm-*`. Logging used stories to the repo uses the `waves-used-on-show` issue label.
+
+**Chyron.** The on-air page is `https://ros.drewinthemorning.com/waves/chyron.html?topic=<secret>`. The studio control link is `https://ros.drewinthemorning.com/waves/?wctl=<secret>` (not `?ctl=`). OBS scene collection is `waves`; the Companion file is a page import onto page 1, named `Waves`, and it leaves every other Companion page alone. Local overlays are under `overlay/waves/` and read `current/waves/`. Setup, the Stream Deck import, and what still needs a pass on the real OBS PC are in [OBS-setup.md](OBS-setup.md) section 11. Do not put the ntfy topic in the repo.
 
 **Email.** The email goes to `drew@drewlentz.com` only, never Jess. The subject is `Waves: Daily tech briefing, <Weekday, Month D, YYYY>`. The builder only writes `-email.html` (logo as `cid:waves-logo`) and a preview, and someone else sends it.
 

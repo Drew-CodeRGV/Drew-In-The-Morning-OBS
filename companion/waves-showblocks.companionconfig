@@ -1,0 +1,1503 @@
+{
+  "version": 6,
+  "type": "page",
+  "companionBuild": "generated-not-exported",
+  "oldPageNumber": 1,
+  "page": {
+    "name": "Waves",
+    "gridSize": {
+      "minColumn": 0,
+      "maxColumn": 7,
+      "minRow": 0,
+      "maxRow": 3
+    },
+    "controls": {
+      "0": {
+        "0": {
+          "type": "button",
+          "style": {
+            "text": "A\nCold open",
+            "size": "auto",
+            "png64": null,
+            "alignment": "center:center",
+            "pngalignment": "center:center",
+            "color": 16777215,
+            "bgcolor": 1382170,
+            "show_topbar": "default"
+          },
+          "options": {
+            "relativeDelay": true,
+            "stepAutoProgress": true
+          },
+          "feedbacks": [
+            {
+              "id": "eb9a89d3-eef3-518c-b650-c2b236816e39",
+              "type": "variable_value",
+              "instance_id": "internal",
+              "options": {
+                "variable": "internal:custom_waves_block_index",
+                "op": "eq",
+                "value": "0"
+              },
+              "style": {
+                "bgcolor": 16777215,
+                "color": 1382170
+              },
+              "isInverted": false
+            }
+          ],
+          "steps": {
+            "0": {
+              "options": {
+                "runWhileHeld": []
+              },
+              "action_sets": {
+                "down": [
+                  {
+                    "id": "5e7d62de-663a-5a2a-a74b-4dcf5958619d",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_block_index",
+                      "value": "0"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "e23776ab-1a66-5f9f-b22c-6352359ab7b0",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_block",
+                      "value": "A"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "13974d3a-0ac2-5ad9-b5cc-69e8f79e76ed",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_title",
+                      "value": "Cold open"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "127fc425-7b82-53b7-bf21-6306f60803bf",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_headline",
+                      "value": "What's new? What's now? What's next?"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "ec0ffe5b-a31f-58a5-bfc7-8ea5dccb4260",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_chyron",
+                      "value": "What's new? What's now? What's next?\nThe Wireless Podcast"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "78be8b4e-7be1-581b-a85b-8212e1272503",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_scene",
+                      "value": "Waves"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "6d50d631-2107-5efa-b894-7e14fda025c0",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Chyron",
+                      "text": "What's new? What's now? What's next?\nThe Wireless Podcast"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "145677a8-e091-589f-afe3-0cccefc5ba67",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Headline",
+                      "text": "What's new? What's now? What's next?"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "ef85d6c4-5af4-5bf0-9802-9fb5267e4005",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Segment Title",
+                      "text": "Cold open"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "d5aafd64-5700-5423-8b6c-830042b4e97c",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Block Letter",
+                      "text": "A"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "dc257f83-c7bc-5eb2-8f53-5215ab4706ca",
+                    "instance": "obs",
+                    "action": "set_current_scene",
+                    "options": {
+                      "scene": "Waves"
+                    },
+                    "delay": 20
+                  },
+                  {
+                    "id": "9a9f307a-e874-5aab-a9f7-867c2b148de8",
+                    "instance": "obs",
+                    "action": "set_source_visibility",
+                    "options": {
+                      "scene": "Waves",
+                      "source": "WAVES Lower Third",
+                      "visible": true
+                    },
+                    "delay": 30
+                  }
+                ],
+                "up": []
+              }
+            }
+          }
+        },
+        "1": {
+          "type": "button",
+          "style": {
+            "text": "B\nLead story",
+            "size": "auto",
+            "png64": null,
+            "alignment": "center:center",
+            "pngalignment": "center:center",
+            "color": 16777215,
+            "bgcolor": 11538448,
+            "show_topbar": "default"
+          },
+          "options": {
+            "relativeDelay": true,
+            "stepAutoProgress": true
+          },
+          "feedbacks": [
+            {
+              "id": "552f5718-a28f-5f1e-84aa-a0138cc38bd6",
+              "type": "variable_value",
+              "instance_id": "internal",
+              "options": {
+                "variable": "internal:custom_waves_block_index",
+                "op": "eq",
+                "value": "1"
+              },
+              "style": {
+                "bgcolor": 16777215,
+                "color": 1382170
+              },
+              "isInverted": false
+            }
+          ],
+          "steps": {
+            "0": {
+              "options": {
+                "runWhileHeld": []
+              },
+              "action_sets": {
+                "down": [
+                  {
+                    "id": "0f2a9dc0-1cac-57fc-8589-7e8e3fcce055",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_block_index",
+                      "value": "1"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "48290b67-9e39-5755-9e2e-7af68199340b",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_block",
+                      "value": "B"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "0c2bbf9a-6828-5851-975d-c47d415f66a7",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_title",
+                      "value": "Lead story"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "995e7717-5b83-54c4-a965-ded43432c43e",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_headline",
+                      "value": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "cb958350-9da5-5b56-b88f-129eb26a6dda",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_chyron",
+                      "value": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\nAmazon (About Amazon) \u00b7 CONFIRM BEFORE AIR"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "a44a1202-a50d-5f1a-891c-cfb3cdbc6678",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_scene",
+                      "value": "Waves"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "6a293cf0-eef1-5bfa-b6a0-c4e0aec116c7",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Chyron",
+                      "text": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\nAmazon (About Amazon) \u00b7 CONFIRM BEFORE AIR"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "8fb42a5d-dcf8-5d24-a4e7-50ae6072668a",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Headline",
+                      "text": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "b43fdc5d-033e-5f06-8101-2fe83b803010",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Segment Title",
+                      "text": "Lead story"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "a2414587-b79f-5250-8f98-39a3756a3218",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Block Letter",
+                      "text": "B"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "fdaf71d2-75f6-5b49-9910-f82b084464c6",
+                    "instance": "obs",
+                    "action": "set_current_scene",
+                    "options": {
+                      "scene": "Waves"
+                    },
+                    "delay": 20
+                  },
+                  {
+                    "id": "e9df329b-f2fd-5d1c-9bc8-d58135a8f094",
+                    "instance": "obs",
+                    "action": "set_source_visibility",
+                    "options": {
+                      "scene": "Waves",
+                      "source": "WAVES Lower Third",
+                      "visible": true
+                    },
+                    "delay": 30
+                  }
+                ],
+                "up": []
+              }
+            }
+          }
+        },
+        "2": {
+          "type": "button",
+          "style": {
+            "text": "C\nWireless & Wi-",
+            "size": "auto",
+            "png64": null,
+            "alignment": "center:center",
+            "pngalignment": "center:center",
+            "color": 16777215,
+            "bgcolor": 9178124,
+            "show_topbar": "default"
+          },
+          "options": {
+            "relativeDelay": true,
+            "stepAutoProgress": true
+          },
+          "feedbacks": [
+            {
+              "id": "7bbb31dd-11dc-5474-aec9-ae99000e1de5",
+              "type": "variable_value",
+              "instance_id": "internal",
+              "options": {
+                "variable": "internal:custom_waves_block_index",
+                "op": "eq",
+                "value": "2"
+              },
+              "style": {
+                "bgcolor": 16777215,
+                "color": 1382170
+              },
+              "isInverted": false
+            }
+          ],
+          "steps": {
+            "0": {
+              "options": {
+                "runWhileHeld": []
+              },
+              "action_sets": {
+                "down": [
+                  {
+                    "id": "4d57a619-974a-5eb5-9733-6d24070308bb",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_block_index",
+                      "value": "2"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "f5327e0c-f749-528f-b969-f6463b420c65",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_block",
+                      "value": "C"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "1133a04a-af10-58a1-8e4d-56c4c6496ac2",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_title",
+                      "value": "Wireless & Wi-Fi"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "bafbd985-5030-53d0-bdbb-8870ba012b7b",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_headline",
+                      "value": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "583053ed-4b76-57dc-b74d-1311b7231743",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_chyron",
+                      "value": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\nAmazon (About Amazon)"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "71b94406-4edb-51f4-9dd1-5f551fd5a640",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_scene",
+                      "value": "Waves"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "9c9681e3-9e13-59d5-b259-54e838e49caa",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Chyron",
+                      "text": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\nAmazon (About Amazon)"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "d9be9420-b423-5baa-b7b0-5a56bba1cb93",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Headline",
+                      "text": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "cd96c3ef-836b-5202-8afd-d4bc73b7640f",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Segment Title",
+                      "text": "Wireless & Wi-Fi"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "dce98501-bb78-578b-b1b5-aab55d7f181c",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Block Letter",
+                      "text": "C"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "9b37a067-016d-52d5-96c0-48efcb26abe1",
+                    "instance": "obs",
+                    "action": "set_current_scene",
+                    "options": {
+                      "scene": "Waves"
+                    },
+                    "delay": 20
+                  },
+                  {
+                    "id": "4400bc66-9b5b-515a-b0e1-4a669b104049",
+                    "instance": "obs",
+                    "action": "set_source_visibility",
+                    "options": {
+                      "scene": "Waves",
+                      "source": "WAVES Lower Third",
+                      "visible": true
+                    },
+                    "delay": 30
+                  }
+                ],
+                "up": []
+              }
+            }
+          }
+        },
+        "3": {
+          "type": "button",
+          "style": {
+            "text": "D\nNetworking tec",
+            "size": "auto",
+            "png64": null,
+            "alignment": "center:center",
+            "pngalignment": "center:center",
+            "color": 16777215,
+            "bgcolor": 1528911,
+            "show_topbar": "default"
+          },
+          "options": {
+            "relativeDelay": true,
+            "stepAutoProgress": true
+          },
+          "feedbacks": [
+            {
+              "id": "59d8cf27-c499-566f-9e45-4e31f5f8a924",
+              "type": "variable_value",
+              "instance_id": "internal",
+              "options": {
+                "variable": "internal:custom_waves_block_index",
+                "op": "eq",
+                "value": "3"
+              },
+              "style": {
+                "bgcolor": 16777215,
+                "color": 1382170
+              },
+              "isInverted": false
+            }
+          ],
+          "steps": {
+            "0": {
+              "options": {
+                "runWhileHeld": []
+              },
+              "action_sets": {
+                "down": [
+                  {
+                    "id": "1901dc65-0ec5-5aef-b7b9-80ac8caa80ad",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_block_index",
+                      "value": "3"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "d4f34ff5-179b-5ce8-91b0-e125c4f5fb66",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_block",
+                      "value": "D"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "1471eb0d-7eb6-5c09-ada9-d846556ee6ce",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_title",
+                      "value": "Networking tech"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "9ce1c0db-fccc-5342-ba54-328f7c56dded",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_headline",
+                      "value": "Attackers exploit Juniper Networks Session Smart Conductor command injection flaw"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "72bab0d3-ddc0-5ebf-9b65-318d014cf237",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_chyron",
+                      "value": "Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\nFive Nines"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "5680386c-2be0-5186-a210-497978945ce9",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_scene",
+                      "value": "Waves"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "1bfbd825-eefd-5764-b7dc-541c0da649c0",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Chyron",
+                      "text": "Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\nFive Nines"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "d6bf9603-ff0a-5390-a8b0-0ac8d2eb44dd",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Headline",
+                      "text": "Attackers exploit Juniper Networks Session Smart Conductor command injection flaw"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "e336153b-ffb4-5df7-98e9-1df19d99728c",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Segment Title",
+                      "text": "Networking tech"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "e78d177c-30a6-5819-9734-de2fe3c3e809",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Block Letter",
+                      "text": "D"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "ac68169d-2435-5f6f-8e31-32d3f3f774b0",
+                    "instance": "obs",
+                    "action": "set_current_scene",
+                    "options": {
+                      "scene": "Waves"
+                    },
+                    "delay": 20
+                  },
+                  {
+                    "id": "e16c9600-109a-506b-b75f-c6f16234f13e",
+                    "instance": "obs",
+                    "action": "set_source_visibility",
+                    "options": {
+                      "scene": "Waves",
+                      "source": "WAVES Lower Third",
+                      "visible": true
+                    },
+                    "delay": 30
+                  }
+                ],
+                "up": []
+              }
+            }
+          }
+        },
+        "4": {
+          "type": "button",
+          "style": {
+            "text": "E\nOverall tech",
+            "size": "auto",
+            "png64": null,
+            "alignment": "center:center",
+            "pngalignment": "center:center",
+            "color": 16777215,
+            "bgcolor": 4869772,
+            "show_topbar": "default"
+          },
+          "options": {
+            "relativeDelay": true,
+            "stepAutoProgress": true
+          },
+          "feedbacks": [
+            {
+              "id": "f70b7fcb-dfeb-5dc4-ba0d-51e76ee105f4",
+              "type": "variable_value",
+              "instance_id": "internal",
+              "options": {
+                "variable": "internal:custom_waves_block_index",
+                "op": "eq",
+                "value": "4"
+              },
+              "style": {
+                "bgcolor": 16777215,
+                "color": 1382170
+              },
+              "isInverted": false
+            }
+          ],
+          "steps": {
+            "0": {
+              "options": {
+                "runWhileHeld": []
+              },
+              "action_sets": {
+                "down": [
+                  {
+                    "id": "a591c67d-0eeb-547d-be99-4f7977fefef8",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_block_index",
+                      "value": "4"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "d16476d9-b1b8-52e9-964a-99b5f42cf2ce",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_block",
+                      "value": "E"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "760359bf-0911-52bd-b9e1-576115a01752",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_title",
+                      "value": "Overall tech"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "cc917983-1028-52ca-882d-6d8c0ce29172",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_headline",
+                      "value": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "2bd7d362-0e9a-5e85-9a03-6fbbac49b447",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_chyron",
+                      "value": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\nNetwork World \u00b7 CONFIRM BEFORE AIR"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "4e572ee7-7dcb-5f57-aac5-3c6712a3ccaa",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_scene",
+                      "value": "Waves"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "eeb5937d-1d7d-58ae-ab56-8697983a98d8",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Chyron",
+                      "text": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\nNetwork World \u00b7 CONFIRM BEFORE AIR"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "99cb893c-6c7a-51aa-b899-60ff5e082e15",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Headline",
+                      "text": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "8e48f639-ff60-55a0-a917-ec4f1c345920",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Segment Title",
+                      "text": "Overall tech"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "de3634f0-c721-5e8e-a56e-6e80b2f4d781",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Block Letter",
+                      "text": "E"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "05c642d2-ab01-53d8-a95e-60a6564cfcc0",
+                    "instance": "obs",
+                    "action": "set_current_scene",
+                    "options": {
+                      "scene": "Waves"
+                    },
+                    "delay": 20
+                  },
+                  {
+                    "id": "a2045c46-40c2-59ed-aba4-ba6a1f4f852d",
+                    "instance": "obs",
+                    "action": "set_source_visibility",
+                    "options": {
+                      "scene": "Waves",
+                      "source": "WAVES Lower Third",
+                      "visible": true
+                    },
+                    "delay": 30
+                  }
+                ],
+                "up": []
+              }
+            }
+          }
+        },
+        "5": {
+          "type": "button",
+          "style": {
+            "text": "$(internal:custom_waves_block)\n$(internal:custom_waves_title)",
+            "size": "auto",
+            "png64": null,
+            "alignment": "center:center",
+            "pngalignment": "center:center",
+            "color": 16765136,
+            "bgcolor": 1382170,
+            "show_topbar": "default"
+          },
+          "options": {
+            "relativeDelay": true,
+            "stepAutoProgress": true
+          },
+          "feedbacks": [],
+          "steps": {
+            "0": {
+              "options": {
+                "runWhileHeld": []
+              },
+              "action_sets": {
+                "down": [],
+                "up": []
+              }
+            }
+          }
+        },
+        "6": {
+          "type": "button",
+          "style": {
+            "text": "CLEAR",
+            "size": "auto",
+            "png64": null,
+            "alignment": "center:center",
+            "pngalignment": "center:center",
+            "color": 16053488,
+            "bgcolor": 3805716,
+            "show_topbar": "default"
+          },
+          "options": {
+            "relativeDelay": true,
+            "stepAutoProgress": true
+          },
+          "feedbacks": [],
+          "steps": {
+            "0": {
+              "options": {
+                "runWhileHeld": []
+              },
+              "action_sets": {
+                "down": [
+                  {
+                    "id": "bece889a-333e-5b5a-b398-ac074ede42f7",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_chyron",
+                      "value": ""
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "921715e6-953f-5021-8382-d24bb3d4bf75",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_headline",
+                      "value": ""
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "514a2b4a-87f4-5db1-b86a-d7e785395950",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_title",
+                      "value": ""
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "cf124b42-ce9f-5256-8f99-09f28e7200e3",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Chyron",
+                      "text": ""
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "345d7c1d-0c17-513b-bcfe-d4ca04abb868",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Headline",
+                      "text": ""
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "cfc5906d-a743-5466-a0d7-e06b9b61ccbc",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Segment Title",
+                      "text": ""
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "31bf75d5-c200-574e-8417-c87878b24e9a",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Block Letter",
+                      "text": ""
+                    },
+                    "delay": 10
+                  }
+                ],
+                "up": []
+              }
+            }
+          }
+        }
+      },
+      "1": {
+        "0": {
+          "type": "button",
+          "style": {
+            "text": "F\nCommunity & cl",
+            "size": "auto",
+            "png64": null,
+            "alignment": "center:center",
+            "pngalignment": "center:center",
+            "color": 16777215,
+            "bgcolor": 6056826,
+            "show_topbar": "default"
+          },
+          "options": {
+            "relativeDelay": true,
+            "stepAutoProgress": true
+          },
+          "feedbacks": [
+            {
+              "id": "5cbf3a22-e052-5782-a701-6688f16cd2eb",
+              "type": "variable_value",
+              "instance_id": "internal",
+              "options": {
+                "variable": "internal:custom_waves_block_index",
+                "op": "eq",
+                "value": "5"
+              },
+              "style": {
+                "bgcolor": 16777215,
+                "color": 1382170
+              },
+              "isInverted": false
+            }
+          ],
+          "steps": {
+            "0": {
+              "options": {
+                "runWhileHeld": []
+              },
+              "action_sets": {
+                "down": [
+                  {
+                    "id": "85c57c5a-bfef-5b02-9b41-b1f4a610a1d5",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_block_index",
+                      "value": "5"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "5d59e193-e014-5ffa-b5e5-3c95da47fa51",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_block",
+                      "value": "F"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "55ad414a-8a98-5e5c-aa3f-d009b4e19c50",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_title",
+                      "value": "Community & close"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "147980ef-4eac-5a00-b535-4f26bb3b9089",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_headline",
+                      "value": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "b240cf45-24c4-5ec7-a8f3-c39fe36f7174",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_chyron",
+                      "value": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\nWaves with Wireless Nerd (latest episode)"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "4bdf20d7-e9b8-5f2f-9d11-2fc047a3d5f9",
+                    "instance": "internal",
+                    "action": "custom_variable_set_value",
+                    "options": {
+                      "name": "waves_scene",
+                      "value": "Waves"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "72458339-8841-569f-a55d-2b561ee6e14e",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Chyron",
+                      "text": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\nWaves with Wireless Nerd (latest episode)"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "b25622d1-c8f0-57de-beca-531c2f53408c",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Headline",
+                      "text": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "0a5f5b2a-c805-5023-8e9a-b843ed547ac5",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Segment Title",
+                      "text": "Community & close"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "30362261-41a6-5a0b-a903-cdd781793c46",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Block Letter",
+                      "text": "F"
+                    },
+                    "delay": 10
+                  },
+                  {
+                    "id": "ff3a9376-bff3-5034-8d29-1789594d033e",
+                    "instance": "obs",
+                    "action": "set_current_scene",
+                    "options": {
+                      "scene": "Waves"
+                    },
+                    "delay": 20
+                  },
+                  {
+                    "id": "83552cd7-13e7-55aa-a21b-717ba2797c3e",
+                    "instance": "obs",
+                    "action": "set_source_visibility",
+                    "options": {
+                      "scene": "Waves",
+                      "source": "WAVES Lower Third",
+                      "visible": true
+                    },
+                    "delay": 30
+                  }
+                ],
+                "up": []
+              }
+            }
+          }
+        },
+        "3": {
+          "type": "button",
+          "style": {
+            "text": "\u25b2 PREV",
+            "size": "auto",
+            "png64": null,
+            "alignment": "center:center",
+            "pngalignment": "center:center",
+            "color": 16053488,
+            "bgcolor": 1382170,
+            "show_topbar": "default"
+          },
+          "options": {
+            "relativeDelay": true,
+            "stepAutoProgress": true
+          },
+          "feedbacks": [],
+          "steps": {
+            "0": {
+              "options": {
+                "runWhileHeld": []
+              },
+              "action_sets": {
+                "down": [
+                  {
+                    "id": "3e2b85ae-dbd9-5010-9dda-5c472d992f29",
+                    "instance": "internal",
+                    "action": "custom_variable_set_expression",
+                    "options": {
+                      "name": "waves_block_index",
+                      "expression": "($(internal:custom_waves_block_index) + 5) % 6"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "169c0e87-4c46-5062-abd6-08c876ab9037",
+                    "instance": "internal",
+                    "action": "custom_variable_set_expression",
+                    "options": {
+                      "name": "waves_block",
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"A\" : ($(internal:custom_waves_block_index) == 1 ? \"B\" : ($(internal:custom_waves_block_index) == 2 ? \"C\" : ($(internal:custom_waves_block_index) == 3 ? \"D\" : ($(internal:custom_waves_block_index) == 4 ? \"E\" : \"F\")))))"
+                    },
+                    "delay": 30
+                  },
+                  {
+                    "id": "f9092ef0-a6ca-5512-a5d9-34b8d75ebd7c",
+                    "instance": "internal",
+                    "action": "custom_variable_set_expression",
+                    "options": {
+                      "name": "waves_title",
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open\" : ($(internal:custom_waves_block_index) == 1 ? \"Lead story\" : ($(internal:custom_waves_block_index) == 2 ? \"Wireless & Wi-Fi\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking tech\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall tech\" : \"Community & close\")))))"
+                    },
+                    "delay": 30
+                  },
+                  {
+                    "id": "48d846c6-431d-50e2-a3c5-e1de58648206",
+                    "instance": "internal",
+                    "action": "custom_variable_set_expression",
+                    "options": {
+                      "name": "waves_headline",
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\" : ($(internal:custom_waves_block_index) == 2 ? \"Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\" : ($(internal:custom_waves_block_index) == 3 ? \"Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\" : ($(internal:custom_waves_block_index) == 4 ? \"NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\" : \"AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\")))))"
+                    },
+                    "delay": 30
+                  },
+                  {
+                    "id": "49bbd5fd-01e7-59ec-81cc-90b93d17de0c",
+                    "instance": "internal",
+                    "action": "custom_variable_set_expression",
+                    "options": {
+                      "name": "waves_chyron",
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\\nAmazon (About Amazon) \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\\nAmazon (About Amazon)\" : ($(internal:custom_waves_block_index) == 3 ? \"Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\\nFive Nines\" : ($(internal:custom_waves_block_index) == 4 ? \"NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\\nNetwork World \u00b7 CONFIRM BEFORE AIR\" : \"AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\\nWaves with Wireless Nerd (latest episode)\")))))"
+                    },
+                    "delay": 30
+                  },
+                  {
+                    "id": "6e275c46-2466-5178-ac47-2981b83cad20",
+                    "instance": "internal",
+                    "action": "custom_variable_set_expression",
+                    "options": {
+                      "name": "waves_scene",
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Waves\" : ($(internal:custom_waves_block_index) == 1 ? \"Waves\" : ($(internal:custom_waves_block_index) == 2 ? \"Waves\" : ($(internal:custom_waves_block_index) == 3 ? \"Waves\" : ($(internal:custom_waves_block_index) == 4 ? \"Waves\" : \"Waves\")))))"
+                    },
+                    "delay": 30
+                  },
+                  {
+                    "id": "49810be6-6e96-55a0-9965-8709ff9dc911",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Chyron",
+                      "text": "$(internal:custom_waves_chyron)"
+                    },
+                    "delay": 80
+                  },
+                  {
+                    "id": "c1445a9e-000f-5cdf-8f59-56e02a236e5d",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Headline",
+                      "text": "$(internal:custom_waves_headline)"
+                    },
+                    "delay": 80
+                  },
+                  {
+                    "id": "b4a499ff-be5c-54f0-8586-b2daf351504e",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Segment Title",
+                      "text": "$(internal:custom_waves_title)"
+                    },
+                    "delay": 80
+                  },
+                  {
+                    "id": "d1a817d3-89b5-5184-87bd-f8891f1404bc",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Block Letter",
+                      "text": "$(internal:custom_waves_block)"
+                    },
+                    "delay": 80
+                  },
+                  {
+                    "id": "23c01289-65ce-5011-a3f7-be1460563ba2",
+                    "instance": "obs",
+                    "action": "set_current_scene",
+                    "options": {
+                      "scene": "Waves"
+                    },
+                    "delay": 100
+                  },
+                  {
+                    "id": "875f955b-2998-5fa3-bd7b-3fc415f133cf",
+                    "instance": "obs",
+                    "action": "set_source_visibility",
+                    "options": {
+                      "scene": "Waves",
+                      "source": "WAVES Lower Third",
+                      "visible": true
+                    },
+                    "delay": 110
+                  }
+                ],
+                "up": []
+              }
+            }
+          }
+        },
+        "4": {
+          "type": "button",
+          "style": {
+            "text": "\u25bc NEXT",
+            "size": "auto",
+            "png64": null,
+            "alignment": "center:center",
+            "pngalignment": "center:center",
+            "color": 16053488,
+            "bgcolor": 1382170,
+            "show_topbar": "default"
+          },
+          "options": {
+            "relativeDelay": true,
+            "stepAutoProgress": true
+          },
+          "feedbacks": [],
+          "steps": {
+            "0": {
+              "options": {
+                "runWhileHeld": []
+              },
+              "action_sets": {
+                "down": [
+                  {
+                    "id": "a18d2d5a-a954-5700-95c7-2a13aac33c40",
+                    "instance": "internal",
+                    "action": "custom_variable_set_expression",
+                    "options": {
+                      "name": "waves_block_index",
+                      "expression": "($(internal:custom_waves_block_index) + 1) % 6"
+                    },
+                    "delay": 0
+                  },
+                  {
+                    "id": "85d6e8f5-072a-51b0-832f-83a4121fc187",
+                    "instance": "internal",
+                    "action": "custom_variable_set_expression",
+                    "options": {
+                      "name": "waves_block",
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"A\" : ($(internal:custom_waves_block_index) == 1 ? \"B\" : ($(internal:custom_waves_block_index) == 2 ? \"C\" : ($(internal:custom_waves_block_index) == 3 ? \"D\" : ($(internal:custom_waves_block_index) == 4 ? \"E\" : \"F\")))))"
+                    },
+                    "delay": 30
+                  },
+                  {
+                    "id": "17fa1947-35fe-5d53-a035-880d7ab490ca",
+                    "instance": "internal",
+                    "action": "custom_variable_set_expression",
+                    "options": {
+                      "name": "waves_title",
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open\" : ($(internal:custom_waves_block_index) == 1 ? \"Lead story\" : ($(internal:custom_waves_block_index) == 2 ? \"Wireless & Wi-Fi\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking tech\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall tech\" : \"Community & close\")))))"
+                    },
+                    "delay": 30
+                  },
+                  {
+                    "id": "9250c6b3-7ea1-5037-bd58-5e4ab5a8480e",
+                    "instance": "internal",
+                    "action": "custom_variable_set_expression",
+                    "options": {
+                      "name": "waves_headline",
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\" : ($(internal:custom_waves_block_index) == 2 ? \"Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\" : ($(internal:custom_waves_block_index) == 3 ? \"Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\" : ($(internal:custom_waves_block_index) == 4 ? \"NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\" : \"AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\")))))"
+                    },
+                    "delay": 30
+                  },
+                  {
+                    "id": "433787bd-04ca-5587-8775-021625c94f03",
+                    "instance": "internal",
+                    "action": "custom_variable_set_expression",
+                    "options": {
+                      "name": "waves_chyron",
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\\nAmazon (About Amazon) \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\\nAmazon (About Amazon)\" : ($(internal:custom_waves_block_index) == 3 ? \"Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\\nFive Nines\" : ($(internal:custom_waves_block_index) == 4 ? \"NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\\nNetwork World \u00b7 CONFIRM BEFORE AIR\" : \"AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\\nWaves with Wireless Nerd (latest episode)\")))))"
+                    },
+                    "delay": 30
+                  },
+                  {
+                    "id": "222f33a8-60de-5678-b9ac-1e9a45e93c38",
+                    "instance": "internal",
+                    "action": "custom_variable_set_expression",
+                    "options": {
+                      "name": "waves_scene",
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Waves\" : ($(internal:custom_waves_block_index) == 1 ? \"Waves\" : ($(internal:custom_waves_block_index) == 2 ? \"Waves\" : ($(internal:custom_waves_block_index) == 3 ? \"Waves\" : ($(internal:custom_waves_block_index) == 4 ? \"Waves\" : \"Waves\")))))"
+                    },
+                    "delay": 30
+                  },
+                  {
+                    "id": "3eca2ac5-4625-5959-b0b4-583a3def482b",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Chyron",
+                      "text": "$(internal:custom_waves_chyron)"
+                    },
+                    "delay": 80
+                  },
+                  {
+                    "id": "e9f16332-d808-5693-896e-3054e69b4dbe",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Headline",
+                      "text": "$(internal:custom_waves_headline)"
+                    },
+                    "delay": 80
+                  },
+                  {
+                    "id": "023a6317-615d-5939-bcf7-4c8dbe2a6fc0",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Segment Title",
+                      "text": "$(internal:custom_waves_title)"
+                    },
+                    "delay": 80
+                  },
+                  {
+                    "id": "7111a291-1522-5079-b2a1-a5d8bd59a617",
+                    "instance": "obs",
+                    "action": "set_text",
+                    "options": {
+                      "source": "WAVES Block Letter",
+                      "text": "$(internal:custom_waves_block)"
+                    },
+                    "delay": 80
+                  },
+                  {
+                    "id": "8852a9e8-35c7-5f4b-9b5e-c09bf50f1700",
+                    "instance": "obs",
+                    "action": "set_current_scene",
+                    "options": {
+                      "scene": "Waves"
+                    },
+                    "delay": 100
+                  },
+                  {
+                    "id": "f521a2c4-f897-5f94-911c-2639b5e5f4e0",
+                    "instance": "obs",
+                    "action": "set_source_visibility",
+                    "options": {
+                      "scene": "Waves",
+                      "source": "WAVES Lower Third",
+                      "visible": true
+                    },
+                    "delay": 110
+                  }
+                ],
+                "up": []
+              }
+            }
+          }
+        }
+      },
+      "2": {
+        "0": {
+          "type": "button",
+          "style": {
+            "text": "waves\ncollection",
+            "size": "auto",
+            "png64": null,
+            "alignment": "center:center",
+            "pngalignment": "center:center",
+            "color": 16777215,
+            "bgcolor": 11538448,
+            "show_topbar": "default"
+          },
+          "options": {
+            "relativeDelay": true,
+            "stepAutoProgress": true
+          },
+          "feedbacks": [],
+          "steps": {
+            "0": {
+              "options": {
+                "runWhileHeld": []
+              },
+              "action_sets": {
+                "down": [
+                  {
+                    "id": "ae166650-a4a5-5bb4-9dcf-072b8f5e7ad5",
+                    "instance": "obs",
+                    "action": "set_scene_collection",
+                    "options": {
+                      "scene_collection": "waves"
+                    },
+                    "delay": 0
+                  }
+                ],
+                "up": []
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "instances": {
+    "obs": {
+      "label": "obs",
+      "moduleId": "obs-studio",
+      "instance_type": "obs-studio",
+      "enabled": true,
+      "isFirstInit": false,
+      "lastUpgradeIndex": -1,
+      "config": {
+        "host": "127.0.0.1",
+        "port": 4455,
+        "password": ""
+      }
+    }
+  },
+  "connectionCollections": []
+}

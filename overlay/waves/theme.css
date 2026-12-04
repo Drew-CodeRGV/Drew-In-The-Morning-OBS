@@ -1,0 +1,13 @@
+/* Waves colors on top of overlay/style.css. The plates still poll current/waves/. */
+:root {
+  --ink: #15171A;
+  --plate: rgba(21, 23, 26, 0.94);
+  --plate-solid: #15171A;
+  --gulf: #B01010;
+  --gulf-deep: #6E0A0A;
+  --gold: #E8E9E3;
+  --gold-soft: #F4F4F0;
+  --paper: #F4F4F0;
+  --muted: #C6C8C0;
+  --live: #B01010;
+}
