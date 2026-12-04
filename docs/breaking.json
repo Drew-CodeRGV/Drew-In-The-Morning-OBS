@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T12:10:22+00:00",
+ "generatedAt": "2026-12-04T10:10:20+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 7,
-  "watch": 25,
-  "stories": 189,
-  "new": 158
+  "alert": 12,
+  "watch": 27,
+  "stories": 178,
+  "new": 153
  },
  "feeds": {
   "ok": 15,
@@ -20,6 +20,205 @@
   "US": 10
  },
  "items": [
+  {
+   "id": "9bd5f081ab66",
+   "title": "Three people hospitalized in Edinburg rollover crash",
+   "url": "https://www.valleycentral.com/news/local-news/frontage-road-partially-closed-due-to-rollover-crash-in-edinburg/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/frontage-road-partially-closed-due-to-rollover-crash-in-edinburg/"
+    },
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNDFPNkh4Wi1RMDJ2ZXAtS09haS1DZExlZ281THQ3eWg4MWFMMGNjcGJEbjNGNnl6aEpNUUEtcFJFX09xb1hHT3B6R29rQnN4RDJEU0dDcFlDNDUtU3hzMWFUZ2pnNUZqbGdUSnAyYmpQWDZYc0ZXZkJoWFo0X0Q0RnJ3czVqdWFlRVJGd1hxWjZiM0pB?oc=5"
+    }
+   ],
+   "published": "2026-12-03T23:41:19+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 23,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Edinburg",
+    "fire",
+    "Harlingen"
+   ],
+   "why": "Score 23: 2 outlets 12 + recency 10.9 (10h old)"
+  },
+  {
+   "id": "92fb15ae8fec",
+   "title": "Mission's Freedom Life Church rallies to support deacons after McCook house fire",
+   "url": "https://www.valleycentral.com/news/local-news/missions-freedom-life-church-rallies-to-support-deacons-after-mccook-house-fire/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/missions-freedom-life-church-rallies-to-support-deacons-after-mccook-house-fire/"
+    }
+   ],
+   "published": "2026-12-04T00:43:35+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 18,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "fire",
+    "Hidalgo",
+    "Hidalgo County",
+    "Mission",
+    "Pharr"
+   ],
+   "why": "Score 18: 1 outlet 6 + recency 11.6 (9h old)"
+  },
+  {
+   "id": "3a0aa727752e",
+   "title": "Surveillance video shows moments leading up to Weslaco mosque fire",
+   "url": "https://www.valleycentral.com/news/local-news/surveillance-shows-moments-leading-up-to-weslaco-mosque-fire/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/surveillance-shows-moments-leading-up-to-weslaco-mosque-fire/"
+    }
+   ],
+   "published": "2026-12-03T21:40:04+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "fire",
+    "Harlingen",
+    "Rio Grande Valley",
+    "Weslaco"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 9.7 (13h old)"
+  },
+  {
+   "id": "358048f566a4",
+   "title": "Malfunctioning fire alarm panel triggers non-compliance for Cameron County jail",
+   "url": "https://www.valleycentral.com/news/local-news/malfunctioning-fire-alarm-panel-triggers-non-compliance-for-cameron-county-jail/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/malfunctioning-fire-alarm-panel-triggers-non-compliance-for-cameron-county-jail/"
+    }
+   ],
+   "published": "2026-12-03T20:47:10+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Cameron",
+    "Cameron County",
+    "fire",
+    "Harlingen"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 9.2 (13h old)"
+  },
+  {
+   "id": "f6ed8aa0163e",
+   "title": "San Benito High School temporarily put on lockdown after NJROTC practice incident",
+   "url": "https://www.valleycentral.com/news/local-news/san-benito-high-school-temporarily-put-on-lockdown-after-njrotc-practice-incident/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/san-benito-high-school-temporarily-put-on-lockdown-after-njrotc-practice-incident/"
+    }
+   ],
+   "published": "2026-12-03T19:33:07+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Harlingen",
+    "lockdown",
+    "San Benito"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 8.6 (15h old)"
+  },
+  {
+   "id": "01c78737107f",
+   "title": "Edinburg mayor visits site of mosque that was left 'totally destroyed' in fire",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0FvNk1xb3dudGw2aHFMTHp5N3pncERwVk51aE9FQWpSa1hUV1Q2VWdYa1BMYXduczRtNGZWNmcxUkF3VG9yejZBUzI3NDg4VzVzU3VEVl82VDQzdG0xY01mdjdkcFI1WjhyZC03bkc2RGFoNlY1bHZmMDNOcUZ0RTFkbGFCczF0Rm80dWFnMllVSGFIVTNqa25EQjE1VHBHc0hncjBIOA?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0FvNk1xb3dudGw2aHFMTHp5N3pncERwVk51aE9FQWpSa1hUV1Q2VWdYa1BMYXduczRtNGZWNmcxUkF3VG9yejZBUzI3NDg4VzVzU3VEVl82VDQzdG0xY01mdjdkcFI1WjhyZC03bkc2RGFoNlY1bHZmMDNOcUZ0RTFkbGFCczF0Rm80dWFnMllVSGFIVTNqa25EQjE1VHBHc0hncjBIOA?oc=5"
+    }
+   ],
+   "published": "2026-12-03T19:56:43+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Edinburg",
+    "fire"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 8.8 (14h old)"
+  },
+  {
+   "id": "61bbf0180324",
+   "title": "City of Brownsville, TX - Municipal Government. . Brownsville is investing $900,000 in 20 new LIFEPAK 35 cardiac monitors to help Brownsville Fire Department paramedics identify cardiac emergencies and deliver critical care before patients",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUhVYlczTEgwdkxpZHlXeTdQSVJ2ZGFfalo0Ym5PNDh0cndVSUctOHlyd2N4ekM0MElhQTk4X25IRWw3bURGbk5iYklxbzRYbmdwaVBuQkNHTXZFak45X1BtMDUtUUVQQmM1MlNYTHBnWkNwSGxEcHluYldjaGx4OHV2UTk4ZW45eldfRjV4dWU0VDNHVkMyTm5qOFk0ZHI0eHdPQlZScVJDT1ctUDVOdg?oc=5",
+   "source": "Facebook",
+   "sources": [
+    {
+     "name": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUhVYlczTEgwdkxpZHlXeTdQSVJ2ZGFfalo0Ym5PNDh0cndVSUctOHlyd2N4ekM0MElhQTk4X25IRWw3bURGbk5iYklxbzRYbmdwaVBuQkNHTXZFak45X1BtMDUtUUVQQmM1MlNYTHBnWkNwSGxEcHluYldjaGx4OHV2UTk4ZW45eldfRjV4dWU0VDNHVkMyTm5qOFk0ZHI0eHdPQlZScVJDT1ctUDVOdg?oc=5"
+    }
+   ],
+   "published": "2026-12-03T20:30:24+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Brownsville",
+    "fire"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 9.1 (14h old)"
+  },
+  {
+   "id": "e23d78449f60",
+   "title": "Mosques on fire, Texas: Officials investigate fires at Al Khair Islamic Society in Edinburg, RGV Islamic Center in Weslaco",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnhBN1hTRXhhTFpGS0xuT0tDUDhhQVZJLUpXZ3plRUFTUS1KcDk3NkdqVHU5aS1VVVRsbVp2Q0Rwckd6QTZrVWw5VzN2Y293OWJTQVFXTzdTZ0NRdlZkMWQwSnRhVFk1a25laURka1IxM3ppNFZ3OUZ5bFJVN1hjeXVGY00tRmtCNWMteURhNG9IQ0RfRzdXcHNuLWNSdVdDZl9UZ0Vxdk51WnAtZnY2UGxJb2Q4U0Y3THlaNUpuZVIzLU85TG5nVnVORdIB0AFBVV95cUxOWGgtZkM0dFdHTURxYUY2QWNsb3FKNjNPcGRsaWxld0dCWFZfc0VSN0l2TzVPZGwtX1NrUGNsbWEtWDU2QVRqODVZZlV0ZGFjd2ljV3ZORVhLRVU4czllMno4RlVmek9vMU9aWUJ0NjU5bXBURzNZOHFpWHp2ZjExaHprdHIxQ1NFUkEwRzAycVpxMlI0WmNjd20wRXBJX2dubjc0R0R3bXc1YXdhVkx3YXJjM1RLM29OY3g4WVMzUjlhbVJUbUpoQUdCMmRtQkZQ?oc=5",
+   "source": "ABC7 Los Angeles",
+   "sources": [
+    {
+     "name": "ABC7 Los Angeles",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnhBN1hTRXhhTFpGS0xuT0tDUDhhQVZJLUpXZ3plRUFTUS1KcDk3NkdqVHU5aS1VVVRsbVp2Q0Rwckd6QTZrVWw5VzN2Y293OWJTQVFXTzdTZ0NRdlZkMWQwSnRhVFk1a25laURka1IxM3ppNFZ3OUZ5bFJVN1hjeXVGY00tRmtCNWMteURhNG9IQ0RfRzdXcHNuLWNSdVdDZl9UZ0Vxdk51WnAtZnY2UGxJb2Q4U0Y3THlaNUpuZVIzLU85TG5nVnVORdIB0AFBVV95cUxOWGgtZkM0dFdHTURxYUY2QWNsb3FKNjNPcGRsaWxld0dCWFZfc0VSN0l2TzVPZGwtX1NrUGNsbWEtWDU2QVRqODVZZlV0ZGFjd2ljV3ZORVhLRVU4czllMno4RlVmek9vMU9aWUJ0NjU5bXBURzNZOHFpWHp2ZjExaHprdHIxQ1NFUkEwRzAycVpxMlI0WmNjd20wRXBJX2dubjc0R0R3bXc1YXdhVkx3YXJjM1RLM29OY3g4WVMzUjlhbVJUbUpoQUdCMmRtQkZQ?oc=5"
+    }
+   ],
+   "published": "2026-12-03T14:48:28+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Edinburg",
+    "fire",
+    "RGV",
+    "Weslaco"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 6.5 (19h old)"
+  },
   {
    "id": "af7edaadfa22",
    "title": "Deputies investigate shooting that left woman wounded in Brownsville",
@@ -50,13 +249,17 @@
    "source": "Texas Tribune",
    "sources": [
     {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdFZGRGlMYzZpTDlTX3hGWERNTE1KRnVVTGJzanRzYXg5UUZORV9kU09Ca0ctZEp4OTJWMXZFdzM2YmRjeG1RNmNxLWwxTHYtVzRJWWZITFZiQU9IaFBhdXM1Z3JycmExR2R1enkyV1RGN2gtTjkwQmI4UGJ4bFdXUTktamUwczZKaTdxaHRJVHpLZDFyREhQRWpGVjNfRU1fYlBXSTNSdHdsUmNNNThWVnItUUN5aVJoZU4tb01iQ2xLZlZ1Z1k3bHBQbWpDMzY5NjRER19paFFmUQ?oc=5"
+    },
+    {
      "name": "Texas Tribune",
      "url": "https://feeds.texastribune.org/link/16799/17554928/texas-ice-shooting-vehicle-deaths-south-padre"
     }
    ],
-   "published": "2026-12-03T11:00:00+00:00",
+   "published": "2026-12-03T19:19:58+00:00",
    "firstSeen": "2026-12-03T12:10:22+00:00",
-   "score": 25,
+   "score": 20,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
@@ -64,34 +267,7 @@
     "shooting",
     "South Padre"
    ],
-   "why": "Score 25: 1 outlet 6 + recency 18.7 (1h old)"
-  },
-  {
-   "id": "3e03a7fa10a1",
-   "title": "Fires at 2 Texas mosques prompt investigation and $20,000 reward - ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLWlkYmRkR2N4US1ZNHJOZ09WdDYyWFpmLVplTmc0eUhObGhyTElIdG1WVzlDa2hoNkRfdWkyaUFURnlINExlbnN0SHhEMjVodWpnX042Q3pTNWFCMUJQcFFkNEVGV3J1eDdWcjk3RU9CeGdBeUVseVRRbl9YRnBrLVRvWW1Ic3RGZ0p1Ukxnd1RfLW02R3FxYV9EZWg4eVXSAaQBQVVfeXFMUEFDUzZYTnRVdGV4UmtudzVpWWN3YzYtUE53VXIybl95NG5nU1dYdjJIV1FRTnViWGtRM2tEd3NQTTdUWng3VjJsT0M4Nkx1WHZTRlZmU2ZMUGJRWjRsMGhRc2tidElpYWQxa3NKYS0zdF9XUk9QcjBNNjJBYVpzYmJiUlYwSEp5SlI4eEdNM0szaEY3M3FVcGhBRFRvSGJabW5oczM?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "sources": [
-    {
-     "name": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLWlkYmRkR2N4US1ZNHJOZ09WdDYyWFpmLVplTmc0eUhObGhyTElIdG1WVzlDa2hoNkRfdWkyaUFURnlINExlbnN0SHhEMjVodWpnX042Q3pTNWFCMUJQcFFkNEVGV3J1eDdWcjk3RU9CeGdBeUVseVRRbl9YRnBrLVRvWW1Ic3RGZ0p1Ukxnd1RfLW02R3FxYV9EZWg4eVXSAaQBQVVfeXFMUEFDUzZYTnRVdGV4UmtudzVpWWN3YzYtUE53VXIybl95NG5nU1dYdjJIV1FRTnViWGtRM2tEd3NQTTdUWng3VjJsT0M4Nkx1WHZTRlZmU2ZMUGJRWjRsMGhRc2tidElpYWQxa3NKYS0zdF9XUk9QcjBNNjJBYVpzYmJiUlYwSEp5SlI4eEdNM0szaEY3M3FVcGhBRFRvSGJabW5oczM?oc=5"
-    },
-    {
-     "name": "KX News",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUk1OWEVfV1pzNG05Y3ZaNWVxZ0MxVWV3UjVsUDdhdk9sOHY4UEFYSFNtSTQ5RndZdmhhS1lPUWdCU3BWNzBxMkNWdExtRktrOWFSUWozWTZ6N1dTc3ZrQ2xLZUtYSnExSFdtX3FsOU9PUmlIS1ZybEJyNl9EaWVwS0ZNWlI2aFlFYVJnQno5Y3lOTk5kYWYtV3JZZ0poMDIyQTVHbGVJZzZON2fSAbABQVVfeXFMTlV0Mndld0poM1ZtcUl2VGVBdXd4TFlsRnI3SHJ4QWpOakVJN05QZU1NN3FudDZpdUgwUUhiNU83eWM5eGdnT1RHVWxreFdmVmdYWm0wY1pEaG1Fck0zbVBpS1pfU3o0aXhGT0hxVjM3TFN0ZEJRNXRwdVk2eTV0dlZuUTl3X0tRVjFLMTdDeUR2NDd5TkMtVGZ3TGZJMDV2TkJjR0xOM0kzTWxNRzZZMkw?oc=5"
-    }
-   ],
-   "published": "2026-12-02T23:58:43+00:00",
-   "firstSeen": "2026-12-03T12:10:22+00:00",
-   "score": 22,
-   "label": "Active",
-   "uncovered": false,
-   "level": "alert",
-   "matches": [
-    "breaking",
-    "breaking news"
-   ],
-   "why": "Score 22: 2 outlets 12 + recency 9.9 (12h old)"
+   "why": "Score 20: 2 outlets 12 + recency 8.5 (15h old)"
   },
   {
    "id": "9a4f15ca5e02",
@@ -145,48 +321,326 @@
    "why": "Score 18: 1 outlet 6 + recency 12.3 (8h old)"
   },
   {
-   "id": "e000a9cfa898",
-   "title": "Ford recalls 704,000 US SUVs for carbon monoxide leaks following two deaths",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaE1wdUxnamNxQ2o2WWt4bVB6SWQ0a2NuSl9QMzNtUlJpUlRteVdVemhkcmQtR0dlZzdCM0JxWDZod2dfWHFSMTZYRVdSZUtuVEoyRlRxbm1ObkJvMnoyMTZIZUhQTFBCZ1hGRTA2X2VxTDdYZ1AteGdOZk9EeWxId240dk04RUNLQ3cxN05LVGswMURKbTgwQXZyZy1KUF9hbkJXS0VyWWJkMFBBbk9Vd0tfcnRlVGJsZkVxMGV3TnFyZmxZRUxna0tB?oc=5",
-   "source": "Reuters",
+   "id": "d8cab5af7f6b",
+   "title": "Texas parks officials revive proposed sale of Boca Chica State Park to Elon Musk’s SpaceX",
+   "url": "https://feeds.texastribune.org/link/16799/17555901/texas-boca-chica-park-sale-spacex-elon-musk",
+   "source": "Texas Tribune",
    "sources": [
     {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaE1wdUxnamNxQ2o2WWt4bVB6SWQ0a2NuSl9QMzNtUlJpUlRteVdVemhkcmQtR0dlZzdCM0JxWDZod2dfWHFSMTZYRVdSZUtuVEoyRlRxbm1ObkJvMnoyMTZIZUhQTFBCZ1hGRTA2X2VxTDdYZ1AteGdOZk9EeWxId240dk04RUNLQ3cxN05LVGswMURKbTgwQXZyZy1KUF9hbkJXS0VyWWJkMFBBbk9Vd0tfcnRlVGJsZkVxMGV3TnFyZmxZRUxna0tB?oc=5"
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZEdPOTJfOWJ5QmI5VGI5ZUVoeXdKSWM2MVhLWUtNWFp0bXB4YmQ3Ni11UkRKcnV5V2JXMDlRZ2E4V0RreFQtekU5blowNG11Q3l0OEFtNkFPVERycVZaVFp2WGlOMkVFeGI1c1M1WlA2dzlwRVgzR3JMaG9QQU5LZHkxWmlGNVBVOThwNWtjRTNqQVo3eVU5emtuTjhaZEhmYmN2U0FVM0dZRnRiTGU0dmFiMHR5Wm8?oc=5"
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://feeds.texastribune.org/link/16799/17555901/texas-boca-chica-park-sale-spacex-elon-musk"
     }
    ],
-   "published": "2026-12-02T14:08:21+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 45,
-   "label": "Hot",
+   "published": "2026-12-04T01:26:42+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 24,
+   "label": "Active",
    "uncovered": false,
-   "level": "alert",
-   "matches": [],
-   "why": "Score 45: 1 outlet 6 + recency 19 (1h old) + Trends TX 'ford vehicle cabin exhaust leak recall' 20"
+   "level": "watch",
+   "matches": [
+    "Boca Chica",
+    "SpaceX"
+   ],
+   "why": "Score 24: 2 outlets 12 + recency 12.1 (9h old)"
   },
   {
-   "id": "5129f9bdbdb2",
-   "title": "Brownsville Fire Department hosts rope rescue training for Valley stations",
-   "url": "https://www.valleycentral.com/news/local-news/brownsville-fire-department-hosts-rope-rescue-training-for-valley-stations/",
+   "id": "0fdc76159ae4",
+   "title": "First screwworm case confirmed",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SOVZJckl5cm1YMV94MFhkUk5jMXNtclpPUnRyYVdtOVZVcjFOQjZzbjc3cjRlUk1LVm1kLXlSUG1Zb1RjRVNIazN3M2VveUhKYVU4d3ZVTDZadnpuWVpnLUdnZXdpaHJ1OThKU05fZGJGSWhsdEJoaUhn?oc=5",
+   "source": "San Benito News",
+   "sources": [
+    {
+     "name": "San Benito News",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SOVZJckl5cm1YMV94MFhkUk5jMXNtclpPUnRyYVdtOVZVcjFOQjZzbjc3cjRlUk1LVm1kLXlSUG1Zb1RjRVNIazN3M2VveUhKYVU4d3ZVTDZadnpuWVpnLUdnZXdpaHJ1OThKU05fZGJGSWhsdEJoaUhn?oc=5"
+    }
+   ],
+   "published": "2026-12-04T07:00:44+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 23,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "screwworm"
+   ],
+   "why": "Score 23: 1 outlet 6 + recency 16.7 (3h old)"
+  },
+  {
+   "id": "b938c5ef7e93",
+   "title": "SpaceX Starship Flight 16: Mega rocket could launch again on December 16, just 33 days from Flight 15",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSjhWWmlUX1lGSmljbkxpaktqQzlNUTlPM1V1ZnBEdnBGYnFMT2pUQlpDaUNlbTg3OGZ6b0g5YjROem9ZYjFpR3dST3BsRVNyQy1iajhoMmZVWFFzT1pEZTg2VkExYnJZajBTNThYcnR5bnBpdVo3MXpGNFZlMHM2ZnI3OGhwaDFjRVF0aVlhcnZxR3VRc3l5b1RZVE1EQUVzck94SXRQeGJCVy1BVlVVUHpib2E?oc=5",
+   "source": "Starlust.org",
+   "sources": [
+    {
+     "name": "Starlust.org",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSjhWWmlUX1lGSmljbkxpaktqQzlNUTlPM1V1ZnBEdnBGYnFMT2pUQlpDaUNlbTg3OGZ6b0g5YjROem9ZYjFpR3dST3BsRVNyQy1iajhoMmZVWFFzT1pEZTg2VkExYnJZajBTNThYcnR5bnBpdVo3MXpGNFZlMHM2ZnI3OGhwaDFjRVF0aVlhcnZxR3VRc3l5b1RZVE1EQUVzck94SXRQeGJCVy1BVlVVUHpib2E?oc=5"
+    }
+   ],
+   "published": "2026-12-04T06:27:59+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 22,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starship"
+   ],
+   "why": "Score 22: 1 outlet 6 + recency 16.1 (4h old)"
+  },
+  {
+   "id": "d36e184c37f8",
+   "title": "Overlapping Launch Campaigns for Starship",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZTEl5MzhONkpGVEpyaHM5VGh5TFdQbkstQnplMDFZVEpuRFBnTHE1UndJOHBEa1dEYlpZ?oc=5",
+   "source": "Howl.Link",
+   "sources": [
+    {
+     "name": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZTEl5MzhONkpGVEpyaHM5VGh5TFdQbkstQnplMDFZVEpuRFBnTHE1UndJOHBEa1dEYlpZ?oc=5"
+    }
+   ],
+   "published": "2026-12-04T02:43:56+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 19,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Starship"
+   ],
+   "why": "Score 19: 1 outlet 6 + recency 13 (7h old)"
+  },
+  {
+   "id": "e22f4b07a966",
+   "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+   "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
+   "source": "Spaceflight Now (Starbase / SpaceX)",
+   "sources": [
+    {
+     "name": "Spaceflight Now (Starbase / SpaceX)",
+     "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/"
+    }
+   ],
+   "published": "2026-12-04T01:38:38+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 18,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Mission",
+    "SpaceX"
+   ],
+   "why": "Score 18: 1 outlet 6 + recency 12.2 (9h old)"
+  },
+  {
+   "id": "6a63003d5dd9",
+   "title": "Volunteers needed to place holiday wreaths at Rio Grande Valley State Veterans Cemetery",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVNVS0tfUkVHT1luUnU4Z3JzeDh5WWlXd25kZmhyT2xHTHhtVGExdllwYmlGVjkzbTEyM1luWHpFNmhITEEybWlXSlFvdDBwSUZxeldhdWdmU1FYWGVrc2lFWnVhR3RTRTJRSnhxVWl0MTBlVGFOajNyWFBpQ0JPSVk0OHpJMkpFcnUyTVo4UlVOMUVBVTdTUmo1dkdjOWVGbkJ1RjJtYms1bFhPeDNuZEtRT3Fpb0E?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVNVS0tfUkVHT1luUnU4Z3JzeDh5WWlXd25kZmhyT2xHTHhtVGExdllwYmlGVjkzbTEyM1luWHpFNmhITEEybWlXSlFvdDBwSUZxeldhdWdmU1FYWGVrc2lFWnVhR3RTRTJRSnhxVWl0MTBlVGFOajNyWFBpQ0JPSVk0OHpJMkpFcnUyTVo4UlVOMUVBVTdTUmo1dkdjOWVGbkJ1RjJtYms1bFhPeDNuZEtRT3Fpb0E?oc=5"
+    }
+   ],
+   "published": "2026-12-03T22:21:18+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Rio Grande Valley"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 10.1 (12h old)"
+  },
+  {
+   "id": "889bb79c8500",
+   "title": "First sheep screwworm case reported in Hidalgo County",
+   "url": "https://www.valleycentral.com/news/local-news/first-sheep-screwworm-case-reported-in-hidalgo-county/",
    "source": "ValleyCentral (KVEO)",
    "sources": [
     {
      "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/brownsville-fire-department-hosts-rope-rescue-training-for-valley-stations/"
+     "url": "https://www.valleycentral.com/news/local-news/first-sheep-screwworm-case-reported-in-hidalgo-county/"
     }
    ],
-   "published": "2026-12-02T00:58:58+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 9,
+   "published": "2026-12-03T19:51:29+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 15,
    "label": "Active",
    "uncovered": false,
-   "level": "alert",
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Hidalgo",
+    "Hidalgo County",
+    "screwworm",
+    "Starr County"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 8.7 (14h old)"
+  },
+  {
+   "id": "f08962319296",
+   "title": "Texas regulators approve El Paso Electric to build energy plant tied to Meta data center",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYmItTUpSZURoWDVSM2JjYTliVWxEcDJqamRxaXgxQUx0LUdsQl9DcVdmaGw1NFdHYkdVdk55eURIeGRMRXdndWpUejVEX3hxWEYxLXY1WEpwVXBjZHZ1eTZmNHBCMTV3RTJ5MF9XWXhRXzdzNHZpMzlpMU41NjFlLUhSMllhR1BtaGNfeGpKR2l2Xy1MblVsRExOa3lKbHQtTzZ4bDRQcG9ZWGF4TEs3TmRPUEljV2JJaUtFLV9lNTVybmJuYkE?oc=5",
+   "source": "KDBC",
+   "sources": [
+    {
+     "name": "KDBC",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYmItTUpSZURoWDVSM2JjYTliVWxEcDJqamRxaXgxQUx0LUdsQl9DcVdmaGw1NFdHYkdVdk55eURIeGRMRXdndWpUejVEX3hxWEYxLXY1WEpwVXBjZHZ1eTZmNHBCMTV3RTJ5MF9XWXhRXzdzNHZpMzlpMU41NjFlLUhSMllhR1BtaGNfeGpKR2l2Xy1MblVsRExOa3lKbHQtTzZ4bDRQcG9ZWGF4TEs3TmRPUEljV2JJaUtFLV9lNTVybmJuYkE?oc=5"
+    }
+   ],
+   "published": "2026-12-03T21:12:43+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "data center"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 9.5 (13h old)"
+  },
+  {
+   "id": "a5479507b052",
+   "title": "At the December 1 Commission meeting, the Brownsville City Commission took action on key investments in public safety, and considered updates to election regulations and development proposals. Commissioners also received an update on the Ci",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSUxsZmxoVVZkc0tuaElaNlJvbm9oUzZpUFk0bWpLZTQ5Rk9ubU1lVTdPZk04ejFqWEw5cGx5SThxNy0wckRBbG1LS0VjaFowckZlcTlBN0FkT2JrbWI4dzd4SHJoOU9zdjBJcUE1YXpHTTFNckZvLUhaUGxobUl5NWprcWsxc1I5enlJcTZCeGU0bFhnTUdLMzJvdVhvb1hMU0NudS1uX1pmREg4dXJrM2RiMXBia3BDVGZrRUJBOTFnWnJKTmtWTGltcUcyWDBRQkE?oc=5",
+   "source": "Facebook",
+   "sources": [
+    {
+     "name": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSUxsZmxoVVZkc0tuaElaNlJvbm9oUzZpUFk0bWpLZTQ5Rk9ubU1lVTdPZk04ejFqWEw5cGx5SThxNy0wckRBbG1LS0VjaFowckZlcTlBN0FkT2JrbWI4dzd4SHJoOU9zdjBJcUE1YXpHTTFNckZvLUhaUGxobUl5NWprcWsxc1I5enlJcTZCeGU0bFhnTUdLMzJvdVhvb1hMU0NudS1uX1pmREg4dXJrM2RiMXBia3BDVGZrRUJBOTFnWnJKTmtWTGltcUcyWDBRQkE?oc=5"
+    }
+   ],
+   "published": "2026-12-03T19:30:02+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
    "matches": [
     "Brownsville",
-    "fire",
-    "the Valley"
+    "city commission"
    ],
-   "why": "Score 9: 1 outlet 6 + recency 2.6 (35h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.6 (15h old)"
+  },
+  {
+   "id": "b0952d43c765",
+   "title": "SpaceX agreements benefit port: MOU includes $14.4 million in guaranteed revenue",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS1BNU0dmTllHT1daMWJvM3Jhb3JBSnhTRHZMNDU3M0d2M0lJc19DTzFEZTloa2ZJd1V2UURqYk5XRUM4TGhFSnctMG56TU9rMHRLMUl0RXRXS1RxemYwQWVuSmtaSFFsN3EwMmRWRHlnZW92ZTBKeE5HdGd4MVc1YjZaTFdoeXhfbTdqb19WTUljTlpIeHgzTzNEWDZqT21NVGs5RXJWeUxCanhEZ3E4aHE2MjVLTVAtMXFV?oc=5",
+   "source": "MyRGV.com",
+   "sources": [
+    {
+     "name": "MyRGV.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS1BNU0dmTllHT1daMWJvM3Jhb3JBSnhTRHZMNDU3M0d2M0lJc19DTzFEZTloa2ZJd1V2UURqYk5XRUM4TGhFSnctMG56TU9rMHRLMUl0RXRXS1RxemYwQWVuSmtaSFFsN3EwMmRWRHlnZW92ZTBKeE5HdGd4MVc1YjZaTFdoeXhfbTdqb19WTUljTlpIeHgzTzNEWDZqT21NVGs5RXJWeUxCanhEZ3E4aHE2MjVLTVAtMXFV?oc=5"
+    }
+   ],
+   "published": "2026-12-03T21:08:00+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 9.4 (13h old)"
+  },
+  {
+   "id": "bdeedf559f44",
+   "title": "How proposed federal changes to Head Start program could impact Rio Grande Valley families and classrooms",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPczFLT0dxeHhtcGptRlBkV2ZRY3E4UTY2RXJYQzBGN1Qwc1F5ZU5IUHUzN0NydVZ2bWJCNjlRUUVRa1R2NlVZTmRqbzJBOUJ2VTNhZUtjS2k4WWdpQlMwRThDekxoVVo0TDhwcWhaMExZQklyZFlRZjlPRjlqcUdtb09QWTRIb1ZkblBsNndTZ0RVUHdZRHlIVmZ4RFE3V0FTREJQc3RPQ3kxYmZ3OEVwVFRHN0hxNkRDWW5iMmRKV1U?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPczFLT0dxeHhtcGptRlBkV2ZRY3E4UTY2RXJYQzBGN1Qwc1F5ZU5IUHUzN0NydVZ2bWJCNjlRUUVRa1R2NlVZTmRqbzJBOUJ2VTNhZUtjS2k4WWdpQlMwRThDekxoVVo0TDhwcWhaMExZQklyZFlRZjlPRjlqcUdtb09QWTRIb1ZkblBsNndTZ0RVUHdZRHlIVmZ4RFE3V0FTREJQc3RPQ3kxYmZ3OEVwVFRHN0hxNkRDWW5iMmRKV1U?oc=5"
+    }
+   ],
+   "published": "2026-12-03T17:31:33+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Rio Grande Valley"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 7.6 (17h old)"
+  },
+  {
+   "id": "501cdc447442",
+   "title": "CarMax is coming to Brownsville! On December 1, the Brownsville City Commission approved on second and final reading a Specific Use Permit for a 4.5-acre CarMax dealership along Stillman Road near Expressway 77. This milestone brings a nati",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWxSM0xDM3JDYnMzWG13X3hnN1ZselNiQWplSzZVLTRLWHVhSHBqWnIwaElua2MydzFGQ0l4WWMyd1NydERSTVRPbVdkWGp3LUxRWUJjcGd6RFFLTmgyQ3A4eGZXUDN0S0FXSjJZeWpFMXlnM1ZRQjhXeEZReVk4SHM2MnJ6Qlk1TFR2MWpBQ1lTeVJ6ZWR1RlNFa01NcFU2NnFESDBQN19VeVBSUXM1dC1qbnd5QU0teDZseHpRaEpfNWF4emNQZzRPeWVhc2hRVFE?oc=5",
+   "source": "Facebook",
+   "sources": [
+    {
+     "name": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWxSM0xDM3JDYnMzWG13X3hnN1ZselNiQWplSzZVLTRLWHVhSHBqWnIwaElua2MydzFGQ0l4WWMyd1NydERSTVRPbVdkWGp3LUxRWUJjcGd6RFFLTmgyQ3A4eGZXUDN0S0FXSjJZeWpFMXlnM1ZRQjhXeEZReVk4SHM2MnJ6Qlk1TFR2MWpBQ1lTeVJ6ZWR1RlNFa01NcFU2NnFESDBQN19VeVBSUXM1dC1qbnd5QU0teDZseHpRaEpfNWF4emNQZzRPeWVhc2hRVFE?oc=5"
+    }
+   ],
+   "published": "2026-12-03T19:02:46+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Brownsville",
+    "city commission"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 8.3 (15h old)"
+  },
+  {
+   "id": "a1eda941ac66",
+   "title": "City of Brownsville, TX - Municipal Government. . Ready to run, jump, and throw like a UTRGV Vaquero? UTRGV Track & Field is hosting a FREE Track & Field Youth Camp for kids in Kindergarten–8th grade! Young athletes will get hands-on coachi",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbFhNS015Nnl6SUs1ak9EazJ1ZHBsQUFuSE5JTi0tUVBvVkFzNVY1TEN3Y29MWW9WdkZ5VXJRN0FuRmRodGU1bGwwQU0ySHo5N09nQWlObzYxdTZyVmhidjRYbFZHNk42NlE0dnM2MnlOTmpiWThMSmFsZkJpNEE5dzVzUVRMaHBVY0VWR2tlSHRFaU8xdUxkU3QweUVPNjJHd0k4bnRsejF5RlNySk1HZQ?oc=5",
+   "source": "Facebook",
+   "sources": [
+    {
+     "name": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbFhNS015Nnl6SUs1ak9EazJ1ZHBsQUFuSE5JTi0tUVBvVkFzNVY1TEN3Y29MWW9WdkZ5VXJRN0FuRmRodGU1bGwwQU0ySHo5N09nQWlObzYxdTZyVmhidjRYbFZHNk42NlE0dnM2MnlOTmpiWThMSmFsZkJpNEE5dzVzUVRMaHBVY0VWR2tlSHRFaU8xdUxkU3QweUVPNjJHd0k4bnRsejF5RlNySk1HZQ?oc=5"
+    }
+   ],
+   "published": "2026-12-03T18:02:27+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Brownsville",
+    "UTRGV"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 7.9 (16h old)"
+  },
+  {
+   "id": "21646a82660a",
+   "title": "New STC program aims to bring more women into Rio Grande Valley construction jobs",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYncydjNYa2tFdTdtWWR4Mm15cHctSnFVdnQwRGdMbXFqWWdsdkN4ODh1eGJFeWFJRlFpVkVvLTlqZUdaZzVZV1ZRTmdhNlpORWtpUXg4aUF0VlJLekVzUlVXRHIyZDBoMGNBdnVobENYcEhDOWszQWVwRng5d252ZVdnYm9rX3JIV0traVVHckpybGRmMUJ2QUtYN1ptUXRDNFg2ZzNkYVM3YmthS2ZR?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYncydjNYa2tFdTdtWWR4Mm15cHctSnFVdnQwRGdMbXFqWWdsdkN4ODh1eGJFeWFJRlFpVkVvLTlqZUdaZzVZV1ZRTmdhNlpORWtpUXg4aUF0VlJLekVzUlVXRHIyZDBoMGNBdnVobENYcEhDOWszQWVwRng5d252ZVdnYm9rX3JIV0traVVHckpybGRmMUJ2QUtYN1ptUXRDNFg2ZzNkYVM3YmthS2ZR?oc=5"
+    }
+   ],
+   "published": "2026-12-03T16:51:26+00:00",
+   "firstSeen": "2026-12-04T10:10:20+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Rio Grande Valley"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 7.4 (17h old)"
   },
   {
    "id": "9d2f813b9dfd",
@@ -334,11 +788,15 @@
     {
      "name": "ValleyCentral (KVEO)",
      "url": "https://www.valleycentral.com/news/local-news/data-center-study-presented-at-harlingen-city-meeting/"
+    },
+    {
+     "name": "MyRGV.com",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbU1BV1VwZHRQRHhtUTNjaVNEUzd0MzNhMUw5aGswSlkyNmZMeTFvTW96dGlHZDEweDBxd1RMcU8xYWIwN2VXTGZ5REgxd3dmMjhISUZKVHZYSmlLOU0tS0hCcHdNYlcwNldmNmpUWTUxcW1lUGd2R2lOUnZVRGFRbHBnVXZnM2RsMzN4VEh3?oc=5"
     }
    ],
-   "published": "2026-12-03T04:26:14+00:00",
+   "published": "2026-12-03T23:31:00+00:00",
    "firstSeen": "2026-12-03T12:10:22+00:00",
-   "score": 19,
+   "score": 23,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -346,7 +804,7 @@
     "data center",
     "Harlingen"
    ],
-   "why": "Score 19: 1 outlet 6 + recency 12.8 (8h old)"
+   "why": "Score 23: 2 outlets 12 + recency 10.8 (11h old)"
   },
   {
    "id": "96ad9384df44",
@@ -446,28 +904,26 @@
   },
   {
    "id": "aa679f2de07f",
-   "title": "Hidalgo County judge urges pet owners to be vigilant after screwworm found in dog",
-   "url": "https://www.valleycentral.com/news/local-news/hidalgo-county-judge-urges-pet-owners-to-be-vigilant-after-screwworm-found-in-dog/",
-   "source": "ValleyCentral (KVEO)",
+   "title": "Edinburg vet urges pet owners to check for wounds after screwworm found in dog",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHlUZmJBVEFKeThxN3Bwc19SNUw2N2EybTh4Zm43WXdDTlNQZXdTYy0ydXZGZTMyNDdJY0IyNG5qakZZU216UVoxY2U0UkRYY2NSU2MtRUFfa1J3Y3lyN2JjRGlHb2I0aHhRY1BvSzhFLV90S1N6aWYwR2JGN2FVdXptVTA3RjZQSFhVTmQ4RzZRbWM1UF9zTzBBZXpVSmk3OEhqSnpSbXJ1eE0?oc=5",
+   "source": "KRGV",
    "sources": [
     {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/hidalgo-county-judge-urges-pet-owners-to-be-vigilant-after-screwworm-found-in-dog/"
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHlUZmJBVEFKeThxN3Bwc19SNUw2N2EybTh4Zm43WXdDTlNQZXdTYy0ydXZGZTMyNDdJY0IyNG5qakZZU216UVoxY2U0UkRYY2NSU2MtRUFfa1J3Y3lyN2JjRGlHb2I0aHhRY1BvSzhFLV90S1N6aWYwR2JGN2FVdXptVTA3RjZQSFhVTmQ4RzZRbWM1UF9zTzBBZXpVSmk3OEhqSnpSbXJ1eE0?oc=5"
     }
    ],
-   "published": "2026-12-02T17:34:36+00:00",
+   "published": "2026-12-03T16:56:28+00:00",
    "firstSeen": "2026-12-03T12:10:22+00:00",
    "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
-    "Harlingen",
-    "Hidalgo",
-    "Hidalgo County",
+    "Edinburg",
     "screwworm"
    ],
-   "why": "Score 13: 1 outlet 6 + recency 6.8 (19h old)"
+   "why": "Score 13: 1 outlet 6 + recency 7.4 (17h old)"
   },
   {
    "id": "d7ff84d4c814",
@@ -514,282 +970,6 @@
     "EDC"
    ],
    "why": "Score 13: 1 outlet 6 + recency 6.5 (19h old)"
-  },
-  {
-   "id": "71a11b9fa62e",
-   "title": "SpaceX's $24B Texas data center is moving ahead after a tax fight",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONzJXUkZrV2J5UnU5ZGZXX01seDkyeDMwUGg3QjRCRGc5amVRSE1oaEt5VEZDMmVlaldaeVhEbXBYSU4yaktmNWIySnlxNzZtUGQ1X04xbUJ3U2JOOEEyNDFJTHpKRkQyRXViYlBzVUItdWpVR25zZ1dNT0tzVU5pRnVZQnJCeHZ5NXdoSlVZdk8xRzE0UWc?oc=5",
-   "source": "MySA",
-   "sources": [
-    {
-     "name": "MySA",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONzJXUkZrV2J5UnU5ZGZXX01seDkyeDMwUGg3QjRCRGc5amVRSE1oaEt5VEZDMmVlaldaeVhEbXBYSU4yaktmNWIySnlxNzZtUGQ1X04xbUJ3U2JOOEEyNDFJTHpKRkQyRXViYlBzVUItdWpVR25zZ1dNT0tzVU5pRnVZQnJCeHZ5NXdoSlVZdk8xRzE0UWc?oc=5"
-    }
-   ],
-   "published": "2026-12-02T11:13:27+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 22,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center",
-    "SpaceX"
-   ],
-   "why": "Score 22: 1 outlet 6 + recency 16.1 (4h old)"
-  },
-  {
-   "id": "027f38e4a2c3",
-   "title": "Early voting has begun for runoff elections in cities and counties across Texas. Here’s what to know.",
-   "url": "https://feeds.texastribune.org/link/16799/17548367/texas-local-runoff-elections-december-2026",
-   "source": "Texas Tribune",
-   "sources": [
-    {
-     "name": "Texas Tribune",
-     "url": "https://feeds.texastribune.org/link/16799/17548367/texas-local-runoff-elections-december-2026"
-    }
-   ],
-   "published": "2026-12-02T11:00:00+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 11,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Rio Grande Valley"
-   ],
-   "why": "Score 11: 1 outlet 6 + recency 4.7 (25h old)"
-  },
-  {
-   "id": "8eed219cb153",
-   "title": "UTRGV Athletics drops Division I men's soccer, will move program to club level in 2027",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFdoeDdHQmNRVnFlU3JKMDI1ZDBXaHVTUFFaNHlBQi1fc2Q1WWIzNDNacjdUM1RGR19jR1pqUHdXNEJXYkU5TjJTN25yOGFIaTNEeGFNSFpzQVB1X1dqZlNvQkU0ZzhWUmcyLVBxSjBYYzhIOFVkQUotWE5JR1FaR2p4emNkWk00blhTWGhHd05zR3E1V05DQS0xd01laEgzT3kxNjF6SVYzUkRZdndjcWp3?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFdoeDdHQmNRVnFlU3JKMDI1ZDBXaHVTUFFaNHlBQi1fc2Q1WWIzNDNacjdUM1RGR19jR1pqUHdXNEJXYkU5TjJTN25yOGFIaTNEeGFNSFpzQVB1X1dqZlNvQkU0ZzhWUmcyLVBxSjBYYzhIOFVkQUotWE5JR1FaR2p4emNkWk00blhTWGhHd05zR3E1V05DQS0xd01laEgzT3kxNjF6SVYzUkRZdndjcWp3?oc=5"
-    }
-   ],
-   "published": "2026-12-02T05:48:08+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "UTRGV"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 3.5 (30h old)"
-  },
-  {
-   "id": "a97ea94bf9a5",
-   "title": "Musk Eyes “8 to 10GW” at Starbase. Oracle Needs the Same Bloom Fuel Cells",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHpCNm1KVkM5Mnhpa2FMQWdLY0Q4a21jU0dMVzBkeTJodjhCT3hkdXdmWTRKb2RTT3k2RE5wVUlBcUJQb0xXbnQtcHI2LTVyMXE2M2txRXZqcUkwazJ2MHZ4LThoRjAzcXU5bkV4RFViakItOHVGd1lYVG54ckhoMXhzX3I1VlN4Wmc?oc=5",
-   "source": "Yahoo Finance",
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHpCNm1KVkM5Mnhpa2FMQWdLY0Q4a21jU0dMVzBkeTJodjhCT3hkdXdmWTRKb2RTT3k2RE5wVUlBcUJQb0xXbnQtcHI2LTVyMXE2M2txRXZqcUkwazJ2MHZ4LThoRjAzcXU5bkV4RFViakItOHVGd1lYVG54ckhoMXhzX3I1VlN4Wmc?oc=5"
-    }
-   ],
-   "published": "2026-12-02T03:49:00+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 16,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Starbase"
-   ],
-   "why": "Score 16: 1 outlet 6 + recency 10.5 (11h old)"
-  },
-  {
-   "id": "32953961a954",
-   "title": "Rio Grande Valley mosques damaged by fires in Edinburg and Weslaco",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR3dEVkM1aHVERjhobVFvQ1hGNUpMQzV6SFExWDZKUEJmSjVoVWxnZVVaRTlhdW1FMnNnQ0lHbTJXNi1WbWJ3Q0lKcl8yT0ZMWERqUWMweHlJSGxiaXg5c0VMVk1xU0ZBWUFKckhpMGwxUG1wZGxYMmpxNUgzR0FyVS15ZUd1cnl5MDVFWnBZdEtxME9Oa0w4TFVHdXJoR0ppalM3TnNSemQ?oc=5",
-   "source": "WOAI",
-   "sources": [
-    {
-     "name": "WOAI",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR3dEVkM1aHVERjhobVFvQ1hGNUpMQzV6SFExWDZKUEJmSjVoVWxnZVVaRTlhdW1FMnNnQ0lHbTJXNi1WbWJ3Q0lKcl8yT0ZMWERqUWMweHlJSGxiaXg5c0VMVk1xU0ZBWUFKckhpMGwxUG1wZGxYMmpxNUgzR0FyVS15ZUd1cnl5MDVFWnBZdEtxME9Oa0w4TFVHdXJoR0ppalM3TnNSemQ?oc=5"
-    }
-   ],
-   "published": "2026-12-02T02:13:53+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 16,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Edinburg",
-    "Rio Grande Valley",
-    "Weslaco"
-   ],
-   "why": "Score 16: 1 outlet 6 + recency 9.6 (13h old)"
-  },
-  {
-   "id": "9c3eb817e80f",
-   "title": "'Everyone is devastated': Muslim community in shock after two Valley mosque fires",
-   "url": "https://www.valleycentral.com/news/local-news/everyone-is-devastated-muslim-community-in-shock-after-two-valley-mosque-fires/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/everyone-is-devastated-muslim-community-in-shock-after-two-valley-mosque-fires/"
-    }
-   ],
-   "published": "2026-12-02T00:41:49+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Edinburg",
-    "Rio Grande Valley",
-    "Weslaco"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 2.6 (35h old)"
-  },
-  {
-   "id": "767db08223e4",
-   "title": "'We feel concerned:' Community seeks answers after fires damage two Rio Grande Valley Islamic centers",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFZsbF93YjZMR2hmaHo4ZFFhc29yVVk3akJySnNoUkV3UlBPTzFMaVlBY3RGdC13YnZHQlVrWE04LXltbEd6ZDBzQU9GelU0OWdWNkliMVk1QTVEQUZOdk1xTkJGTVhGTnBNS0h6SGNERVlVU205UzdZT0tkRWhielZ0ak02WGlBcnpwRDBVajlLODAwNVJXQXNtZGJEZ05lZlJkNXVkU01VM3FKNmg3MDBKZVBIQ2Z0bTA2eDFrdUNZUkk?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFZsbF93YjZMR2hmaHo4ZFFhc29yVVk3akJySnNoUkV3UlBPTzFMaVlBY3RGdC13YnZHQlVrWE04LXltbEd6ZDBzQU9GelU0OWdWNkliMVk1QTVEQUZOdk1xTkJGTVhGTnBNS0h6SGNERVlVU205UzdZT0tkRWhielZ0ak02WGlBcnpwRDBVajlLODAwNVJXQXNtZGJEZ05lZlJkNXVkU01VM3FKNmg3MDBKZVBIQ2Z0bTA2eDFrdUNZUkk?oc=5"
-    }
-   ],
-   "published": "2026-12-02T01:42:36+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Rio Grande Valley"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 2.7 (34h old)"
-  },
-  {
-   "id": "d217654a3cef",
-   "title": "City of Brownsville, TX - Municipal Government. . The City of Brownsville advanced 90% of its departmental work plan goals in fiscal years 2025 and 2026. City Manager Alan Guard reflects on that progress and looks ahead to keeping the momen",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWdhb2xEV29zMjVRWXVqd1E4OThwQXpXek1IUnQ0RjFNVHp3UFI1bERFYXNuUGV6RDdlR2xTS3lDZWlJelRBaHFtZWc5My1qTEdKNW5uTUZkdWVXMUpYakFjQnllUGdxMGV5TTZsdFZwVW9paVU3VWJjSW85RXBtYXkyWjFUaWY4RkhNX1ZBOXZRY2NhRXpHSWdZMFlUUkE1eFNHcVc5NFVSTWQ2RGVQYg?oc=5",
-   "source": "Facebook",
-   "sources": [
-    {
-     "name": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWdhb2xEV29zMjVRWXVqd1E4OThwQXpXek1IUnQ0RjFNVHp3UFI1bERFYXNuUGV6RDdlR2xTS3lDZWlJelRBaHFtZWc5My1qTEdKNW5uTUZkdWVXMUpYakFjQnllUGdxMGV5TTZsdFZwVW9paVU3VWJjSW85RXBtYXkyWjFUaWY4RkhNX1ZBOXZRY2NhRXpHSWdZMFlUUkE1eFNHcVc5NFVSTWQ2RGVQYg?oc=5"
-    }
-   ],
-   "published": "2026-12-02T02:06:35+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Brownsville",
-    "city manager"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 2.8 (34h old)"
-  },
-  {
-   "id": "9ceb34ff32fb",
-   "title": "Free career certificates available via McAllen Chamber",
-   "url": "https://www.valleycentral.com/community/free-career-certificates-available-via-mcallen-chamber/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/community/free-career-certificates-available-via-mcallen-chamber/"
-    }
-   ],
-   "published": "2026-12-01T22:52:09+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 14,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Harlingen",
-    "McAllen",
-    "Rio Grande Valley"
-   ],
-   "why": "Score 14: 1 outlet 6 + recency 7.9 (16h old)"
-  },
-  {
-   "id": "7d203a6df401",
-   "title": "'Difficult decision': UTRGV cuts men's soccer program, transitions to club sport",
-   "url": "https://www.valleycentral.com/local-sports/difficult-decision-utrgv-cuts-mens-soccer-program-transitions-to-club-sport/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/local-sports/difficult-decision-utrgv-cuts-mens-soccer-program-transitions-to-club-sport/"
-    }
-   ],
-   "published": "2026-12-01T19:39:32+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 13,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Harlingen",
-    "Rio Grande Valley",
-    "UTRGV"
-   ],
-   "why": "Score 13: 1 outlet 6 + recency 6.6 (19h old)"
-  },
-  {
-   "id": "1e6d4c7ccab8",
-   "title": "Fact Check Team: SpaceX gets FCC approval for plan to build AI data centers in space",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOS03WUFDRncwVlczaC03QUlNb2huZW1QLVpXeW8zOFRtRzM2bUo0bWRtNVVidXlNbVZzdTRBSGJXaWozcTVhZFZiV21nYWxuVXYtOWJqNjRkS2lPeEk1UHFoekVnMS1peW5kVE55V0R5UlZ5UG05ZTFWeGgwNlNqbkhIb3h6LXBadTE3TkFGaGc0T3FkZVZkaDNWS1JaT1NuWUZjQjI1Z0ZWb3JEamNSUTM5bVlBbVJCQmFKUXIwVnNaQmRKaE92aHdwNW4waUgxYTF1Q1VLSVJYZkVfMkE?oc=5",
-   "source": "KDBC",
-   "sources": [
-    {
-     "name": "KDBC",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOS03WUFDRncwVlczaC03QUlNb2huZW1QLVpXeW8zOFRtRzM2bUo0bWRtNVVidXlNbVZzdTRBSGJXaWozcTVhZFZiV21nYWxuVXYtOWJqNjRkS2lPeEk1UHFoekVnMS1peW5kVE55V0R5UlZ5UG05ZTFWeGgwNlNqbkhIb3h6LXBadTE3TkFGaGc0T3FkZVZkaDNWS1JaT1NuWUZjQjI1Z0ZWb3JEamNSUTM5bVlBbVJCQmFKUXIwVnNaQmRKaE92aHdwNW4waUgxYTF1Q1VLSVJYZkVfMkE?oc=5"
-    }
-   ],
-   "published": "2026-12-01T21:22:32+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 13,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 13: 1 outlet 6 + recency 7.2 (18h old)"
-  },
-  {
-   "id": "46b5d39a09f1",
-   "title": "SpaceX seeks Texas air permit for fuel cells at Starbase data center",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYTNtTlBmUjZWZGZvQnIzVDk4d0pBMHBjRjlXS05uVDlJMUhPZ0t1MzVpdTVXbVRxYzhFQjQ1YWtNQVB4aGFxTVExNHhPeERsR1dGYVZtanpuSVJTRTJPSXNqRTE2RE9vdHJjUjdvM2pXbjVxYkFqOTNfcncxTnh4WEMtZWhMQURtaG53WWpHLWFXUkVpWlVjOTZQN2Nsd3dJZnBPWFVXSjdyTGdzN3hla0lKWlBTVXpWLUN3c1h3aW1IeU14c2JYUlRQVE80eHpMdDJJOXg0RzdKTFR1Z29Uam9Obk5WcjhFd2dJWTRpT0J3Y1ZH0gH6AUFVX3lxTE1EV3Y5WmNzN3BtaDc2Q1dRN2NhNzI2TmhDcmVSZklNcVJIZUM2dzVISWEwYW9qZWpZVFQzSEppS0x5ZEswNkZ4dVAzNWZjaWxsRndScEJoV3k0c2hoSjF6Vk9iUVh3VFBiZWVoRllBbE9pcEtMdTRNbHk4OFpVQzBmbHBVODcyUFc0eWZDRENRZ0ZvZU5OT29RaHRHbzdKdXZXVkpFSjkzMGxibXV5d09vWGpNTFZBYmJ6dUpHTzFNelppQUJTWUZVSndZR1ZtN0oxaW52OXEzUUFCUndVZElGVzlnVHhnSFMya21LQnBrZ2RSZUgtdlIyWFE?oc=5",
-   "source": "ET Datacenters",
-   "sources": [
-    {
-     "name": "ET Datacenters",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYTNtTlBmUjZWZGZvQnIzVDk4d0pBMHBjRjlXS05uVDlJMUhPZ0t1MzVpdTVXbVRxYzhFQjQ1YWtNQVB4aGFxTVExNHhPeERsR1dGYVZtanpuSVJTRTJPSXNqRTE2RE9vdHJjUjdvM2pXbjVxYkFqOTNfcncxTnh4WEMtZWhMQURtaG53WWpHLWFXUkVpWlVjOTZQN2Nsd3dJZnBPWFVXSjdyTGdzN3hla0lKWlBTVXpWLUN3c1h3aW1IeU14c2JYUlRQVE80eHpMdDJJOXg0RzdKTFR1Z29Uam9Obk5WcjhFd2dJWTRpT0J3Y1ZH0gH6AUFVX3lxTE1EV3Y5WmNzN3BtaDc2Q1dRN2NhNzI2TmhDcmVSZklNcVJIZUM2dzVISWEwYW9qZWpZVFQzSEppS0x5ZEswNkZ4dVAzNWZjaWxsRndScEJoV3k0c2hoSjF6Vk9iUVh3VFBiZWVoRllBbE9pcEtMdTRNbHk4OFpVQzBmbHBVODcyUFc0eWZDRENRZ0ZvZU5OT29RaHRHbzdKdXZXVkpFSjkzMGxibXV5d09vWGpNTFZBYmJ6dUpHTzFNelppQUJTWUZVSndZR1ZtN0oxaW52OXEzUUFCUndVZElGVzlnVHhnSFMya21LQnBrZ2RSZUgtdlIyWFE?oc=5"
-    }
-   ],
-   "published": "2026-12-03T10:12:57+00:00",
-   "firstSeen": "2026-12-02T14:59:00+00:00",
-   "score": 24,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center",
-    "SpaceX",
-    "Starbase"
-   ],
-   "why": "Score 24: 1 outlet 6 + recency 17.9 (2h old)"
   }
  ]
 }
