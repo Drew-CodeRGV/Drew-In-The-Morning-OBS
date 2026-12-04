@@ -89,6 +89,15 @@ def waves_control_js(js: str) -> str:
     js = js.replace("window.ditmRemove", "window.wavesRemove")
     js = js.replace("window.ditmShowDone", "window.wavesShowDone")
     js = js.replace("ctl=", "wctl=")
+    # Let the unlock step hand a topic to the existing store, or forget it, without a second copy of the link logic.
+    js = js.replace(
+        "window.wavesChy={send:send,linked:function(){return !!topic},state:function(){return last}};",
+        "window.wavesChy={send:send,linked:function(){return !!topic},state:function(){return last},"
+        "adopt:function(v){return applyLink(v)},"
+        "release:function(){mem=null;try{localStorage.removeItem(LK)}catch(e){}topic=null;last=null;"
+        "if(es){try{es.close()}catch(e2){}es=null}ui();return true}};",
+        1,
+    )
     return js
 
 
@@ -219,6 +228,72 @@ WAVES_CSS = """
 .rd-list li .rs{margin:4px 0 0;padding-left:18px;font-size:.9rem}
 .rd-list li.islive{box-shadow:0 0 0 3px #1f9d55}
 .wv-notes{font-size:.9rem;color:var(--mut)}
+#ch-take[hidden],#ch-release[hidden]{display:none !important}
+"""
+
+# Ciphertext of the control topic. Produced offline (PBKDF2-SHA-256, 600000 iterations, AES-GCM).
+# The password and the topic are not in this file. Swap WAVES_AUTH_JS to change how a device learns the topic.
+WAVES_AUTH_SEAL = {
+    "v": 1, "kdf": "PBKDF2", "hash": "SHA-256", "iter": 600000,
+    "salt": "p7I0oGSi1swzEIy9EiDkXA==",
+    "iv": "NXAs0nto9TzwxSMJ",
+    "ct": "LWl1Uhcu19EO0GSrls2AMjpPBxVsqHGx1ElDzt5QCvRtaUDDTsO8xE4c7nunjCuZayD2yzk=",
+}
+
+# The only job of this script is to turn a credential into the control topic.
+# Callers use window.wavesAuth.unlock(credential). A later Google login replaces this script
+# and still resolves unlock() to the same kind of topic string.
+WAVES_AUTH_JS = r"""
+(function(){'use strict';
+var SEAL=""" + json.dumps(WAVES_AUTH_SEAL, separators=(",", ":")) + r""";
+function bytes(b64){var bin=atob(b64),out=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)out[i]=bin.charCodeAt(i);return out}
+function openSeal(seal,password){
+  if(!window.crypto||!crypto.subtle)return Promise.reject(new Error('no-webcrypto'));
+  var iter=+seal.iter; if(!(iter>=100000&&iter<=5000000))return Promise.reject(new Error('iter'));
+  return crypto.subtle.importKey('raw',new TextEncoder().encode(String(password)),'PBKDF2',false,['deriveKey']).then(function(mat){
+    return crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes(seal.salt),iterations:iter,hash:seal.hash||'SHA-256'},mat,{name:'AES-GCM',length:256},false,['decrypt']);
+  }).then(function(key){
+    return crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(seal.iv)},key,bytes(seal.ct));
+  }).then(function(buf){
+    var topic=new TextDecoder().decode(buf).replace(/\s+/g,'').trim();
+    if(!/^[A-Za-z0-9_-]{6,64}$/.test(topic))throw new Error('bad-topic');
+    return topic;
+  });
+}
+window.wavesAuth={
+  id:'password',
+  unlock:function(credential){
+    var pw=credential&&typeof credential.password==='string'?credential.password:'';
+    if(!pw)return Promise.reject(new Error('need-password'));
+    return openSeal(SEAL,pw);
+  },
+  openSeal:function(seal,password){return openSeal(seal,password)}
+};
+})();
+"""
+
+WAVES_AUTH_UI_JS = r"""
+(function(){var $=function(i){return document.getElementById(i)};
+function openDlg(id){var d=$(id);if(!d)return;if(d.showModal){try{d.showModal()}catch(e){d.setAttribute('open','')}}else d.setAttribute('open','')}
+function closeDlg(id){var d=$(id);if(!d)return;if(d.close){try{d.close()}catch(e){d.removeAttribute('open')}}else d.removeAttribute('open')}
+function paint(){var on=!!(window.wavesChy&&window.wavesChy.linked&&window.wavesChy.linked());
+  if($('ch-take'))$('ch-take').hidden=on;if($('ch-release'))$('ch-release').hidden=!on}
+if($('ch-take'))$('ch-take').onclick=function(){if($('auth-msg'))$('auth-msg').textContent='';if($('auth-pw'))$('auth-pw').value='';openDlg('auth-dlg')};
+if($('auth-x'))$('auth-x').onclick=function(){closeDlg('auth-dlg')};
+if($('auth-go'))$('auth-go').onclick=function(){
+  var pw=$('auth-pw')?$('auth-pw').value:'',msg=$('auth-msg');
+  if(!window.wavesAuth||!window.wavesAuth.unlock){if(msg)msg.textContent='Control unlock is not on this page.';return}
+  if(msg)msg.textContent='Checking\u2026';
+  window.wavesAuth.unlock({password:pw}).then(function(topic){
+    if($('auth-pw'))$('auth-pw').value='';
+    if(window.wavesChy&&window.wavesChy.adopt&&window.wavesChy.adopt(topic)){if(msg)msg.textContent='';closeDlg('auth-dlg');paint()}
+    else if(msg)msg.textContent='That password did not work.';
+  }).catch(function(){if(msg)msg.textContent='That password did not work.'})};
+if($('ch-release'))$('ch-release').onclick=function(){if(window.wavesChy&&window.wavesChy.release)window.wavesChy.release();paint()};
+if($('auth-pw'))$('auth-pw').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();if($('auth-go'))$('auth-go').click()}});
+if($('auth-dlg'))$('auth-dlg').addEventListener('cancel',function(e){e.preventDefault();closeDlg('auth-dlg')});
+paint();setInterval(paint,1000);
+})();
 """
 
 # Show clock for the Waves rundown. Same contract CHY_JS expects (window.wavesRos hold/resume/adopt/snap)
@@ -494,6 +569,11 @@ def studio_html(data: dict, week: dict | None = None, archive_href: str | None =
         '<p>This device isn\u2019t linked to the Waves chyron yet. Open the studio once from the Waves control link (the address with <code>?wctl=</code> in it) and this device will remember it. A Drew in the Morning <code>?ctl=</code> link does not link this page. You can also paste the Waves link code here.</p>'
         '<label>Link code<input id="link-code" type="text" autocomplete="off" spellcheck="false" placeholder="Paste the Waves link code"></label>'
         '<div class="dlg-a"><button id="link-go" type="button">Link</button></div></div></dialog>'
+        '<dialog id="auth-dlg" class="dlg" aria-labelledby="auth-ttl"><div class="dlg-h"><h3 id="auth-ttl">Take control</h3><button id="auth-x" class="dlg-x" type="button" aria-label="Close">×</button></div><div class="dlg-b">'
+        '<p>Type the studio password to drive the Waves chyron from this device. The password stays on this device only long enough to unlock. A <code>?wctl=</code> link still works if you already have one.</p>'
+        '<label>Password<input id="auth-pw" type="password" autocomplete="current-password" maxlength="200"></label>'
+        '<div class="dlg-a"><button id="auth-go" type="button">Take control</button></div>'
+        '<p id="auth-msg" class="gpm" aria-live="polite"></p></div></dialog>'
         '<dialog id="stop-dlg" class="dlg" aria-labelledby="stop-ttl" aria-describedby="stop-msg"><div class="dlg-h"><h3 id="stop-ttl">Stop the show?</h3><button id="stop-x" class="dlg-x" type="button" aria-label="Cancel">×</button></div><div class="dlg-b">'
         '<p id="stop-msg">Stop the show and reset to 0:00?</p>'
         '<div class="dlg-a"><button id="stop-go" type="button">Stop &amp; reset</button><button id="stop-no" type="button">Cancel</button></div></div></dialog>'
@@ -511,6 +591,8 @@ def studio_html(data: dict, week: dict | None = None, archive_href: str | None =
              f'<button id="chhold" type="button" aria-pressed="false" title="Hold freezes the current topic and the show clock; Resume carries on and pushes the later topics back">Hold</button>'
              f'<button id="ssstop" type="button" title="Stop the show and reset to 0:00" aria-label="Stop the show and reset to 0:00" aria-haspopup="dialog" aria-controls="stop-dlg">Stop</button>'
              f'<button id="chprev" type="button">Prev</button><button id="chnext" type="button">Next</button><button id="chclr" type="button">Clear</button>'
+             f'<button id="ch-take" type="button" title="Unlock chyron control on this device">Take control</button>'
+             f'<button id="ch-release" type="button" hidden title="Forget chyron control on this device">Release control</button>'
              f'<button id="mc-guest" type="button">Guest</button><button id="mc-caller" type="button">Caller</button><button id="mc-logo" type="button">Logo</button>'
              f'<button id="showdone" type="button" title="Mark ticked stories as Aired and the rest as Expired" aria-label="Show is done" aria-haspopup="dialog" aria-controls="done-dlg">Show\'s done</button>'
              f'<details id="mc-more"><summary aria-label="More controls">More</summary><div class="mc-more-p">'
@@ -532,11 +614,13 @@ def studio_html(data: dict, week: dict | None = None, archive_href: str | None =
     # Show clock first (window.wavesRos), then the chyron link. wctl= is the only topic param this page reads.
     js = (f"<script>{waves_control_js(bp.STUDIO_JS)}</script><script>{waves_control_js(bp.SEARCH_JS)}</script>"
           f"<script>{WAVES_SHOW_JS}</script><script>{waves_control_js(bp.CHY_JS)}</script>"
+          f"<script>{WAVES_AUTH_JS}</script><script>{WAVES_AUTH_UI_JS}</script>"
           f"<script>{waves_control_js(bp.REMOVE_JS)}</script><script>{waves_control_js(bp.SHOWDONE_JS)}</script>"
           f"<script>{waves_control_js(bp.TLDR_JS)}</script><script>{HH_JS}</script>")
     foot = (f'<footer>{arch}Every story links to its source and opens in a new tab. CONFIRM BEFORE AIR = verify first. '
             f'Waves keeps its own marks (waves-* on this device), separate from Drew in the Morning. '
-            f'The chyron link is <code>?wctl=</code> on this page and <code>?topic=</code> on /waves/chyron.html. '
+            f'Take control unlocks this device with the studio password. A <code>?wctl=</code> link still works. '
+            f'The on-air page is <code>/waves/chyron.html?topic=</code>. '
             f'No trackers, no external scripts or fonts.'
             + (f' Links checked {esc(chk["date"])}: {chk["ok"]} ok, {chk["blocked"]} bot-blocked, {chk["dead"]} dead.' if chk else "") + "</footer>")
     data["_wavesChyItems"] = chy_items

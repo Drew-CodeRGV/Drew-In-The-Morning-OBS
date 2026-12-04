@@ -111,6 +111,18 @@ class TestWavesPage(unittest.TestCase):
         self.assertIn('class="chysend"', self.html)
         self.assertEqual(len(re.findall(r'class="item trn tc', self.html)) >= 5, True)
 
+    def test_password_unlock_is_a_swappable_step(self):
+        h = self.html
+        for needle in ('id="ch-take"', 'id="ch-release"', 'id="auth-dlg"', 'id="auth-pw"', 'window.wavesAuth=', "adopt:function", "release:function"):
+            self.assertIn(needle, h, needle)
+        self.assertIn("id:'password'", h)
+        self.assertIn("600000", h)
+        self.assertIn("PBKDF2", h)
+        self.assertIn("AES-GCM", h)
+        # the control topic is ciphertext only; a live topic looks like waves-chyron- plus a long hex id
+        self.assertIsNone(re.search(r"waves-chyron-[0-9a-f]{20,}", h))
+        self.assertIn("?wctl=", h)
+
     def test_email_and_text(self):
         e = waves.email_html(self.data, False)
         self.assertIn("cid:waves-logo", e)

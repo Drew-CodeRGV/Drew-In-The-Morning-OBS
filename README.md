@@ -125,7 +125,7 @@ node tools/ui_test_waves_chyron.js docs/waves/chyron.html docs/waves/index.html 
 
 Device state lives in `waves-*` localStorage keys, kept separate from DITM's `ditm-*`. Logging used stories to the repo uses the `waves-used-on-show` issue label.
 
-**Chyron.** The on-air page is `https://ros.drewinthemorning.com/waves/chyron.html?topic=<secret>`. The studio control link is `https://ros.drewinthemorning.com/waves/?wctl=<secret>` (not `?ctl=`). OBS scene collection is `waves`; the Companion file is a page import onto page 1, named `Waves`, and it leaves every other Companion page alone. Local overlays are under `overlay/waves/` and read `current/waves/`. Setup, the Stream Deck import, and what still needs a pass on the real OBS PC are in [OBS-setup.md](OBS-setup.md) section 11. Do not put the ntfy topic in the repo.
+**Chyron.** The on-air page is `https://ros.drewinthemorning.com/waves/chyron.html?topic=<secret>`. On the studio page, **Take control** asks for the studio password and unlocks that device. **Release control** forgets it. A `?wctl=` link still works. The password and the topic are not in this repo. OBS scene collection is `waves`; the Companion file is a page import onto page 1, named `Waves`, and it leaves every other Companion page alone. Local overlays are under `overlay/waves/` and read `current/waves/`. Setup, the Stream Deck import, and what still needs a pass on the real OBS PC are in [OBS-setup.md](OBS-setup.md) section 11.
 
 **Email.** The email goes to `drew@drewlentz.com` only, never Jess. The subject is `Waves: Daily tech briefing, <Weekday, Month D, YYYY>`. The builder only writes `-email.html` (logo as `cid:waves-logo`) and a preview, and someone else sends it.
 

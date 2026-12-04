@@ -181,6 +181,47 @@ function mock() {
   await sleep(200)
   const dlg = await p.evaluate(() => document.getElementById('g-dlg').open)
   ok(dlg, 'guest dialog opens')
+  await p.evaluate(() => { const d = document.getElementById('g-dlg'); if (d.close) d.close() })
+
+  // password unlock: a throwaway seal (low iterations) proves decrypt; the published seal stays opaque
+  const seal = await p.evaluate(async () => {
+    const password = 'ui-test-password'
+    const topic = 'waves-ui-seal-topic1'
+    const iter = 100000
+    const salt = crypto.getRandomValues(new Uint8Array(16))
+    const iv = crypto.getRandomValues(new Uint8Array(12))
+    const mat = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey'])
+    const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: iter, hash: 'SHA-256' }, mat, { name: 'AES-GCM', length: 256 }, false, ['encrypt'])
+    const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(topic)))
+    const b64 = (u) => btoa(String.fromCharCode.apply(null, u))
+    const blob = { iter, hash: 'SHA-256', salt: b64(salt), iv: b64(iv), ct: b64(ct) }
+    const got = await window.wavesAuth.openSeal(blob, password)
+    let rejected = false
+    try { await window.wavesAuth.openSeal(blob, 'wrong-password') } catch (e) { rejected = true }
+    return { got, rejected, id: window.wavesAuth.id, liveIter: (document.body.innerHTML.match(/"iter":(\d+)/) || [])[1] }
+  })
+  ok(seal.got === 'waves-ui-seal-topic1' && seal.rejected, 'openSeal round-trips a password seal and rejects the wrong password')
+  ok(seal.id === 'password' && Number(seal.liveIter) >= 600000, 'published seal uses a high PBKDF2 count (' + seal.liveIter + ')')
+  let liveRejected = false
+  try {
+    await p.evaluate(() => window.wavesAuth.unlock({ password: 'not-the-studio-password' }))
+  } catch (e) { liveRejected = true }
+  ok(liveRejected, 'the published seal rejects a wrong password')
+  await p.evaluate(() => { window.wavesAuth.unlock = async () => 'waves-ui-test-topic01' })
+  await p.click('#ch-release')
+  await sleep(200)
+  await p.click('#ch-take')
+  await sleep(200)
+  ok(await p.evaluate(() => document.getElementById('auth-dlg').open), 'Take control opens the password dialog')
+  await p.type('#auth-pw', 'anything')
+  await p.click('#auth-go')
+  await sleep(300)
+  const took = await p.evaluate(() => ({ topic: localStorage.getItem('waves-chyron-topic-v1'), linked: window.wavesChy.linked(), takeHidden: document.getElementById('ch-take').hidden, relHidden: document.getElementById('ch-release').hidden }))
+  ok(took.topic === 'waves-ui-test-topic01' && took.linked && took.takeHidden && !took.relHidden, 'Take control stores the topic from unlock() ' + JSON.stringify(took))
+  await p.click('#ch-release')
+  await sleep(200)
+  const released = await p.evaluate(() => ({ topic: localStorage.getItem('waves-chyron-topic-v1'), linked: window.wavesChy.linked() }))
+  ok(released.topic === null && !released.linked, 'Release control forgets the topic')
   const realErr = errs.filter((e) => !/net::ERR_FAILED|ERR_BLOCKED|Failed to load resource/.test(e))
   ok(realErr.length === 0, 'no page errors ' + realErr.join(' | '))
   await p.close()
