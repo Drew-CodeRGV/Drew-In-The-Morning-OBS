@@ -1,0 +1,2263 @@
+{
+ "meta": {
+  "date": "2026-12-05",
+  "title": "Drew in the Morning · Daily Briefing",
+  "tagline": "Drew & Jess are watching the feeds so you don't have to",
+  "sample": false,
+  "dataAsOf": "Dec 5, 2026, 6:45 AM CT",
+  "timezone": "America/Chicago",
+  "recap": "Last 24 hours (Dec 4-5), story bank for Monday Dec 7",
+  "showEmail": "ditm@drewlentz.com",
+  "showEmailConfirm": true,
+  "handles": "IG/TikTok @drewinthemorning · YouTube @DrewintheMorning",
+  "kidsTopic": "Money skills in middle school / smart-home data / calling a human: PSJA middle schoolers are learning to budget and open savings accounts (ask your kids what a credit score is); garage-door maker Chamberlain wants a permanent license to your MyQ content; and California will make big companies offer a real person within 15 minutes starting in 2027",
+  "mode": "daily",
+  "showDate": "2026-12-07",
+  "dateLabel": "Saturday, December 5, 2026"
+ },
+ "headlines": {
+  "rgv": [
+   {
+    "title": "Fluidstack files for two data center buildings in Cameron County, Texas",
+    "short": "Fluidstack files 2 Harlingen data-center buildings, $1.8B",
+    "url": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
+    "source": "DatacenterDynamics · Dec 4",
+    "published": "2026-12-04T12:00:00-06:00",
+    "valley": true,
+    "tldr": "Fluidstack filed for two data center buildings (HRL 101 and HRL 102) at its campus at 27751 FM 106 in Harlingen, expected to cost $1.8 billion and span 490,000 square feet, with completion targeted for the end of November 2027. The company says the first phase is a $4 billion investment planned for up to 1.5 GW, with about 2,500 construction jobs; it has pledged to cover energy, water and infrastructure costs and has not requested tax abatements. An open house is set for Dec. 8 at the Harlingen Convention Center.",
+    "riff": "This is the big one landing in our backyard, and they're inviting the public in Tuesday. Pair it with Harlingen's own data-center study: water, air, power bills.",
+    "hook": "RGV Tech: $1.8B in data-center buildings filed for Harlingen, and the public is invited to an open house Dec. 8",
+    "energy": 5,
+    "links": [
+     {
+      "label": "MyRGV: Harlingen data-center study (Dec 3)",
+      "url": "https://myrgv.com/local-news/2026/12/03/harlingen-data-center-study-warns-of-impacts/"
+     }
+    ],
+    "theme": "RGV Tech",
+    "confirm": "DCD trade report of state filings; confirm the Dec 8 open house time with Fluidstack or the City of Harlingen before air."
+   },
+   {
+    "title": "RGV Broadband Coalition's Jordana Barton-García on data center community benefit agreements",
+    "short": "Broadband Coalition: make data centers 'dig once' for colonias",
+    "url": "https://www.rgvbusinessjournal.com/podcast/rgv-data-center-community-benefit-agreement-podcast/",
+    "source": "RGV Business Journal · Dec 3",
+    "published": "2026-12-03T18:18:00-06:00",
+    "valley": true,
+    "tldr": "Jordana Barton-García, director of the Rio Grande Valley Broadband Coalition, told the RGV Business Journal podcast that a model community benefit agreement, built from three workshops with about 50 residents, educators and economic development officials, is meant to strengthen the Valley's hand with data center developers. Water was the top concern; the framework, adopted by the Lower Rio Grande Valley Development Council, also pushes 'dig once' extra fiber conduit that local ISPs could use to reach colonias and small towns.",
+    "riff": "Drew's world: the Broadband Coalition says if they're trenching fiber for data centers anyway, lay extra conduit for the colonias. Ask Drew to explain dig-once in 20 seconds.",
+    "hook": "RGV Tech: the Broadband Coalition wants data centers to lay extra fiber so colonias finally get real internet",
+    "energy": 5,
+    "links": [],
+    "theme": "RGV Tech",
+    "confirm": "Podcast page dated Dec 3 (posted 6:18 PM CT); the framework itself was adopted earlier in 2026."
+   },
+   {
+    "title": "SpaceX offers to buy 1,200 acres near Starbase in South Texas",
+    "short": "SpaceX: 'premium price' for Boca Chica park land + $5M parks grants",
+    "url": "https://www.usatoday.com/story/news/state/texas/2026/12/04/spacex-boca-chica-state-park-sale-starbase-texas-parks-wildlife-commission-beach/93083300007/",
+    "source": "USA Today Network · Dec 4",
+    "published": "2026-12-04T11:33:00-06:00",
+    "valley": true,
+    "tldr": "SpaceX confirmed in a Dec. 3 statement that it asked Texas Parks and Wildlife to sell it about 1,200 acres of Boca Chica State Park, saying it is offering a 'premium price' that would fund a new state park in the Valley and proposing a $5 million grant program for Cameron County and regional parks. TPWD's notice lists 1,300 acres; commissioners meet behind closed doors Dec. 11, and the agency says no vote will be taken. SpaceX says the beach is not part of the sale.",
+    "riff": "Follow-up with new detail: SpaceX is now pitching a new Valley state park and $5 million for local parks. The beach-access crowd will have thoughts.",
+    "hook": "SpaceX goes public with its Boca Chica pitch: a 'premium price,' a new Valley state park and $5M for local parks",
+    "energy": 4,
+    "links": [
+     {
+      "label": "KXAN / Texas Tribune (Dec 4)",
+      "url": "https://www.kxan.com/news/texas/texas-parks-officials-revive-proposed-sale-of-boca-chica-state-park-to-elon-musks-spacex/"
+     }
+    ],
+    "theme": "RGV Tech",
+    "confirm": "Follow-up to Dec 3's flag. USA Today text via search summary; Tribune/KXAN text read. 1,200 (SpaceX) vs 1,300 acres (TPWD notice)."
+   },
+   {
+    "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+    "short": "Starbase: Ship 43 static fire ahead of Flight 16",
+    "url": "https://themorning.science/story/ship-43-set-for-static-fire-as-booster-24-preps-for-ksc-6102c59b62874330",
+    "source": "NASASpaceflight via The Morning Science · Dec 4",
+    "published": "2026-12-04T15:08:00-06:00",
+    "valley": true,
+    "tldr": "SpaceX is slated to static-fire Ship 43 at Starbase for Starship Flight 16 over the next few days, and Booster 23 is close to a static fire as well, according to NASASpaceflight.com. Temporary flight restrictions for 'high energy testing' cover the launch site and Massey's test site Dec. 4 through Jan. 1, and teams are preparing to send Booster 24 to Kennedy Space Center for Starship's first Florida flight.",
+    "riff": "If you heard a rumble near Boca Chica this weekend, this is why. No launch date yet; don't promise one.",
+    "hook": "Rumble alert: SpaceX is static-firing Starship's next ship at Boca Chica as Flight 16 gets closer",
+    "energy": 4,
+    "links": [
+     {
+      "label": "NASASpaceflight (Threads): TFRs Dec 4-Jan 1",
+      "url": "https://www.threads.com/@nasaspaceflight_ig/post/DggxuNVFKGG/a-pair-of-tf-rs-temporary-flight-restrictions-have-been-issued-for-starbase-one/"
+     }
+    ],
+    "theme": "RGV Tech",
+    "confirm": "Secondary summary of NASASpaceflight; a fan tracker says Ship 43 did a single-engine static fire overnight Dec 4-5, unconfirmed. No official Flight 16 date."
+   },
+   {
+    "title": "Road closures set to begin for McAllen Holiday Parade",
+    "short": "McAllen Holiday Parade Sat.: 50+ floats, La Mafia",
+    "url": "https://www.krgv.com/news/road-closures-set-to-begin-for-mcallen-holiday-parade",
+    "source": "KRGV · Dec 4",
+    "published": "2026-12-04T12:55:00-06:00",
+    "valley": true,
+    "tldr": "The McAllen Holiday Parade is Saturday, Dec. 5, with phased road closures around Bicentennial Boulevard as crews bring in floats and set up Christmas in the Park and a free concert featuring La Mafia. The city says the parade will include more than 50 floats and 30 giant helium balloons, and a free Polar Express shuttle run by McAllen Metro leaves from South Texas College from noon Saturday until midnight.",
+    "riff": "Monday recap: who went, best float, best balloon? Ask listeners to send parade photos to ditm@drewlentz.com.",
+    "hook": "50+ floats, 30 giant balloons and a free La Mafia concert: McAllen's Holiday Parade rolled Saturday. Were you there?",
+    "energy": 5,
+    "links": []
+   },
+   {
+    "title": "First and Goal: La Villa Cardinals fall to Bremond Tigers in regional semifinals 0-40",
+    "short": "La Villa's historic run ends: Bremond 40, La Villa 0",
+    "url": "https://www.krgv.com/news/first-and-goal-la-villa-cardinals-fall-to-bremond-tigers-in-regional-semifinals-0-40",
+    "source": "KRGV · Dec 4",
+    "published": "2026-12-04T23:50:00-06:00",
+    "valley": true,
+    "tldr": "The La Villa Cardinals fell 40-0 to the undefeated Bremond Tigers Friday night in Victoria, ending the Valley's last football playoff run of the season. The Cardinals had reached the first regional final in program history, and Edcouch-Elsa ISD livestreamed the game so neighbors could watch from home.",
+    "riff": "Lead with pride, not the score: a tiny district's first-ever regional final, and the whole Valley showed up. Shout out the seniors.",
+    "hook": "La Villa's dream season ends in Victoria, but the Cardinals made program history getting there",
+    "energy": 4,
+    "links": [
+     {
+      "label": "KRGV: Edcouch-Elsa ISD livestreams game",
+      "url": "https://www.krgv.com/news/edcouch-elsa-isd-to-livestream-the-la-villa-state-regional-final-game"
+     }
+    ],
+    "confirm": "KRGV headline says 'regional semifinals'; earlier pairings called it the Region IV-2A DII final. Say 'regional playoff' to be safe."
+   },
+   {
+    "title": "Valley businessman to fly super ag plane into Nicaragua",
+    "short": "Harlingen pilot flies $1.6M Air Tractor to Nicaragua Sunday",
+    "url": "https://myrgv.com/local-news/2026/12/04/valley-businessman-to-fly-super-ag-plane-into-nicaragua/",
+    "source": "MyRGV · Dec 4",
+    "published": "2026-12-04T13:57:00-06:00",
+    "valley": true,
+    "tldr": "Pat Kornegay, co-owner of Harlingen's Sun Valley Aviation and Sun Valley Dusting Company, is set to fly a $1.6 million turbine-engine Air Tractor into Nicaragua on Sunday for a company rebuilding the country's agricultural base. It will be the 157th aircraft he has helped deliver to Mexico, Central and South America through a partnership with Air Tractor, the world's largest ag-aircraft maker, founded by Harlingen native Leland Snow.",
+    "riff": "A crop duster's 157th delivery flight, from Harlingen to Central America. Great 'only in the Valley' story.",
+    "hook": "A Harlingen crop duster is flying a $1.6M plane to Nicaragua Sunday; it's his 157th delivery",
+    "energy": 4,
+    "links": []
+   },
+   {
+    "title": "Hidalgo County ramps up stray animal recovery after confirming eight screwworm cases",
+    "short": "Hidalgo County: 8 screwworm cases; strays being rounded up",
+    "url": "https://www.krgv.com/news/hidalgo-county-ramps-up-stray-animal-recovery-after-confirming-eight-screwworm-cases",
+    "source": "KRGV · Dec 4",
+    "published": "2026-12-04T11:25:00-06:00",
+    "valley": true,
+    "tldr": "Hidalgo County officials say they have confirmed eight New World screwworm cases, in a sheep, a dog and six cows, and expect more as they work to recover stray animals in rural areas, according to Emergency Management Coordinator Ricardo Saldana. Cameron County was added to Infested Zone 45.A with Hidalgo, Kenedy and Willacy after its first bovine case, the San Benito News reports.",
+    "riff": "Practical: check pets and livestock for wounds and report cases. Use the county's count as of the day you air it.",
+    "hook": "Screwworm update: eight cases now in Hidalgo County, and crews are rounding up rural strays",
+    "energy": 3,
+    "links": [
+     {
+      "label": "San Benito News: Cameron County's first case",
+      "url": "https://www.sbnewspaper.com/2026/12/04/first-screwworm-case-confirmed/"
+     }
+    ],
+    "confirm": "Counts differ by agency and day (KRGV earlier said 19 Valley-wide); say 'per Hidalgo County as of Friday'."
+   },
+   {
+    "title": "Brownsville animal shelter hands out free dog houses",
+    "short": "Brownsville gives away 130 free dog houses",
+    "url": "https://www.krgv.com/news/brownsville-animal-shelter-hands-out-free-dog-houses",
+    "source": "KRGV · Dec 4",
+    "published": "2026-12-04T15:04:00-06:00",
+    "valley": true,
+    "tldr": "The Brownsville Animal Regulation and Care Center gave away 130 dog houses to Brownsville dog owners, paid for with grant money. Animal Control Supervisor Jorge Moya said the goal is to help owners meet city and state requirements for outdoor dogs before cold snaps.",
+    "riff": "Feel-good and useful: 130 pups got a roof. Ask if more giveaways are coming.",
+    "hook": "130 Brownsville dogs just got free houses before the next cold front",
+    "energy": 4,
+    "links": []
+   },
+   {
+    "title": "PSJA ISD middle school students learn money management as part of AVID program",
+    "short": "PSJA middle schoolers learn budgets, savings, credit",
+    "url": "https://www.krgv.com/news/psja-isd-middle-school-students-learn-money-management-as-part-of-avid-program",
+    "source": "KRGV · Dec 4",
+    "published": "2026-12-04T12:05:00-06:00",
+    "valley": true,
+    "tldr": "Students at Stephen F. Austin Middle School in San Juan learned how to balance a budget, open a savings account and understand banking and credit through PSJA ISD's AVID program. AVID teacher Marie Palacios said the goal is to give every student skills they can carry into high school and beyond.",
+    "riff": "Parent angle for the 10- and 14-year-old crowd: would your kid pass a quiz on what a credit score is?",
+    "hook": "San Juan middle schoolers are learning budgets, savings and credit before high school. Could your kid?",
+    "energy": 4,
+    "links": []
+   },
+   {
+    "title": "Physician who says RGV's 'gotten sicker' welcomes Medicaid expansion",
+    "short": "McAllen-area clinic doctor: Valley 'gotten sicker'",
+    "url": "https://myrgv.com/local-news/2026/12/04/physician-who-says-rgvs-gotten-sicker-welcomes-medicaid-expansion/",
+    "source": "MyRGV · Dec 4",
+    "published": "2026-12-04T13:42:00-06:00",
+    "valley": true,
+    "tldr": "Dr. Henry Imperial, chief medical officer at New Horizon Health Center, a federally qualified health center, says he is seeing some of the sickest patients of his career and welcomes the possibility of Texas expanding Medicaid. He said that since ACA premium tax credits expired early this year, patients who lost coverage are delaying preventive care and their conditions are worsening.",
+    "riff": "Serious and local. Frame as one doctor's view and 'possibility' of expansion; it's not law.",
+    "hook": "Developing: a Valley clinic doctor says patients are sicker since coverage lapsed, and he's hoping Texas expands Medicaid",
+    "energy": 3,
+    "links": [],
+    "confirm": "'Expansion' is a possibility under the incoming administration, not enacted; attribute views to Dr. Imperial."
+   },
+   {
+    "title": "Driver in pursuit that resulted in San Benito cop's death sentenced to 45 years",
+    "short": "San Benito officer's death: driver gets 45 years",
+    "url": "https://www.krgv.com/news/driver-convicted-in-san-benito-officer-s-death-sentenced-to-45-years",
+    "source": "KRGV · Dec 4",
+    "published": "2026-12-04T11:00:00-06:00",
+    "valley": true,
+    "tldr": "A jury sentenced Rodrigo Espinoza Valdez to 45 years in prison in the death of San Benito police Lt. Milton Resendez. Valdez had pleaded guilty to murder, and jurors spent the past week deciding his sentence; he was identified as the driver in a pursuit that led to the lieutenant's death.",
+    "riff": "Somber. Honor Lt. Resendez; keep it to the facts.",
+    "hook": "Justice for Lt. Milton Resendez: the driver in the deadly San Benito pursuit gets 45 years",
+    "energy": 2,
+    "links": [
+     {
+      "label": "MyRGV",
+      "url": "https://myrgv.com/local-news/2026/12/04/driver-in-pursuit-that-resulted-in-san-benito-cops-death-sentenced-to-45-years/"
+     }
+    ]
+   },
+   {
+    "title": "Faith leaders rally behind Muslim community after fires damage Edinburg and Weslaco Islamic centers",
+    "short": "Faith leaders rally after Edinburg, Weslaco mosque fires",
+    "url": "https://www.krgv.com/news/faith-leaders-rally-behind-muslim-community-after-fires-damage-edinburg-and-weslaco-islamic-centers",
+    "source": "KRGV · Dec 3",
+    "published": "2026-12-03T19:18:00-06:00",
+    "valley": true,
+    "tldr": "The Valley's Muslim community is trying to recover after fires severely damaged places of worship in Weslaco and Edinburg, and the FBI is leading the investigation. Members of the Al Khair Islamic Society in Edinburg told KRGV the loss goes far beyond the buildings, and faith leaders from other congregations rallied in support; MyRGV reports the community is still seeking answers.",
+    "riff": "Neighbors standing with neighbors. Respectful tone; the investigation is open, so no speculation on cause.",
+    "hook": "Valley faith leaders rally around the Muslim community as the FBI investigates the mosque fires",
+    "energy": 3,
+    "links": [
+     {
+      "label": "MyRGV: community seeks answers (Dec 3)",
+      "url": "https://myrgv.com/local-news/2026/12/03/shaken-by-mosque-fires-valleys-muslim-community-seek-answers/"
+     }
+    ],
+    "confirm": "Follow-up; Reddit threads (r/RioGrandeValley 613 upvotes, r/Brownsville) still active. Cause under investigation."
+   },
+   {
+    "title": "Dutch Bros to build third McAllen location on E. Nolana Ave",
+    "short": "Dutch Bros #3 for McAllen at 721 E. Nolana (2027)",
+    "url": "https://rgv.me/thread/6863/dutch-bros-to-build-third-mcallen-location-on-e-nolana-ave",
+    "source": "RGV.me · Dec 4",
+    "published": "2026-12-04T14:44:00-06:00",
+    "valley": true,
+    "tldr": "RGV.me reports, citing state permit filings, that Dutch Bros Coffee plans a $550,000 ground-up, 1,025-square-foot drive-thru with two lanes at 721 E. Nolana Ave. near McColl Road, its third McAllen shop. Construction is listed to start April 1, 2027, and finish by Sept. 1, 2027; the existing McAllen stores are at 3500 W. Nolana and 1109 W. Expressway 83.",
+    "riff": "Coffee people, rejoice (in 2027). Easy listener poll: Dutch Bros or your local spot?",
+    "hook": "Coffee alert: a third McAllen Dutch Bros is planned on East Nolana, opening around September 2027",
+    "energy": 4,
+    "links": [],
+    "confirm": "Single source (RGV.me, also its Facebook post); based on a state (TDLR) filing. Verify the TDLR record before saying it's confirmed."
+   },
+   {
+    "title": "Edinburg to hold ceremonial signing of police meet and confer agreement Friday",
+    "short": "Edinburg signs police contract through 2029",
+    "url": "https://theedinburgadvocate.com/2026/12/edinburg-to-hold-ceremonial-signing-of-police-meet-and-confer-agreement-friday/",
+    "source": "Edinburg Advocate · Dec 3",
+    "published": "2026-12-03T20:23:00-06:00",
+    "valley": true,
+    "tldr": "The City of Edinburg scheduled a ceremonial signing of its Meet and Confer agreement with the Edinburg United Police Officers Association for Friday, Dec. 4, at City Hall, moderated by Mayor Omar Ochoa. The agreement takes effect this month and runs through September 2029, covering items such as wages.",
+    "riff": "City hall beat: a new police contract through 2029. Ask what changed for officers.",
+    "hook": "Edinburg locks in a new police contract that runs through September 2029",
+    "energy": 2,
+    "links": [],
+    "noprint": true,
+    "confirm": "Pre-event notice; terms not detailed. Confirm the signing happened."
+   },
+   {
+    "title": "San Benito woman owns Texas' second-largest nutcracker collection",
+    "short": "San Benito's nutcracker queen: No. 2 in Texas",
+    "url": "https://www.sbnewspaper.com/2026/12/04/nutcracker-collection-among-states-largest/",
+    "source": "San Benito News · Dec 4",
+    "published": "2026-12-04T01:00:00-06:00",
+    "valley": true,
+    "tldr": "San Benito's Yvonne Gentry owns the second-largest nutcracker collection in Texas, which she began in 2006 after acquiring Valley Pecan Co. in Pharr. Seguin pecan grower Kenneth Hugo Pape, who curated the world's largest collection, encouraged her and gifted her some of his own pieces.",
+    "riff": "Holiday fluff with a pecan twist. Perfect Jess segment.",
+    "hook": "A San Benito woman has the second-biggest nutcracker collection in Texas",
+    "energy": 4,
+    "links": [],
+    "noprint": true
+   },
+   {
+    "title": "SpaceX asks Starbase for a tax abatement on $24 billion power plant and super-compute facility, with a hearing Dec. 9",
+    "short": "Starbase hearing Dec 9: $24B SpaceX data center abatement",
+    "url": "https://texasaidocket.com/item/tx-2026-0246/",
+    "source": "Texas AI Docket · Dec 3",
+    "published": "2026-12-03T12:00:00-06:00",
+    "valley": true,
+    "tldr": "Starbase's City Commission has scheduled a Dec. 9 public hearing, 7 p.m., on a property-tax abatement and economic-development agreement for SpaceX's proposed $24 billion gas-fired power plant and super-computing facility on about 444 acres east of Brownsville. Cameron County separately declined to consider a county abatement, so this is a separate city process.",
+    "riff": "Next Wednesday night is the next round. Put the date on the calendar and tell people where to speak up.",
+    "hook": "RGV Tech: Starbase hears SpaceX's $24B data-center tax abatement request Dec. 9 at 7 PM",
+    "energy": 4,
+    "links": [
+     {
+      "label": "Spectrum News: no county abatement",
+      "url": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2026/11/19/no-tax-abatement-for-spacex"
+     },
+     {
+      "label": "MySA: moving ahead after tax fight",
+      "url": "https://www.mysanantonio.com/news/local/article/spacex-data-center-brownsville-22524001.php"
+     }
+    ],
+    "theme": "RGV Tech",
+    "confirm": "Aggregator page (Texas AI Docket) read via search summary; confirm the hearing time and agenda with the City of Starbase before air. Carried over from Dec 4.",
+    "noprint": true
+   },
+   {
+    "title": "Harlingen data center study warns of impacts",
+    "short": "Harlingen data-center study: water, air, rates",
+    "url": "https://myrgv.com/local-news/2026/12/03/harlingen-data-center-study-warns-of-impacts/",
+    "source": "MyRGV · Dec 3",
+    "published": "2026-12-03T17:31:00-06:00",
+    "valley": true,
+    "tldr": "An environmental study found data centers could affect Harlingen's water supply and air quality along with electricity rates. Ambiotec Engineering urged zoning that keeps data centers away from neighborhoods, schools and airports, and said permit applicants should cover the costs of improvements so existing customers do not pay. Commissioner Rene Perez said of the $50,000 study, 'I expected more'; a final report is coming.",
+    "riff": "Harlingen is writing the rulebook before the data centers land, and one commissioner wants more homework. Water and power bills are the kitchen-table angle.",
+    "hook": "RGV Tech: Harlingen's $50,000 data-center study says water, air and power rates are on the line, and a commissioner wants more",
+    "energy": 5,
+    "links": [
+     {
+      "label": "ValleyCentral: study presented (Dec 2)",
+      "url": "https://www.valleycentral.com/news/local-news/data-center-study-presented-at-harlingen-city-meeting/"
+     }
+    ],
+    "theme": "RGV Tech",
+    "confirm": "Follow-up to Dec 3's flag. MyRGV summary and article read; ValleyCentral blocks the box. Carried over from Dec 4.",
+    "noprint": true
+   },
+   {
+    "title": "Mission mayor threatens legal action against anonymous Facebook pages",
+    "short": "Mission mayor vs. anonymous Facebook pages; runoff Dec 12",
+    "url": "https://myrgv.com/local-news/2026/12/01/mission-mayor-threatens-legal-action-against-anonymous-facebook-pages/",
+    "source": "MyRGV · Dec 1",
+    "published": "2026-12-01T19:09:00-06:00",
+    "valley": true,
+    "tldr": "Mission Mayor Norie Gonzalez Garza announced Sunday she is pursuing legal action against anonymous Facebook pages she says published false statements about residents, business owners, city employees and her family; she also said she has received death threats. Her runoff opponent, Rick Salinas, called her claim about his involvement a lie and 'defamation.' Early voting began Monday; Election Day is Dec. 12.",
+    "riff": "Local politics meets Facebook page-wars with 8 days to go. Present both sides, no verdicts.",
+    "hook": "Developing: Mission mayor says she'll take legal action over anonymous Facebook pages; her opponent calls her claim defamation",
+    "energy": 4,
+    "links": [],
+    "confirm": "Both sides disputed; claims about who runs the pages are the mayor's allegation only. Never repeat as fact. Runoff Dec 12. Carried over from Dec 4.",
+    "noprint": true
+   }
+  ],
+  "texas": [
+   {
+    "title": "Supreme Court refuses bid to stop Fort Hood gunman's execution",
+    "short": "Fort Hood gunman's firing-squad execution set for 1 PM today",
+    "url": "https://www.texastribune.org/2026/12/04/texas-fort-hood-execution-nidal-hasan-supreme-court/",
+    "source": "Texas Tribune · Dec 4",
+    "published": "2026-12-04T15:16:00-06:00",
+    "valley": false,
+    "tldr": "The Supreme Court refused Friday to halt the execution of former Army Maj. Nidal Hasan, clearing the way for a 1 p.m. Saturday firing-squad execution at Fort Hood, where he killed 13 people in 2009. AP reports it would be the U.S. military's first execution since 1961, and Hasan filed a last-minute request in district court late Friday.",
+    "riff": "Somber, historic. By Monday it will have happened or been stopped; check before air.",
+    "hook": "Big one: the military's first execution since 1961 is set for today at Fort Hood after the Supreme Court said no",
+    "energy": 3,
+    "links": [
+     {
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/"
+     }
+    ],
+    "confirm": "Outcome happens Saturday 1 PM; update before Monday's show."
+   },
+   {
+    "title": "Man shot in San Antonio after pursuit by ICE officers",
+    "short": "San Antonio: man shot after ICE pursuit, critical",
+    "url": "https://www.texastribune.org/2026/12/04/san-antonio-ice-immigration-shooting/",
+    "source": "Texas Tribune · Dec 4",
+    "published": "2026-12-04T16:00:00-06:00",
+    "valley": false,
+    "tldr": "A man was shot in the torso at a San Antonio shopping center Friday after a pursuit by ICE enforcement officers and was taken to the hospital in critical condition for surgery, Police Chief Jesse Salome said; SAPD officers were not involved in the shooting. Mayor Gina Ortiz Jones said she had worried about this since recent ICE-related shootings in Houston and Austin.",
+    "riff": "Developing and serious; it follows the South Padre case. Facts only.",
+    "hook": "Developing: another ICE-involved shooting in Texas, this time in San Antonio; the man is in critical condition",
+    "energy": 3,
+    "links": [
+     {
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/"
+     }
+    ]
+   },
+   {
+    "title": "4 Texas sheriff's deputies shot and wounded, suspect dead after standoff outside Houston",
+    "short": "Conroe: 4 deputies shot rescuing hostages",
+    "url": "https://apnews.com/article/shooting-houston-area-deputies-injured-534b246977c71f66433ac31e1b1adfcd",
+    "source": "AP · Dec 4",
+    "published": "2026-12-04T18:00:00-06:00",
+    "valley": false,
+    "tldr": "Montgomery County deputies rescued a woman and three children held at gunpoint in a Conroe home Friday; the suspect was killed and four deputies were wounded, two seriously, while a fifth was saved by body armor. KPRC reports the deputies were shot as the hostages ran out, and the sheriff called them heroes.",
+    "riff": "Hero story with a hard edge. Wish the deputies well; skip the suspect's name.",
+    "hook": "Hero deputies: four were shot in Conroe pulling a mom and three kids out of a hostage situation",
+    "energy": 3,
+    "links": [
+     {
+      "label": "KPRC: how 5 deputies saved a family",
+      "url": "https://www.click2houston.com/news/local/2026/12/04/injured-montgomery-county-deputies-hailed-as-heroes-after-daring-rescue-they-saved-this-familys-life/"
+     }
+    ],
+    "confirm": "AP and KPRC via search summaries; confirm deputies' conditions before air."
+   },
+   {
+    "title": "Cornyn, Cruz, Abbott, Hinojosa, Talarico seek Texas border money",
+    "short": "Texas still waiting on $7.5B border reimbursement",
+    "url": "https://www.texastribune.org/2026/12/04/texas-border-reimbursement-cornyn-cruz-abbott-hinojosa-talarico-letter/",
+    "source": "Texas Tribune · Dec 4",
+    "published": "2026-12-04T15:31:00-06:00",
+    "valley": false,
+    "tldr": "More than a year after Congress approved the money, Texas is still waiting on $7.5 billion from Homeland Security to reimburse its border spending. Sens. John Cornyn and Ted Cruz, Gov. Greg Abbott, Gov.-elect Gina Hinojosa and Sen.-elect James Talarico signed on to seek the money.",
+    "riff": "Rare bipartisan lineup: outgoing and incoming leaders asking for the same check.",
+    "hook": "Rare team-up: Abbott, Hinojosa, Cornyn, Cruz and Talarico all want Texas' $7.5B border money",
+    "energy": 3,
+    "links": [],
+    "confirm": "Only the Tribune headline and summary were read."
+   },
+   {
+    "title": "Houston ISD board to consider Mike Miles' resignation",
+    "short": "Houston ISD's state-appointed chief Mike Miles resigns",
+    "url": "https://www.texastribune.org/2026/12/04/houston-superintendent-mike-miles-takeover-resigns/",
+    "source": "Texas Tribune · Dec 4",
+    "published": "2026-12-04T17:29:00-06:00",
+    "valley": false,
+    "tldr": "Houston ISD's board will consider the resignation of Superintendent Mike Miles, more than three years after the Texas Education Agency appointed him in June 2023 to lead the state's largest district as part of a state takeover.",
+    "riff": "School-board watchers: a state takeover chief steps down. What it signals for takeovers statewide.",
+    "hook": "Houston's state-appointed superintendent Mike Miles is resigning three years into the takeover",
+    "energy": 3,
+    "links": [],
+    "noprint": true,
+    "confirm": "Only the Tribune summary was read."
+   }
+  ],
+  "image": {
+   "file": "assets/starship_thumb.jpg",
+   "caption": "",
+   "credit_url": "",
+   "forItem": 99
+  }
+ },
+ "nationalDesk": [
+  {
+   "id": "jobs-report",
+   "title": "U.S. labor market unexpectedly shed 6,000 jobs in November, defying forecasts for a gain of 90,000",
+   "print": true,
+   "summary": "Dec 4: Employers cut 6,000 jobs in November versus forecasts of +90,000; revisions shaved 78,000 from September and October, and unemployment dipped to 4% as people left the workforce (CBS News/AP).",
+   "angle": "Economists said 90,000; the economy said minus 6. That's the kind of miss that makes the Fed lean in.",
+   "valley": "Holiday hiring in Valley retail and logistics is where you'll feel a slowdown first.",
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
+    }
+   ],
+   "teaser": "Jobs report surprise",
+   "pfact": "Nov.: -6,000 jobs vs +90K expected; jobless 4%.",
+   "pangle": "Big miss on hiring.",
+   "pvalley": "Watch Valley holiday hiring.",
+   "hook": "Surprise: the U.S. lost 6,000 jobs in November when economists expected a 90,000 gain",
+   "energy": 4
+  },
+  {
+   "id": "bolton-sentenced",
+   "title": "John Bolton sentenced to 6 months in prison and supervised release for retaining classified info for a book",
+   "print": true,
+   "summary": "Dec 4: Former Trump national security adviser John Bolton got six months in prison after pleading guilty to retaining classified information; prosecutors had sought five years, and the judge called probation 'insufficient' (CBS News/AP).",
+   "angle": "Prosecutors asked for five years, he got six months. Both sides will call that a win.",
+   "valley": "Not a Valley story; it's Washington's big courtroom headline.",
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
+    }
+   ],
+   "teaser": "Bolton gets 6 months",
+   "pfact": "Bolton: 6 months; prosecutors sought 5 years.",
+   "pangle": "Both sides claim a win.",
+   "pvalley": "National headline.",
+   "hook": "John Bolton gets six months in prison; prosecutors wanted five years",
+   "energy": 3,
+   "confirm": "Follow-up to Dec 4's sentencing flag."
+  },
+  {
+   "id": "f16-hormuz",
+   "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
+   "print": true,
+   "summary": "Dec 4: A U.S. F-16 went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News; the pilot was rescued, and President Trump said the pilot is 'fine' (CBS News/AP).",
+   "angle": "Serious with a good ending: the pilot is safe. Keep it tight.",
+   "valley": "Valley military families follow every Gulf headline; good news to share.",
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    }
+   ],
+   "teaser": "F-16 pilot rescued",
+   "pfact": "F-16 down near Hormuz; pilot rescued.",
+   "pangle": "Serious; good ending.",
+   "pvalley": "Military families watching.",
+   "hook": "Big one: a U.S. F-16 went down near the Strait of Hormuz, and the pilot was rescued",
+   "energy": 3,
+   "confirm": "Cause not stated; check for updates."
+  },
+  {
+   "id": "kennedy-center",
+   "title": "Judge allows Kennedy Center's main building to temporarily close for 2 years for renovations",
+   "print": false,
+   "summary": "Dec 4: A federal judge allowed the Kennedy Center's main building to close for two years for renovations, days before Monday's Kennedy Center Honors, which move to Capital One Arena (CBS News/AP).",
+   "angle": "The judge quoted government lawyers comparing Trump's posts to 'a splenetic uncle at Thanksgiving dinner.' That's a line.",
+   "valley": "Not a Valley story; arts and politics headline.",
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/"
+    }
+   ],
+   "teaser": "Kennedy Center closing 2 years",
+   "pfact": "",
+   "pangle": "",
+   "pvalley": "",
+   "hook": "The Kennedy Center can close for two years, a judge rules, days before the Honors",
+   "energy": 3
+  }
+ ],
+ "weather": {
+  "mode": "nws",
+  "lat": 26.2034,
+  "lon": -98.23,
+  "note": "McAllen / Rio Grande Valley; NWS Brownsville (BRO) forecast"
+ },
+ "sports": {
+  "highSchool": {
+   "title": "RGV High School Football Playoffs",
+   "round": "Season over for the Valley: La Villa, the last RGV team alive, fell 40-0 to undefeated Bremond Friday night in Victoria after the first regional final run in program history. No Valley football games remain.",
+   "sourceNote": "KRGV Dec 4 (La Villa result). RGVSports playoff page last updated Nov 21 and shows no newer scores.",
+   "results": [
+    {
+     "title": "Bremond 40, La Villa 0 (Region IV-2A DII, Victoria): Cardinals' historic season ends",
+     "short": "Bremond 40, La Villa 0",
+     "url": "https://www.krgv.com/news/first-and-goal-la-villa-cardinals-fall-to-bremond-tigers-in-regional-semifinals-0-40",
+     "source": "KRGV · Dec 4"
+    },
+    {
+     "title": "La Villa 42, Falls City 34 (Region IV-2A DII semifinal, Alice): first regional final in program history",
+     "short": "La Villa 42, Falls City 34",
+     "url": "https://rgvsports.com/marching-on-la-villa-holds-off-falls-city-advances-to-regional-final/",
+     "source": "RGVSports · Nov 27"
+    }
+   ],
+   "next": [
+    {
+     "title": "Harlingen South, Brownsville Hanna and Los Fresnos basketball shine in tournament action",
+     "short": "Valley basketball tournaments",
+     "url": "https://www.krgv.com/news/harlingen-south-brownsville-hanna-and-los-fresnos-basketball-all-shine-in-tournament-action",
+     "source": "KRGV · Dec 3"
+    }
+   ],
+   "note": "No more RGV football this season. Basketball season is underway (KRGV tournament highlights Dec 3).",
+   "college": {
+    "title": "UTRGV's Haygood is Southland Defensive POY; SEC title Texas vs. Georgia Dec 5; Big 12 title Texas Tech vs. Utah Dec 4",
+    "short": "Haygood POY; Texas-Georgia Dec 5",
+    "url": "https://www.krgv.com/news/utrgv-s-jaiden-haygood-wins-southland-conference-defensive-player-of-the-year",
+    "source": "KRGV · Dec 1"
+   },
+   "upcoming": [
+    {
+     "title": "Harlingen South, Brownsville Hanna and Los Fresnos basketball shine in tournament action",
+     "short": "Valley basketball tournaments",
+     "url": "https://www.krgv.com/news/harlingen-south-brownsville-hanna-and-los-fresnos-basketball-all-shine-in-tournament-action",
+     "source": "KRGV · Dec 3"
+    }
+   ]
+  },
+  "nfl": {
+   "title": "NFL Week 14: Chiefs beat Rams 17-10 Thursday; Sunday slate Dec 6",
+   "scoreSource": {
+    "title": "ESPN NFL scoreboard (Thu Dec 3)",
+    "short": "",
+    "url": "https://www.espn.com/nfl/scoreboard",
+    "source": "ESPN"
+   },
+   "scores": [
+    [
+     "Thu Dec 3",
+     "KC 17, LAR 10"
+    ],
+    [
+     "Mon Nov 30",
+     "CAR 38, TB 20"
+    ],
+    [
+     "Sun Nov 29",
+     "HOU 26, BAL 23 (OT)"
+    ],
+    [
+     "Sun Nov 29",
+     "NE 35, LAC 10"
+    ],
+    [
+     "Sun Nov 29",
+     "SF 20, SEA 17"
+    ],
+    [
+     "Sun Nov 29",
+     "LV 16, CLE 13"
+    ],
+    [
+     "Sun Nov 29",
+     "NYG 34, IND 30"
+    ],
+    [
+     "Sun Nov 29",
+     "JAX 37, TEN 20"
+    ],
+    [
+     "Sun Nov 29",
+     "MIN 28, ATL 14"
+    ],
+    [
+     "Sun Nov 29",
+     "WSH 27, ARI 17"
+    ],
+    [
+     "Sun Nov 29",
+     "NYJ 23, MIA 12"
+    ],
+    [
+     "Sun Nov 29",
+     "CIN 19, NO 9"
+    ],
+    [
+     "Fri Nov 27",
+     "PIT 27, DEN 5"
+    ],
+    [
+     "Thu Nov 26",
+     "PHI 39, DAL 38"
+    ],
+    [
+     "Thu Nov 26",
+     "CHI 39, DET 35"
+    ],
+    [
+     "Thu Nov 26",
+     "BUF 13, KC 10"
+    ]
+   ],
+   "notable": [
+    {
+     "title": "Kenneth Walker's 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
+     "short": "Chiefs 17, Rams 10",
+     "url": "https://www.espn.com/nfl/recap/_/gameId/401873096",
+     "source": "ESPN/AP · Dec 3"
+    },
+    {
+     "title": "Giants claim Von Miller off waivers from the Cowboys",
+     "short": "Cowboys lose Von Miller to Giants",
+     "url": "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers",
+     "source": "ESPN · Dec 2"
+    },
+    {
+     "title": "Steelers-Texans Sunday night (Dec 6); Seahawks-Cowboys Monday night (Dec 7)",
+     "short": "Texans SNF; Cowboys MNF",
+     "url": "https://www.espn.com/nfl/scoreboard",
+     "source": "ESPN schedule"
+    }
+   ]
+  },
+  "nba": {
+   "title": "NBA, Friday Dec 4: Spurs beat Mavs in NBA Cup quarterfinal",
+   "scoreSource": {
+    "title": "ESPN NBA scoreboard, Fri Dec 4",
+    "short": "",
+    "url": "https://www.espn.com/nba/scoreboard/_/date/20261204",
+    "source": "ESPN"
+   },
+   "scores": [
+    [
+     "Fri Dec 4",
+     "SA 129, DAL 122 (NBA Cup QF)"
+    ],
+    [
+     "Fri Dec 4",
+     "ATL 107, PHI 98"
+    ]
+   ],
+   "texas": [
+    [
+     "Fri Dec 4",
+     "SA 129, DAL 122 (Wembanyama 40; Flagg 38)"
+    ]
+   ],
+   "notable": [
+    {
+     "title": "Wembanyama 40, Harper 31 as Spurs beat Mavericks 129-122 in NBA Cup quarterfinals; Flagg 38 for Dallas",
+     "short": "Spurs 129, Mavs 122",
+     "url": "https://apnews.com/article/spurs-mavericks-score-b55112ae4485fd71e0fab74c1e926cb4",
+     "source": "AP · Dec 4"
+    },
+    {
+     "title": "RGV Vipers dominate OKC Blue on Kids Day",
+     "short": "Vipers beat OKC Blue",
+     "url": "https://www.krgv.com/news/rgv-vipers-dominate-okc-blue-on-kids-day",
+     "source": "KRGV · Dec 2"
+    }
+   ]
+  },
+  "mlb": {
+   "title": "MLB: owners lock out players (offseason; no scores)",
+   "offseason": true,
+   "note": "MLB locked out its players Dec. 2 in a salary-cap dispute (NPR). Offseason: no games or scores.",
+   "notable": [
+    {
+     "title": "MLB locks out its players in salary cap fight that risks 2027 season",
+     "short": "MLB lockout begins",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap",
+     "source": "NPR · Dec 2"
+    }
+   ]
+  }
+ },
+ "memes": {
+  "tagline": "Drew & Jess are watching the feeds so you don't have to",
+  "intro": "What your kids might be saying at school this week, and one line on how to bring it up. (Today: carried over from Dec 4; no new meme verified overnight.)",
+  "memeOfTheWeek": "jupiter-incident",
+  "levels": [
+   {
+    "level": "Elementary",
+    "icon": "🎒",
+    "items": [
+     {
+      "id": "brainrot-steal",
+      "title": "'You stole my brain rot' (Roblox 'Steal a Brainrot')",
+      "what": "Kids say 'you stole my brain rot' as a joke from the Roblox game Steal a Brainrot, where players collect silly characters and can steal each other's.",
+      "means": "Means 'you took my thing!' in a playful way; it comes from the game's stealing mechanic.",
+      "tip": "Ask them to show you the game and explain a character; set Roblox chat to Friends Only or No one and turn off Robux purchases.",
+      "links": [
+       {
+        "label": "Parents.com: 'You Stole My Brain Rot'",
+        "url": "https://www.parents.com/why-kids-are-telling-each-other-you-stole-my-brainrot-11804229"
+       }
+      ],
+      "confirm": [
+       "Parents.com page not readable from the box; summary from the search result; CONFIRM BEFORE AIR"
+      ],
+      "pwhat": "Roblox game slang: 'you stole my brain rot' means you took my thing.",
+      "ptip": "Ask them to show you the game; chat to Friends Only."
+     },
+     {
+      "id": "six-seven",
+      "title": "'6-7' turns two (Gen Alpha's inside joke)",
+      "what": "USA Today reports the '6-7' meme is two years old and still a Gen Alpha inside joke; parent guides call it a harmless nonsense phrase kids shout for laughs.",
+      "means": "It doesn't mean anything specific; it's about being in on the joke.",
+      "tip": "Ask your kids when they say it and what the funniest use is; it's a free way into their sense of humor.",
+      "links": [
+       {
+        "label": "USA Today",
+        "url": "https://www.usatoday.com/story/entertainment/internet-culture/2026/12/01/67-meme-anniversary-internet-trend-gen-alpha-gen-z-tiktok-memes/93031853007/"
+       }
+      ],
+      "confirm": [
+       "USA Today page not readable from the box; summary from the search result; CONFIRM BEFORE AIR"
+      ],
+      "pwhat": "'6-7' is a Gen Alpha nonsense joke, now two years old.",
+      "ptip": "Ask when they say it."
+     }
+    ]
+   },
+   {
+    "level": "Middle School",
+    "icon": "📱",
+    "items": [
+     {
+      "id": "jupiter-incident",
+      "title": "'Jupiter Incident 2011!' (Know Your Meme's November Meme of the Month)",
+      "what": "A TikTok-born meme: a fake black-box tape built from old streamer audio clips about IShowSpeed, CaseOh, KreekCraft and the 'O Algo' character on a doomed trip to Jupiter, attacked by alien keys.",
+      "means": "It's absurd streamer lore; kids make their own 'tapes' and remix the story. It won November's Meme of the Month with 21% of votes.",
+      "tip": "Ask them to explain the story and who the streamers are; point out it's fiction, and keep their own voice clips off public posts.",
+      "links": [
+       {
+        "label": "Know Your Meme: November 2026 Meme of the Month",
+        "url": "https://knowyourmeme.com/editorials/poll/see-the-winner-of-november-2026s-meme-of-the-month"
+       }
+      ],
+      "confirm": [
+       "Know Your Meme editorial; one source"
+      ],
+      "pwhat": "Fake streamer 'black box' tape about a trip to Jupiter; won Nov. Meme of the Month.",
+      "ptip": "Ask who the streamers are; it's fiction."
+     }
+    ]
+   },
+   {
+    "level": "High School",
+    "icon": "🎓",
+    "items": [
+     {
+      "id": "home-alone-ai",
+      "title": "The AI 'Home Alone New York Prank'",
+      "what": "A ten-second AI-generated clip puts a photo of you or a friend into a fake scene from the Home Alone style burglary gag on a snowy New York street. It's top of this week's TikTok AI-trend rankings, per On4t.",
+      "means": "A holiday AI gag that shows how easily a face can be dropped into any scene.",
+      "tip": "Ask whether they'd ask a friend before using their photo and how they would feel if someone did it to them; talk about AI and consent.",
+      "links": [
+       {
+        "label": "On4t: Home Alone AI prank trend",
+        "url": "https://on4t.com/blog/how-the-home-alone-ai-prank-became-tiktoks-biggest-christmas-trend"
+       }
+      ],
+      "confirm": [
+       "One marketing-blog source; no major outlet confirmed; CONFIRM BEFORE AIR"
+      ],
+      "pwhat": "AI clip puts a photo into a fake Home Alone-style scene.",
+      "ptip": "Talk about asking permission before using a friend's photo."
+     },
+     {
+      "id": "wrapped-stats",
+      "title": "Spotify Wrapped day",
+      "what": "Spotify said Wrapped 'drops soon'; trackers expect it Wednesday Dec. 2. Teens post and compare top artists and listening stats.",
+      "means": "Means what you listened to all year, turned into a bragging contest or a roast.",
+      "tip": "Ask what they think their top artist is and whether they'd share it; remind them stats show listening habits.",
+      "links": [
+       {
+        "label": "Tom's Guide: When is Spotify Wrapped 2026?",
+        "url": "https://www.tomsguide.com/entertainment/music-streaming/when-is-spotify-wrapped-2026-everything-we-know-and-when-to-expect-your-results"
+       }
+      ],
+      "confirm": [
+       "Not confirmed live at 6 AM CT"
+      ],
+      "pwhat": "Spotify Wrapped expected today; kids compare stats.",
+      "ptip": "Ask what their top artist is."
+     }
+    ]
+   }
+  ]
+ },
+ "trending": [
+  {
+   "id": "utah-ttu",
+   "title": "Utah, Devon Dampier rally for 34-33 win over Texas Tech on TD with 3 seconds left for Big 12 title",
+   "category": "sports",
+   "one_line": "No. 2 Utah erased a 19-point third-quarter deficit and beat Texas Tech 34-33 at AT&T Stadium on a 5-yard TD pass with 3 seconds left; Dampier had 495 total yards (AP/Utah Athletics). CFP bracket is Sunday.",
+   "suggested_angle": "Heartbreak for Red Raider fans in the Valley. Were you up for it?",
+   "source_url": "https://apnews.com/article/big-12-championship-utah-texas-tech-dampier-castellanos-a062846a2bc281fb457191f6ee4b8635",
+   "source": "AP · Dec 4",
+   "short": "Utah stuns Texas Tech 34-33",
+   "teaser": "Big 12 heartbreak for Tech",
+   "verified": true,
+   "print": true,
+   "links": [
+    {
+     "label": "ESPN box score",
+     "url": "https://www.espn.com/college-football/boxscore/_/gameId/401869533"
+    }
+   ],
+   "hook": "Texas Tech led by 19 and lost the Big 12 title on a touchdown with 3 seconds left",
+   "energy": 5
+  },
+  {
+   "id": "wemby-40",
+   "title": "Wembanyama scores 40 to lead the Spurs to a 129-122 win over the Mavericks in NBA Cup quarterfinals",
+   "category": "sports",
+   "one_line": "Victor Wembanyama scored 40 and Dylan Harper added 31 as San Antonio beat Dallas 129-122 in the NBA Cup quarterfinals; Cooper Flagg had 38 for the Mavs (AP).",
+   "suggested_angle": "Texas vs. Texas, and the Spurs move on. Wemby or Flagg?",
+   "source_url": "https://apnews.com/article/spurs-mavericks-score-b55112ae4485fd71e0fab74c1e926cb4",
+   "source": "AP · Dec 4",
+   "short": "Wemby 40, Spurs beat Mavs",
+   "teaser": "Wemby drops 40",
+   "verified": true,
+   "print": true,
+   "links": [
+    {
+     "label": "NBA.com box score",
+     "url": "https://www.nba.com/game/sas-vs-dal-0022601203/box-score"
+    }
+   ],
+   "hook": "Wemby drops 40 and the Spurs knock the Mavs out of the NBA Cup",
+   "energy": 5
+  },
+  {
+   "id": "billie-holiday",
+   "title": "Trump pardons singer Billie Holiday, golfer Stephen Ames and dozens of others in latest round of clemency",
+   "category": "culture",
+   "one_line": "President Trump granted a posthumous pardon to jazz singer Billie Holiday for a 1947 federal drug conviction, plus a pardon for golfer Stephen Ames, among dozens of clemency grants this week (CBS News).",
+   "suggested_angle": "A pardon 59 years after she died. Play a few bars of 'Strange Fruit'? Maybe 'Lady Sings the Blues.'",
+   "source_url": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/",
+   "source": "CBS News · Dec 4",
+   "short": "Billie Holiday pardoned",
+   "teaser": "Billie Holiday pardon",
+   "verified": true,
+   "print": true,
+   "links": [],
+   "hook": "Billie Holiday just got a presidential pardon, decades after she died",
+   "energy": 4
+  },
+  {
+   "id": "ai-movie",
+   "title": "First-ever fully AI movie hits theaters as Hollywood grapples with the technology's growing use",
+   "category": "movies",
+   "one_line": "Every image in 'Gods Don't Give Gifts,' a dystopian sci-fi film directed by Zack London, was made with generative AI, and it is now in theaters (CBS News).",
+   "suggested_angle": "Would you pay for a ticket to an all-AI movie?",
+   "source_url": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/",
+   "source": "CBS News · Dec 4",
+   "short": "First fully AI movie in theaters",
+   "teaser": "All-AI movie hits theaters",
+   "verified": true,
+   "print": true,
+   "links": [],
+   "hook": "Every frame made by AI: the first fully AI movie is in theaters. Would you buy a ticket?",
+   "energy": 4
+  },
+  {
+   "id": "ella-langley",
+   "title": "Ella Langley on the record-breaking success of \"Choosin' Texas\" and what she's daydreaming about now",
+   "category": "music",
+   "one_line": "Ella Langley talks with CBS Sunday Morning about the record-breaking run of 'Choosin' Texas' and what she's chasing next (CBS News).",
+   "suggested_angle": "A song about choosing Texas: easy sing-along for a Texas show.",
+   "source_url": "https://www.cbsnews.com/news/ella-langley-choosin-texas-whats-next/",
+   "source": "CBS News · Dec 4",
+   "short": "Ella Langley's 'Choosin' Texas'",
+   "teaser": "'Choosin' Texas' keeps rolling",
+   "verified": true,
+   "print": false,
+   "links": [],
+   "hook": "'Choosin' Texas' keeps breaking records, and Ella Langley says she's still daydreaming",
+   "energy": 4,
+   "confirm": "Only the CBS summary was read; don't state specific chart records."
+  },
+  {
+   "id": "katy-300",
+   "title": "Katy beats Bridgeland 37-27; coach Gary Joseph gets 300th win",
+   "category": "sports",
+   "one_line": "Per a summary of posts on X, Katy beat Bridgeland 37-27 in the 6A Division I Region III final for coach Gary Joseph's 300th career win and faces San Antonio Brennan in the state semifinal.",
+   "suggested_angle": "300 wins at one school. Valley coaches, who's next?",
+   "source_url": "https://x.com/i/trending/2129016019066950100",
+   "source": "X News · Dec 5",
+   "short": "Katy coach's 300th win",
+   "teaser": "300 wins for Katy's coach",
+   "verified": false,
+   "print": false,
+   "links": [],
+   "hook": "300 wins: Katy's Gary Joseph hits a milestone as the Tigers roll into the semifinals",
+   "energy": 4,
+   "confirm": "X story summary only; confirm with a news outlet (e.g. Houston Chronicle) before air."
+  }
+ ],
+ "tech": {
+  "origin": "wires",
+  "issue": null,
+  "searchedAt": "2026-12-05T06:10:00-06:00",
+  "note": "No Fast Company Daily issue found in the last 48 h: searched Drew's Gmail read-only on Dec 5, 2026 at about 6:10 AM CT (drew@drewlentz.com via user-Gmail, then drew@politiquera.com via user-Gmail--politiquera) for (from:fastcompany OR subject:\"Fast Company Daily\") newer_than:2d. RGV tech items come first from local outlets; national items are the fallback from the tech wires (The Verge, TechCrunch, Ars Technica).",
+  "items": [
+   {
+    "id": "fluidstack-hrl",
+    "title": "Fluidstack files for two data center buildings in Cameron County, Texas",
+    "short": "Fluidstack Harlingen buildings, $1.8B",
+    "source": "DatacenterDynamics",
+    "source_url": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
+    "published": "2026-12-04T12:00:00-06:00",
+    "one_line": "Two buildings (490,000 sq ft, $1.8B) filed at Fluidstack's Harlingen campus; first phase $4B, up to 1.5 GW, ~2,500 construction jobs, no abatements requested; open house Dec. 8 at the Harlingen Convention Center (DCD).",
+    "angle": "The Valley's biggest tech build, and the public can ask questions Tuesday.",
+    "hook": "RGV Tech: $1.8B in Harlingen data-center buildings filed; open house Dec. 8",
+    "energy": 5,
+    "verified": true,
+    "links": [],
+    "basis": "DCD · RGV Tech",
+    "valley": true,
+    "confirm": "Confirm open-house time."
+   },
+   {
+    "id": "broadband-cba",
+    "title": "RGV Broadband Coalition on data center community benefit agreements",
+    "short": "Broadband Coalition: dig-once fiber",
+    "source": "RGV Business Journal",
+    "source_url": "https://www.rgvbusinessjournal.com/podcast/rgv-data-center-community-benefit-agreement-podcast/",
+    "published": "2026-12-03T18:18:00-06:00",
+    "one_line": "RGV Broadband Coalition director Jordana Barton-García says data centers should lay extra fiber conduit ('dig once') that local ISPs could use to reach colonias, alongside water investments (RGV Business Journal podcast).",
+    "angle": "Drew's home turf: fiber for colonias riding on data-center trenches.",
+    "hook": "RGV Tech: Broadband Coalition wants data-center fiber to reach colonias",
+    "energy": 5,
+    "verified": true,
+    "links": [],
+    "basis": "RGV Business Journal · RGV Tech",
+    "valley": true
+   },
+   {
+    "id": "ship43",
+    "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+    "short": "Starbase Ship 43 static fire",
+    "source": "NASASpaceflight via The Morning Science",
+    "source_url": "https://themorning.science/story/ship-43-set-for-static-fire-as-booster-24-preps-for-ksc-6102c59b62874330",
+    "published": "2026-12-04T15:08:00-06:00",
+    "one_line": "SpaceX is set to static-fire Ship 43 for Starship Flight 16 at Starbase, with Booster 23 close behind; TFRs run Dec. 4-Jan. 1 (NASASpaceflight).",
+    "angle": "Rumbles at Boca Chica this weekend.",
+    "hook": "RGV Tech: Starship's next ship is static-firing at Boca Chica",
+    "energy": 4,
+    "verified": true,
+    "links": [],
+    "basis": "NASASpaceflight · RGV Tech",
+    "valley": true,
+    "confirm": "Secondary summary; no official launch date."
+   },
+   {
+    "id": "chamberlain-data",
+    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+    "short": "Chamberlain/MyQ wants your data for AI",
+    "source": "The Verge",
+    "source_url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms",
+    "published": "2026-12-04T17:32:00-06:00",
+    "one_line": "Garage-door giant Chamberlain, which owns LiftMaster and MyQ, is updating terms to give itself a perpetual right to your content and may use it to train AI (The Verge).",
+    "angle": "Check your garage-door app's fine print.",
+    "hook": "Your garage-door app wants a permanent license to your data, and maybe to train AI on it",
+    "energy": 4,
+    "verified": true,
+    "links": [],
+    "basis": "The Verge (fallback wire)",
+    "confirm": "Only the headline and summary were read."
+   },
+   {
+    "id": "ca-human-agent",
+    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+    "short": "California: demand a human in 15 minutes",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+    "published": "2026-12-04T16:52:00-06:00",
+    "one_line": "Starting in 2027, large companies in California must offer customers a real person within 15 minutes or schedule a call (Ars Technica).",
+    "angle": "Should Texas copy this? Everybody has a phone-tree horror story.",
+    "hook": "California will make big companies give you a real human within 15 minutes. Texas next?",
+    "energy": 4,
+    "verified": true,
+    "links": [],
+    "basis": "Ars Technica (fallback wire)",
+    "confirm": "Only the headline and subhead were read."
+   },
+   {
+    "id": "tsmc-az",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "short": "TSMC adds $100B in Arizona",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "published": "2026-12-04T16:07:00-06:00",
+    "one_line": "TSMC will pour another $100 billion into its Arizona chip factory (TechCrunch); The Verge reports it broke ground on its fifth Arizona plant.",
+    "angle": "Chips are the new oil; the Southwest is getting the refineries.",
+    "hook": "TSMC is adding another $100 billion to its Arizona chip factory",
+    "energy": 3,
+    "verified": true,
+    "links": [
+     {
+      "label": "The Verge: fifth Arizona plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+     }
+    ],
+    "basis": "TechCrunch (fallback wire)",
+    "confirm": "Only the headline and subhead were read."
+   },
+   {
+    "id": "yo-back",
+    "title": "Yo is back to remind us of a time when the internet was fun",
+    "short": "Yo app is back",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+    "published": "2026-12-04T16:22:00-06:00",
+    "one_line": "Yo, the viral one-word messenger from 2014, is back with end-to-end encryption, widgets and more (TechCrunch).",
+    "angle": "Yo. That's the whole segment.",
+    "hook": "Yo. The one-word app from 2014 is back",
+    "energy": 4,
+    "verified": true,
+    "links": [],
+    "basis": "TechCrunch (fallback wire)",
+    "confirm": "Only the headline and subhead were read."
+   }
+  ]
+ },
+ "chisme": {
+  "items": [
+   {
+    "id": "reddit-omments-1yb1f6q-mosque-fires-in-the-rgv",
+    "platform": "reddit",
+    "source": "r/Brownsville",
+    "title": "Mosque fires in the RGV",
+    "url": "https://www.reddit.com/r/Brownsville/comments/1yb1f6q/mosque_fires_in_the_rgv/",
+    "published": "2026-12-02T18:00:00+00:00",
+    "engagement": 45,
+    "metrics": {
+     "upvotes": 22,
+     "comments": 23
+    },
+    "tldr": "An r/Brownsville thread (22 upvotes, 23 comments) discusses the fires that heavily damaged the Edinburg and Weslaco mosques on Dec. 1. MyRGV and KRGV report the FBI is leading the investigation and faith leaders across the Valley have rallied around the Muslim community.",
+    "riff": "Not a gag: this is the Valley looking out for its neighbors. Point people to the news reports, not the comment section.",
+    "confirmedBy": {
+     "outlet": "MyRGV",
+     "url": "https://myrgv.com/local-news/2026/12/03/shaken-by-mosque-fires-valleys-muslim-community-seek-answers/"
+    },
+    "badge": "",
+    "ageHours": 66.2,
+    "ord": 0
+   }
+  ],
+  "window": "last 72 hours",
+  "dropped": {
+   "stale": 0,
+   "unsafe": 1,
+   "dup-headline": 1,
+   "dup": 0,
+   "invalid": 0
+  },
+  "dropReasons": [
+   "mentions a minor"
+  ],
+  "sources": {
+   "capture:chisme-capture-2026-12-05.json": {
+    "items": 3,
+    "ok": true,
+    "note": "facebook 1, reddit 2"
+   }
+  },
+  "generatedAt": "2026-12-05T12:13:49.917198+00:00",
+  "badge": "RUMOR · CONFIRM BEFORE AIR"
+ },
+ "leads": [],
+ "up_to": [
+  {
+   "date": "2026-12-01",
+   "label": "hip hop class",
+   "category": "dance",
+   "count": 1
+  },
+  {
+   "date": "2026-12-02",
+   "label": "cotillion",
+   "category": "club",
+   "count": 1
+  },
+  {
+   "date": "2026-12-02",
+   "label": "tap class",
+   "category": "dance",
+   "count": 1
+  }
+ ],
+ "up_to_coming": [],
+ "up_to_script": "Busy week at the Lentz house. We had hip hop class on Tuesday, cotillion on Wednesday, and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
+ "up_to_meta": {
+  "calendar": "Family calendar (iCloud, published feed)",
+  "mode": "daily",
+  "window": "Nov 29 – Dec 5, 2026",
+  "comingWindow": "",
+  "status": "found",
+  "nameKidsOnAir": false,
+  "internal": "2 calendar items left off the air (medical, personal, money, work, private or unsure); 3 qualifying occurrences used. Names never leave this note.",
+  "excludedCount": 2,
+  "usedCount": 3,
+  "builtAt": "2026-12-05T06:13:37-06:00"
+ },
+ "obituaries": {
+  "source": "Legacy.com · The Monitor (McAllen, TX)",
+  "sourceUrl": "https://www.legacy.com/us/obituaries/local/texas/mcallen?publisher=The+Monitor",
+  "window": {
+   "from": "2026-11-22",
+   "to": "2026-12-05",
+   "days": 14
+  },
+  "fetchedAt": "2026-12-05T06:05:19-06:00",
+  "pagesRead": 3,
+  "mergedDuplicates": 0,
+  "items": [
+   {
+    "id": "63041585",
+    "name": "Antonio Quintanilla",
+    "age": 92,
+    "city": "Mission",
+    "died": "2026-11-29",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/antonio-quintanilla-obituary?id=63136544"
+   },
+   {
+    "id": "63041587",
+    "name": "Armando Cano",
+    "age": 59,
+    "city": "Pharr",
+    "died": "2026-12-02",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Memorial Funeral Home of Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/armando-cano-obituary?id=63136546"
+   },
+   {
+    "id": "63039942",
+    "name": "Candida Garcia",
+    "age": 57,
+    "city": "Edinburg",
+    "died": "2026-12-01",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/candida-garcia-obituary?id=63136547"
+   },
+   {
+    "id": "63041568",
+    "name": "Carol Ann Eubank (Conant)",
+    "age": 86,
+    "city": "McAllen",
+    "died": "2026-11-05",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/carol-eubank-obituary?id=63136527"
+   },
+   {
+    "id": "63006203",
+    "name": "David Alvarez",
+    "age": 97,
+    "city": "San Isidro",
+    "died": "2026-11-24",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Ric Brown Family Funeral Home - at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/david-alvarez-obituary?id=63136533"
+   },
+   {
+    "id": "63041586",
+    "name": "Guadalupe Ortiz Pena",
+    "age": 70,
+    "city": "McAllen",
+    "died": "2026-12-02",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Family Funeral Home of Donna",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/guadalupe-pena-obituary?id=63136545"
+   },
+   {
+    "id": "63013580",
+    "name": "Heinrich C. Gors",
+    "age": null,
+    "city": "",
+    "died": "2026-11-29",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/heinrich-gors-obituary?id=63136520"
+   },
+   {
+    "id": "63013524",
+    "name": "Indalecio Soto De Leon",
+    "age": 65,
+    "city": "Edinburg",
+    "died": "2026-11-27",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Memorial Funeral Home of Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/indalecio-leon-obituary?id=63136515"
+   },
+   {
+    "id": "63012101",
+    "name": "Jesus Maximiliano Martinez",
+    "age": 59,
+    "city": "",
+    "died": "2026-11-29",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jesus-martinez-obituary?id=63136516"
+   },
+   {
+    "id": "63041582",
+    "name": "Jose Lopez Rodriguez",
+    "age": 69,
+    "city": "Harlingen",
+    "died": "2026-11-23",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jose-rodriguez-obituary?id=63136541"
+   },
+   {
+    "id": "63041549",
+    "name": "Jose Pablo Guillen",
+    "age": 60,
+    "city": "",
+    "died": "2026-12-02",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jose-guillen-obituary?id=63136529"
+   },
+   {
+    "id": "63041565",
+    "name": "Josefina Maldonado",
+    "age": 68,
+    "city": "Mission",
+    "died": "2026-12-02",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/josefina-maldonado-obituary?id=63136524"
+   },
+   {
+    "id": "63041580",
+    "name": "Keith Leroy Walters",
+    "age": 88,
+    "city": "Edinburg",
+    "died": "2026-12-01",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/keith-walters-obituary?id=63136539"
+   },
+   {
+    "id": "63041576",
+    "name": "Lillian Feliciano",
+    "age": 64,
+    "city": "McAllen",
+    "died": "2026-11-28",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/lillian-feliciano-obituary?id=63136535"
+   },
+   {
+    "id": "63041577",
+    "name": "Lucas Ruiz Jr.",
+    "age": 71,
+    "city": "Mission",
+    "died": "2026-11-24",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/lucas-ruiz-obituary?id=63136536"
+   },
+   {
+    "id": "63018151",
+    "name": "Marco Xavier Salinas",
+    "age": 49,
+    "city": "",
+    "died": "2026-11-30",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/marco-salinas-obituary?id=63136537"
+   },
+   {
+    "id": "63041573",
+    "name": "Mayor Former Donna Hector Casiano",
+    "age": 81,
+    "city": "Donna",
+    "died": "2026-12-01",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Family Funeral Home of Donna",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/former-casiano-obituary?id=63136532"
+   },
+   {
+    "id": "63001913",
+    "name": "Ninfa Flores",
+    "age": 98,
+    "city": "",
+    "died": "2026-11-29",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/ninfa-flores-obituary?id=63136519"
+   },
+   {
+    "id": "63013594",
+    "name": "Stephen Keith Conquest",
+    "age": 59,
+    "city": "Pharr",
+    "died": "2026-11-29",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/stephen-conquest-obituary?id=63136512"
+   },
+   {
+    "id": "63041569",
+    "name": "Yolanda G. Barrera",
+    "age": 84,
+    "city": "McAllen",
+    "died": "2026-12-03",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Kreidler Funeral Home of McAllen",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/yolanda-barrera-obituary?id=63136528"
+   },
+   {
+    "id": "63022799",
+    "name": "Yolanda Lopez",
+    "age": 83,
+    "city": "Edinburg",
+    "died": "2026-11-30",
+    "published": "2026-12-05",
+    "firstPublished": "2026-12-05",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/yolanda-lopez-obituary?id=63136521"
+   },
+   {
+    "id": "63008976",
+    "name": "Catalina Rodriguez Martinez",
+    "age": 95,
+    "city": "Edinburg",
+    "died": "2026-11-30",
+    "published": "2026-12-04",
+    "firstPublished": "2026-12-04",
+    "funeralHome": "Family Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/catalina-martinez-obituary?id=63127615"
+   },
+   {
+    "id": "63021341",
+    "name": "Hermilo Santana Gomez",
+    "age": 89,
+    "city": "",
+    "died": "2026-12-02",
+    "published": "2026-12-04",
+    "firstPublished": "2026-12-04",
+    "funeralHome": "Salinas Funeral Homes - Elsa",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/hermilo-gomez-obituary?id=63127614"
+   },
+   {
+    "id": "63032648",
+    "name": "Jose Angel Sierra Jr.",
+    "age": 71,
+    "city": "Brownsville",
+    "died": "2026-11-30",
+    "published": "2026-12-04",
+    "firstPublished": "2026-12-04",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jose-sierra-obituary?id=63127619"
+   },
+   {
+    "id": "63032658",
+    "name": "Olivia Garcia",
+    "age": 79,
+    "city": "Edinburg",
+    "died": "2026-12-02",
+    "published": "2026-12-04",
+    "firstPublished": "2026-12-04",
+    "funeralHome": "Ceballos-Diaz Funeral Home of Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/olivia-garcia-obituary?id=63127618"
+   },
+   {
+    "id": "63032656",
+    "name": "William Lee Hinkle",
+    "age": 90,
+    "city": "Edinburg",
+    "died": "2026-11-26",
+    "published": "2026-12-04",
+    "firstPublished": "2026-12-04",
+    "funeralHome": "Family Funeral Home of Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/william-hinkle-obituary?id=63127616"
+   },
+   {
+    "id": "63023821",
+    "name": "Baby Enzo Canales",
+    "age": null,
+    "city": "Edinburg",
+    "died": "2026-11-30",
+    "published": "2026-12-03",
+    "firstPublished": "2026-12-03",
+    "funeralHome": "Ceballos-Diaz Funeral Home of Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/enzo-canales-obituary?id=63118782"
+   },
+   {
+    "id": "63023823",
+    "name": "Benito Hernandez",
+    "age": 68,
+    "city": "",
+    "died": "2026-12-01",
+    "published": "2026-12-03",
+    "firstPublished": "2026-12-03",
+    "funeralHome": "Ceballos-Diaz Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/benito-hernandez-obituary?id=63118784"
+   },
+   {
+    "id": "63007627",
+    "name": "Rosa Elia Galvan",
+    "age": 85,
+    "city": "Pharr",
+    "died": "2026-11-30",
+    "published": "2026-12-03",
+    "firstPublished": "2026-12-03",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/rosa-galvan-obituary?id=63118779"
+   },
+   {
+    "id": "63011077",
+    "name": "Arturo S. Diaz Sr.",
+    "age": 72,
+    "city": "Mcallen",
+    "died": "2026-11-28",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/arturo-diaz-obituary?id=63108488"
+   },
+   {
+    "id": "62997644",
+    "name": "Carol A. Jennings",
+    "age": 78,
+    "city": "",
+    "died": "2026-11-29",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/carol-jennings-obituary?id=63108516"
+   },
+   {
+    "id": "62975718",
+    "name": "Concepcion Naveja",
+    "age": 77,
+    "city": "",
+    "died": "2026-11-25",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Garcia & Trevino Funeral Home of Mercedes",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/concepcion-naveja-obituary?id=63108504"
+   },
+   {
+    "id": "62996156",
+    "name": "Dan Allen Schlaefer",
+    "age": 88,
+    "city": "McAllen",
+    "died": "2026-11-27",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Kreidler Funeral Home, Inc.",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/dan-schlaefer-obituary?id=63108550"
+   },
+   {
+    "id": "63004078",
+    "name": "David Fuentes",
+    "age": 51,
+    "city": "Pharr",
+    "died": "2026-11-28",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/david-fuentes-obituary?id=63108531"
+   },
+   {
+    "id": "62968322",
+    "name": "Edith M. Elizondo",
+    "age": 78,
+    "city": "",
+    "died": "2026-11-24",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/edith-elizondo-obituary?id=63108500"
+   },
+   {
+    "id": "62997643",
+    "name": "Edward Everett Dearing",
+    "age": 94,
+    "city": "",
+    "died": "2026-11-29",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/edward-dearing-obituary?id=63108514"
+   },
+   {
+    "id": "62941810",
+    "name": "Eliberto Gonzalez",
+    "age": 74,
+    "city": "Weslaco",
+    "died": "2026-11-20",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/eliberto-gonzalez-obituary?id=63108495"
+   },
+   {
+    "id": "63013581",
+    "name": "Francisco Javier Olguin Lopez",
+    "age": null,
+    "city": "",
+    "died": "2026-11-27",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/francisco-lopez-obituary?id=63108543"
+   },
+   {
+    "id": "63013523",
+    "name": "Francisco Salinas Gonzalez",
+    "age": 97,
+    "city": "Edinburg",
+    "died": "2026-11-27",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Memorial Funeral Home of Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/francisco-gonzalez-obituary?id=63108485"
+   },
+   {
+    "id": "63013518",
+    "name": "Hilario Rodriguez",
+    "age": 69,
+    "city": "Brownsville",
+    "died": "2026-11-27",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/hilario-rodriguez-obituary?id=63108552"
+   },
+   {
+    "id": "63005289",
+    "name": "Israel Y. Rocha",
+    "age": 81,
+    "city": "Elsa",
+    "died": "2026-11-30",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Salinas Funeral Homes - Elsa",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/israel-rocha-obituary?id=63108521"
+   },
+   {
+    "id": "63001318",
+    "name": "Jerry Thomas Florence",
+    "age": 79,
+    "city": "Edinburg",
+    "died": "2026-11-29",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jerry-florence-obituary?id=63108533"
+   },
+   {
+    "id": "62998295",
+    "name": "Joan Marie Putegnat Grotzinger",
+    "age": 93,
+    "city": "Brownsville",
+    "died": "2026-11-29",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Darling-Mouser Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/joan-grotzinger-obituary?id=63108518"
+   },
+   {
+    "id": "62995465",
+    "name": "Juan Pablo Valdez",
+    "age": 74,
+    "city": "",
+    "died": "2026-11-29",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Salinas Funeral Home - Weslaco",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/juan-valdez-obituary?id=63108522"
+   },
+   {
+    "id": "62948896",
+    "name": "Lydia Prado",
+    "age": 73,
+    "city": "",
+    "died": "2026-11-22",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/lydia-prado-obituary?id=63108496"
+   },
+   {
+    "id": "62996230",
+    "name": "Manuel (Meme) Olivarez Sr.",
+    "age": 70,
+    "city": "Alamo",
+    "died": "2026-11-28",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/manuel-olivarez-obituary?id=63108489"
+   },
+   {
+    "id": "62984082",
+    "name": "Maria Engracia Guzman",
+    "age": 73,
+    "city": "",
+    "died": "2026-11-25",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/maria-guzman-obituary?id=63108483"
+   },
+   {
+    "id": "63013586",
+    "name": "Maria L. Ybarra",
+    "age": 83,
+    "city": "",
+    "died": "2026-12-01",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Family Funeral Home - Donna",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/maria-ybarra-obituary?id=63108548"
+   },
+   {
+    "id": "63013499",
+    "name": "Maricela Rebollo",
+    "age": 72,
+    "city": "Brownsville",
+    "died": "2026-11-26",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/maricela-rebollo-obituary?id=63108502"
+   },
+   {
+    "id": "63013563",
+    "name": "Mateo Trevino Hernandez",
+    "age": 12,
+    "city": "",
+    "died": "2026-11-27",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/mateo-hernandez-obituary?id=63108525"
+   },
+   {
+    "id": "62948300",
+    "name": "Pedro Dominguez",
+    "age": 73,
+    "city": "",
+    "died": "2026-11-19",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Family Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/pedro-dominguez-obituary?id=63108513"
+   },
+   {
+    "id": "63013567",
+    "name": "Ramiro De Leon Garcia",
+    "age": 81,
+    "city": "McAllen",
+    "died": "2026-11-29",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Elizondo Mortuary & Cremation Service of Mission, TX",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/ramiro-garcia-obituary?id=63108529"
+   },
+   {
+    "id": "63008162",
+    "name": "Ruben Martinez",
+    "age": 72,
+    "city": "",
+    "died": "2026-11-30",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Ceballos-Diaz Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/ruben-martinez-obituary?id=63108553"
+   },
+   {
+    "id": "63005237",
+    "name": "Santiago (Jimmy) Arismendez III",
+    "age": 52,
+    "city": "Edinburg",
+    "died": "2026-11-30",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/santiago-arismendez-obituary?id=63108536"
+   },
+   {
+    "id": "63013565",
+    "name": "Santos Zuniga Meza",
+    "age": 78,
+    "city": "Edinburg",
+    "died": "2026-11-28",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Elizondo Mortuary & Cremation Service of Mission, TX",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/santos-meza-obituary?id=63108527"
+   },
+   {
+    "id": "62928993",
+    "name": "Teresa Guzman",
+    "age": 91,
+    "city": "",
+    "died": "2026-11-19",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Family Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/teresa-guzman-obituary?id=63108505"
+   },
+   {
+    "id": "63013562",
+    "name": "Trifena Rangel Soto (Rangel)",
+    "age": 84,
+    "city": "Alamo",
+    "died": "2026-11-27",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Elizondo Mortuary & Cremation Service of Mission, TX",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/trifena-soto-obituary?id=63108524"
+   },
+   {
+    "id": "63013479",
+    "name": "Vicente (Vincent) Munoz Jr.",
+    "age": null,
+    "city": "Brownsville",
+    "died": "2026-11-26",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "Darling-Mouser Funeral Home of Brownsville",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/vicente-munoz-obituary?id=63108490"
+   },
+   {
+    "id": "62994086",
+    "name": "Yadira Cabello Evans",
+    "age": 54,
+    "city": "",
+    "died": "2026-11-23",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/yadira-evans-obituary?id=63108498"
+   },
+   {
+    "id": "63013532",
+    "name": "Yona Koleva Webb",
+    "age": 85,
+    "city": "Pharr",
+    "died": "2026-11-28",
+    "published": "2026-12-02",
+    "firstPublished": "2026-12-02",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/yona-webb-obituary?id=63108494"
+   },
+   {
+    "id": "62927680",
+    "name": "Charles Knox Warren",
+    "age": 84,
+    "city": "",
+    "died": "2026-11-18",
+    "published": "2026-12-01",
+    "firstPublished": "2026-12-01",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/charles-warren-obituary?id=63097513"
+   },
+   {
+    "id": "62917217",
+    "name": "Michael Montalvo Jr.",
+    "age": 47,
+    "city": "Weslaco",
+    "died": "2026-11-17",
+    "published": "2026-12-01",
+    "firstPublished": "2026-12-01",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/michael-montalvo-obituary?id=63097510"
+   },
+   {
+    "id": "63002542",
+    "name": "Rene (Turtle) Aguirre",
+    "age": 74,
+    "city": "Weslaco",
+    "died": "2026-11-08",
+    "published": "2026-12-01",
+    "firstPublished": "2026-12-01",
+    "funeralHome": "McCaleb Funeral Home of Weslaco",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/rene-aguirre-obituary?id=63097505"
+   },
+   {
+    "id": "62993113",
+    "name": "Rodolfo Rodriguez",
+    "age": 61,
+    "city": "",
+    "died": "2026-11-27",
+    "published": "2026-12-01",
+    "firstPublished": "2026-12-01",
+    "funeralHome": "Salinas Funeral Homes - Elsa",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/rodolfo-rodriguez-obituary?id=63097497"
+   },
+   {
+    "id": "62961153",
+    "name": "Sherry Ballard",
+    "age": 67,
+    "city": "Weslaco",
+    "died": "2026-11-20",
+    "published": "2026-12-01",
+    "firstPublished": "2026-12-01",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/sherry-ballard-obituary?id=63097507"
+   },
+   {
+    "id": "62981089",
+    "name": "Andres Olivarez Jr.",
+    "age": 67,
+    "city": "Pharr",
+    "died": "2026-11-25",
+    "published": "2026-11-28",
+    "firstPublished": "2026-11-28",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/andres-olivarez-obituary?id=63077896"
+   },
+   {
+    "id": "62979598",
+    "name": "Bertha Alicia Maravilla",
+    "age": 60,
+    "city": "Donna",
+    "died": "2026-11-24",
+    "published": "2026-11-28",
+    "firstPublished": "2026-11-28",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/bertha-maravilla-obituary?id=63077895"
+   },
+   {
+    "id": "62982929",
+    "name": "Francisco Javier Vasquez",
+    "age": 74,
+    "city": "Edinburg",
+    "died": "2026-11-25",
+    "published": "2026-11-28",
+    "firstPublished": "2026-11-28",
+    "funeralHome": "Memorial Funeral Home of Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/francisco-vasquez-obituary?id=63077893"
+   },
+   {
+    "id": "62977465",
+    "name": "Jesus Cabrera",
+    "age": 70,
+    "city": "",
+    "died": "2026-11-26",
+    "published": "2026-11-28",
+    "firstPublished": "2026-11-28",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jesus-cabrera-obituary?id=63077898"
+   },
+   {
+    "id": "62966827",
+    "name": "Kenneth Leslie Eckardt",
+    "age": 99,
+    "city": "",
+    "died": "2026-10-14",
+    "published": "2026-11-28",
+    "firstPublished": "2026-11-28",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/kenneth-eckardt-obituary?id=63077892"
+   },
+   {
+    "id": "62958798",
+    "name": "Maria Elena Alfaro",
+    "age": 77,
+    "city": "",
+    "died": "2026-11-22",
+    "published": "2026-11-28",
+    "firstPublished": "2026-11-28",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/maria-alfaro-obituary?id=63077890"
+   },
+   {
+    "id": "62972017",
+    "name": "Maribel Cabrera",
+    "age": 53,
+    "city": "",
+    "died": "2026-11-23",
+    "published": "2026-11-28",
+    "firstPublished": "2026-11-28",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/maribel-cabrera-obituary?id=63077894"
+   },
+   {
+    "id": "62975704",
+    "name": "Ashley Gonzalez",
+    "age": 25,
+    "city": "Brownsville",
+    "died": "2026-11-24",
+    "published": "2026-11-27",
+    "firstPublished": "2026-11-27",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/ashley-gonzalez-obituary?id=63070671"
+   },
+   {
+    "id": "62975706",
+    "name": "Concapcion Naveja",
+    "age": 77,
+    "city": "",
+    "died": "2026-11-25",
+    "published": "2026-11-27",
+    "firstPublished": "2026-11-27",
+    "funeralHome": "Garcia & Trevino Funeral Home of mercedes,TX",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/concapcion-naveja-obituary?id=63070670"
+   },
+   {
+    "id": "62971262",
+    "name": "Eleno Alcocer Puente",
+    "age": 88,
+    "city": "",
+    "died": "2026-11-22",
+    "published": "2026-11-27",
+    "firstPublished": "2026-11-27",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/eleno-puente-obituary?id=63070681"
+   },
+   {
+    "id": "62971922",
+    "name": "Hortencia Martinez",
+    "age": 74,
+    "city": "",
+    "died": "2026-11-25",
+    "published": "2026-11-27",
+    "firstPublished": "2026-11-27",
+    "funeralHome": "Salinas Funeral Home - Weslaco",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/hortencia-martinez-obituary?id=63070673"
+   },
+   {
+    "id": "62972844",
+    "name": "Jessica Salazar",
+    "age": 45,
+    "city": "",
+    "died": "2026-11-22",
+    "published": "2026-11-27",
+    "firstPublished": "2026-11-27",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jessica-salazar-obituary?id=63070678"
+   },
+   {
+    "id": "62974575",
+    "name": "Rebecca Maricela Gallegos",
+    "age": 82,
+    "city": "",
+    "died": "2026-11-21",
+    "published": "2026-11-27",
+    "firstPublished": "2026-11-27",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/rebecca-gallegos-obituary?id=63070676"
+   },
+   {
+    "id": "62972287",
+    "name": "Arnoldo Chapa Sr.",
+    "age": 86,
+    "city": "",
+    "died": "2026-11-24",
+    "published": "2026-11-26",
+    "firstPublished": "2026-11-26",
+    "funeralHome": "Aurora Funeral Home - Sam Houston",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/arnoldo-chapa-obituary?id=63068800"
+   },
+   {
+    "id": "62973837",
+    "name": "Esperanza De La Rosa",
+    "age": 85,
+    "city": "San Juan",
+    "died": "2026-11-24",
+    "published": "2026-11-26",
+    "firstPublished": "2026-11-26",
+    "funeralHome": "Memorial Funeral Home of San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/esperanza-rosa-obituary?id=63068801"
+   },
+   {
+    "id": "62973838",
+    "name": "Eva Morales de Rodriguez",
+    "age": 83,
+    "city": "Alamo",
+    "died": "2026-11-24",
+    "published": "2026-11-26",
+    "firstPublished": "2026-11-26",
+    "funeralHome": "Memorial Funeral Home of San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/eva-rodriguez-obituary?id=63068802"
+   },
+   {
+    "id": "62962510",
+    "name": "Juan Martinez",
+    "age": 74,
+    "city": "San Juan",
+    "died": "2026-11-24",
+    "published": "2026-11-26",
+    "firstPublished": "2026-11-26",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/juan-martinez-obituary?id=63068794"
+   },
+   {
+    "id": "62968046",
+    "name": "Mireya Saenz Resendez",
+    "age": 91,
+    "city": "",
+    "died": "2026-11-24",
+    "published": "2026-11-26",
+    "firstPublished": "2026-11-26",
+    "funeralHome": "Hernandez Funeral Home - Rio Grande City",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/mireya-resendez-obituary?id=63068804"
+   },
+   {
+    "id": "62964941",
+    "name": "Adrian Ramirez",
+    "age": 73,
+    "city": "McAllen",
+    "died": "2026-11-13",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/adrian-ramirez-obituary?id=63059905"
+   },
+   {
+    "id": "62964934",
+    "name": "Barbara Grossman",
+    "age": 83,
+    "city": "Edinburg",
+    "died": "2026-11-17",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/barbara-grossman-obituary?id=63059898"
+   },
+   {
+    "id": "62964942",
+    "name": "Carlos Alberto Solis",
+    "age": 20,
+    "city": "Donna",
+    "died": "2026-11-14",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/carlos-solis-obituary?id=63059906"
+   },
+   {
+    "id": "62964908",
+    "name": "Donato Morin",
+    "age": 92,
+    "city": "",
+    "died": "2026-11-24",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Salinas Funeral Homes - Elsa",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/donato-morin-obituary?id=63059919"
+   },
+   {
+    "id": "62964946",
+    "name": "Felicidad Garcia",
+    "age": 86,
+    "city": "",
+    "died": "2026-11-15",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Ric Brown Family Funeral Home - at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/felicidad-garcia-obituary?id=63059910"
+   },
+   {
+    "id": "62964943",
+    "name": "Felipe Ledesma",
+    "age": 95,
+    "city": "Palmview",
+    "died": "2026-11-18",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/felipe-ledesma-obituary?id=63059907"
+   },
+   {
+    "id": "62964935",
+    "name": "Jose Francisco Mendoza Garcia",
+    "age": 83,
+    "city": "Mission",
+    "died": "2026-11-16",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jose-garcia-obituary?id=63059899"
+   },
+   {
+    "id": "62953772",
+    "name": "Jose Maria Lisardo Garcia",
+    "age": 82,
+    "city": "",
+    "died": "2026-11-23",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Eternal Light Funeral Home (Funeraria Luz Eterna) - Elsa",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jose-garcia-obituary?id=63059915"
+   },
+   {
+    "id": "62938524",
+    "name": "Joshua James Gallegos",
+    "age": 28,
+    "city": "",
+    "died": "2026-11-14",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Darling-Mouser Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/joshua-gallegos-obituary?id=63059921"
+   },
+   {
+    "id": "62917052",
+    "name": "Juan Francisco Tovar",
+    "age": 52,
+    "city": "",
+    "died": "2026-11-14",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Ric Brown Family Funeral Home - at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/juan-tovar-obituary?id=63059894"
+   },
+   {
+    "id": "62964949",
+    "name": "Juanita (Jaynie) Lynn Lozano",
+    "age": 54,
+    "city": "Edinburg",
+    "died": "2026-11-22",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/juanita-lozano-obituary?id=63059913"
+   },
+   {
+    "id": "62964939",
+    "name": "Linda K. Deramus",
+    "age": 80,
+    "city": "McAllen",
+    "died": "2026-11-13",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/linda-deramus-obituary?id=63059903"
+   },
+   {
+    "id": "62958862",
+    "name": "Maria Teresa Garcia",
+    "age": 67,
+    "city": "",
+    "died": "2026-11-23",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Salinas Funeral Home - Weslaco",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/maria-garcia-obituary?id=63059917"
+   },
+   {
+    "id": "62917020",
+    "name": "Matilde Gomez",
+    "age": 83,
+    "city": "",
+    "died": "2026-11-13",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Ric Brown Family Funeral Home - at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/matilde-gomez-obituary?id=63059896"
+   },
+   {
+    "id": "62964954",
+    "name": "Melanie Juarez",
+    "age": 20,
+    "city": "Mission",
+    "died": "2026-11-13",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/melanie-juarez-obituary?id=63059918"
+   },
+   {
+    "id": "62964933",
+    "name": "Rosenda Coronado Zuniga",
+    "age": 94,
+    "city": "Alamo",
+    "died": "2026-11-11",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/rosenda-zuniga-obituary?id=63059897"
+   },
+   {
+    "id": "62943253",
+    "name": "Theresa M. Kaleta",
+    "age": 92,
+    "city": "Forestville",
+    "died": "2026-11-15",
+    "published": "2026-11-25",
+    "firstPublished": "2026-11-25",
+    "funeralHome": "Brown Family Funeral Home at the Expressway of Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/theresa-kaleta-obituary?id=63059904"
+   }
+  ]
+ }
+}

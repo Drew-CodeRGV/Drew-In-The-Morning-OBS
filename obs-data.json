@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Friday, December 4th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with La Villa pep rally; regional final tonight, plus Harlingen data-center study: water, air, rates. On the National Desk, Nvidia's CEO gets grilled. In Trending, Chiefs snap Rams' streak. And in How We'd Talk to Our Kids, Jess and I take on Girls flag football comes to Brownsville ISD / Head Start changes / AI toys and kids. It's 73 and fog/mist outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Saturday, December 5th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Fluidstack files 2 Harlingen data-center buildings, $1.8B, plus Broadband Coalition: make data centers 'dig once' for colonias. On the National Desk, Jobs report surprise. In Trending, Big 12 heartbreak for Tech. And in How We'd Talk to Our Kids, Jess and I take on Money skills in middle school / smart-home data / calling a human: PSJA middle schoolers are. It's 75 and fog/mist outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1573,7 +1573,7 @@
     "banner": "3 from the week",
     "script": "Busy week at the Lentz house. We had hip hop class on Tuesday, cotillion on Wednesday, and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Nov 28 – Dec 4, 2026",
+    "window": "Nov 29 – Dec 5, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
@@ -1599,13 +1599,13 @@
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "template": "daily",
     "confirm": [
-      "RGV: Harlingen data-center study: water, air, rates",
-      "National Desk: Senators ramp up Nvidia investigation after Jensen Huang's testimony"
+      "RGV: Fluidstack files 2 Harlingen data-center buildings, $1.8B",
+      "RGV: Broadband Coalition: make data centers 'dig once' for colonias"
     ],
-    "builtFrom": "DITM-briefing-2026-12-04",
+    "builtFrom": "DITM-briefing-2026-12-05",
     "sample": false
   }
 }
