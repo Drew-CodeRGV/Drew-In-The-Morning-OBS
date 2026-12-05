@@ -1,11 +1,26 @@
 {
  "v": 1,
- "date": "2026-12-04",
- "generated": "2026-12-04T15:31:03+00:00",
+ "date": "2026-12-05",
+ "generated": "2026-12-05T07:28:32-06:00",
  "items": {
+  "i-cef003c432": {
+   "headline": "Hit fast-forward on Wi-Fi security for the quantum era",
+   "line": "UNCONFIRMED · Cisco says it will ship firmware for its entire Wi-Fi 7 access point portfolio starting January 2027…",
+   "kicker": "WIRELESS & WI-FI"
+  },
   "i-9ef9ee39e8": {
    "headline": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business",
    "line": "UNCONFIRMED · Amazon launched eero Enterprise, a cloud-managed Wi-Fi system for medium-sized and larger businesses…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-2306e54311": {
+   "headline": "Starlink apunta a 15 estados de México con D2D",
+   "line": "UNCONFIRMED · Mexico granted Starlink an experimental authorization to test direct-to-cell service using 10 MHz of…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-835d768581": {
+   "headline": "Wi-Fi Alliance Urges Caution, While Most Commenters Want Updated UWB Rules",
+   "line": "UNCONFIRMED · In first-round comments on the FCC's ultra-wideband NPRM (docket 26-245), the Wi-Fi Alliance said the…",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-f33473c636": {
@@ -31,6 +46,21 @@
   "i-a3dd73149d": {
    "headline": "UPDATED Wi-Fi 8 tracker: Wi-Fi 8 routers reach retail as gFiber and VNPT unveil broadband gateways",
    "line": "Wi-Fi NOW's updated tracker lists Draft 2.0-based Wi-Fi 8 routers and mesh systems already shipping in select…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-ba387c915e": {
+   "headline": "Eurobites: Ericsson and Orange go AI-native on 5G RAN in Spain",
+   "line": "UNCONFIRMED · Ericsson and Orange Spain say they completed mainland Europe's first live commercial trial of…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-217b41bd8d": {
+   "headline": "Expert Insight: How AI is transforming enterprise Wi-Fi network design",
+   "line": "UNCONFIRMED · Based on an interview with Hamina Wireless founder and CEO Jussi Kiviniemi, Wi-Fi NOW reports Hamina…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-b07bf37579": {
+   "headline": "Wi-Fi 7 scales, Wi-Fi 8 waits, and AI agents run networks",
+   "line": "UNCONFIRMED · Communications Today rounds up where Wi-Fi stands: the Wi-Fi Alliance expects about 1 billion Wi-Fi 7…",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-ea374a7741": {
@@ -63,14 +93,49 @@
    "line": "UNCONFIRMED · Starlink says it is commanding about 1,000 satellites from its broadband fleet into controlled deorbit…",
    "kicker": "WIRELESS & WI-FI"
   },
+  "i-ecd635cee6": {
+   "headline": "Banglalink launches Starlink-powered satellite-to-mobile service",
+   "line": "Bangladeshi operator Banglalink launched a Starlink-powered satellite-to-mobile service, which it says makes…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-236094f5fa": {
+   "headline": "Asia-Pacific to power eSIM boom: 700 million connections by 2031",
+   "line": "UNCONFIRMED · A Holafly-commissioned report by TeleSemana forecasts Asia-Pacific eSIM connections growing tenfold…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-252f1a8689": {
+   "headline": "Verizon Prepaid launches Unlimited Value plan",
+   "line": "Verizon Prepaid added an Unlimited Value plan at $45 a month with AutoPay (as low as $30 in stores for eligible…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-ce3c59adf6": {
+   "headline": "Morse Micro Adds Test House 802.11 Networks to Wi-Fi HaLow Design Partner Program",
+   "line": "Morse Micro added independent Pennsylvania test house 802.11 Networks to its Wi-Fi HaLow Design Partner Program as…",
+   "kicker": "WIRELESS & WI-FI"
+  },
   "i-dce9db71af": {
    "headline": "Verizon teams with Boldyn to bring 5G to NYC subway tunnels",
    "line": "Verizon is live on Boldyn Networks' neutral-host 5G DAS in sections of the New York City subway: the 4/5 lines…",
    "kicker": "WIRELESS & WI-FI"
   },
+  "i-05348ed913": {
+   "headline": "RETN faces 'unprecedented' ban on US operations",
+   "line": "UNCONFIRMED · The Commerce Department's Bureau of Industry and Security told UK backbone provider RETN to stop…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-4f9ea920d3": {
+   "headline": "Wireshark 5.0 connects packets to the processes behind them",
+   "line": "Wireshark 5.0 is out, and its headline change ties captured packets to the processes on the machine that sent or…",
+   "kicker": "NETWORKING TECH"
+  },
   "i-ecb7230bc1": {
    "headline": "Attackers exploit Juniper Networks Session Smart Conductor command injection flaw",
    "line": "Juniper confirms attackers have exploited CVE-2026-103406, a CVSS 9.8 command-injection flaw in Session Smart…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-a8bf9df32b": {
+   "headline": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+   "line": "A Linux kernel bug in Netfilter connection tracking, tracked as CVE-2026-139281 with a CVSS score of 9.1, could let…",
    "kicker": "NETWORKING TECH"
   },
   "i-efbf696af7": {
@@ -78,9 +143,24 @@
    "line": "At HPE Discover Barcelona, HPE launched the CX7300 access switch, which it calls the industry's first agentic access…",
    "kicker": "NETWORKING TECH"
   },
+  "i-b9c439729b": {
+   "headline": "Cable One preps for bankruptcy as MBI fight drags on - report",
+   "line": "UNCONFIRMED · Citing Bloomberg, Light Reading reports Cable One has contacted law firms to prepare for a possible…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-f51e730029": {
+   "headline": "Nokia: Botnets Drive 72% of DDoS as AI Complicates Network Security",
+   "line": "UNCONFIRMED · Nokia's 2026 Threat Intelligence Report says botnet-sourced floods were 72% of DDoS events it observed…",
+   "kicker": "NETWORKING TECH"
+  },
   "i-62b4244706": {
    "headline": "Trump Signs Bill to Speed Up Permitting for Energy and Broadband Projects",
    "line": "UNCONFIRMED · President Trump signed a bipartisan bill to speed up federal approval of energy and infrastructure…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-dbbeec0f86": {
+   "headline": "AWS launches Interconnect - last mile with AT&T",
+   "line": "AWS launched Interconnect - last mile with AT&T, letting customers connect a data center, branch or colo to AWS over…",
    "kicker": "NETWORKING TECH"
   },
   "i-22928f0506": {
@@ -103,9 +183,24 @@
    "line": "UNCONFIRMED · The NSA told owners, operators and vendors of national security systems to 'immediately accelerate'…",
    "kicker": "OVERALL TECH"
   },
+  "i-775979af6e": {
+   "headline": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "line": "Google says Chrome will stop trusting certificate authority keys using ECDSA P-256 (secp256r1) starting March 15…",
+   "kicker": "OVERALL TECH"
+  },
+  "i-09ccc0adb0": {
+   "headline": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+   "line": "The Verge reports Chamberlain's new myQ terms grant the company a perpetual, irrevocable, freely sublicensable…",
+   "kicker": "OVERALL TECH"
+  },
   "i-9458acd0bb": {
    "headline": "Meta faces massive EU fine over Facebook, Instagram scam ads",
    "line": "UNCONFIRMED · The European Commission warned Meta it could face a fine of up to 6% of its worldwide annual turnover…",
+   "kicker": "OVERALL TECH"
+  },
+  "i-1e5d9b677e": {
+   "headline": "TSMC breaks ground on fifth Arizona chipmaking plant",
+   "line": "UNCONFIRMED · TSMC broke ground on its fifth Arizona fab with President Trump, Apple's Tim Cook and AMD's Lisa Su in…",
    "kicker": "OVERALL TECH"
   },
   "i-dd6c356d44": {
@@ -118,14 +213,24 @@
    "line": "DoorDash is notifying users that attackers used automated AI tools to exploit a vulnerability and steal customer…",
    "kicker": "OVERALL TECH"
   },
-  "i-318c5ddd8f": {
-   "headline": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
-   "line": "The latest episode: Hidalgo County built a free rural Wi-Fi network with COVID money, then let it sit for roughly…",
-   "kicker": "LISTENER & COMMUNITY"
+  "i-86db6ec74d": {
+   "headline": "G.SKILL website hacked to distribute malware in software downloads",
+   "line": "Attackers changed software download links on memory maker G.SKILL's official site to point to gskill[.]cfd, a domain…",
+   "kicker": "OVERALL TECH"
+  },
+  "i-f1cbeb2539": {
+   "headline": "OpenAI's annualized revenue reportedly hovers at $50B",
+   "line": "UNCONFIRMED · Citing the Wall Street Journal, TechCrunch says OpenAI reached about $50 billion in annualized revenue…",
+   "kicker": "OVERALL TECH"
   },
   "i-cf67e045a8": {
    "headline": "11th WiFi NOW Awards finalists announced",
    "line": "UNCONFIRMED · Wi-Fi NOW announced the finalists for its 11th WiFi NOW Awards.",
+   "kicker": "LISTENER & COMMUNITY"
+  },
+  "i-318c5ddd8f": {
+   "headline": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+   "line": "Newest episode in the Buzzsprout feed (December 1, 2026): Hidalgo County's free public Wi-Fi went dark, and no one…",
    "kicker": "LISTENER & COMMUNITY"
   }
  }
