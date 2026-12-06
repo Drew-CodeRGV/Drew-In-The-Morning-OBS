@@ -12,10 +12,10 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story | Hit fast-forward on Wi-Fi security for the quantum era / Cisco Blogs · CONFIRM BEFORE AIR |
-| 2 | C | Wireless & Wi-Fi | Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business / Amazon (About Amazon) · CONFIRM BEFORE AIR |
+| 1 | B | Lead story | GL.iNet admits using reverse shells on routers during breach response / BleepingComputer · CONFIRM BEFORE AIR |
+| 2 | C | Wireless & Wi-Fi | Hit fast-forward on Wi-Fi security for the quantum era / Cisco Blogs · CONFIRM BEFORE AIR |
 | 3 | D | Networking tech | RETN faces 'unprecedented' ban on US operations / Light Reading · CONFIRM BEFORE AIR |
-| 4 | E | Overall tech | NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs / Network World · CONFIRM BEFORE AIR |
+| 4 | E | Overall tech | Anthropic, OpenAI confirm flaws in cryptography securing the internet / BleepingComputer · CONFIRM BEFORE AIR |
 | 5 | F | Community & close | 11th WiFi NOW Awards finalists announced / Wi-Fi NOW · CONFIRM BEFORE AIR |
 
 PREV and NEXT wrap across the Waves blocks only. CLEAR blanks the four WAVES text sources.
