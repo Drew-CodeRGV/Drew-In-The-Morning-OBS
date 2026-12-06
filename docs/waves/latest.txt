@@ -1,180 +1,179 @@
-Waves: Daily tech briefing, Saturday, December 5, 2026
-======================================================
+Waves: Daily tech briefing, Sunday, December 6, 2026
+====================================================
 Dashboard: https://ros.drewinthemorning.com/waves/
 
 LEAD WITH THIS
-* Hit fast-forward on Wi-Fi security for the quantum era
-  Cisco Blogs · 2026-12-04 · energy 5
-  https://blogs.cisco.com/networking/hit-fast-forward-on-wi-fi-security-for-the-quantum-era
-  Hook: Cisco: post-quantum crypto comes to Wi-Fi 7 by firmware in January 2027, no rip-and-replace
-  TL;DR: Cisco says it will ship firmware for its entire Wi-Fi 7 access point portfolio starting January 2027 to turn on post-quantum cryptography over the air, based on the IEEE 802.11bt draft, working with Qualcomm on the AP side and Intel and Microsoft on the client side.
-  Take: Harvest-now-decrypt-later meets the access point: Wi-Fi gear lives in ceilings for 7-10 years, so the crypto you buy today has to be upgradable. The key detail is the client side: PQC over the air only works when Intel drivers and Windows ship it too. Pairs with Chrome's P-256 cutoff in the tech block.
-  CONFIRM BEFORE AIR: Vendor blog. Client-side timing for Intel/Windows support isn't given; 802.11bt is still a draft.
+* GL.iNet admits using reverse shells on routers during breach response
+  BleepingComputer · 2026-12-05 · energy 5
+  https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/
+  Hook: GL.iNet says those mystery root shells on customer routers were its own cleanup crew
+  TL;DR: In a December 4 incident update, GL.iNet confirmed that root-level reverse-shell connections to customer routers from 170.39.226.219 between November 20 and 21 (UTC) were its own investigation and remediation work after attackers abused a permission error in its GoodCloud remote-management messaging service.
+  Take: The vendor got root on customers' routers to clean up a breach, over unencrypted links, and told people afterward. GL.iNet travel routers are everywhere in the Wi-Fi crowd. Question for listeners: if you turn on cloud management, who else gets a shell on your box? Check GoodCloud settings, firmware and passwords.
+  CONFIRM BEFORE AIR: The 'used the same flaw' and 'unencrypted' claims come from RemoteToHome Consulting, not GL.iNet; GL.iNet hadn't addressed whether users authorized the access.
 
 WIRELESS & WI-FI
-* Hit fast-forward on Wi-Fi security for the quantum era
-  Cisco Blogs · 2026-12-04 · energy 5
-  https://blogs.cisco.com/networking/hit-fast-forward-on-wi-fi-security-for-the-quantum-era
-  Hook: Cisco: post-quantum crypto comes to Wi-Fi 7 by firmware in January 2027, no rip-and-replace
-  TL;DR: Cisco says it will ship firmware for its entire Wi-Fi 7 access point portfolio starting January 2027 to turn on post-quantum cryptography over the air, based on the IEEE 802.11bt draft, working with Qualcomm on the AP side and Intel and Microsoft on the client side.
-  Take: Harvest-now-decrypt-later meets the access point: Wi-Fi gear lives in ceilings for 7-10 years, so the crypto you buy today has to be upgradable. The key detail is the client side: PQC over the air only works when Intel drivers and Windows ship it too. Pairs with Chrome's P-256 cutoff in the tech block.
-  CONFIRM BEFORE AIR: Vendor blog. Client-side timing for Intel/Windows support isn't given; 802.11bt is still a draft.
-* Wi-Fi Alliance Urges Caution, While Most Commenters Want Updated UWB Rules
-  Communications Daily · 2026-12-04 · energy 4
-  https://communicationsdaily.com/news/2026/12/04/WiFi-Alliance-Urges-Caution-While-Most-Commenters-Want-Updated-UWB-Rules-2612030035
-  Hook: Wi-Fi Alliance to FCC: don't loosen ultra-wideband rules until you prove Wi-Fi won't get hit
-  TL;DR: In first-round comments on the FCC's ultra-wideband NPRM (docket 26-245), the Wi-Fi Alliance said the FCC shouldn't loosen the UWB definition without protections for incumbents, asking for defined waveforms, per-mode interference studies and matching emission limits. It warned that dropping the 'at any point in time' bandwidth test could let narrower bursts hit Wi-Fi and Bluetooth.
-  Take: UWB is everywhere now (phone keys, AirTags, car access) and its makers want looser rules; the Wi-Fi side wants proof it won't step on 6/7 GHz. Classic unlicensed-vs-unlicensed fight.
-  CONFIRM BEFORE AIR: Communications Daily is paywalled; only the opening paragraphs were readable.
-* Starlink apunta a 15 estados de México con D2D
-  NITRO (Mexico) · 2026-12-04 · energy 4
-  https://nitronews.mx/telecomunicaciones/starlink-d2d-direct-to-cell-mexico/
-  Hook: Starlink gets the OK to test satellite-to-phone service in 15 Mexican states, Tamaulipas included
-  TL;DR: Mexico granted Starlink an experimental authorization to test direct-to-cell service using 10 MHz of paired 1.9 GHz PCS spectrum (1910-1915/1990-1995 MHz) for two years in 15 states, including Tamaulipas, Nuevo León, Coahuila and Chihuahua.
-  Take: Tamaulipas and Nuevo León are right across the river from the RGV: satellite-to-phone tests next door. Pairs with Banglalink's commercial launch and SpaceX's US 800 MHz fight.
-  CONFIRM BEFORE AIR: Spanish-language source; the article says 15 states but lists 14 by name. Check the full list before reading states on air.
-* Eurobites: Ericsson and Orange go AI-native on 5G RAN in Spain
-  Light Reading · 2026-12-04 · energy 3
-  https://www.lightreading.com/5g/eurobites-ericsson-and-orange-go-ai-native-on-5g-ran-in-spain
-  Hook: Ericsson and Orange: AI scheduler lifts 5G downlink more than 20% in Madrid
-  TL;DR: Ericsson and Orange Spain say they completed mainland Europe's first live commercial trial of Ericsson's AI-Native Scheduler for Link Adaptation, raising downlink throughput by more than 20% on Orange's 5G network in Madrid. The software swaps human-written link-adaptation algorithms for a predictive AI model; EE already uses it in London.
-  Take: AI in the RAN, part two: after T-Mobile's live AI-RAN this week, Ericsson shows the software-only route, no GPUs at the site. 20% is the vendor's number.
-  CONFIRM BEFORE AIR: The 20%+ gain is Ericsson/Orange's own trial figure.
-* Banglalink launches Starlink-powered satellite-to-mobile service
-  Eastern Newsline · 2026-12-05 · energy 2
-  https://easternnewsline.com/business/news/banglalink-launches-starlink-powered-satellite-mobile-service-4292686
-  Hook: Starlink direct-to-cell goes live in Bangladesh, a first for South Asia
-  TL;DR: Bangladeshi operator Banglalink launched a Starlink-powered satellite-to-mobile service, which it says makes Bangladesh the first South Asian country with it. Customers need only a 4G phone and a Banglalink SIM to use essential apps and location services out of coverage, with service included in selected bundles and five free satellite SMS a month. Banglalink got regulator approval last month.
-  Take: Direct-to-cell keeps spreading market by market, aimed at fishermen, coasts and disasters. Compare to T-Mobile T-Satellite in the US.
-* Morse Micro Adds Test House 802.11 Networks to Wi-Fi HaLow Design Partner Program
-  Wireless Broadband Alliance (Morse Micro release) · 2026-12-02 · energy 2
-  https://wballiance.com/morse-micro-adds-test-house-802-11-networks-to-wi-fi-halow-design-partner-program/
-  Hook: Wi-Fi HaLow gets an independent test lab partner as Morse Micro builds out its ecosystem
-  TL;DR: Morse Micro added independent Pennsylvania test house 802.11 Networks to its Wi-Fi HaLow Design Partner Program as its testing specialist. The lab tests in an RF isolation chamber with more than 7,500 test cases covering Wi-Fi 4 through Wi-Fi 7 plus HaLow, and runs on-site capacity and roaming tests at live sites. The goal is vendor-neutral testing from first prototype to deployed network.
-  Take: HaLow (802.11ah, sub-1 GHz, long range) needs an ecosystem to escape niche status; independent test labs are a sign of maturity.
-* Expert Insight: How AI is transforming enterprise Wi-Fi network design
-  Wi-Fi NOW · 2026-12-04 · energy 3
-  https://wifinowglobal.com/resources/expert-insight-how-ai-is-transforming-enterprise-wi-fi-network-design/
-  Hook: Hamina says AI can cut enterprise Wi-Fi design from weeks to minutes
-  TL;DR: Based on an interview with Hamina Wireless founder and CEO Jussi Kiviniemi, Wi-Fi NOW reports Hamina is using proprietary AI models to automate building modeling, capacity planning, access point placement and even cable routing.
-  Take: Weeks to minutes for a predictive design. Good for the industry, but who validates the AI's wall attenuation guesses? Post-install survey still matters.
-  CONFIRM BEFORE AIR: Company interview; claims are Hamina's.
-* Wi-Fi 7 scales, Wi-Fi 8 waits, and AI agents run networks
-  Communications Today · 2026-12-04 · energy 3
-  https://www.communicationstoday.co.in/wi-fi-7-scales-wi-fi-8-waits-and-ai-agents-run-networks/
-  Hook: 1 billion Wi-Fi 7 chips this year, but India's new 6 GHz band sits nearly empty
-  TL;DR: Communications Today rounds up where Wi-Fi stands: the Wi-Fi Alliance expects about 1 billion Wi-Fi 7 chipsets to ship in 2026, and it cites Dell'Oro data showing residential Wi-Fi 7 router shipments up 67% year on year. It says India's lower 6 GHz band, opened in January 2026, sits at 0.1% usage or less per Ookla, because slow home broadband, not radios, is the bottleneck.
-  Take: India's 6 GHz lesson: opening spectrum doesn't help if the access line is under 100 Mbps. Wi-Fi 8 is about reliability: multi-AP coordination and seamless roaming.
-  CONFIRM BEFORE AIR: Numbers are secondhand (Wi-Fi Alliance, Dell'Oro, ABI, Ookla cited by the outlet); check the original sources before quoting.
-* Asia-Pacific to power eSIM boom: 700 million connections by 2031
-  Light Reading · 2026-12-04 · energy 2
-  https://www.lightreading.com/smartphones-devices/asia-pacific-to-power-esim-boom-700-million-connections-by-2031
-  Hook: eSIM forecast: Asia hits 700 million connections by 2031
-  TL;DR: A Holafly-commissioned report by TeleSemana forecasts Asia-Pacific eSIM connections growing tenfold, from about 70 million to nearly 700 million by 2031, giving the region 40% of the global eSIM market. It evaluated 171 operators in 50 countries, which together have about 320 million eSIM connections today.
-  Take: eSIM matters to Wi-Fi people too: travel eSIMs and Passpoint/OpenRoaming both chip away at roaming. Note the study is paid for by a travel eSIM seller.
-  CONFIRM BEFORE AIR: Commissioned by Holafly, a travel eSIM company.
-* Verizon Prepaid launches Unlimited Value plan
-  Verizon · 2026-12-03 · energy 2
-  https://www.verizon.com/about/news/verizon-prepaid-unlimited-value-plan-refreshed-lineup
-  Hook: Verizon cuts prepaid prices: unlimited from $45, extra lines $30
-  TL;DR: Verizon Prepaid added an Unlimited Value plan at $45 a month with AutoPay (as low as $30 in stores for eligible number-porting customers) and cut prices on its other tiers: Unlimited to $50 and Unlimited Plus to $60. Any extra line is a flat $30 a month, with a three-year price lock. The plans went on sale December 3.
-  Take: Prepaid price war heading into the holidays, and a hedge against cable MVNOs and a possible Starlink Mobile.
+* GL.iNet admits using reverse shells on routers during breach response
+  BleepingComputer · 2026-12-05 · energy 5
+  https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/
+  Hook: GL.iNet says those mystery root shells on customer routers were its own cleanup crew
+  TL;DR: In a December 4 incident update, GL.iNet confirmed that root-level reverse-shell connections to customer routers from 170.39.226.219 between November 20 and 21 (UTC) were its own investigation and remediation work after attackers abused a permission error in its GoodCloud remote-management messaging service.
+  Take: The vendor got root on customers' routers to clean up a breach, over unencrypted links, and told people afterward. GL.iNet travel routers are everywhere in the Wi-Fi crowd. Question for listeners: if you turn on cloud management, who else gets a shell on your box? Check GoodCloud settings, firmware and passwords.
+  CONFIRM BEFORE AIR: The 'used the same flaw' and 'unencrypted' claims come from RemoteToHome Consulting, not GL.iNet; GL.iNet hadn't addressed whether users authorized the access.
+* FCC ID 2AEM4-DV01: eero 'Wireless Router' (Wi-Fi 7, 320 MHz, Thread/Zigbee radio)
+  FCC equipment authorization (via fccid.io) · 2026-12-02 · energy 4
+  https://fccid.io/2AEM4-DV01
+  Hook: A new eero Wi-Fi 7 router just cleared the FCC: 2x2, 320 MHz, Thread/Zigbee, still unannounced
+  TL;DR: eero LLC got FCC certification on December 2 for an unannounced 'Wireless Router,' model DV01, with grants covering 2.4 GHz, 5 GHz (5745-5805 MHz) and 6 GHz (5955-7115 MHz) Wi-Fi plus Bluetooth LE and an 802.15.4 radio of the kind Thread and Zigbee use. The 6 GHz grant notes a 2x2 MIMO design with modes up to 320 MHz and indoor-only use.
+  Take: A 2x2 Wi-Fi 7 box with 320 MHz and a smart-home radio points at a cheaper eero, but that's a guess; nothing's announced. Fun segment on reading FCC filings for leaks.
+  CONFIRM BEFORE AIR: Disclose on air: Drew was on the eero team until May 2026. Product name, price and launch timing aren't public; don't speculate past the filing.
+* Qualcomm sees SpaceX partnership driving cellular innovation toward 6G
+  RCR Wireless News · 2026-12-04 · energy 4
+  https://rcrwireless.com/20261204/network-infrastructure/qualcomm-spacex-6g
+  Hook: Qualcomm will put silicon in every radio of SpaceX's new ground network, with revenue from late FY2027
+  TL;DR: Speaking at the UBS Global Technology and AI Conference on December 1, Qualcomm CEO Cristiano Amon said Qualcomm will provide the silicon for all radio units and accelerator cards for digital units in the nationwide terrestrial network being built with SpaceX.
+  Take: Starlink Mobile's ground network is all Qualcomm inside, from radio to modem. That's a new kind of carrier build. Pairs with the Anterix spectrum chatter.
+* TP-Link初のWi-Fi 8ルーター「ARCHER 8 ULTRA」(Archer BN800)、来年1月28日発売
+  INTERNET Watch (Impress, Japan) · 2026-12-03 · energy 3
+  https://internet.watch.impress.co.jp/docs/news/2161405.html
+  Hook: TP-Link shows 12 Wi-Fi 8 products in Japan; the flagship Archer BN800 ships Jan. 28 for ¥140,800
+  TL;DR: At a December 2 launch event, TP-Link Japan showed 12 Wi-Fi 8 products and set Japanese preorders for its first Wi-Fi 8 router, the tri-band Archer 8 Ultra (BN800), for December 14, with sales on January 28, 2027 at an expected ¥140,800.
+  Take: Wi-Fi 8 is pitched on reliability, not speed: TP-Link's own example is a steady 500 Mbps through two walls. Japan pricing gives a first real sticker for flagship Wi-Fi 8.
+  CONFIRM BEFORE AIR: Japanese-language source (translated). Dec 4's Wi-Fi 8 tracker already noted Archer 8 Ultra preorders elsewhere; today's news is the Japan launch and lineup.
+* Solum Forms 12-Partner Alliance to Push Wi-Fi HaLow for Retail Devices
+  Digital Signage Magazine (via invidis) · 2026-12-05 · energy 3
+  https://digitalsignagemagazine.com/solum-forms-12-partner-alliance-to-push-wi-fi-halow-for-retail-devices/
+  Hook: Shelf-label giant Solum forms a 12-company Wi-Fi HaLow alliance for retail IoT
+  TL;DR: Electronic shelf label maker Solum is forming a Retail IoT HaLow Alliance with 12 technology companies, signed through MOUs, to build a common sub-1 GHz connectivity layer for ESLs, e-paper displays, cameras, sensors, smart carts and point-of-sale terminals. It plans to show the alliance at NRF 2027 in New York (January 10-12).
+  Take: HaLow keeps finding vertical homes: farms, gates, now store shelves. The real win is killing proprietary ESL gateways, if it works.
+  CONFIRM BEFORE AIR: Partner names aren't listed in the article; the alliance structure is still being worked out.
+* Field trials see HaLow reach beyond conventional Wi-Fi
+  Computer Weekly · 2026-12-03 · energy 2
+  https://www.computerweekly.com/news/366655696/Field-trials-see-HaLow-reach-beyond-conventional-Wi-Fi
+  Hook: Morse Micro's European field trials push Wi-Fi HaLow into basements, courtyards and streets
+  TL;DR: Morse Micro published results from European field trials of Wi-Fi HaLow access points in places where regular Wi-Fi struggles, such as basements, courtyards, narrow streets and outdoor spaces. Computer Weekly notes Morse Micro claims 10 times the range and 100 times the coverage area of traditional Wi-Fi for low-power devices like smart meters, building sensors and security systems.
+  Take: Same-week pairing with Solum: the HaLow story is shifting from spec sheets to field data and vertical alliances.
+  CONFIRM BEFORE AIR: Range and area figures are Morse Micro's own claims.
+* SpaceX could be eyeing Anterix's spectrum next
+  Fierce Network · 2026-12-02 · energy 3
+  https://www.fierce-network.com/wireless/spacex-could-be-eyeing-anterixs-spectrum-next
+  Hook: After Grain's 800 MHz, is Anterix's 900 MHz next on SpaceX's shopping list?
+  TL;DR: Fierce says Anterix's 900 MHz holdings are the most likely next target if SpaceX keeps shopping for low-band spectrum after its reported $8 billion deal for Grain's 800 MHz licenses. Anterix doesn't name SpaceX but says it's 'speaking with all the relevant parties' and has interest from satellite and carrier players; it has no debt and over $100 million in cash.
+  Take: Low-band is the new gold rush for anyone building a fourth carrier. Pairs with Qualcomm's SpaceX comments.
+  CONFIRM BEFORE AIR: Speculation: no deal or talks between SpaceX and Anterix have been confirmed.
+* Ambient IoT Technology Guide Part 1: The emerging technology and standards landscape
+  Wi-Fi NOW · 2026-12-05 · energy 2
+  https://wifinowglobal.com/resources/ambient-iot-technology-guide-part-1/
+  Hook: Battery-free Wi-Fi: IEEE 802.11bp just finished its first ballot, aiming for 2028
+  TL;DR: Wi-Fi NOW's guide says Wi-Fi, cellular, Bluetooth and RAIN RFID are all chasing battery-free Ambient IoT devices. IEEE 802.11bp, Wi-Fi's first dedicated ambient-power amendment covering sub-1 GHz and 2.4 GHz with wireless power transfer, closed its first working-group ballot on Draft 1.0 on November 30, 2026, with completion targeted for 2028.
+  Take: Battery-free tags that talk to your Wi-Fi APs would turn every AP into an RFID reader. The 802.11bp ballot is the milestone to note.
+* The Intelligent Residential Gateway Chapter 1: Three pillars of a new architecture
+  Wi-Fi NOW · 2026-12-05 · energy 2
+  https://wifinowglobal.com/resources/the-intelligent-residential-gateway-chapter-1-three-pillars-of-a-new-architecture/
+  Hook: Wi-Fi NOW: the home gateway is becoming the ISP's edge computer
+  TL;DR: Wi-Fi NOW argues the home broadband gateway is turning from a connectivity box into an always-on, multi-radio computing and service platform built on advanced connectivity, embedded intelligence and extensible software. It points to XGS-PON and 25G PON or 5G fixed wireless on the access side, Wi-Fi 8's focus on reliability inside the home, and added Bluetooth LE and Thread radios.
+  Take: This is the gFiber/Qualcomm agentic-gateway story as a trend. Who owns the AI in your house, the ISP or the device maker?
+* Carriers moved their bad Q3 numbers out of the spotlight
+  Light Reading · 2026-12-03 · energy 3
+  https://www.lightreading.com/smartphones-devices/carriers-moved-their-bad-q3-numbers-out-of-the-spotlight
+  Hook: T-Mobile stopped reporting phone churn; Recon Analytics says it rose to 0.98%
+  TL;DR: Light Reading (with Recon Analytics) tracked 37 changes in how carriers reported numbers between Q2 and Q3 and found 26 either moved a good number forward or pushed a bad one back. T-Mobile is the only company where a key number, postpaid phone churn, disappeared from every document; Recon estimates it at 0.98%, up from 0.85% in Q2.
+  Take: When the churn number vanishes, that's the number. Useful context for every 'we led the industry' claim.
+  CONFIRM BEFORE AIR: The 0.98% churn figure is a Recon Analytics estimate, not a T-Mobile number.
+* Eurobites: Deutsche Telekom tests Nokia's auto-adjusting antenna
+  Light Reading · 2026-12-03 · energy 2
+  https://www.lightreading.com/wireless/eurobites-deutsche-telekom-tests-nokia-s-auto-adjusting-antenna
+  Hook: Nokia's microwave dish re-aims itself when the tower sways a few millimeters
+  TL;DR: Deutsche Telekom and Nokia completed a trial of Nokia's automatically adjusting multiband microwave antenna, which uses sensors to detect movement at the far-end site and re-align itself. DT says mast movements of just a few millimeters can hurt signal quality. The antenna combines 80 GHz E-band with conventional 18 GHz microwave; DT already uses auto-tracking antennas on some E-band-only links.
+  Take: Backhaul nerd corner: millimeters of mast sway matter at 80 GHz, so the dish fixes its own aim.
 
 NETWORKING TECH
-* RETN faces 'unprecedented' ban on US operations
-  Light Reading · 2026-12-04 · energy 4
-  https://www.lightreading.com/optical-networking/retn-faces-unprecedented-ban-on-us-operations
-  Hook: US orders a backbone provider off American networks, banning peering for the first time
-  TL;DR: The Commerce Department's Bureau of Industry and Security told UK backbone provider RETN to stop providing service in the US by December 31, citing 'undue and unacceptable' supply chain risks without further explanation. Light Reading says it's the first time the US has prohibited peering; the order covers IP transit, BGP routing, interconnection, colocation and DDoS mitigation.
-  Take: Peering bans are new territory for the internet's plumbing. What happens to routes through RETN on January 1?
-  CONFIRM BEFORE AIR: BIS gave no specific reason; don't speculate on air.
-* Wireshark 5.0 connects packets to the processes behind them
-  Network World · 2026-12-04 · energy 4
-  https://www.networkworld.com/article/4256973/wireshark-5-0-connects-packets-to-the-processes-behind-them.html
-  Hook: Wireshark 5.0 is here, and it can now tell you which app sent that packet
-  TL;DR: Wireshark 5.0 is out, and its headline change ties captured packets to the processes on the machine that sent or received them, so engineers can see which program made a connection. Creator Gerald Combs told Network World the 5.0 bump started as a match for companion tool Stratoshark 1.0 but was earned by big core and community contributions.
-  Take: Every Wi-Fi engineer's favorite tool gets a major version. Process info answers 'what app is chatty on my network?'
-* AWS launches Interconnect - last mile with AT&T
-  DatacenterDynamics · 2026-12-01 · energy 3
-  https://www.datacenterdynamics.com/en/news/aws-launches-interconnect-last-mile-with-att/
-  Hook: AWS and AT&T turn a 90-day cloud circuit into an on-demand click
-  TL;DR: AWS launched Interconnect - last mile with AT&T, letting customers connect a data center, branch or colo to AWS over AT&T's network without ordering cross-connects or configuring routers. Connections come across two physically diverse locations with four redundant links, a 99.99% SLA, and 1-100 Gbps on demand.
-  Take: Cloud on-ramp as a click: carriers become the last mile for hyperscalers. Who's next, Verizon and Lumen?
-* Nokia: Botnets Drive 72% of DDoS as AI Complicates Network Security
-  Converge Digest · 2026-12-04 · energy 3
-  https://convergedigest.com/nokia-threat-report-2026-botnet-ddos-ai-quantum/
-  Hook: Nokia: 72% of DDoS now from botnets, and most can come from an ISP's own customers
-  TL;DR: Nokia's 2026 Threat Intelligence Report says botnet-sourced floods were 72% of DDoS events it observed in June 2026, up from 28% in January, with a median attack of just 60 seconds and a largest attack of 8.5 Tbps. In one operator network, 95% of DDoS traffic came from compromised devices inside its own subscriber base. Nokia also flags AI-accelerated vulnerability discovery and quantum risk.
-  Take: The call is coming from inside the house: compromised home routers and IoT. Another reason ISPs care about CPE security.
-  CONFIRM BEFORE AIR: All figures are Nokia's own telemetry.
-* Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules
-  BleepingComputer · 2026-12-03 · energy 4
-  https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/
-  Hook: 21-year-old Linux bug lets crafted IPv6 packets slip past firewalls
-  TL;DR: A Linux kernel bug in Netfilter connection tracking, tracked as CVE-2026-139281 with a CVSS score of 9.1, could let remote attackers bypass firewall rules using crafted IPv6 fragments with long extension headers. Red Hat says an offset overflow corrupts header data during reassembly so conntrack misclassifies traffic. The flaw dates back nearly 21 years.
-  Take: Linux sits inside most routers, APs and firewalls. Patch-now for anything with IPv6 enabled; ask your vendors.
-* Cable One preps for bankruptcy as MBI fight drags on - report
-  Light Reading · 2026-12-04 · energy 3
-  https://www.lightreading.com/finance/cable-one-preps-for-bankruptcy-as-mega-broadband-fight-drags-on-report
-  Hook: Cable One reportedly preps for bankruptcy as a court fight freezes its Mega Broadband deal
-  TL;DR: Citing Bloomberg, Light Reading reports Cable One has contacted law firms to prepare for a possible Chapter 11 filing while its deal to buy the 55% of Mega Broadband it doesn't own is stuck in court with lender CoBank, which argues Cable One is already insolvent. The delay has blocked a $1.3 billion financing tied to the deal.
-  Take: A mid-size cable operator on the brink shows the squeeze from fiber and fixed wireless.
-  CONFIRM BEFORE AIR: Bankruptcy prep is a Bloomberg report via Light Reading, not a company statement.
+* Cloudflare will be fully post-quantum in 2027
+  Cloudflare Blog · 2026-12-03 · energy 4
+  https://blog.cloudflare.com/project-quantum-leap/
+  Hook: Cloudflare pulls its fully post-quantum deadline in from 2029 to 2027
+  TL;DR: Cloudflare is moving its target for being fully post-quantum from 2029 up to 2027. It says 73% of browser-generated connections to Cloudflare are already post-quantum encrypted, and that AI-accelerated research now gives a second reason to hurry besides quantum computers. It points to its work on Merkle Tree Certificates and a post-quantum certificate authority as key to the full transition.
+  Take: Third leg of the PQC story after Cisco's Wi-Fi firmware and Chrome's P-256 cutoff. Captive portals and controllers sit behind CDNs too.
+* Reach Ltd. et al. Order to Show Cause (DA 26-1291)
+  FCC · 2026-12-04 · energy 3
+  https://www.fcc.gov/document/reach-ltd-et-al-order-show-cause
+  Hook: FCC moves toward pulling Reach's US licenses, citing Chinese government ownership via PCCW
+  TL;DR: The FCC ordered Reach Ltd., the international carrier half-owned by Telstra and half by PCCW's Pacific Century Cable Holdings, to show cause why it shouldn't start proceedings to revoke Reach's domestic and international Section 214 authority, and its two US subsidiaries' domestic authority.
+  Take: After Commerce's RETN ban, the FCC goes after another international backbone carrier. The Section 214 playbook (China Telecom, China Unicom) keeps expanding.
+* AWS re:invents networking for age of agentic AI
+  Network World · 2026-12-04 · energy 3
+  https://www.networkworld.com/article/4256914/aws-reinvents-networking-for-age-of-agentic-ai.html
+  Hook: AWS ditches the fat tree for a 'random' data center fabric: 69% fewer routers, 33% more throughput
+  TL;DR: AWS detailed Resilient Network Graphs, a flat, quasi-random data center fabric that uses passive ShuffleBox cabling and Spraypoint routing in place of a fat tree, saying it delivers 33% faster throughput with 69% fewer routers, 27% lower cost and 40% lower power in the same footprint.
+  Take: Randomness on purpose: AWS swapped the fat tree for a brain-like mesh because AI agents are chatty. Big numbers, all AWS's own.
+  CONFIRM BEFORE AIR: All performance figures are AWS's; its research paper leaves AI training traffic to future work.
+* Spectrum, Comcast push to cull and combine orgs and events
+  Light Reading · 2026-12-03 · energy 2
+  https://www.lightreading.com/cable-technology/spectrum-comcast-make-push-to-consolidate-and-cull-industry-orgs-and-events
+  Hook: Spectrum and Comcast want to merge or kill a slate of cable trade groups and events
+  TL;DR: In an October 12 memo to the NCTA and CableLabs boards, Spectrum CEO Chris Winfrey and Comcast's Steve Croney proposed merging, shrinking or eliminating long-standing cable trade groups and events and folding several into a new NCTA umbrella entity dubbed 'Foundation Co.' They said the two operators will stop supporting some organizations and events as they are.
+  Take: Cable is cutting costs everywhere, even trade shows. Fiber, FWA and satellite pressure shows up in the conference calendar.
+  CONFIRM BEFORE AIR: Based on a memo described by sources; not every organization had seen the full memo.
+* Many Fiber Markets can Support Multiple ISPs, CostQuest Says
+  Broadband Breakfast · 2026-12-04 · energy 2
+  https://broadbandbreakfast.com/many-fiber-market-can-support-multiple-isps-costquest-says/
+  Hook: CostQuest: over half of fiber-served US locations could support a second fiber ISP
+  TL;DR: CostQuest, which keeps the government's broadband serviceable location database, estimates about 54% of US homes and businesses served by fiber are in areas that could support another fiber ISP, and about 20% could support more than two. CEO Jim Stegeman said the business case depends on linear density, the number of locations per road mile.
+  Take: Fiber overbuild math from the people who count every location. More competition coming in dense suburbs, not rural Hidalgo.
 
 OVERALL TECH
-* Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings
-  BleepingComputer · 2026-12-04 · energy 4
-  https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/
-  Hook: Chrome will distrust P-256 certificate authorities on March 15, 2027
-  TL;DR: Google says Chrome will stop trusting certificate authority keys using ECDSA P-256 (secp256r1) starting March 15, 2027, as it speeds its move to post-quantum cryptography. Sites whose chains still include a P-256 CA after the cutoff will trigger a full-page warning. The move follows concerns over an undisclosed cryptography discovery that AI companies reported to the US government.
-  Take: Same thread as the Cisco lead: the post-quantum clock just got real for everyone with a web server, captive portal or cloud controller.
-* TSMC breaks ground on fifth Arizona chipmaking plant
-  The Verge · 2026-12-04 · energy 3
-  https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
-  Hook: TSMC breaks ground on a fifth Arizona fab and pledges another $100 billion
-  TL;DR: TSMC broke ground on its fifth Arizona fab with President Trump, Apple's Tim Cook and AMD's Lisa Su in attendance; its second plant is set to start 3nm production in the second half of 2027. Cook said Apple's US facilities will produce over 100 million chips for Apple devices this year, and Qualcomm plans to use US-made Snapdragon X chips.
-  Take: Wi-Fi and modem silicon (Qualcomm, Broadcom) could be made in Arizona soon. Hock Tan and Cristiano Amon were on stage.
-  CONFIRM BEFORE AIR: TechCrunch says the campus is 'already home to five factories' while The Verge calls this the fifth plant's groundbreaking; say 'fifth fab' and check the $100B framing.
-* Chamberlain is giving itself a permanent license to your data and may use it to train AI
-  The Verge · 2026-12-04 · energy 3
-  https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
-  Hook: Chamberlain's new myQ terms claim a forever license to your data, maybe for AI training
-  TL;DR: The Verge reports Chamberlain's new myQ terms grant the company a perpetual, irrevocable, freely sublicensable license to user content for any purpose, including making new products. The terms say Chamberlain may sometimes offer an option to opt out of using certain video to train AI, but disabling AI features doesn't end its rights to data already collected.
-  Take: Smart-home gear on your Wi-Fi with a forever license to your video. A good segue to local-only devices and reading the terms.
-* OpenAI's annualized revenue reportedly hovers at $50B
-  TechCrunch · 2026-12-04 · energy 2
-  https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
-  Hook: OpenAI reportedly stuck at a $50B revenue run-rate
-  TL;DR: Citing the Wall Street Journal, TechCrunch says OpenAI reached about $50 billion in annualized revenue by the end of November, nearly unchanged from two months earlier, so growth fell short of projections for the quarter. OpenAI released new flagship models on November 17 without an immediate revenue bump, and reported a billing issue with them. OpenAI didn't immediately comment.
-  Take: Even AI's leader is hitting a plateau. Watch how that affects data-center and network buildout spending.
-  CONFIRM BEFORE AIR: Secondhand (WSJ sources via TechCrunch); OpenAI hadn't commented.
-* G.SKILL website hacked to distribute malware in software downloads
-  BleepingComputer · 2026-12-04 · energy 2
-  https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/
-  Hook: G.SKILL's own website served malware disguised as its software
-  TL;DR: Attackers changed software download links on memory maker G.SKILL's official site to point to gskill[.]cfd, a domain registered December 1, and served a Windows backdoor. A reader spotted it when uBlock Origin blocked the domain; an archived page from November 23 shows the files were previously on G.SKILL's own domain.
-  Take: Even the vendor's own download page can be poisoned. Check hashes and domains before installing RGB utilities.
+* Anthropic, OpenAI confirm flaws in cryptography securing the internet
+  BleepingComputer · 2026-12-05 · energy 5
+  https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/
+  Hook: OpenAI and Anthropic: our AI found weaknesses in internet crypto. Move to post-quantum now
+  TL;DR: In a joint statement Saturday, Anthropic and OpenAI said researchers at both companies separately found weaknesses in the math of some cryptography that protects the internet while testing unreleased models, and that these were the findings behind the NSA's warning this week.
+  Take: This is what's behind Chrome's P-256 cutoff, the NSA push and Cloudflare's new 2027 date. The fix is the same for Wi-Fi gear: firmware that can move to PQC. Note what they didn't say: which algorithms.
+  CONFIRM BEFORE AIR: The affected algorithms aren't named; the P-256 connection is BleepingComputer's inference from Chrome's move, not confirmed.
+* FBI Warns of Machine-Speed Cyberattacks
+  Converge Digest · 2026-12-06 · energy 4
+  https://convergedigest.com/fbi-super-intelligence-agentic-cyberattacks/
+  Hook: FBI: AI-driven attackers are reaching admin access in under three hours
+  TL;DR: An FBI public service announcement on December 5 (I-120526-PSA) warns that attackers are using what it calls super intelligence to automate attacks on US government and private organizations, highlighting an LLM-driven attack framework called ARTEX.
+  Take: Under three hours from first touch to admin. Human-speed ticket queues can't keep up; that's the argument for automated network defense.
+  CONFIRM BEFORE AIR: Summary via Converge Digest; read the FBI PSA (I-120526-PSA) itself before quoting details.
+* Mixpanel discloses new security breach impacting customers
+  BleepingComputer · 2026-12-05 · energy 2
+  https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/
+  Hook: Mixpanel hit again: a third-party software flaw exposed some customer accounts
+  TL;DR: Analytics platform Mixpanel says attackers exploited a vulnerability in third-party open-source software used by its web app to access its systems earlier this week, affecting a subset of customers. It patched the flaw, signed out all users, rotated credentials, disabled project API secret authentication for export and query APIs (service accounts only now) and revoked OAuth-connected apps.
+  Take: Your apps' analytics vendor is part of your attack surface. Second Mixpanel breach in about a year.
+* YouTube says it's cutting off 'fully AI' tracks from subscription payouts
+  TechCrunch · 2026-12-05 · energy 2
+  https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+  Hook: YouTube will stop paying subscription money to 'fully AI' songs
+  TL;DR: YouTube says it will exclude music that's 'fully AI' when paying out subscription revenue to artists, without removing AI music from the platform. It's adding a tool that lets artists find songs that appear to use an AI simulation of their voice and request removal, and says it will keep favoring 'high quality music made by humans' in recommendations.
+  Take: Podcasters, take note: platforms are starting to draw a human-vs-AI line on payouts. Where does AI-assisted audio land?
+* Google rolling out Android 18 Beta 1 for Pixel
+  9to5Google · 2026-12-04 · energy 1
+  https://9to5google.com/2026/12/04/android-18-beta-1-pixel/
+  Hook: Android 18 Beta 1 lands early with biweekly updates
+  TL;DR: Google released Android 18 Beta 1 for Pixel phones from the Pixel 7 onward, much earlier than Android 17's February beta, and says the beta will update every two weeks instead of monthly. It targets Platform Stability in February, with the Q2 release the only one that brings planned app-breaking changes.
+  Take: Quick hit for Android testers on the show; nothing Wi-Fi-specific in Beta 1 yet.
 
 LISTENER & COMMUNITY
 * AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail
   Waves / The Wireless Podcast (Buzzsprout) · 2026-12-01 · energy 2
   https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail-telepost-ai
   Hook: Latest episode: Hidalgo County's free Wi-Fi went dark. Who pays for the long tail?
-  TL;DR: Newest episode in the Buzzsprout feed (December 1, 2026): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.
-  Take: Callback for listeners: public Wi-Fi needs an ops budget, not just a ribbon cutting. Where to listen: thewirelesspodcast.com, YouTube @WirelessNerd.
+  TL;DR: Still the newest episode in the Buzzsprout feed (December 1, 2026): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.
+  Take: Callback: public Wi-Fi needs an ops budget, not just a ribbon cutting. Listen at thewirelesspodcast.com or YouTube @WirelessNerd.
 
 RUNDOWN
-A. Cold open (1 min): Hook from the lead: post-quantum crypto is coming to your access points.
-B. Lead story (6 min): Cisco PQC over the air for Wi-Fi 7 (Jan 2027 firmware), tie to Chrome's P-256 cutoff.
-C. Wireless & Wi-Fi (8 min): Wi-Fi Alliance vs UWB, Starlink D2D tests next door in Tamaulipas/Nuevo León, Ericsson AI scheduler, Hamina AI design.
-D. Networking tech (5 min): RETN peering ban, Wireshark 5.0, Linux IPv6 firewall bug.
-E. Overall tech (4 min): Chrome P-256 (if not used in lead), TSMC Arizona, Chamberlain's myQ terms.
+A. Cold open (1 min): Hook from the lead: your router vendor had root on your router.
+B. Lead story (6 min): GL.iNet reverse shells during breach cleanup; cloud management trust.
+C. Wireless & Wi-Fi (8 min): eero DV01 FCC filing (disclose eero tie), Qualcomm inside SpaceX's ground network, TP-Link Wi-Fi 8 in Japan, HaLow alliance + trials.
+D. Networking tech (5 min): Cloudflare fully PQ in 2027, FCC vs Reach, AWS random fabric.
+E. Overall tech (4 min): OpenAI/Anthropic crypto weaknesses (ties PQC thread together), FBI machine-speed attacks.
 F. Community & close (1 min): AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.
 
 GAPS
-- Analyst watch: Gartner's First Take on eero Enterprise (updated Dec 3) is new, but waves.py has no custom section, so the Analyst section is in the Drive doc and email only. Disclose on air: Drew was on the eero team until May 2026.
-- Fierce Network, Telecompetitor, Telecoms.com, RCR Wireless and SDxCentral block the box (403/404); Communications Daily is paywalled past the opening paragraphs.
-- Compex Wi-Fi 8 reference designs (Dec 3) dropped: the page wouldn't load from the box.
-- No IEEE 802.11 or Wi-Fi Alliance certification news dated this week turned up; no listener mail source is set up for Waves yet.
+- Analyst watch: new items from Dean Bubley (Dec 2 uplink post, Dec 4 Great Telco Debate recap, Dec 6 spectrum-week post) and Dell'Oro (Stefan Pongratz's Dec 3 'Decoding Huawei' blog, Siân Morgan's Dec 3 campus switch top movers post). waves.py has no custom section, so the Analyst section is in the Drive doc and email only.
+- Adlane Fellah's LinkedIn profile wouldn't load from the box (HTTP 999); his Maravedis blog and RCR column showed nothing newer than the Dec 3 Positron spotlight (covered Dec 4).
+- Telecompetitor, device.report and fcc.report block the box (403); FCC's own equipment-authorization search returned an error, so the eero DV01 details come from fccid.io's copy of the FCC grant.
+- Weekend news is thin: no Wi-Fi Alliance, WBA or IEEE 802.11 releases dated Dec 3-6 turned up. No listener mail source is set up for Waves yet.
 
-Links checked 2026-12-05: 25 ok, 0 bot-blocked, 0 dead, 0 unreachable.
+Links checked 2026-12-06: 24 ok, 3 bot-blocked, 0 dead, 0 unreachable.
