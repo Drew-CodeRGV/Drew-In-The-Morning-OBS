@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-06T16:17:54+00:00",
+ "generatedAt": "2026-12-07T00:00:25+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 1,
-  "watch": 6,
-  "stories": 113,
-  "new": 109
+  "alert": 2,
+  "watch": 9,
+  "stories": 107,
+  "new": 42
  },
  "feeds": {
   "ok": 15,
@@ -20,6 +20,33 @@
   "US": 10
  },
  "items": [
+  {
+   "id": "be5e9a85b2ff",
+   "title": "Brownsville Fire Department reminds residents to practice Christmas tree safety",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeXFQWlR1MFAwbXBhZnZqMXctbGI2ejd3aEhlUE1qeXg2dVE4RUJOcGt5YTcteGNoZFRfeUZvbE8ybU4xMGxrMW9HWnNiQzFGdkZsX3A0SFRBckpTOVd6UFRmRTY3MUVwSUYzb2NBWlhtcEQzYTQ2djNvTjc0bXNsSXFCWEI2ZnNsMGRIcXZWQ1NuenAwVkMwUzJzUFJaVnpFZU5takxPcFpIQQ?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeXFQWlR1MFAwbXBhZnZqMXctbGI2ejd3aEhlUE1qeXg2dVE4RUJOcGt5YTcteGNoZFRfeUZvbE8ybU4xMGxrMW9HWnNiQzFGdkZsX3A0SFRBckpTOVd6UFRmRTY3MUVwSUYzb2NBWlhtcEQzYTQ2djNvTjc0bXNsSXFCWEI2ZnNsMGRIcXZWQ1NuenAwVkMwUzJzUFJaVnpFZU5takxPcFpIQQ?oc=5"
+    },
+    {
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmhIalpYaFBEQkxsMTFUVzlCU1E0Q01kQWZKd0RGMGZCdDRQcFA0Tkt1eDBSTlpyTklSeGtIdXdEUVN5RHlVTUQ3YkNEV1h2blRyX1dCanBCdnlVRU82ZjFSSERmSmlBY1Y1V3NDTDV1RlNnQnhFOXA0SjhuR2FoZGh2ZmprazJlekVFMUsxVGhhbDVraE5HejFMcw?oc=5"
+    }
+   ],
+   "published": "2026-12-06T20:14:00+00:00",
+   "firstSeen": "2026-12-07T00:00:25+00:00",
+   "score": 28,
+   "label": "Trending",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Brownsville",
+    "fire"
+   ],
+   "why": "Score 28: 2 outlets 12 + recency 16.1 (4h old)"
+  },
   {
    "id": "cdfca1e21abf",
    "title": "Man in critical condition after Brownsville barbershop shooting",
@@ -44,34 +71,98 @@
    "why": "Score 12: 1 outlet 6 + recency 5.9 (21h old)"
   },
   {
-   "id": "add077351a79",
-   "title": "WATCH LIVE: The McAllen Holiday Parade 2026",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LUlRwdHhFbjBFRGQ5YXpUd3o0V0dKTGdjZlhjaC11NzZLME5aR081aEZRcE5ESFhhMHF2MDFXWWU2b2drcWhibzFXcDE5czd0OFZNb2JDNmtIX3Brelh1RmRld3licjVSMmlvSEhJY2dXbmNvNG1XSw?oc=5",
+   "id": "dd0d2a3260d1",
+   "title": "UTRGV holds ribbon cutting for new visual arts complex in Brownsville",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFRwaXdqd2trTDdFVXRIZW5oS2lDcHNsUDhqUkJzc0hPYUFsd3lxX2Y4ajFEZzY1eV81WW1PdUhRR1NYZ3hiLWhDNVMwZGhLQjFRYXh3amNaYzdZb2Y1SnhGd0JmQUdXd09KcU9iNnpzcTNuSEZrWWdESy1rcjc4RktRSy1iMXBfTEkzQnlZRkhOZlAwb2Nva3RIT3M?oc=5",
    "source": "KRGV",
    "sources": [
     {
      "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LUlRwdHhFbjBFRGQ5YXpUd3o0V0dKTGdjZlhjaC11NzZLME5aR081aEZRcE5ESFhhMHF2MDFXWWU2b2drcWhibzFXcDE5czd0OFZNb2JDNmtIX3Brelh1RmRld3licjVSMmlvSEhJY2dXbmNvNG1XSw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFRwaXdqd2trTDdFVXRIZW5oS2lDcHNsUDhqUkJzc0hPYUFsd3lxX2Y4ajFEZzY1eV81WW1PdUhRR1NYZ3hiLWhDNVMwZGhLQjFRYXh3amNaYzdZb2Y1SnhGd0JmQUdXd09KcU9iNnpzcTNuSEZrWWdESy1rcjc4RktRSy1iMXBfTEkzQnlZRkhOZlAwb2Nva3RIT3M?oc=5"
     },
     {
-     "name": "MyRGV.com",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOazZQYUk3NG1CMWZQRURzaDlpUURReXRfbkhqX0htcEd1M0d2MDBnTlAtNWJTR1ZMNXVXQWtDSGxmQmhyY19wdmo5YVZ2cE1HYTU4V09GUjNWREhmc3JObDA5bV9JejBBQlNoVVJfUFcwaS05N0l5Yk54QWh6YlVmdVgtTHctdUo5Mkxj?oc=5"
-    },
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2xzVENkTTdHY1NYem14NExIdmVRWDVFRlpMOXl4djNTMU4yX18wcHE1UWxweDdKU09DM1h0MEJVVFd3aFdKVGNRcTlLMFRYMEtKTnpaVTJ6NnM2Vy1KaTd1MnlNV3JCT3c4MjV4Z0x1SzlMYjNsbEFTeXhHMXM2TkhYYUV6dFl6cXJ4d1JGaEVZTWlBNEE2cEQ2RUZGeXJUZnln?oc=5"
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakNPLXJqUmN0NE5YY3lYSWtvRklfQmtWRDNHLUlPek85NEVxaXFJRnVyaHotVUw0RUZ0LUhtTFNzVDJ2aHVGQS11NWVVNmJaQmlWOTl0cXgybVcyUFh5X09DdUZGeFdfbXNGdHFLVFYxekwwOHNST21ndTB6VjdQQkRVM0Fid1FaYUpEazR3NFYwQ1lfOVpZaHZZWUZlcEhkOF9qLXA5MA?oc=5"
     }
    ],
-   "published": "2026-12-06T04:18:27+00:00",
-   "firstSeen": "2026-12-06T16:17:54+00:00",
-   "score": 28,
+   "published": "2026-12-06T19:33:05+00:00",
+   "firstSeen": "2026-12-07T00:00:25+00:00",
+   "score": 27,
    "label": "Trending",
    "uncovered": false,
    "level": "watch",
    "matches": [
-    "McAllen"
+    "Brownsville",
+    "UTRGV"
    ],
-   "why": "Score 28: 3 outlets 18 + recency 10 (12h old)"
+   "why": "Score 27: 2 outlets 12 + recency 15.5 (4h old)"
+  },
+  {
+   "id": "2dce2c946b96",
+   "title": "Texas officials aim to ease concerns as SpaceX seeks land buy",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMzV0cGkwQmtGRW5Kd2s2bHpiVWNRSVk0c3R4cTRvYjhsMHlqV1hpWl8wRU9GZUFINzJsS0pIb1UwdThnOVluelVSY214N2pBMkpHT2Z3VkVjdzZDZWV5NUlCemF5TTdDbGxIZnpicUhKWFB6RkFtTHVOTTZCaDZOZW9jOWFLaVlE?oc=5",
+   "source": "Chron",
+   "sources": [
+    {
+     "name": "Chron",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMzV0cGkwQmtGRW5Kd2s2bHpiVWNRSVk0c3R4cTRvYjhsMHlqV1hpWl8wRU9GZUFINzJsS0pIb1UwdThnOVluelVSY214N2pBMkpHT2Z3VkVjdzZDZWV5NUlCemF5TTdDbGxIZnpicUhKWFB6RkFtTHVOTTZCaDZOZW9jOWFLaVlE?oc=5"
+    }
+   ],
+   "published": "2026-12-06T19:51:15+00:00",
+   "firstSeen": "2026-12-07T00:00:25+00:00",
+   "score": 22,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 22: 1 outlet 6 + recency 15.7 (4h old)"
+  },
+  {
+   "id": "a14cf083c681",
+   "title": "Bruh, SpaceX's Starbase Christmas party is on ANOTHER LEVEL. Even their holiday celebrations look like they're from the future 🤣🤣🤣 Writer: Samuel - X",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMa3NndE93NlFYd1BkTlRFdDRrdVdvVWotdFBhNkY0YXdjOFd3VS1MWVI4Z3JUZ2V4QU1OYjc4czAwVDd4UVhSNm12bUpaOUFsN0lMUDd3RTRlWTZDVUZmczljOS1BbjR1TzRSWA?oc=5",
+   "source": "X",
+   "sources": [
+    {
+     "name": "X",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMa3NndE93NlFYd1BkTlRFdDRrdVdvVWotdFBhNkY0YXdjOFd3VS1MWVI4Z3JUZ2V4QU1OYjc4czAwVDd4UVhSNm12bUpaOUFsN0lMUDd3RTRlWTZDVUZmczljOS1BbjR1TzRSWA?oc=5"
+    }
+   ],
+   "published": "2026-12-06T18:20:00+00:00",
+   "firstSeen": "2026-12-07T00:00:25+00:00",
+   "score": 20,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 20: 1 outlet 6 + recency 14.4 (6h old)"
+  },
+  {
+   "id": "ab9e78526f9d",
+   "title": "Bloom Energy's SpaceX Upside Meets a Turbine-Supply Warning",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaTd3SWpqcnF5eWM1dWtzanRRSXJoYVB1aHN5cHRfNmtvVV9iNUR4MS1xcXlVNkMyYzUzVXhJeVZqblNzdnZHaGpiN1p1Q2ZaTnNSWkZhN2ZnbUNXcWFuTmtMRnQ2TjgxOGVuRzBPcUdkTVNzanJyZkVyVnlCdDlmT1BCVXpCMlozb05qWjhpNTdjbHhnREFMdXVaU2F6Nll0Szk1QzVlYzFhaWhEbnpMRGdrbHkxOG5uTUZuOHZBY2lUNERQdXdOYVJiUQ?oc=5",
+   "source": "AD HOC NEWS",
+   "sources": [
+    {
+     "name": "AD HOC NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaTd3SWpqcnF5eWM1dWtzanRRSXJoYVB1aHN5cHRfNmtvVV9iNUR4MS1xcXlVNkMyYzUzVXhJeVZqblNzdnZHaGpiN1p1Q2ZaTnNSWkZhN2ZnbUNXcWFuTmtMRnQ2TjgxOGVuRzBPcUdkTVNzanJyZkVyVnlCdDlmT1BCVXpCMlozb05qWjhpNTdjbHhnREFMdXVaU2F6Nll0Szk1QzVlYzFhaWhEbnpMRGdrbHkxOG5uTUZuOHZBY2lUNERQdXdOYVJiUQ?oc=5"
+    }
+   ],
+   "published": "2026-12-06T13:52:48+00:00",
+   "firstSeen": "2026-12-07T00:00:25+00:00",
+   "score": 17,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 17: 1 outlet 6 + recency 11.1 (10h old)"
   },
   {
    "id": "fdf453034e78",
@@ -84,9 +175,9 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmR4N1MyZWV3dEdFNFJDd1pvTmJyOVV4cG1vOWUyTFdNOUlWYk5xUFZIMi0zT2llNXB6M0RHT2Jhc1RHYUl3bHRObktyaVlidW9OV05TVUd3ZVVkNmN1Nm5BX3M1TGQwVk8tWVg5WklkNU85RmZQaGJmazI4b0Vwb3NBZVRLX3c4akd5bTRZOEFDN0ZJUFkxWnh6a2pabFV0MUU2b0dBNEUtdk9KUXhaY3JlU3dlUDVEcEE?oc=5"
     }
    ],
-   "published": "2026-12-06T14:54:53+00:00",
+   "published": "2026-12-06T14:54:00+00:00",
    "firstSeen": "2026-12-06T16:17:54+00:00",
-   "score": 24,
+   "score": 18,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -94,7 +185,7 @@
     "economic development",
     "Hidalgo"
    ],
-   "why": "Score 24: 1 outlet 6 + recency 18.5 (1h old)"
+   "why": "Score 18: 1 outlet 6 + recency 11.8 (9h old)"
   },
   {
    "id": "4c0728e911e2",
@@ -109,29 +200,29 @@
    ],
    "published": "2026-12-06T14:15:47+00:00",
    "firstSeen": "2026-12-06T16:17:54+00:00",
-   "score": 24,
+   "score": 17,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "UTRGV"
    ],
-   "why": "Score 24: 1 outlet 6 + recency 17.8 (2h old)"
+   "why": "Score 17: 1 outlet 6 + recency 11.4 (10h old)"
   },
   {
    "id": "4564468f6925",
-   "title": "City of Brownsville, TX - Municipal Government on Reels",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXBSODZtVEd1clFVQ0RlWVlQTlpsbzZrX1BNS0xNaTNYdGJsODJxclUwZWVGSmQyVndVc2c4Z18xbTFZaFJSekNIck1HSkdWVkJGVmdfcFN4MXVVSEYwUHREbmhsQjM5ZFRodFFvd3oyaWFITXpCRVd5U0xyWXp1bU1WaDVINjIyak9sa29SQXBaaUF2UXlMWU9OeVctRnJBLWZJ?oc=5",
+   "title": "City of Brownsville, TX - Municipal Government. . Christmas cheer filled the streets of downtown Brownsville as our community came together to celebrate the 74th Annual Christmas Parade! From festive floats and dazzling lights to holiday mu",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS056dmQtVElFSDhvYkdrRjhpVDlxMTcyNThZMVY0NGpWV1NXLVdqbVc3VUZJSnFnQXpiRGpHSXJtQjlnYmVLVy1CeDFuTFBRMlNEMDBMVzUtcW92SVdhX0ZGVTR2dE1BSWpEQTlKR3hRcVlnZnNJTmFFTkQySmZKQkdLdTYzc2c0dFhYVjNzd05BZEJGR2ZZN2JWVU5Qdw?oc=5",
    "source": "Facebook",
    "sources": [
     {
      "name": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXBSODZtVEd1clFVQ0RlWVlQTlpsbzZrX1BNS0xNaTNYdGJsODJxclUwZWVGSmQyVndVc2c4Z18xbTFZaFJSekNIck1HSkdWVkJGVmdfcFN4MXVVSEYwUHREbmhsQjM5ZFRodFFvd3oyaWFITXpCRVd5U0xyWXp1bU1WaDVINjIyak9sa29SQXBaaUF2UXlMWU9OeVctRnJBLWZJ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS056dmQtVElFSDhvYkdrRjhpVDlxMTcyNThZMVY0NGpWV1NXLVdqbVc3VUZJSnFnQXpiRGpHSXJtQjlnYmVLVy1CeDFuTFBRMlNEMDBMVzUtcW92SVdhX0ZGVTR2dE1BSWpEQTlKR3hRcVlnZnNJTmFFTkQySmZKQkdLdTYzc2c0dFhYVjNzd05BZEJGR2ZZN2JWVU5Qdw?oc=5"
     }
    ],
-   "published": "2026-12-06T06:50:14+00:00",
+   "published": "2026-12-06T17:02:18+00:00",
    "firstSeen": "2026-12-06T16:17:54+00:00",
-   "score": 18,
+   "score": 19,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -139,7 +230,7 @@
     "Brownsville",
     "city commission"
    ],
-   "why": "Score 18: 1 outlet 6 + recency 11.6 (9h old)"
+   "why": "Score 19: 1 outlet 6 + recency 13.4 (7h old)"
   },
   {
    "id": "3b68a4ffe315",
@@ -154,7 +245,7 @@
    ],
    "published": "2026-12-05T18:44:12+00:00",
    "firstSeen": "2026-12-06T16:17:54+00:00",
-   "score": 12,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -162,7 +253,7 @@
     "Mission",
     "SpaceX"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 5.8 (22h old)"
+   "why": "Score 10: 1 outlet 6 + recency 3.7 (29h old)"
   },
   {
    "id": "dd49fcdc24d9",
