@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Sunday, December 6th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Saronic: $60M of robot welding lines for Port Alpha, plus Starbase: Ship 43 fires all 6 engines for ~60 sec. On the National Desk, Schumer's out in 2028. In Trending, Horns fall in SEC title. And in How We'd Talk to Our Kids, Jess and I take on Money and screens: your baby's $1,000 Trump Account and your teen's TikTok feed. It's 75 and fog/mist outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Monday, December 7th, and you're listening to Drew in the Morning with Drew and Jess. Coming up this hour, the local stories everyone's talking about, starting with Pharr Connect wins 2 national digital-equity awards, plus Pharr: $143K to replace city network-security gear. On the National Desk, Shutdown clock: Friday. In Trending, Two Texas teams in the Playoff. And in How We'd Talk to Our Kids, Jess and I take on AI detectors and homework: the CEO of AI-detector company Pangram says people should not treat its. It's 69 and mostly sunny outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1570,11 +1570,11 @@
     ]
   },
   "upTo": {
-    "banner": "3 from the week",
-    "script": "Busy week at the Lentz house. We had hip hop class on Tuesday, cotillion on Wednesday, and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
+    "banner": "3 from the week + 4 coming up",
+    "script": "Busy week at the Lentz house. We had hip hop class on Tuesday, cotillion on Wednesday, and tap class on Wednesday. Coming up this week: hip hop class on Tuesday, the winter concert on Tuesday, tap class on Wednesday, and a Santa event on Sunday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
     "window": "Nov 30 – Dec 6, 2026",
-    "comingWindow": "",
+    "comingWindow": "Dec 7–13, 2026",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
       {
@@ -1596,16 +1596,40 @@
         "count": 1
       }
     ],
-    "coming": []
+    "coming": [
+      {
+        "date": "2026-12-08",
+        "label": "hip hop class",
+        "category": "dance",
+        "count": 1
+      },
+      {
+        "date": "2026-12-08",
+        "label": "the winter concert",
+        "category": "music",
+        "count": 1
+      },
+      {
+        "date": "2026-12-09",
+        "label": "tap class",
+        "category": "dance",
+        "count": 1
+      },
+      {
+        "date": "2026-12-13",
+        "label": "a Santa event",
+        "category": "holiday",
+        "count": 1
+      }
+    ]
   },
   "coldOpenMeta": {
-    "date": "2026-12-06",
-    "template": "daily",
+    "date": "2026-12-07",
+    "template": "monday",
     "confirm": [
-      "RGV: Saronic: $60M of robot welding lines for Port Alpha",
-      "RGV: Starbase: Ship 43 fires all 6 engines for ~60 sec"
+      "RGV: Pharr Connect wins 2 national digital-equity awards"
     ],
-    "builtFrom": "DITM-briefing-2026-12-06",
+    "builtFrom": "DITM-packet-2026-12-07",
     "sample": false
   }
 }
