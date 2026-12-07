@@ -1,7 +1,7 @@
 {
  "v": 1,
- "date": "2026-12-06",
- "generated": "2026-12-06T07:24:50-06:00",
+ "date": "2026-12-07",
+ "generated": "2026-12-07T07:34:32-06:00",
  "items": {
   "i-2b03d31aaf": {
    "headline": "GL.iNet admits using reverse shells on routers during breach response",
@@ -13,9 +13,14 @@
    "line": "UNCONFIRMED · Cisco says it will ship firmware for its entire Wi-Fi 7 access point portfolio starting January 2027…",
    "kicker": "WIRELESS & WI-FI"
   },
-  "i-9ef9ee39e8": {
-   "headline": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business",
-   "line": "UNCONFIRMED · Amazon launched eero Enterprise, a cloud-managed Wi-Fi system for medium-sized and larger businesses…",
+  "i-e7fe960601": {
+   "headline": "Work on Wi-Fi 9 starting but will take years to complete: IEEE speaker",
+   "line": "UNCONFIRMED · James Lansford, chair of the IEEE 802.11 Wireless Next Generation Standing Committee, told an IEEE…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-61e735f109": {
+   "headline": "California PUC adopts new wireless service-quality rules for AT&T, T-Mobile and Verizon",
+   "line": "UNCONFIRMED · The California Public Utilities Commission unanimously approved wireless service-quality rules on…",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-9db327299a": {
@@ -61,6 +66,26 @@
   "i-a3dd73149d": {
    "headline": "UPDATED Wi-Fi 8 tracker: Wi-Fi 8 routers reach retail as gFiber and VNPT unveil broadband gateways",
    "line": "Wi-Fi NOW's updated tracker lists Draft 2.0-based Wi-Fi 8 routers and mesh systems already shipping in select…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-ffa1a31f92": {
+   "headline": "Operators need to know full energy impact of AI use, warns NGMN",
+   "line": "A new NGMN publication says operators must weigh the full lifecycle energy cost of AI models, including training and…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-88e9cf43ba": {
+   "headline": "Space42 and Amazon Leo unite to supply LEO broadband in the UAE",
+   "line": "UNCONFIRMED · UAE spacetech company Space42 and Amazon Leo announced on December 7 that Space42 will sell 'Space42…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-6e94439ffc": {
+   "headline": "Telefónica Germany and Ericsson upgrade 5G core across Ericsson CNIS and AWS Outposts",
+   "line": "UNCONFIRMED · Ericsson will modernize Telefónica Germany's cloud-native 5G core, which serves 35 million…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-7d159ca180": {
+   "headline": "LG Uplus tests 5G network slicing for live baseball broadcast",
+   "line": "UNCONFIRMED · LG Uplus said it ran a field test of 5G standalone network slicing at the Korea-Japan Dream Players…",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-a44120566c": {
@@ -158,9 +183,19 @@
    "line": "UNCONFIRMED · Morse Micro published results from European field trials of Wi-Fi HaLow access points in places where…",
    "kicker": "WIRELESS & WI-FI"
   },
+  "i-d9cb276697": {
+   "headline": "TP-Link security advisory: authenticated OS command injection in Deco BE68 (CVE-2026-85785)",
+   "line": "UNCONFIRMED · TP-Link published an advisory for its Deco BE68 v1 Wi-Fi 7 mesh system: an OS command injection flaw…",
+   "kicker": "WIRELESS & WI-FI"
+  },
   "i-252f1a8689": {
    "headline": "Verizon Prepaid launches Unlimited Value plan",
    "line": "Verizon Prepaid added an Unlimited Value plan at $45 a month with AutoPay (as low as $30 in stores for eligible…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-a8c1195faa": {
+   "headline": "Viettel, FPT Telecom roll out Starlink services in Vietnam",
+   "line": "Vietnamese operators Viettel Telecom and FPT Telecom have both launched commercial Starlink broadband.",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-ce3c59adf6": {
@@ -203,6 +238,11 @@
    "line": "At HPE Discover Barcelona, HPE launched the CX7300 access switch, which it calls the industry's first agentic access…",
    "kicker": "NETWORKING TECH"
   },
+  "i-cc97f4c641": {
+   "headline": "F5 to acquire Zenity for $700M, extending security enforcement to AI agents",
+   "line": "F5 announced on December 3 that it will buy Zenity for about $700 million plus employee retention equity, with…",
+   "kicker": "NETWORKING TECH"
+  },
   "i-1f28362991": {
    "headline": "AWS re:invents networking for age of agentic AI",
    "line": "UNCONFIRMED · AWS detailed Resilient Network Graphs, a flat, quasi-random data center fabric that uses passive…",
@@ -238,9 +278,34 @@
    "line": "At re:Invent, AWS launched Nitro v7, its seventh-generation offload card, which CEO Matt Garman said supports up to…",
    "kicker": "NETWORKING TECH"
   },
+  "i-88aec07319": {
+   "headline": "Marvell reports Q3 FY2027 results, raises FY2028 outlook on AI optics demand",
+   "line": "UNCONFIRMED · Marvell reported record Q3 revenue of $3.155 billion, up 52% year over year, with data center revenue…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-72d5c12aab": {
+   "headline": "Openreach reports 17% rise in abuse against its engineers",
+   "line": "Openreach says attacks on its field and office engineers rolling out the UK's largest broadband network rose 17%…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-95f0e664f5": {
+   "headline": "IP Infusion claims lossless congestion control for 800G AI fabrics in OcNOS 7.1",
+   "line": "UNCONFIRMED · IP Infusion's OcNOS 7.1, generally available since December 1, extends Priority Flow Control and ECN…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-d78ed92c76": {
+   "headline": "Zayo targets flexible managed optical networks for AI builders",
+   "line": "Zayo introduced its Flexible Managed Optical Fiber Network on December 4: a dedicated Layer 1 optical network that…",
+   "kicker": "NETWORKING TECH"
+  },
   "i-92ecf611ec": {
    "headline": "Many Fiber Markets can Support Multiple ISPs, CostQuest Says",
    "line": "CostQuest, which keeps the government's broadband serviceable location database, estimates about 54% of US homes and…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-4c6c39a73e": {
+   "headline": "The Buildout: Frontier signs BEAD award in Indiana; New Mexico co-ops sign theirs",
+   "line": "Indiana's broadband office says Frontier (now owned by Verizon) signed a BEAD subgrant of nearly $2 million, plus…",
    "kicker": "NETWORKING TECH"
   },
   "i-e74157a5de": {
@@ -268,6 +333,11 @@
    "line": "UNCONFIRMED · The NSA told owners, operators and vendors of national security systems to 'immediately accelerate'…",
    "kicker": "OVERALL TECH"
   },
+  "i-e53e331648": {
+   "headline": "Tesla and SpaceX give up on their mega merger",
+   "line": "Tesla and SpaceX have ended talks on a possible merger, so Elon Musk's companies stay separate for now.",
+   "kicker": "OVERALL TECH"
+  },
   "i-50ab770c62": {
    "headline": "FBI Warns of Machine-Speed Cyberattacks",
    "line": "UNCONFIRMED · An FBI public service announcement on December 5 (I-120526-PSA) warns that attackers are using what it…",
@@ -276,6 +346,16 @@
   "i-775979af6e": {
    "headline": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
    "line": "Google says Chrome will stop trusting certificate authority keys using ECDSA P-256 (secp256r1) starting March 15…",
+   "kicker": "OVERALL TECH"
+  },
+  "i-0979af2578": {
+   "headline": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "line": "On Sunday Microsoft shared mitigations for an exploited Exchange Server zero-day (CVE-2026-145693), a spoofing/XSS…",
+   "kicker": "OVERALL TECH"
+  },
+  "i-412218c05b": {
+   "headline": "TeamViewer urges customers to patch max severity RCE chain",
+   "line": "TeamViewer told customers on Monday to patch a maximum-severity vulnerability chain (CVE-2026-125690) in TeamViewer…",
    "kicker": "OVERALL TECH"
   },
   "i-09ccc0adb0": {
@@ -303,6 +383,11 @@
    "line": "DoorDash is notifying users that attackers used automated AI tools to exploit a vulnerability and steal customer…",
    "kicker": "OVERALL TECH"
   },
+  "i-faa2982876": {
+   "headline": "CISA warns of actively exploited Microsoft Azure API Management vulnerability",
+   "line": "CISA added an Azure API Management flaw (CVE-2026-139934) to its exploited-vulnerabilities catalog on Friday and…",
+   "kicker": "OVERALL TECH"
+  },
   "i-0b53f367d6": {
    "headline": "Mixpanel discloses new security breach impacting customers",
    "line": "Analytics platform Mixpanel says attackers exploited a vulnerability in third-party open-source software used by its…",
@@ -323,6 +408,11 @@
    "line": "UNCONFIRMED · Citing the Wall Street Journal, TechCrunch says OpenAI reached about $50 billion in annualized revenue…",
    "kicker": "OVERALL TECH"
   },
+  "i-6d2e08f64d": {
+   "headline": "Apple could build an App Store for AI agents (report)",
+   "line": "UNCONFIRMED · Citing Bloomberg's Mark Gurman, The Verge reports Apple may go beyond an App Store section for Siri…",
+   "kicker": "OVERALL TECH"
+  },
   "i-d14357e914": {
    "headline": "Google rolling out Android 18 Beta 1 for Pixel",
    "line": "Google released Android 18 Beta 1 for Pixel phones from the Pixel 7 onward, much earlier than Android 17's February…",
@@ -335,7 +425,7 @@
   },
   "i-318c5ddd8f": {
    "headline": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
-   "line": "Still the newest episode in the Buzzsprout feed (December 1, 2026): Hidalgo County's free public Wi-Fi went dark…",
+   "line": "Still the newest episode in the Buzzsprout feed as of December 7, 2026 (published December 1): Hidalgo County's free…",
    "kicker": "LISTENER & COMMUNITY"
   }
  }

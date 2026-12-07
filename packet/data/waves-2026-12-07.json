@@ -1,0 +1,400 @@
+{
+ "meta": {
+  "date": "2026-12-07",
+  "sample": false,
+  "kicker": "Daily tech briefing",
+  "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-07)",
+  "note": "Stories are Dec 1 to Dec 7, 2026; every page was opened and its date checked. Stories already in the Dec 4, 5 and 6 packets were not repeated."
+ },
+ "lead": "wifi9-timeline",
+ "sections": {
+  "wireless": [
+   {
+    "id": "wifi9-timeline",
+    "title": "Work on Wi-Fi 9 starting but will take years to complete: IEEE speaker",
+    "source": "Communications Daily",
+    "published": "2026-12-03",
+    "url": "https://communicationsdaily.com/article/2026/12/03/work-on-wifi-9-starting-but-will-take-years-to-complete-ieee-speaker-2612020064",
+    "tags": [
+     "Wi-Fi 9",
+     "IEEE 802.11",
+     "Standards"
+    ],
+    "tldr": "James Lansford, chair of the IEEE 802.11 Wireless Next Generation Standing Committee, told an IEEE Standards Association symposium on December 2 that work on Wi-Fi 9 started in July, with its criteria for standards development due to be finished in the spring. He expects a first draft in mid-2029 and final ratification in 2031, and said Wi-Fi 9 is meant to be the first generation 'based on AI from the get-go.' Discussions so far assume traffic closer to a 70/30 downlink/uplink split instead of 90/10, with tight limits on latency and jitter: 'We're trying to make Wi-Fi act like a piece of wire.'",
+    "riff": "Wi-Fi 8 routers are on shelves on a draft spec, Wi-Fi Alliance certification is still projected for January 2028 (per Wi-Fi NOW), and IEEE has already started Wi-Fi 9. The 70/30 uplink point is the story: AI, cameras and robots push data up, not down. That's the same uplink debate Dean Bubley and Dell'Oro have been writing about. Target use cases: teleoperation, remote surgery, AR, and matching private 5G reliability.",
+    "hook": "Wi-Fi 8 isn't certified yet and IEEE already started Wi-Fi 9: first draft 2029, done 2031, built for uplink",
+    "energy": 5,
+    "confirm": "Communications Daily is a paywalled trade report; the 2029/2031 dates are Lansford's expectations, not a published IEEE timeline. Check the IEEE 802.11 working group timeline before quoting dates as official."
+   },
+   {
+    "id": "cpuc-wireless-rules",
+    "title": "California PUC adopts new wireless service-quality rules for AT&T, T-Mobile and Verizon",
+    "source": "Communications Daily (CPUC release Dec 4)",
+    "published": "2026-12-07",
+    "url": "https://communicationsdaily.com/article/2026/12/07/cpuc-adopts-new-wireless-servicequality-rules-2612040041",
+    "tags": [
+     "Policy",
+     "Coverage maps",
+     "Carriers"
+    ],
+    "tldr": "The California Public Utilities Commission unanimously approved wireless service-quality rules on December 3. AT&T, T-Mobile and Verizon must report outages that cut off 911 (for example, at least 25% of customers in a ZIP code losing 911 for 30 minutes or more), network availability, and customer-service metrics such as how many callers reach an agent within 300 seconds, and must post coverage maps at -84, -100 and -113 dBm for indoor, in-vehicle and outdoor service. An earlier plan requiring 80% of calls answered by a person within 60 seconds, with fines, was dropped; AT&T and CTIA argued the maps violate the First Amendment.",
+    "riff": "A regulator is putting dBm thresholds on the carriers' coverage maps: -84 for indoor, -100 for in-car, -113 for outdoors. That's the conversation Wi-Fi people have about RSSI every day. Indoor coverage is exactly where Wi-Fi and neutral-host systems pick up the slack.",
+    "hook": "California will make carriers map coverage at -84, -100 and -113 dBm: indoor, in-car and outdoor",
+    "energy": 4,
+    "confirm": "Start date differs: Communications Daily says the changes take effect in January; the CPUC's Dec 4 release says reporting starts Jan. 1, 2028. Confirm with the CPUC decision before giving a date."
+   },
+   {
+    "id": "space42-amazon-leo",
+    "title": "Space42 and Amazon Leo unite to supply LEO broadband in the UAE",
+    "source": "Developing Telecoms",
+    "published": "2026-12-07",
+    "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21242-space42-and-amazon-leo-unite-to-supply-leo-broadband-in-the-uae.html",
+    "tags": [
+     "Satellite",
+     "Amazon Leo",
+     "LEO"
+    ],
+    "tldr": "UAE spacetech company Space42 and Amazon Leo announced on December 7 that Space42 will sell 'Space42 Connect, powered by Amazon Leo,' a broadband service for government, enterprise and residential customers across the UAE. Space42 will handle service delivery, customers and network operations under its own licence, using Amazon Leo's Ka-band constellation and its Leo Nano, Leo Pro and Leo Ultra terminals. Service is expected in Q4 2027.",
+    "riff": "Amazon Leo is going the wholesale route through a local operator in the Gulf, the same channel model Starlink uses with carriers in places like Vietnam. Pair with the Viettel/FPT item.",
+    "hook": "Amazon Leo heads to the UAE through Space42, with service due in Q4 2027",
+    "energy": 3,
+    "confirm": "Disclose on air: Drew was on the eero team (an Amazon company) until May 2026. Service date and regulatory approvals are the companies' plans, not confirmed launches."
+   },
+   {
+    "id": "ngmn-ai-energy",
+    "title": "Operators need to know full energy impact of AI use, warns NGMN",
+    "source": "Light Reading",
+    "published": "2026-12-07",
+    "url": "https://www.lightreading.com/sustainability/operators-need-to-know-full-energy-impact-of-ai-use-warns-ngmn",
+    "tags": [
+     "AI",
+     "Energy",
+     "Operators"
+    ],
+    "tldr": "A new NGMN publication says operators must weigh the full lifecycle energy cost of AI models, including training and inference, before adopting them in the network, to make sure AI saves more energy than it uses. It proposes a 'net energy impact' measure: energy saved by AI optimizations minus the total energy overhead of the AI. Project lead Marie-Laure Lamouroux of Orange and co-lead Rishikesh Chakraborty of Vodafone said that requires reliable data, transparent reporting, benchmarking and lifecycle assessments.",
+    "riff": "Everyone's selling AI-RAN and AI ops as a power saver. NGMN is saying: prove the net number. Same question applies to AI features in Wi-Fi controllers.",
+    "hook": "NGMN to operators: AI in the network has to save more energy than it burns. Show the net number.",
+    "energy": 3
+   },
+   {
+    "id": "telefonica-ericsson-core",
+    "title": "Telefónica Germany and Ericsson upgrade 5G core across Ericsson CNIS and AWS Outposts",
+    "source": "Telco Magazine",
+    "published": "2026-12-07",
+    "url": "https://telcomagazine.com/news/telefonica-germany-ericsson-upgrading-5g-core-for-35m-users",
+    "tags": [
+     "5G core",
+     "Ericsson",
+     "AWS",
+     "Europe"
+    ],
+    "tldr": "Ericsson will modernize Telefónica Germany's cloud-native 5G core, which serves 35 million subscribers, running core network functions across Ericsson's Cloud Native Infrastructure (CNIS) and Amazon's on-premises AWS Outposts. Ericsson calls it the world's first large-scale mobile broadband deployment of its 5G core spanning both in one operator network. The project includes a dedicated cloud-native core for Telefónica's enterprise customers to support services like network slicing, and a move to CNIS on Intel Xeon 6 to cut footprint and energy use.",
+    "riff": "A hyperscaler box inside a carrier's packet core, plus a dedicated core for business customers: this is how operators plan to sell slicing. Pairs with LG Uplus slicing.",
+    "hook": "Telefónica Germany runs its 5G core on Ericsson and AWS Outposts at once, for 35 million users",
+    "energy": 3,
+    "confirm": "'World's first' is Ericsson's claim. Disclose on air: Drew was on the eero team (an Amazon company) until May 2026. AWS is an Amazon business."
+   },
+   {
+    "id": "lguplus-slicing",
+    "title": "LG Uplus tests 5G network slicing for live baseball broadcast",
+    "source": "Chosun Biz",
+    "published": "2026-12-06",
+    "url": "https://biz.chosun.com/en/en-it/2026/12/06/WYGKF2ST75CRDCJCS26QIS2V6E/",
+    "tags": [
+     "5G SA",
+     "Network slicing",
+     "Venues"
+    ],
+    "tldr": "LG Uplus said it ran a field test of 5G standalone network slicing at the Korea-Japan Dream Players Game at Seoul's Gocheok Sky Dome on December 5, a week after launching commercial service on its nationwide 5G SA network on November 30. An umpire helmet camera and a mobile 'Ronin cam' sent live video to broadcaster SBS over a separate broadcast slice. The company says HD video stayed stable even as more than 10,000 fans drove up data use.",
+    "riff": "Stadiums are where Wi-Fi and cellular fight over uplink. Slicing a broadcast camera away from 10,000 phones is the pitch; it's LG Uplus's own claim, with no numbers released.",
+    "hook": "LG Uplus put an umpire's helmet cam on its own 5G slice while 10,000 fans hammered the network",
+    "energy": 3,
+    "confirm": "Performance claims are LG Uplus's; no throughput or latency figures were published."
+   },
+   {
+    "id": "viettel-starlink",
+    "title": "Viettel, FPT Telecom roll out Starlink services in Vietnam",
+    "source": "Light Reading",
+    "published": "2026-12-03",
+    "url": "https://www.lightreading.com/satellite/viettel-fpt-telecom-roll-out-starlink-internet-services-in-vietnam",
+    "tags": [
+     "Satellite",
+     "Starlink",
+     "Asia"
+    ],
+    "tldr": "Vietnamese operators Viettel Telecom and FPT Telecom have both launched commercial Starlink broadband. Viettel announced it publicly in late November, pitching remote areas and maritime/offshore businesses as primary or backup links, while FPT rolled it out quietly through its enterprise unit in October and November. Starlink went direct-to-consumer in Vietnam in August 2026 under a five-year pilot capped at 600,000 subscribers through 2030.",
+    "riff": "Carriers reselling Starlink as backup is the trend: satellite as a feature of the operator, not a rival to it.",
+    "hook": "Vietnam's biggest carriers now resell Starlink, under a pilot capped at 600,000 users",
+    "energy": 2
+   },
+   {
+    "id": "tplink-deco-be68",
+    "title": "TP-Link security advisory: authenticated OS command injection in Deco BE68 (CVE-2026-85785)",
+    "source": "TP-Link",
+    "published": "2026-12-03",
+    "url": "https://www.tp-link.com/us/support/faq/5427/",
+    "tags": [
+     "Security",
+     "Mesh Wi-Fi",
+     "Firmware"
+    ],
+    "tldr": "TP-Link published an advisory for its Deco BE68 v1 Wi-Fi 7 mesh system: an OS command injection flaw in the internal management API lets an attacker on the LAN who already has admin credentials run shell commands as root. TP-Link says exploitation needs LAN access and valid management credentials, and recommends applying its firmware update.",
+    "riff": "Low risk because the attacker needs to be on your LAN with the admin password, but 'root on your mesh' is still a firmware-update reminder for listeners. Ties back to Sunday's GL.iNet story.",
+    "hook": "TP-Link patches a root-level bug in Deco BE68 mesh; needs LAN access and the admin password",
+    "energy": 2,
+    "confirm": "Disclose on air: Drew was on the eero team (a competing mesh brand) until May 2026. TP-Link's advisory doesn't list a numeric CVSS score in the text we read, only the vector."
+   }
+  ],
+  "networking": [
+   {
+    "id": "marvell-q3-fy27",
+    "title": "Marvell reports Q3 FY2027 results, raises FY2028 outlook on AI optics demand",
+    "source": "Marvell (press release)",
+    "published": "2026-12-01",
+    "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+    "tags": [
+     "Optics",
+     "AI networking",
+     "Silicon"
+    ],
+    "tldr": "Marvell reported record Q3 revenue of $3.155 billion, up 52% year over year, with data center revenue up 75%; CEO Matt Murphy said data center revenue should more than double year over year next quarter and raised the fiscal 2028 outlook again. Marvell filed its S-4 for the all-stock Lumentum acquisition (lasers, transceivers, optical circuit switching) and aims to close by the end of calendar 2027. Futurum's analysis puts the FY28 outlook above $22 billion and says Marvell moved engineers from UALink switches to Ethernet after its leading customers chose Ethernet.",
+    "riff": "The AI build is turning into an optics build: 1.6T links and optics moving inside the rack. The Ethernet-over-UALink detail matters for anyone betting on Ethernet everywhere.",
+    "hook": "Marvell's data center sales jumped 75% as AI pushes optics inside the rack",
+    "energy": 3,
+    "confirm": "The '$22B+' FY28 figure and the UALink-to-Ethernet detail come from Futurum's write-up (from Freddy's Futurum Weekly lead), not Marvell's release, which says only that it is raising the outlook. Confirm against Marvell's earnings call before quoting."
+   },
+   {
+    "id": "f5-zenity",
+    "title": "F5 to acquire Zenity for $700M, extending security enforcement to AI agents",
+    "source": "Converge Digest",
+    "published": "2026-12-06",
+    "url": "https://convergedigest.com/f5-to-acquire-zenity-for-700-million-ai-agent-security/",
+    "tags": [
+     "Security",
+     "AI agents",
+     "M&A"
+    ],
+    "tldr": "F5 announced on December 3 that it will buy Zenity for about $700 million plus employee retention equity, with closing expected in F5's fiscal Q2 2027. Zenity discovers, monitors and controls AI agents across SaaS, endpoints and cloud; F5 plans to combine that with its inline application and API enforcement to judge whether an agent's action fits its intended task, not just whether it's permitted. It follows F5's $180 million CalypsoAI deal in 2025.",
+    "riff": "Agents use real credentials and real APIs, so 'allowed' isn't the same as 'should.' Networking vendors want the control point. Pairs with the Futurum 'AI is forcing network security to evolve' theme.",
+    "hook": "F5 pays about $700M for Zenity to police what AI agents do on the network",
+    "energy": 3
+   },
+   {
+    "id": "ipinfusion-ocnos71",
+    "title": "IP Infusion claims lossless congestion control for 800G AI fabrics in OcNOS 7.1",
+    "source": "Converge Digest",
+    "published": "2026-12-06",
+    "url": "https://convergedigest.com/ip-infusion-ocnos-7-1-800g-ai-fabrics-evpn/",
+    "tags": [
+     "Data center",
+     "Open networking",
+     "800G"
+    ],
+    "tldr": "IP Infusion's OcNOS 7.1, generally available since December 1, extends Priority Flow Control and ECN over VXLAN to Broadcom Tomahawk 5 switches with 800G ports for RoCEv2 GPU traffic, and adds latency-based ECN and fabric-wide load balancing. It's qualified on the Edgecore AIS800-64O (51.2 Tbps, 64 x 800G), and adds VXLAN-to-MPLS EVPN service stitching and MACsec on some Broadcom platforms.",
+    "riff": "Disaggregated NOS on white-box 800G is how neoclouds avoid big-vendor lock-in. Quick nerd item.",
+    "hook": "Open-source-style NOS meets 800G AI fabrics: IP Infusion brings lossless Ethernet to Tomahawk 5",
+    "energy": 2,
+    "confirm": "'Lossless' is IP Infusion's claim; no independent test results were cited."
+   },
+   {
+    "id": "zayo-mofn",
+    "title": "Zayo targets flexible managed optical networks for AI builders",
+    "source": "Converge Digest",
+    "published": "2026-12-06",
+    "url": "https://convergedigest.com/zayo-flexible-mofn-managed-optical-networks-ai/",
+    "tags": [
+     "Fiber",
+     "Optical",
+     "AI infrastructure"
+    ],
+    "tldr": "Zayo introduced its Flexible Managed Optical Fiber Network on December 4: a dedicated Layer 1 optical network that Zayo designs, deploys and runs for neoclouds, hyperscalers and enterprises, between buying wavelengths and running dark fiber yourself. Long-haul customers can opt for build-operate-transfer. Zayo cites more than 210,000 route miles and connections to more than 1,400 on-net data centers, and works with Ciena.",
+    "riff": "Neoclouds can buy GPUs fast; building an optical team is slower. Managed private fiber fills that gap.",
+    "hook": "Zayo will build and run a private optical network for you, then hand it over if you want",
+    "energy": 2
+   },
+   {
+    "id": "openreach-abuse",
+    "title": "Openreach reports 17% rise in abuse against its engineers",
+    "source": "Light Reading (Eurobites)",
+    "published": "2026-12-07",
+    "url": "https://www.lightreading.com/fttx/eurobites-openreach-highlights-growing-engineer-abuse-problem",
+    "tags": [
+     "Broadband",
+     "Field workforce",
+     "UK"
+    ],
+    "tldr": "Openreach says attacks on its field and office engineers rolling out the UK's largest broadband network rose 17% year over year, with around 230 incidents reported between April and December, from verbal abuse to engineers being driven at by cars, threatened with knives and having vans vandalized. It's backing the Institute of Customer Service's 'Service With Respect' campaign and introduced a personal safety app earlier this year.",
+    "riff": "Shout-out to the installers and tower climbers. Fiber builds depend on people in the field; worth a moment on the show.",
+    "hook": "Openreach engineers face knives and cars on the job: abuse is up 17% this year",
+    "energy": 2
+   },
+   {
+    "id": "buildout-bead-dec4",
+    "title": "The Buildout: Frontier signs BEAD award in Indiana; New Mexico co-ops sign theirs",
+    "source": "Light Reading",
+    "published": "2026-12-04",
+    "url": "https://www.lightreading.com/broadband/the-buildout-frontier-internet-signs-bead-award-in-indiana",
+    "tags": [
+     "BEAD",
+     "Fiber",
+     "Fixed wireless"
+    ],
+    "tldr": "Indiana's broadband office says Frontier (now owned by Verizon) signed a BEAD subgrant of nearly $2 million, plus more than $2 million in matching funds, for fiber to over 1,900 locations, and is finalizing agreements with 24 more providers. In New Mexico, Valley Telephone Cooperative ($6.9 million: 13 miles of fiber and seven fixed wireless tower upgrades for 85 locations) and Leaco Rural Telephone Cooperative ($1 million: 125 miles of fiber for 299 locations) signed awards.",
+    "riff": "BEAD money is finally turning into signed contracts, and fixed wireless tower upgrades are in the mix.",
+    "hook": "BEAD contracts are getting signed: Frontier in Indiana, co-ops in New Mexico, fixed wireless included",
+    "energy": 2
+   }
+  ],
+  "tech": [
+   {
+    "id": "tesla-spacex-off",
+    "title": "Tesla and SpaceX give up on their mega merger",
+    "source": "The Verge",
+    "published": "2026-12-07",
+    "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger",
+    "tags": [
+     "SpaceX",
+     "Tesla",
+     "Business"
+    ],
+    "tldr": "Tesla and SpaceX have ended talks on a possible merger, so Elon Musk's companies stay separate for now. Musk had called a merger 'a good idea' but said the required shareholder approval was 'a high hurdle'; special committees at both companies had been negotiating terms without him. Musk hadn't commented publicly on the collapse.",
+    "riff": "Wireless angle: Dell'Oro's Jeff Heynen just wrote that he expects Tesla/Starlink loyalty bundles eventually. No merger doesn't rule that out; watch the Starlink Mobile network plans.",
+    "hook": "The Tesla-SpaceX merger is off. Does a Starlink-in-every-Tesla bundle still happen?",
+    "energy": 4
+   },
+   {
+    "id": "exchange-zero-day",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "source": "BleepingComputer",
+    "published": "2026-12-07",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "tags": [
+     "Security",
+     "Microsoft",
+     "Zero-day"
+    ],
+    "tldr": "On Sunday Microsoft shared mitigations for an exploited Exchange Server zero-day (CVE-2026-145693), a spoofing/XSS flaw that runs JavaScript when a user opens a crafted email in Outlook Web Access. It affects Exchange Server Subscription Edition; unsupported Exchange 2016 and 2019 are also vulnerable and won't be patched. There's no security update yet; the Exchange Emergency Mitigation Service applies the fix automatically on Exchange SE.",
+    "riff": "Quick PSA for listeners who run on-prem mail: make sure EEMS is on.",
+    "hook": "Exchange zero-day under attack and no patch yet; Microsoft's emergency mitigation is the fix for now",
+    "energy": 3
+   },
+   {
+    "id": "azure-apim-kev",
+    "title": "CISA warns of actively exploited Microsoft Azure API Management vulnerability",
+    "source": "BleepingComputer",
+    "published": "2026-12-07",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+    "tags": [
+     "Security",
+     "Cloud",
+     "CISA"
+    ],
+    "tldr": "CISA added an Azure API Management flaw (CVE-2026-139934) to its exploited-vulnerabilities catalog on Friday and gave federal agencies until December 7 to secure systems. Microsoft mitigated it in late November after it was used to steal secrets from APIM Classic instances, and Norway's NSM said attackers used it against energy companies including Equinor and Skagerak Energi. Customers are told to rotate credentials that may have been exposed.",
+    "riff": "Microsoft fixed the cloud side, but stolen keys stay stolen until you rotate them.",
+    "hook": "Azure API keys stolen in the wild: Microsoft fixed the flaw, but you still need to rotate secrets",
+    "energy": 2
+   },
+   {
+    "id": "teamviewer-rce",
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "source": "BleepingComputer",
+    "published": "2026-12-07",
+    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "tags": [
+     "Security",
+     "Remote access"
+    ],
+    "tldr": "TeamViewer told customers on Monday to patch a maximum-severity vulnerability chain (CVE-2026-125690) in TeamViewer Remote, Tensor and ONE that lets unauthenticated attackers run code over the network without user interaction. It says there's no evidence of exploitation and no public proof-of-concept. As a stopgap, unpatched devices now accept connections only from partners that have connected before.",
+    "riff": "Every IT person and every family tech support hero has TeamViewer somewhere. Patch today.",
+    "hook": "TeamViewer's max-severity remote-code bug: patch now, before someone writes the exploit",
+    "energy": 3
+   },
+   {
+    "id": "apple-agent-store",
+    "title": "Apple could build an App Store for AI agents (report)",
+    "source": "The Verge",
+    "published": "2026-12-06",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "tags": [
+     "Apple",
+     "AI agents"
+    ],
+    "tldr": "Citing Bloomberg's Mark Gurman, The Verge reports Apple may go beyond an App Store section for Siri extensions and have apps ship with their own AI agents that Siri can hook into. Gurman calls it a 'legacy approach to software' and points to the HomeView's iOS/tvOS/CarPlay mashup as an example of Apple not being forward-thinking enough.",
+    "riff": "If agents become the interface, the home hub matters, and so does the home network it sits on.",
+    "hook": "Report: Apple may let apps ship their own AI agents for Siri to call",
+    "energy": 1,
+    "confirm": "This is Bloomberg reporting via The Verge; Apple hasn't announced anything."
+   }
+  ],
+  "community": [
+   {
+    "id": "waves-ai0013",
+    "title": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+    "source": "Waves / The Wireless Podcast (Buzzsprout)",
+    "published": "2026-12-01",
+    "url": "https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail-telepost-ai",
+    "tags": [
+     "Show"
+    ],
+    "tldr": "Still the newest episode in the Buzzsprout feed as of December 7, 2026 (published December 1): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.",
+    "riff": "Callback: public Wi-Fi needs an ops budget, not just a ribbon cutting. Listen at thewirelesspodcast.com or YouTube @WirelessNerd.",
+    "hook": "Latest episode: Hidalgo County's free Wi-Fi went dark. Who pays for the long tail?",
+    "energy": 2
+   }
+  ]
+ },
+ "rundown": [
+  {
+   "letter": "A",
+   "title": "Cold open",
+   "minutes": 1,
+   "notes": "Hook from the lead: Wi-Fi 8 isn't certified and Wi-Fi 9 work already started."
+  },
+  {
+   "letter": "B",
+   "title": "Lead story",
+   "minutes": 6,
+   "section": "lead",
+   "notes": "Wi-Fi 9 timeline (draft 2029, done 2031) and the 70/30 uplink shift; tie to Bubley/Dell'Oro uplink talk."
+  },
+  {
+   "letter": "C",
+   "title": "Wireless & Wi-Fi",
+   "minutes": 8,
+   "section": "wireless",
+   "picks": 4,
+   "notes": "CPUC dBm coverage maps, Amazon Leo via Space42 (disclose eero/Amazon tie), NGMN AI energy, LG Uplus slicing."
+  },
+  {
+   "letter": "D",
+   "title": "Networking tech",
+   "minutes": 5,
+   "section": "networking",
+   "picks": 3,
+   "notes": "Marvell optics (Futurum lead), F5 buys Zenity, Openreach engineer abuse."
+  },
+  {
+   "letter": "E",
+   "title": "Overall tech",
+   "minutes": 4,
+   "section": "tech",
+   "picks": 2,
+   "notes": "Tesla-SpaceX merger off (Starlink bundle angle), TeamViewer/Exchange patch PSA."
+  },
+  {
+   "letter": "F",
+   "title": "Community & close",
+   "minutes": 1,
+   "section": "community",
+   "picks": 1,
+   "notes": "AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd."
+  }
+ ],
+ "gaps": [
+  "Analyst watch: new items from Dean Bubley (Dec 7 post on AI search and misinformation, Dec 5 smartphone form-factor share) and Dell'Oro (Jeff Heynen's 'Broadband in 2027' article in SCTE Broadband Journal, posted Dec 4). Nothing new from Gartner (wired/wireless LAN) or Adlane Fellah. waves.py has no custom section, so the Analyst section is in the Drive doc and email only.",
+  "Adlane Fellah's LinkedIn profile returned HTTP 429 from the box; the Maravedis company page showed nothing after Dec 4.",
+  "Fierce Network, Mobile World Live, Telecompetitor, Space42 and Ericsson's newsroom block the box (403); those stories were read through other outlets.",
+  "This week: oppositions to SpaceX's 800 MHz Grain purchase are due Dec 8 (covered Dec 4), and NTIA's Spectrum Policy Symposium is Thursday, Dec 10, where its 7 GHz study is expected (per Broadband Breakfast, Nov 3).",
+  "Leads: from Freddy's Futurum Weekly (Dec 5) note, Marvell Q3 was verified against Marvell's release and used. Skipped: NSA post-quantum advisory (already covered Dec 4-6), HPE + Equinix (a Nov 4 vendor presentation at Futurum's own Field Day, not new news), Futurum's re:Invent podcast picks (AWS networking covered Dec 6; secondhand picks), Futurum Predict 2027 (event promo)."
+ ]
+}
