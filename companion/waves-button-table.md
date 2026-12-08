@@ -12,9 +12,9 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story | Work on Wi-Fi 9 starting but will take years to complete: IEEE speaker / Communications Daily · CONFIRM BEFORE AIR |
-| 2 | C | Wireless & Wi-Fi | GL.iNet admits using reverse shells on routers during breach response / BleepingComputer · CONFIRM BEFORE AIR |
-| 3 | D | Networking tech | RETN faces 'unprecedented' ban on US operations / Light Reading · CONFIRM BEFORE AIR |
+| 1 | B | Lead story | Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum / Light Reading (Verizon release) · CONFIRM BEFORE AIR |
+| 2 | C | Wireless & Wi-Fi | WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs / Dell'Oro Group · CONFIRM BEFORE AIR |
+| 3 | D | Networking tech | FCC weighs limits on E-Rate discounts used by schools and libraries / Gulf Coast reporting via rhcjcnews.com · CONFIRM BEFORE AIR |
 | 4 | E | Overall tech | Anthropic, OpenAI confirm flaws in cryptography securing the internet / BleepingComputer · CONFIRM BEFORE AIR |
 | 5 | F | Community & close | 11th WiFi NOW Awards finalists announced / Wi-Fi NOW · CONFIRM BEFORE AIR |
 
