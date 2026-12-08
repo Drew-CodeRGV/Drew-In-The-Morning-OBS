@@ -255,7 +255,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_headline",
-                      "value": "Work on Wi-Fi 9 starting but will take years to complete: IEEE speaker"
+                      "value": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum"
                     },
                     "delay": 0
                   },
@@ -265,7 +265,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_chyron",
-                      "value": "Work on Wi-Fi 9 starting but will take years to complete: IEEE speaker\nCommunications Daily \u00b7 CONFIRM BEFORE AIR"
+                      "value": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum\nLight Reading (Verizon release) \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 0
                   },
@@ -285,7 +285,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Chyron",
-                      "text": "Work on Wi-Fi 9 starting but will take years to complete: IEEE speaker\nCommunications Daily \u00b7 CONFIRM BEFORE AIR"
+                      "text": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum\nLight Reading (Verizon release) \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 10
                   },
@@ -295,7 +295,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Headline",
-                      "text": "Work on Wi-Fi 9 starting but will take years to complete: IEEE speaker"
+                      "text": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum"
                     },
                     "delay": 10
                   },
@@ -421,7 +421,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_headline",
-                      "value": "GL.iNet admits using reverse shells on routers during breach response"
+                      "value": "WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs"
                     },
                     "delay": 0
                   },
@@ -431,7 +431,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_chyron",
-                      "value": "GL.iNet admits using reverse shells on routers during breach response\nBleepingComputer \u00b7 CONFIRM BEFORE AIR"
+                      "value": "WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\nDell'Oro Group \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 0
                   },
@@ -451,7 +451,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Chyron",
-                      "text": "GL.iNet admits using reverse shells on routers during breach response\nBleepingComputer \u00b7 CONFIRM BEFORE AIR"
+                      "text": "WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\nDell'Oro Group \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 10
                   },
@@ -461,7 +461,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Headline",
-                      "text": "GL.iNet admits using reverse shells on routers during breach response"
+                      "text": "WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs"
                     },
                     "delay": 10
                   },
@@ -587,7 +587,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_headline",
-                      "value": "RETN faces 'unprecedented' ban on US operations"
+                      "value": "FCC weighs limits on E-Rate discounts used by schools and libraries"
                     },
                     "delay": 0
                   },
@@ -597,7 +597,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_chyron",
-                      "value": "RETN faces 'unprecedented' ban on US operations\nLight Reading \u00b7 CONFIRM BEFORE AIR"
+                      "value": "FCC weighs limits on E-Rate discounts used by schools and libraries\nGulf Coast reporting via rhcjcnews.com \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 0
                   },
@@ -617,7 +617,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Chyron",
-                      "text": "RETN faces 'unprecedented' ban on US operations\nLight Reading \u00b7 CONFIRM BEFORE AIR"
+                      "text": "FCC weighs limits on E-Rate discounts used by schools and libraries\nGulf Coast reporting via rhcjcnews.com \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 10
                   },
@@ -627,7 +627,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Headline",
-                      "text": "RETN faces 'unprecedented' ban on US operations"
+                      "text": "FCC weighs limits on E-Rate discounts used by schools and libraries"
                     },
                     "delay": 10
                   },
@@ -1200,7 +1200,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_headline",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Work on Wi-Fi 9 starting but will take years to complete: IEEE speaker\" : ($(internal:custom_waves_block_index) == 2 ? \"GL.iNet admits using reverse shells on routers during breach response\" : ($(internal:custom_waves_block_index) == 3 ? \"RETN faces 'unprecedented' ban on US operations\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\" : \"11th WiFi NOW Awards finalists announced\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum\" : ($(internal:custom_waves_block_index) == 2 ? \"WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\" : \"11th WiFi NOW Awards finalists announced\")))))"
                     },
                     "delay": 30
                   },
@@ -1210,7 +1210,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_chyron",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Work on Wi-Fi 9 starting but will take years to complete: IEEE speaker\\nCommunications Daily \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"GL.iNet admits using reverse shells on routers during breach response\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"RETN faces 'unprecedented' ban on US operations\\nLight Reading \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"11th WiFi NOW Awards finalists announced\\nWi-Fi NOW \u00b7 CONFIRM BEFORE AIR\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum\\nLight Reading (Verizon release) \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\\nDell'Oro Group \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\\nGulf Coast reporting via rhcjcnews.com \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"11th WiFi NOW Awards finalists announced\\nWi-Fi NOW \u00b7 CONFIRM BEFORE AIR\")))))"
                     },
                     "delay": 30
                   },
@@ -1350,7 +1350,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_headline",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Work on Wi-Fi 9 starting but will take years to complete: IEEE speaker\" : ($(internal:custom_waves_block_index) == 2 ? \"GL.iNet admits using reverse shells on routers during breach response\" : ($(internal:custom_waves_block_index) == 3 ? \"RETN faces 'unprecedented' ban on US operations\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\" : \"11th WiFi NOW Awards finalists announced\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum\" : ($(internal:custom_waves_block_index) == 2 ? \"WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\" : \"11th WiFi NOW Awards finalists announced\")))))"
                     },
                     "delay": 30
                   },
@@ -1360,7 +1360,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_chyron",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Work on Wi-Fi 9 starting but will take years to complete: IEEE speaker\\nCommunications Daily \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"GL.iNet admits using reverse shells on routers during breach response\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"RETN faces 'unprecedented' ban on US operations\\nLight Reading \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"11th WiFi NOW Awards finalists announced\\nWi-Fi NOW \u00b7 CONFIRM BEFORE AIR\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum\\nLight Reading (Verizon release) \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\\nDell'Oro Group \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\\nGulf Coast reporting via rhcjcnews.com \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"11th WiFi NOW Awards finalists announced\\nWi-Fi NOW \u00b7 CONFIRM BEFORE AIR\")))))"
                     },
                     "delay": 30
                   },

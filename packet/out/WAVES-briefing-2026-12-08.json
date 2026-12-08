@@ -1,0 +1,721 @@
+{
+  "meta": {
+    "date": "2026-12-08",
+    "sample": false,
+    "kicker": "Daily tech briefing",
+    "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-08)",
+    "note": "Stories are Dec 3 to Dec 8, 2026; every page was opened and its date checked. Stories already in the Dec 4-7 packets were not repeated.",
+    "program": "waves",
+    "dateLabel": "Tuesday, December 8, 2026",
+    "emailSubject": "Waves: Daily tech briefing, Tuesday, December 8, 2026",
+    "emailTo": "drew@drewlentz.com",
+    "fileStem": "WAVES-briefing-2026-12-08"
+  },
+  "lead": "verizon-fidium-array",
+  "sections": {
+    "wireless": [
+      {
+        "id": "verizon-fidium-array",
+        "title": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum",
+        "source": "Light Reading (Verizon release)",
+        "published": "2026-12-07",
+        "url": "https://www.lightreading.com/fttx/verizon-splashes-6-5b-on-fidium-and-1-5b-on-array-spectrum",
+        "tags": [
+          "Verizon",
+          "Spectrum",
+          "Fiber",
+          "Convergence"
+        ],
+        "links": [
+          {
+            "label": "Broadband Breakfast: CEO says close in late 2027 or early 2028",
+            "url": "https://broadbandbreakfast.com/verizon-to-spend-8-billion-on-fidium-arrays-c-band-licenses/"
+          }
+        ],
+        "tldr": "Verizon announced definitive agreements on December 7 to buy fiber provider Fidium for about $6.5 billion (adding about 2 million fiber premises) and mid-band spectrum licenses in 98 markets from Array Digital Infrastructure for $1.5 billion, about $0.92 per MHz-POP, taking its national average low- and mid-band holdings to 305 MHz. CEO Dan Schulman told a UBS conference he expects the deals to close in late 2027 or early 2028 and plans to grow Fidium to 2.5 to 3 million passings; he said Verizon would be 'pretty measured' in next year's upper C-band auction. Both deals need regulatory approval.",
+        "riff": "Eight billion dollars on one day, split between glass and airwaves. That's the convergence playbook: fiber to the home, mid-band to the phone, one bill. It also tells you what Verizon thinks of fixed wireless as a long-term substitute for fiber. Watch the upper C-band comment: buying spectrum now from Array may mean less spent at auction.",
+        "hook": "Verizon drops $8B in a day: $6.5B for Fidium fiber, $1.5B for Array's mid-band spectrum in 98 markets",
+        "energy": 5,
+        "confirm": "Broadband Breakfast calls the Array licenses C-band; Verizon's release says mid-band. Check the band before saying 'C-band' on air."
+      },
+      {
+        "id": "delloro-wlan-3q26",
+        "title": "WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs",
+        "source": "Dell'Oro Group",
+        "published": "2026-12-08",
+        "url": "https://www.delloro.com/newsroom/wlan-market-record-revenue-3q-2026/",
+        "tags": [
+          "WLAN",
+          "Wi-Fi 7",
+          "Wi-Fi 8",
+          "Market data"
+        ],
+        "links": [
+          {
+            "label": "Dell'Oro LinkedIn post",
+            "url": "https://www.linkedin.com/posts/delloro-group_wlan-wifi7-wifi8-activity-7536052001437122560-1viW"
+          }
+        ],
+        "tldr": "Dell'Oro says enterprise access point shipments topped 10 million for the second quarter in a row in 3Q 2026 despite list-price increases, pushing WLAN revenue to its highest quarterly level ever. Siân Morgan says Wi-Fi 7 passed 50% of indoor AP shipments and expects Wi-Fi 7 revenue to grow more than 40% in 2027, with early Wi-Fi 8 APs arriving at the end of 2027. Growth was broad across regions, including China; public cloud-managed growth was dampened by Huawei and Ubiquiti WLAN sales.",
+        "riff": "Prices went up and people bought more access points anyway. Wi-Fi 7 is now the default enterprise purchase, and Wi-Fi 8 enterprise gear is a 2027 holiday story at the earliest. Pair with Compex's Wi-Fi 8 dev boards: the silicon is here, the enterprise refresh isn't.",
+        "hook": "Record WLAN quarter: 10M+ APs shipped at higher prices, and Wi-Fi 7 is now over half of indoor AP shipments",
+        "energy": 5,
+        "confirm": "All figures are Dell'Oro's (paid report; only the press release is public)."
+      },
+      {
+        "id": "verizon-meta-charm",
+        "title": "Verizon goes on Charm offensive with 5G for Meta's personal AI agent",
+        "source": "Light Reading",
+        "published": "2026-12-07",
+        "url": "https://www.lightreading.com/5g/verizon-goes-on-charm-offensive-with-5g-for-meta-s-personal-ai-agent",
+        "tags": [
+          "5G RedCap",
+          "AI devices",
+          "Verizon",
+          "Meta"
+        ],
+        "tldr": "Verizon is the network partner for Meta's Muse Charm, a pocket-sized, keychain-like device for Meta's Muse AI agent launched last week. It has front and back cameras, microphone and speakers, and Wi-Fi, 5G RedCap and Bluetooth; it costs $299 and includes 12 months of Verizon 5G, after which a subscription is required. Verizon CTO Yago Tenorio sees such 'proactive AI wearables' driving demand for more uplink capacity in 5G and later 6G.",
+        "riff": "A $299 AI trinket with a cellular radio is exactly the uplink story Wi-Fi 9 and 6G people keep talking about: cameras and mics pushing data up. RedCap finally has a consumer poster child. Ask: does it fall back to Wi-Fi at home?",
+        "hook": "Meta's $299 Muse Charm AI gadget ships with a year of Verizon 5G RedCap. Uplink is the point.",
+        "energy": 4,
+        "confirm": "Disclose on air: Drew worked on OpenWiFi at Meta Connectivity. Device availability is limited per Light Reading."
+      },
+      {
+        "id": "compex-wifi8-boards",
+        "title": "Compex launches Qualcomm IPQ9670 and IPQ5210 Wi-Fi 8 reference boards",
+        "source": "CNX Software",
+        "published": "2026-12-08",
+        "url": "https://www.cnx-software.com/2026/12/08/qualcomm-ipq9670-or-ipq5210-embedded-networking-boards-target-wi-fi-8-applications-feature-10gbe-and-2-5gbe-rj45-ports/",
+        "tags": [
+          "Wi-Fi 8",
+          "Qualcomm",
+          "OpenWrt",
+          "Dev boards"
+        ],
+        "tldr": "Compex Systems launched two Wi-Fi 8 reference boards: the AP.JU01.1 on Qualcomm's IPQ9670 (Dragonwing NPro A8 Elite) with 4GB DDR5, two 10GbE and four 2.5GbE ports, and the lower-cost AP.HM03.4 on the IPQ5210 with one 10GbE and five 2.5GbE ports. Wi-Fi 8 radios plug in as M.2 modules based on Qualcomm QCN9575/QCN5575 chips, single-band 5x5 for 2.4, 5 or 6 GHz. Compex mentions OpenWrt 24.10 support; engineering samples are available, pricing isn't public.",
+        "riff": "This is where the next wave of routers and enterprise APs gets built: dev boards with an OpenWrt fork. Good tie-in for the open-source crowd and the OpenWiFi/OpenLAN move to WBA.",
+        "hook": "Wi-Fi 8 dev boards with 10GbE and OpenWrt are sampling now. The next routers start here.",
+        "energy": 3,
+        "confirm": "Specs from CNX Software's write-up of Compex's announcement; OpenWrt support is likely a vendor fork per CNX. Disclose on air: Drew worked on OpenWiFi at Meta Connectivity. (OpenWiFi mention)."
+      },
+      {
+        "id": "spacex-grain-oppositions",
+        "title": "SpaceX is buying its way into wireless; Grain 800 MHz oppositions due today",
+        "source": "SatNews",
+        "published": "2026-12-08",
+        "url": "https://satnews.com/2026/12/08/spacex-is-buying-its-way-into-wireless-carriers-say-few-will-pay-for-satellite-service/",
+        "tags": [
+          "SpaceX",
+          "Spectrum",
+          "FCC",
+          "D2D"
+        ],
+        "links": [
+          {
+            "label": "Fierce: groups petition FCC to deny (Dec 3)",
+            "url": "https://www.fierce-network.com/wireless/groups-petition-fcc-deny-spacexs-800-mhz-spectrum-acquisition-grain"
+          }
+        ],
+        "tldr": "SatNews tallies SpaceX's spectrum buying: EchoStar's AWS-4 and H-block for about $17 billion, EchoStar's unpaired AWS-3 for about $2.6 billion in stock, and now Grain's 800 MHz licenses (up to 14 MHz paired, nationwide), which Grain got from T-Mobile in August for $2.9 billion plus 600 MHz spectrum. Under the FCC notice, petitions to deny were due Dec. 1, oppositions are due Dec. 8 and replies Dec. 15. Analyst Tim Farrar says carriers have concluded few people will pay for direct-to-device service, which points SpaceX toward selling whole phone plans.",
+        "riff": "Today is the opposition deadline on the Grain deal. AT&T has already raised spectrum-warehousing concerns (covered Dec 4). The bigger read: SpaceX isn't building a satellite add-on, it's assembling a carrier.",
+        "hook": "SpaceX has spent ~$20B on spectrum and wants Grain's 800 MHz too. Oppositions are due at the FCC today.",
+        "energy": 4,
+        "confirm": "SatNews says replies are due Dec. 15; another tracker says Dec. 16. SatNews says no price was disclosed for Grain while Fierce cites an estimated $8B. Don't quote a price as fact."
+      },
+      {
+        "id": "fritz-ai-scans",
+        "title": "FRITZ! says AI scans flagged 5,000+ findings in FRITZ!OS; not all are vulnerabilities",
+        "source": "heise online / FRITZ!",
+        "published": "2026-12-03",
+        "url": "https://www.heise.de/en/news/Fritz-AI-finds-5-000-issues-in-FritzOS-11547763.html",
+        "tags": [
+          "Router security",
+          "AI",
+          "CPE"
+        ],
+        "links": [
+          {
+            "label": "FRITZ! press release",
+            "url": "https://about.fritz.com/en/press/press-releases/2026/12/fritz-expands-its-security-concept-to-include-ai-based-scans-for-fritzos"
+          }
+        ],
+        "tldr": "FRITZ! (formerly AVM) says AI-based security scans of FRITZ!OS have produced more than 5,000 'findings', a number CEO Jan Oetjen first cited in mid-November. The company says not every finding is a vulnerability; each is reviewed by hand and fixed by update where needed, and the current FRITZ!OS already includes all relevant fixes. It combines cloud frontier models (Claude Mythos coming soon) with GLM 5.3 and local models on its own hardware, and FRITZ!OS 8.50 closes many of the issues.",
+        "riff": "Every router vendor will have a number like this soon. 5,000 findings sounds scary, but the real questions are how many were exploitable and how fast fixes reach boxes in the field. Pair with last week's GL.iNet and TP-Link stories.",
+        "hook": "AI scanned a popular router OS and flagged 5,000+ issues. FRITZ! says the fixes are already shipping.",
+        "energy": 3,
+        "confirm": "From Freddy's newsletter lead (Telecompaper, Dec 4); verified at heise and FRITZ!'s own release. The release is undated; heise dates it Dec 3. FRITZ! hasn't said how many findings were real vulnerabilities. Disclose: FRITZ!Box competes with eero (Drew was on the eero team until May 2026)."
+      },
+      {
+        "id": "dish-settlements",
+        "title": "Dish Wireless' $804M in settlements still leave out Crown Castle",
+        "source": "Light Reading",
+        "published": "2026-12-07",
+        "url": "https://www.lightreading.com/regulatory-politics/dish-wireless-804m-in-settlements-reach-american-tower-comcast-and-spectrum-but-not-crown-castle",
+        "tags": [
+          "Dish",
+          "Towers",
+          "Bankruptcy"
+        ],
+        "tldr": "Dish Wireless agreed on December 4 to pay $804 million, about 29 cents on the dollar, to settle claims from 40 tower, fiber and facility creditors, including American Tower, Comcast and Spectrum, who had claimed about $2.74 billion. Crown Castle is still not part of a deal. Dish had argued it was excused from tower and infrastructure payments because EchoStar was 'forced' to sell spectrum to AT&T and SpaceX; most partners said the sales were voluntary.",
+        "riff": "The fourth-carrier dream ends in tower leases settled at 29 cents on the dollar. That spectrum is now the same spectrum SpaceX is building around.",
+        "hook": "Dish settles $2.7B in tower and fiber claims for $804M, about 29 cents on the dollar. Crown Castle still holds out.",
+        "energy": 3
+      },
+      {
+        "id": "telefonica-nokia-core",
+        "title": "Nokia loses at Telefónica Germany in 5G core as Ericsson wins",
+        "source": "Light Reading",
+        "published": "2026-12-08",
+        "url": "https://www.lightreading.com/mobile-core/nokia-loses-at-telef-nica-germany-in-5g-core-as-ericsson-wins",
+        "tags": [
+          "5G core",
+          "Nokia",
+          "Ericsson",
+          "AWS"
+        ],
+        "tldr": "Light Reading reports Telefónica Germany has ended its two-core experiment and dropped Nokia, relying on Ericsson alone; a Nokia spokesperson confirmed it is out. Since May 2024, about 1 million of roughly 45 million customers ran on a Nokia-plus-AWS cloud core, with a hope of moving about 20% of customers there. AWS remains involved. Telefónica did not respond to Light Reading.",
+        "riff": "Follow-up to yesterday's Ericsson/AWS Outposts story: the other half of that picture is that Nokia got cut. Dual-vendor cores were a bargaining chip, and it may have worked on Ericsson's price.",
+        "hook": "Telefónica Germany ran two 5G cores like a car with two steering wheels. Nokia's wheel just came off.",
+        "energy": 3,
+        "confirm": "Light Reading's own reporting; Telefónica hasn't commented, and the reason (cost vs. leverage on Ericsson) is Light Reading's analysis. Disclose on air: Drew was on the eero team (an Amazon company) until May 2026. AWS is an Amazon business."
+      },
+      {
+        "id": "ericsson-etisalat-6g",
+        "title": "Eurobites: Ericsson cozies up to Etisalat for 6G explorations",
+        "source": "Light Reading",
+        "published": "2026-12-08",
+        "url": "https://www.lightreading.com/6g/eurobites-ericsson-cozies-up-to-etisalat-for-6g-explorations",
+        "tags": [
+          "6G",
+          "Ericsson",
+          "Middle East"
+        ],
+        "tldr": "Ericsson will work with the UAE arm of Etisalat on knowledge-sharing, proof-of-concept projects and a roadmap to move its 5G Advanced network toward 6G. Ericsson's former CEO said in January 2025 that 6G would probably arrive around 2030 as an evolution of 5G. Also in the roundup: DE-CIX Stockholm went live with local routes to AWS, Azure, Google Cloud and Oracle.",
+        "riff": "6G MoUs are the new 5G MoUs. Note the framing: a roadmap from 5G Advanced, not a rip-and-replace.",
+        "hook": "Ericsson and Etisalat UAE start a 6G roadmap: proofs of concept now, a 5G Advanced-to-6G path later",
+        "energy": 2
+      },
+      {
+        "id": "oneweb-renewal-launch",
+        "title": "SpaceX launches 32 OneWeb satellites to start Eutelsat renewal",
+        "source": "Converge Digest",
+        "published": "2026-12-07",
+        "url": "https://convergedigest.com/spacex-launches-32-oneweb-satellites-eutelsat-renewal/",
+        "tags": [
+          "Satellite",
+          "OneWeb",
+          "Eutelsat",
+          "LEO"
+        ],
+        "tldr": "A SpaceX Falcon 9 launched 32 new OneWeb broadband satellites from Vandenberg on December 7 at 7:50 a.m. PT, the first deployment in Eutelsat's 669-satellite renewal program and the first new OneWeb satellites since 2024. Airbus built them in Toulouse. Eutelsat said they separated in 16 batches over 90 minutes.",
+        "riff": "Europe's LEO constellation riding a SpaceX rocket is the whole satellite market in one picture.",
+        "hook": "Europe's OneWeb refresh begins, on a SpaceX rocket: 32 new satellites up, 669 planned",
+        "energy": 2
+      },
+      {
+        "id": "tmobile-ubs",
+        "title": "T-Mobile at UBS: 'network seekers,' bigger device subsidies in 2027, more rural stores",
+        "source": "T-Mobile (Business Wire)",
+        "published": "2026-12-07",
+        "url": "https://investor.t-mobile.com/news-releases/news-release-details/srini-gopalan-updates-shareholders-ubs-global-media-and",
+        "tags": [
+          "T-Mobile",
+          "Carriers",
+          "Rural"
+        ],
+        "tldr": "CEO Srini Gopalan told the UBS conference T-Mobile is attracting 'network seekers' and expects total device subsidies to rise further in 2027, from its push to premium plans and recent OEM device price increases. It sees opportunity in markets outside the top 100, especially after the UScellular acquisition, and plans to spend more on physical stores in smaller markets and rural areas in 2027. It reiterated 2026 guidance.",
+        "riff": "Phones are getting pricier and carriers are eating more of it. And T-Mobile is opening more rural stores, after buying UScellular. Rural coverage is a competition story again.",
+        "hook": "T-Mobile: phone subsidies go up in 2027 as device prices rise, and it's opening more rural stores",
+        "energy": 2
+      }
+    ],
+    "networking": [
+      {
+        "id": "att-ubs-outlook",
+        "title": "AT&T raises 2026 EBITDA outlook ahead of UBS talk; 40M+ fiber locations",
+        "source": "AT&T",
+        "published": "2026-12-07",
+        "url": "https://about.att.com/story/2026/stankey-ubs-conference-summary.html",
+        "tags": [
+          "AT&T",
+          "Fiber",
+          "Fixed wireless"
+        ],
+        "tldr": "AT&T now expects 2026 adjusted EBITDA growth of 4% or better and about 4 million net adds across postpaid phone, fiber and fixed wireless, its best in four years. For Q4 it expects about 400,000 postpaid phone adds and over 500,000 internet adds, including over 250,000 fiber. It reaches more than 40 million fiber locations, targets 60 million-plus by end of 2030, and expects fiber ARPU to keep declining year over year (Q3 was down 4.3%). CEO John Stankey spoke at UBS on Dec. 8.",
+        "riff": "AT&T, Verizon and T-Mobile all told the same UBS story: convergence. Fiber plus mobile on one bill. Note the fiber ARPU drop: more homes, less per home.",
+        "hook": "AT&T expects 4M net adds this year, its best in four years, and passes 40M fiber locations",
+        "energy": 3
+      },
+      {
+        "id": "spectrum-winfrey-cuts",
+        "title": "Spectrum will drop projects that aren't 'directly tied to Internet growth,' CEO says",
+        "source": "Light Reading",
+        "published": "2026-12-08",
+        "url": "https://www.lightreading.com/cable-technology/spectrum-dropping-projects-that-aren-t-directly-tied-to-internet-growth-ceo",
+        "tags": [
+          "Cable",
+          "Spectrum",
+          "Comcast"
+        ],
+        "links": [
+          {
+            "label": "Comcast bets on multi-line mobile and enterprise (Light Reading)",
+            "url": "https://www.lightreading.com/cable-technology/comcast-sets-bet-on-multi-line-mobile-enterprise-services-to-spark-growth"
+          }
+        ],
+        "tldr": "Spectrum CEO Chris Winfrey told the UBS conference the company's target of $2 billion in extra operating savings over 18 months 'isn't just cost reduction': projects not tied to internet growth or efficiency will stop, and the effort will reach vendors. Separately, Comcast CFO Jason Armstrong named multi-line mobile and enterprise services, a combined $300 billion addressable market, as top growth areas ahead of a mid-2027 split of NBCUniversal and Sky.",
+        "riff": "Cable's two giants both said the quiet part: broadband subscriber growth is the whole game, and everything else gets cut. Vendors, take note. Light Reading covered their industry-event cuts last week.",
+        "hook": "Spectrum's CEO: if a project doesn't grow internet subs or cut costs, 'we're just going to stop'",
+        "energy": 3
+      },
+      {
+        "id": "hpe-networking-company",
+        "title": "Antonio Neri: HPE 'could become a networking company that also sells servers'",
+        "source": "Network World",
+        "published": "2026-12-07",
+        "url": "https://www.networkworld.com/article/4257420/antonio-neri-in-the-future-hpe-could-become-a-networking-company-that-also-sells-servers.html",
+        "tags": [
+          "HPE",
+          "Juniper",
+          "Enterprise networking"
+        ],
+        "tldr": "At HPE Discover Barcelona (Dec 1-3), CEO Antonio Neri said more than half of HPE's profits in 2030 will be tied to networking, after the $14 billion Juniper acquisition in 2025, and that HPE could become a networking company that also sells servers. Servers and AI/cloud infrastructure are still nearly three-quarters of revenue. HPE reported fiscal 2026 revenue of $46.7 billion, up 23%, with Q4 orders up 88% on AI demand.",
+        "riff": "The Juniper deal is now the company's identity. With Dell'Oro's record WLAN quarter in the same week, HPE Aruba plus Mist is a big share of that money.",
+        "hook": "HPE's CEO says networking will be more than half of profits by 2030. A networking company that sells servers.",
+        "energy": 3
+      },
+      {
+        "id": "erate-review",
+        "title": "FCC weighs limits on E-Rate discounts used by schools and libraries",
+        "source": "Gulf Coast reporting via rhcjcnews.com",
+        "published": "2026-12-07",
+        "url": "https://rhcjcnews.com/10804/news/harrison-county/fcc-weighs-limits-on-internet-discounts-used-by-gulf-coast-schools-and-libraries/",
+        "tags": [
+          "E-Rate",
+          "FCC",
+          "Schools",
+          "Wi-Fi"
+        ],
+        "links": [
+          {
+            "label": "Agri-Pulse: schools, libraries push back (Dec 2)",
+            "url": "https://www.agri-pulse.com/articles/25585-schools-libraries-push-back-on-potential-cuts-to-broadband-funding"
+          },
+          {
+            "label": "SHLB reply comments (Nov 13)",
+            "url": "https://www.shlb.org/blogs/shlb-files-reply-comments-highlighting-overwhelming-support-for-e-rate-in-fcc-record"
+          }
+        ],
+        "tldr": "The FCC's E-Rate review, launched June 25 under Chairman Brendan Carr, is considering limiting support to rural areas or places with only one internet provider. E-Rate pays 20% to 90% of internet, building-to-building links and in-building Wi-Fi costs for schools and libraries. One Mississippi library system estimates its E-Rate support at about $50,000 a year. Per Agri-Pulse, about $2.36 billion went out through E-Rate in 2025, and comments closed Nov. 12.",
+        "riff": "E-Rate is one of the biggest buyers of school Wi-Fi in America. If the FCC cuts urban eligibility, that's a lot of access-point refreshes that don't happen. This one matters to every Wi-Fi vendor and integrator.",
+        "hook": "The FCC is weighing cuts to E-Rate, the fund that buys Wi-Fi for schools and libraries",
+        "energy": 4,
+        "confirm": "From Freddy's Connected Nation newsletter lead. No FCC decision yet; this is a pending proposal, and the local article is student/local reporting."
+      },
+      {
+        "id": "edgecore-sonic-800g",
+        "title": "Edgecore and PANTHEON.tech bring open SONiC to 800G AI fabrics",
+        "source": "Converge Digest",
+        "published": "2026-12-07",
+        "url": "https://convergedigest.com/edgecore-pantheon-sonic-800g-ai-fabrics/",
+        "tags": [
+          "SONiC",
+          "Open networking",
+          "AI fabrics"
+        ],
+        "tldr": "Edgecore Networks and PANTHEON.tech launched a joint data center package pairing Edgecore's Broadcom-based bare-metal switches with PANTHEON.tech's SandWork SONiC orchestration, covering 10G/25G server access up to 800G AI fabrics at 51.2 Tbps per node, with planned 102.4 Tbps Tomahawk 6 platforms and 1.6T ports. SandWork handles VXLAN overlays, gNMI streaming telemetry, zero-touch provisioning and intent reconciliation; the AI option uses Edgecore's AIS800-64O (Tomahawk 5, 64 x 800G).",
+        "riff": "Open networking keeps creeping up the stack: the same disaggregation idea behind OpenWiFi, now at 800G in AI data centers.",
+        "hook": "Open-source SONiC goes 800G: Edgecore and PANTHEON.tech pitch open switches for AI fabrics",
+        "energy": 2
+      },
+      {
+        "id": "parks-home-security",
+        "title": "Who's winning the latest home security purchases? (Parks Associates)",
+        "source": "Parks Associates (Elizabeth Parks, LinkedIn)",
+        "published": "2026-12-04",
+        "url": "https://www.linkedin.com/pulse/whos-winning-latest-home-security-purchases-elizabeth-parks--gii2c",
+        "tags": [
+          "Smart home",
+          "ISPs",
+          "Security"
+        ],
+        "tldr": "Parks Associates' Q2 2026 survey of 8,000 U.S. internet households finds ADT and Ring together accounted for almost a third of recent security system acquisitions, down from over 40% in the Q2 2023 survey. Over 10% of recent buyers reported AT&T Connected Life, close to Ring Alarm, though Parks cautions that may be inflated by launch marketing. Professionally installed systems averaged $506 upfront versus $242 for self-installed.",
+        "riff": "The ISP bill is becoming a sales channel for home security. If AT&T can sell alarms on the broadband bill, so can every fiber and cable provider, and the router becomes the hub.",
+        "hook": "AT&T's new home security grabbed 10%+ of recent buyers, close to Ring Alarm, per Parks Associates",
+        "energy": 3,
+        "confirm": "From Freddy's newsletter lead; verified at the Parks article. All numbers are Parks Associates' survey figures; Parks itself says AT&T's share may be inflated. Disclose on air: Drew was on the eero team (an Amazon company) until May 2026. Ring is an Amazon company."
+      }
+    ],
+    "tech": [
+      {
+        "id": "fortra-cobalt-strike",
+        "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+        "source": "BleepingComputer",
+        "published": "2026-12-08",
+        "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+        "tags": [
+          "Security",
+          "Breach",
+          "AI"
+        ],
+        "tldr": "Fortra took the Cobalt Strike download server offline on November 30 and revoked all license keys after what it calls an 'AI-driven cybersecurity event.' It says download packages and customer data were not affected and is investigating with an outside incident response firm. External-facing services for Cobalt Strike, Brand Protection, Suspicious Email Analysis and Cloud Email Protection were also disabled.",
+        "riff": "When the red-team tool vendor gets hit by an 'AI-driven' attack, that's a sign of the times. Ties to last week's FBI warning about machine-speed attacks.",
+        "hook": "The company behind Cobalt Strike revoked every license key after an 'AI-driven' attack",
+        "energy": 4,
+        "confirm": "'AI-driven' is Fortra's description; no technical details have been released."
+      },
+      {
+        "id": "hashicorp-github-breach",
+        "title": "HashiCorp GitHub breach exposes keys used to publish software",
+        "source": "BleepingComputer",
+        "published": "2026-12-07",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+        "tags": [
+          "Supply chain",
+          "Security",
+          "DevOps"
+        ],
+        "tldr": "Attackers compromised two HashiCorp bot accounts and ran credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. HashiCorp, bought by IBM for $6.4 billion in 2025, makes Terraform, Vault, Consul and Packer and counts more than 4,800 customers.",
+        "riff": "Network automation runs on Terraform providers now. If the signing keys leak, every 'verified' release is in question until they're rotated. Check your pipelines.",
+        "hook": "Hackers hijacked HashiCorp bot accounts and likely stole the keys that sign Vault and Terraform releases",
+        "energy": 4,
+        "confirm": "'Likely stealing' release-signing credentials is the report's wording; check HashiCorp's own advisory before saying keys were confirmed stolen."
+      },
+      {
+        "id": "nvidia-mellanox-china",
+        "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "source": "TechCrunch",
+        "published": "2026-12-07",
+        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+        "tags": [
+          "Nvidia",
+          "InfiniBand",
+          "Export controls"
+        ],
+        "tldr": "To win Chinese approval of its $6.9 billion Mellanox purchase, Nvidia agreed to nonpublic terms, including that Mellanox's critical technology would not move to the U.S. DeepSeek's V3 paper says it gave each node eight 400G InfiniBand CX7 NICs to make up for the H800's slower GPU-to-GPU links, so the unrestricted networking gear appears to have helped Chinese labs work around chip restrictions (CBS News first reported the link). Nvidia did not respond to TechCrunch.",
+        "riff": "This is a networking story wearing an AI costume: export controls on GPUs, but the InfiniBand NICs that make up for weaker GPU links weren't restricted. The interconnect is the strategic part.",
+        "hook": "The chips were export-restricted. The InfiniBand networking wasn't, thanks to a secret Nvidia deal with China.",
+        "energy": 4,
+        "confirm": "The connection is per CBS News and TechCrunch's reading of DeepSeek's paper; Nvidia hasn't commented and no violation has been found."
+      },
+      {
+        "id": "nyt-sues-spacex-grok",
+        "title": "New York Times sues SpaceX over Grok copyright infringement",
+        "source": "The Verge",
+        "published": "2026-12-08",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+        "tags": [
+          "AI",
+          "Copyright",
+          "SpaceX"
+        ],
+        "tldr": "The New York Times sued SpaceX in San Francisco federal court on Monday, alleging its Grok chatbot was trained on and reproduces or closely paraphrases Times articles, diverting traffic and subscriptions. The Times says SpaceX never sought a license. It has also sued OpenAI and Microsoft (2023), Perplexity, and, with other publishers, the maker of the Brave browser.",
+        "riff": "SpaceX is now a rocket company, a satellite carrier, a spectrum buyer and an AI defendant. Busy week for one company in this briefing.",
+        "hook": "The New York Times sues SpaceX over Grok, saying it copies Times articles nearly word for word",
+        "energy": 3,
+        "confirm": "Allegations in a lawsuit; SpaceX's response isn't in the report."
+      },
+      {
+        "id": "commodore-callback",
+        "title": "The Commodore Callback is the coolest and most functional flip phone",
+        "source": "TechCrunch",
+        "published": "2026-12-08",
+        "url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
+        "tags": [
+          "Devices",
+          "Phones",
+          "Retro"
+        ],
+        "tldr": "The revived Commodore brand, now owned by retro-tech YouTuber Peri Fractic, is selling the Callback 8020, a retro flip phone running Linux-based Sailfish OS. It blocks web browsers and social media at the system level but can run most Android apps, such as WhatsApp, Venmo, 2FA and Libby. TechCrunch's reviewer found calls and audio streaming solid but video calling still unreliable.",
+        "riff": "A 'dumbphone' that still runs Venmo and WhatsApp is the most 2026 product imaginable. Fun closer.",
+        "hook": "Commodore is back, with a flip phone that blocks social media but still runs WhatsApp and Venmo",
+        "energy": 2
+      }
+    ],
+    "community": [
+      {
+        "id": "ai0013-latest-episode",
+        "title": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+        "source": "Waves / TelePost.ai (Buzzsprout)",
+        "published": "2026-12-01",
+        "url": "https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail",
+        "tags": [
+          "Waves",
+          "Episode"
+        ],
+        "tldr": "Still the newest episode in the Buzzsprout feed (December 1, 2026): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.",
+        "riff": "Callback: public Wi-Fi needs an ops budget, not just a ribbon cutting. Ties to today's E-Rate story. Listen at thewirelesspodcast.com or YouTube @WirelessNerd.",
+        "hook": "Latest episode: Hidalgo County's free Wi-Fi went dark. Who pays for the long tail?",
+        "energy": 2
+      }
+    ]
+  },
+  "rundown": [
+    {
+      "letter": "A",
+      "title": "Cold open",
+      "minutes": 1,
+      "notes": "Hook from the lead: Verizon drops $8B in a day on fiber and spectrum.",
+      "color": "#15171A"
+    },
+    {
+      "letter": "B",
+      "title": "Lead story",
+      "minutes": 6,
+      "section": "lead",
+      "notes": "Verizon buys Fidium ($6.5B) and Array mid-band ($1.5B); UBS-week convergence theme with AT&T, T-Mobile, Spectrum, Comcast.",
+      "color": "#B01010"
+    },
+    {
+      "letter": "C",
+      "title": "Wireless & Wi-Fi",
+      "minutes": 8,
+      "section": "wireless",
+      "picks": 4,
+      "notes": "Dell'Oro record WLAN quarter (Wi-Fi 7 >50%), Meta Muse Charm on Verizon RedCap (disclose Meta tie), Wi-Fi 8 dev boards, SpaceX/Grain oppositions due today.",
+      "color": "#8C0C0C"
+    },
+    {
+      "letter": "D",
+      "title": "Networking tech",
+      "minutes": 5,
+      "section": "networking",
+      "picks": 3,
+      "notes": "E-Rate review (school Wi-Fi money), HPE as a networking company, Spectrum's cut-everything-else memo.",
+      "color": "#17544F"
+    },
+    {
+      "letter": "E",
+      "title": "Overall tech",
+      "minutes": 4,
+      "section": "tech",
+      "picks": 2,
+      "notes": "Nvidia/Mellanox InfiniBand loophole, Fortra and HashiCorp supply-chain hits.",
+      "color": "#4A4E8C"
+    },
+    {
+      "letter": "F",
+      "title": "Community & close",
+      "minutes": 1,
+      "section": "community",
+      "picks": 1,
+      "notes": "AI0013 callback ties to E-Rate; thewirelesspodcast.com, YouTube @WirelessNerd.",
+      "color": "#5c6b7a"
+    }
+  ],
+  "gaps": [
+    "Analyst watch: new items from Dell'Oro (Dec 8 WLAN 3Q 2026 release), Dean Bubley (Dec 8 'Too many auctions too quickly?' post from the Americas Spectrum conference; Dec 7 slicing post) and Adlane Fellah (Dec 7 RCR Analyst Angle on LoRaWAN with LoRa Alliance CEO Alper Yegin). Gartner: nothing new on wired/wireless LAN. waves.py has no custom section, so the Analyst section is in the Drive doc and email only.",
+    "LinkedIn: Bubley's profile loaded on a retry (first try HTTP 999); Dell'Oro and Gartner company pages loaded; Adlane Fellah's profile and the Maravedis company page returned HTTP 999, so his Dec 7 RCR column was found via RCR instead. The Maravedis site didn't respond from the box.",
+    "FCC.gov (December meeting page) and Golem returned errors or consent walls from the box; FCC's Dec 17 tentative agenda was read via Womble Bond Dickinson's summary (satellite market-access NPRM, 'light licensing' Part 102 order, broadcast ownership).",
+    "This week: Grain/SpaceX oppositions due today (Dec 8), replies Dec 15 per SatNews; Cable One/CoBank settlement deadline Wed Dec 9 (Light Reading); NTIA Spectrum Policy Symposium Thu Dec 10 with the 7 GHz study; FCC open meeting Dec 17.",
+    "Leads: from Freddy's Dec 7 newsletter note, used FRITZ! AI scans (verified at heise and FRITZ!), E-Rate review (verified at local reporting, Agri-Pulse and SHLB), and Parks Associates home security (verified at the Parks article). Skipped: SpaceX 1 million satellites (FCC order is Nov 25, outside the window), Law360 FCC lobbying and Carr roast items (paywalled, can't verify; roast is not news), Verizon $45 prepaid (covered Dec 5), BEAD tracker roundup (no specific new item; BEAD buildouts covered Dec 4-7). Futurum Weekly (Dec 5) leads were handled Dec 7."
+  ],
+  "linkCheck": {
+    "date": "2026-12-08",
+    "ok": 28,
+    "blocked": 2,
+    "dead": 0,
+    "unreachable": 0
+  },
+  "generatedAt": "2026-12-08T07:25:02-06:00",
+  "sources": [
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum",
+      "url": "https://www.lightreading.com/fttx/verizon-splashes-6-5b-on-fidium-and-1-5b-on-array-spectrum"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Broadband Breakfast: CEO says close in late 2027 or early 2028",
+      "url": "https://broadbandbreakfast.com/verizon-to-spend-8-billion-on-fidium-arrays-c-band-licenses/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs",
+      "url": "https://www.delloro.com/newsroom/wlan-market-record-revenue-3q-2026/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Dell'Oro LinkedIn post",
+      "url": "https://www.linkedin.com/posts/delloro-group_wlan-wifi7-wifi8-activity-7536052001437122560-1viW"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Verizon goes on Charm offensive with 5G for Meta's personal AI agent",
+      "url": "https://www.lightreading.com/5g/verizon-goes-on-charm-offensive-with-5g-for-meta-s-personal-ai-agent"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Compex launches Qualcomm IPQ9670 and IPQ5210 Wi-Fi 8 reference boards",
+      "url": "https://www.cnx-software.com/2026/12/08/qualcomm-ipq9670-or-ipq5210-embedded-networking-boards-target-wi-fi-8-applications-feature-10gbe-and-2-5gbe-rj45-ports/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "SpaceX is buying its way into wireless; Grain 800 MHz oppositions due today",
+      "url": "https://satnews.com/2026/12/08/spacex-is-buying-its-way-into-wireless-carriers-say-few-will-pay-for-satellite-service/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Fierce: groups petition FCC to deny (Dec 3)",
+      "url": "https://www.fierce-network.com/wireless/groups-petition-fcc-deny-spacexs-800-mhz-spectrum-acquisition-grain"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FRITZ! says AI scans flagged 5,000+ findings in FRITZ!OS; not all are vulnerabilities",
+      "url": "https://www.heise.de/en/news/Fritz-AI-finds-5-000-issues-in-FritzOS-11547763.html"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FRITZ! press release",
+      "url": "https://about.fritz.com/en/press/press-releases/2026/12/fritz-expands-its-security-concept-to-include-ai-based-scans-for-fritzos"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Dish Wireless' $804M in settlements still leave out Crown Castle",
+      "url": "https://www.lightreading.com/regulatory-politics/dish-wireless-804m-in-settlements-reach-american-tower-comcast-and-spectrum-but-not-crown-castle"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Nokia loses at Telefónica Germany in 5G core as Ericsson wins",
+      "url": "https://www.lightreading.com/mobile-core/nokia-loses-at-telef-nica-germany-in-5g-core-as-ericsson-wins"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Eurobites: Ericsson cozies up to Etisalat for 6G explorations",
+      "url": "https://www.lightreading.com/6g/eurobites-ericsson-cozies-up-to-etisalat-for-6g-explorations"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "SpaceX launches 32 OneWeb satellites to start Eutelsat renewal",
+      "url": "https://convergedigest.com/spacex-launches-32-oneweb-satellites-eutelsat-renewal/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "T-Mobile at UBS: 'network seekers,' bigger device subsidies in 2027, more rural stores",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/srini-gopalan-updates-shareholders-ubs-global-media-and"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "AT&T raises 2026 EBITDA outlook ahead of UBS talk; 40M+ fiber locations",
+      "url": "https://about.att.com/story/2026/stankey-ubs-conference-summary.html"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Spectrum will drop projects that aren't 'directly tied to Internet growth,' CEO says",
+      "url": "https://www.lightreading.com/cable-technology/spectrum-dropping-projects-that-aren-t-directly-tied-to-internet-growth-ceo"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Comcast bets on multi-line mobile and enterprise (Light Reading)",
+      "url": "https://www.lightreading.com/cable-technology/comcast-sets-bet-on-multi-line-mobile-enterprise-services-to-spark-growth"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Antonio Neri: HPE 'could become a networking company that also sells servers'",
+      "url": "https://www.networkworld.com/article/4257420/antonio-neri-in-the-future-hpe-could-become-a-networking-company-that-also-sells-servers.html"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "FCC weighs limits on E-Rate discounts used by schools and libraries",
+      "url": "https://rhcjcnews.com/10804/news/harrison-county/fcc-weighs-limits-on-internet-discounts-used-by-gulf-coast-schools-and-libraries/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Agri-Pulse: schools, libraries push back (Dec 2)",
+      "url": "https://www.agri-pulse.com/articles/25585-schools-libraries-push-back-on-potential-cuts-to-broadband-funding"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "SHLB reply comments (Nov 13)",
+      "url": "https://www.shlb.org/blogs/shlb-files-reply-comments-highlighting-overwhelming-support-for-e-rate-in-fcc-record"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Edgecore and PANTHEON.tech bring open SONiC to 800G AI fabrics",
+      "url": "https://convergedigest.com/edgecore-pantheon-sonic-800g-ai-fabrics/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Who's winning the latest home security purchases? (Parks Associates)",
+      "url": "https://www.linkedin.com/pulse/whos-winning-latest-home-security-purchases-elizabeth-parks--gii2c"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "The Commodore Callback is the coolest and most functional flip phone",
+      "url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/"
+    },
+    {
+      "section": "Listener & Community",
+      "title": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+      "url": "https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail"
+    }
+  ],
+  "_leadItem": {
+    "id": "verizon-fidium-array",
+    "title": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum",
+    "source": "Light Reading (Verizon release)",
+    "published": "2026-12-07",
+    "url": "https://www.lightreading.com/fttx/verizon-splashes-6-5b-on-fidium-and-1-5b-on-array-spectrum",
+    "tags": [
+      "Verizon",
+      "Spectrum",
+      "Fiber",
+      "Convergence"
+    ],
+    "links": [
+      {
+        "label": "Broadband Breakfast: CEO says close in late 2027 or early 2028",
+        "url": "https://broadbandbreakfast.com/verizon-to-spend-8-billion-on-fidium-arrays-c-band-licenses/"
+      }
+    ],
+    "tldr": "Verizon announced definitive agreements on December 7 to buy fiber provider Fidium for about $6.5 billion (adding about 2 million fiber premises) and mid-band spectrum licenses in 98 markets from Array Digital Infrastructure for $1.5 billion, about $0.92 per MHz-POP, taking its national average low- and mid-band holdings to 305 MHz. CEO Dan Schulman told a UBS conference he expects the deals to close in late 2027 or early 2028 and plans to grow Fidium to 2.5 to 3 million passings; he said Verizon would be 'pretty measured' in next year's upper C-band auction. Both deals need regulatory approval.",
+    "riff": "Eight billion dollars on one day, split between glass and airwaves. That's the convergence playbook: fiber to the home, mid-band to the phone, one bill. It also tells you what Verizon thinks of fixed wireless as a long-term substitute for fiber. Watch the upper C-band comment: buying spectrum now from Array may mean less spent at auction.",
+    "hook": "Verizon drops $8B in a day: $6.5B for Fidium fiber, $1.5B for Array's mid-band spectrum in 98 markets",
+    "energy": 5,
+    "confirm": "Broadband Breakfast calls the Array licenses C-band; Verizon's release says mid-band. Check the band before saying 'C-band' on air.",
+    "_desk": "wireless",
+    "_packet_date": "2026-12-08",
+    "_when": 1796623200,
+    "_rmid": "r-be784f4facc0c72d",
+    "_date_tag": "Dec 7"
+  },
+  "_week": {
+    "found": [
+      "2026-12-08",
+      "2026-12-07",
+      "2026-12-06",
+      "2026-12-05",
+      "2026-12-04"
+    ],
+    "missing": [
+      "2026-12-03",
+      "2026-12-02"
+    ],
+    "counts": {
+      "wireless": 51,
+      "networking": 25,
+      "tech": 24,
+      "community": 1
+    }
+  }
+}
