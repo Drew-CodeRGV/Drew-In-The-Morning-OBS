@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Tuesday, December 8th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Today is Gina Hinojosa Day in Brownsville, plus Fluidstack data-center open house tonight, 6 PM. On the National Desk, Shutdown clock: Friday. In Trending, Steph's back, with 47. And in How We'd Talk to Our Kids, Jess and I take on Reddit just locked down teen accounts. Teens can't get incoming chat requests or turn off Safe. It's 55 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Wednesday, December 9th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Fluidstack pledges $40M: $20M water, $20M county, plus Harlingen FD getting 2 thermal drones. On the National Desk, House shutdown vote today. In Trending, Spurs vs. Celtics for the Cup. And in How We'd Talk to Our Kids, Jess and I take on Edinburg CISD logged 2,200 student mental-health incidents last school year; a $25,000 grant will start peer-to-peer. It's 63 and cloudy outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1570,25 +1570,13 @@
     ]
   },
   "upTo": {
-    "banner": "4 from the week",
-    "script": "Busy week at the Lentz house. We had cotillion on Wednesday, tap class on Wednesday, hip hop class on Tuesday, and the winter concert on Tuesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
+    "banner": "3 from the week",
+    "script": "Busy week at the Lentz house. We had hip hop class on Tuesday, the winter concert on Tuesday, and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 2–8, 2026",
+    "window": "Dec 3–9, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
-      {
-        "date": "2026-12-02",
-        "label": "cotillion",
-        "category": "club",
-        "count": 1
-      },
-      {
-        "date": "2026-12-02",
-        "label": "tap class",
-        "category": "dance",
-        "count": 1
-      },
       {
         "date": "2026-12-08",
         "label": "hip hop class",
@@ -1600,15 +1588,24 @@
         "label": "the winter concert",
         "category": "music",
         "count": 1
+      },
+      {
+        "date": "2026-12-09",
+        "label": "tap class",
+        "category": "dance",
+        "count": 1
       }
     ],
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "template": "daily",
-    "confirm": [],
-    "builtFrom": "DITM-briefing-2026-12-08",
+    "confirm": [
+      "RGV: Fluidstack pledges $40M: $20M water, $20M county",
+      "National Desk: Republicans pursue different paths to avoid a government shutdown, complicating prospects"
+    ],
+    "builtFrom": "DITM-briefing-2026-12-09",
     "sample": false
   }
 }

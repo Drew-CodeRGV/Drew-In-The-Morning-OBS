@@ -65,3 +65,6 @@ Format: date · name or handle · channel · topic · status
 
 ## 2026-12-08
 - Checked read-only (last 1 day): drew@drewlentz.com incl. to:ditm@drewlentz.com (Instagram DM notification from Monica Guerra (@monguwashacked) to @drewinthemorning, Dec 7, 3:12 PM CT, topic unknown, already logged Dec 2 as new; Instagram recap; a TikTok DM notification from "Miggs" to the WirelessNerd account, Dec 7, 9:34 AM CT, not a DITM submission) and drew@politiquera.com (nothing matching). Fast Company search in both accounts (nothing). No new listener call-in requests or topic submissions.
+
+## 2026-12-09
+- Checked read-only (last 2 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (Instagram follow suggestions, stories and posts recaps for @drewinthemorning; the Dec 7 Monica Guerra (@monguwashacked) Instagram DM notification and the Dec 7 TikTok DM notification from "Miggs" to @wirelessnerd were already logged). No new listener call-in requests or topic submissions. Nothing replied to.
