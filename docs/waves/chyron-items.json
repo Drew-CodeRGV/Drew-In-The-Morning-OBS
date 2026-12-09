@@ -1,8 +1,13 @@
 {
  "v": 1,
- "date": "2026-12-08",
- "generated": "2026-12-08T07:25:02-06:00",
+ "date": "2026-12-09",
+ "generated": "2026-12-09T07:23:50-06:00",
  "items": {
+  "i-a8a6eff5c8": {
+   "headline": "Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday",
+   "line": "UNCONFIRMED · Speaking at the Americas Spectrum Management Conference on Monday, FCC Chairman Brendan Carr told…",
+   "kicker": "WIRELESS & WI-FI"
+  },
   "i-abad13c003": {
    "headline": "WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs",
    "line": "UNCONFIRMED · Dell'Oro says enterprise access point shipments topped 10 million for the second quarter in a row in…",
@@ -26,6 +31,16 @@
   "i-e7fe960601": {
    "headline": "Work on Wi-Fi 9 starting but will take years to complete: IEEE speaker",
    "line": "UNCONFIRMED · James Lansford, chair of the IEEE 802.11 Wireless Next Generation Standing Committee, told an IEEE…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-58492b3a56": {
+   "headline": "Opposition grows to NTIA's 'Zero Outlay' BEAD deal with SpaceX",
+   "line": "Just before Thanksgiving NTIA released a 'Zero Outlay Agreement' for states to use with LEO BEAD winners, under…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-8ab4050bc6": {
+   "headline": "SpaceX CFO says AT&T, Verizon and T-Mobile are 'freaked out' by Starlink Mobile",
+   "line": "UNCONFIRMED · At a Wells Fargo conference on Tuesday, SpaceX CFO Bret Johnsen said the three big U.S.",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-3e3bb8d206": {
@@ -78,9 +93,9 @@
    "line": "UNCONFIRMED · AT&T asked the FCC for a more thorough review of SpaceX's purchase of Grain Management's nationwide…",
    "kicker": "WIRELESS & WI-FI"
   },
-  "i-04bf4c6842": {
-   "headline": "FCC ID 2AEM4-DV01: eero 'Wireless Router' (Wi-Fi 7, 320 MHz, Thread/Zigbee radio)",
-   "line": "UNCONFIRMED · eero LLC got FCC certification on December 2 for an unannounced 'Wireless Router,' model DV01, with…",
+  "i-b8eb1215e8": {
+   "headline": "AT&T's Stankey expects more telecom consolidation, has questions about the upper C-band auction",
+   "line": "UNCONFIRMED · At the UBS conference Tuesday, AT&T CEO John Stankey predicted more telecom consolidation, including…",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-ec9c03efb9": {
@@ -88,9 +103,24 @@
    "line": "UNCONFIRMED · Compex Systems launched two Wi-Fi 8 reference boards: the AP.JU01.1 on Qualcomm's IPQ9670 (Dragonwing…",
    "kicker": "WIRELESS & WI-FI"
   },
+  "i-df5f0a2243": {
+   "headline": "Google's December Pixel update tries to fix enterprise Wi-Fi; results are mixed",
+   "line": "UNCONFIRMED · Some Pixel owners have been unable to join workplace or school Wi-Fi since a November update, and…",
+   "kicker": "WIRELESS & WI-FI"
+  },
   "i-4c40a12d9b": {
    "headline": "Nokia loses at Telefónica Germany in 5G core as Ericsson wins",
    "line": "UNCONFIRMED · Light Reading reports Telefónica Germany has ended its two-core experiment and dropped Nokia, relying…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-34c54712d5": {
+   "headline": "Supreme Court won't hear T-Mobile's bid to undo $92M FCC location-data fines",
+   "line": "UNCONFIRMED · The Supreme Court on Monday (Dec 7) denied T-Mobile's petition without comment, so the roughly $92…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-e6f88ec344": {
+   "headline": "T-Mobile CEO: 'little or no demand' for the standalone T-Satellite plan",
+   "line": "UNCONFIRMED · At the UBS conference Monday, T-Mobile CEO Srini Gopalan said 'we see little or no demand for the à la…",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-f06f603e05": {
@@ -178,19 +208,34 @@
    "line": "UNCONFIRMED · At a December 2 launch event, TP-Link Japan showed 12 Wi-Fi 8 products and set Japanese preorders for…",
    "kicker": "WIRELESS & WI-FI"
   },
-  "i-90cc247723": {
-   "headline": "SpaceX could be eyeing Anterix's spectrum next",
-   "line": "UNCONFIRMED · Fierce says Anterix's 900 MHz holdings are the most likely next target if SpaceX keeps shopping for…",
+  "i-33d16276ad": {
+   "headline": "Nokia, SK Telecom and Nvidia build a RAN digital twin of a live 5G network",
+   "line": "UNCONFIRMED · At 6G Vision Fest 2026 in Incheon, Nokia is demonstrating its RAN Digital Twin, built on Nvidia's…",
    "kicker": "WIRELESS & WI-FI"
   },
-  "i-fb12c2091e": {
-   "headline": "Starlink Plans 1,000 Deorbits as Safety Precaution",
-   "line": "UNCONFIRMED · Starlink says it is commanding about 1,000 satellites from its broadband fleet into controlled deorbit…",
+  "i-bbeb2fe0b6": {
+   "headline": "Samsung has found an AI-RAN use for Nvidia, but not like Nokia",
+   "line": "Samsung Networks, which earlier this year joked that GPUs run too hot for low-power basestations, has experimented…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-dd10c9a6f4": {
+   "headline": "Comcast on pace for record mobile line adds in 2026",
+   "line": "UNCONFIRMED · Comcast CFO Jason Armstrong told the UBS conference Monday the company will have a record year for…",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-f3f138a3ae": {
    "headline": "Eurobites: Ericsson cozies up to Etisalat for 6G explorations",
    "line": "Ericsson will work with the UAE arm of Etisalat on knowledge-sharing, proof-of-concept projects and a roadmap to…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-af059cde26": {
+   "headline": "Remember this technology? PHS, the Personal Handy-phone System",
+   "line": "UNCONFIRMED · Converge Digest's Tech Graveyard profiles PHS, a 1995 Japanese hybrid of cordless and cellular that…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-f400099127": {
+   "headline": "The Intelligent Residential Gateway, Part Two: gateway silicon, NPUs and heterogeneous computing",
+   "line": "Part two of Wi-Fi NOW's guide looks at how a broadband gateway splits work between its CPU, a dedicated packet…",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-f031dd18e3": {
@@ -248,16 +293,6 @@
    "line": "Vietnamese operators Viettel Telecom and FPT Telecom have both launched commercial Starlink broadband.",
    "kicker": "WIRELESS & WI-FI"
   },
-  "i-ce3c59adf6": {
-   "headline": "Morse Micro Adds Test House 802.11 Networks to Wi-Fi HaLow Design Partner Program",
-   "line": "Morse Micro added independent Pennsylvania test house 802.11 Networks to its Wi-Fi HaLow Design Partner Program as…",
-   "kicker": "WIRELESS & WI-FI"
-  },
-  "i-dce9db71af": {
-   "headline": "Verizon teams with Boldyn to bring 5G to NYC subway tunnels",
-   "line": "Verizon is live on Boldyn Networks' neutral-host 5G DAS in sections of the New York City subway: the 4/5 lines…",
-   "kicker": "WIRELESS & WI-FI"
-  },
   "i-af7c6d1fee": {
    "headline": "FCC weighs limits on E-Rate discounts used by schools and libraries",
    "line": "UNCONFIRMED · The FCC's E-Rate review, launched June 25 under Chairman Brendan Carr, is considering limiting support…",
@@ -291,6 +326,16 @@
   "i-efbf696af7": {
    "headline": "HPE Unveils Agentic Access Switch CX7300 Series",
    "line": "At HPE Discover Barcelona, HPE launched the CX7300 access switch, which it calls the industry's first agentic access…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-37cf57ccd3": {
+   "headline": "Marvell samples 800G and 1.6T active electrical cables reaching up to 9 meters",
+   "line": "Marvell has begun sampling its own 800G and 1.6T active electrical cables (AECs) for AI data centers.",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-eee41ab8a9": {
+   "headline": "Comcast pilots turning some of its 1,400 cable headends into data centers",
+   "line": "UNCONFIRMED · Comcast CFO Jason Armstrong told the UBS conference Tuesday the company is evaluating more than 1,000…",
    "kicker": "NETWORKING TECH"
   },
   "i-6903b6983e": {
@@ -343,9 +388,24 @@
    "line": "UNCONFIRMED · President Trump signed a bipartisan bill to speed up federal approval of energy and infrastructure…",
    "kicker": "NETWORKING TECH"
   },
+  "i-b63260ed56": {
+   "headline": "Cable bets big on HFC upgrades, but investors demand a payoff",
+   "line": "UNCONFIRMED · Citing Dell'Oro, Light Reading reports North American cable operators raised DOCSIS network…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-bc94962e98": {
+   "headline": "Raising the bar on telecom security in the age of AI (Senza Fili, with UK Telecom Labs' Dan Warren)",
+   "line": "On her Sparring Partners podcast, analyst Monica Paolini talks with Dan Warren, chief innovation officer of UK…",
+   "kicker": "NETWORKING TECH"
+  },
   "i-6422347061": {
    "headline": "Edgecore and PANTHEON.tech bring open SONiC to 800G AI fabrics",
    "line": "Edgecore Networks and PANTHEON.tech launched a joint data center package pairing Edgecore's Broadcom-based…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-908bb9061e": {
+   "headline": "ITIF: shift broadband money from deployment to affordability",
+   "line": "UNCONFIRMED · In a Dec 3 analysis, ITIF's Joe Kane points to NTIA's latest Internet Use Survey, which asked…",
    "kicker": "NETWORKING TECH"
   },
   "i-72d5c12aab": {
@@ -378,11 +438,6 @@
    "line": "UNCONFIRMED · In an October 12 memo to the NCTA and CableLabs boards, Spectrum CEO Chris Winfrey and Comcast's Steve…",
    "kicker": "NETWORKING TECH"
   },
-  "i-d5dd6e027e": {
-   "headline": "Virginia Delays Second BEAD Round Due to 'Technical Difficulties'",
-   "line": "UNCONFIRMED · Virginia delayed the launch of its supplemental BEAD deployment round, citing 'technical difficulties…",
-   "kicker": "NETWORKING TECH"
-  },
   "i-4dcff859d4": {
    "headline": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
    "line": "UNCONFIRMED · In a joint statement Saturday, Anthropic and OpenAI said researchers at both companies separately…",
@@ -393,9 +448,19 @@
    "line": "UNCONFIRMED · The NSA told owners, operators and vendors of national security systems to 'immediately accelerate'…",
    "kicker": "OVERALL TECH"
   },
+  "i-7338218e4b": {
+   "headline": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "line": "UNCONFIRMED · Anthropic updated its usage policy and added safeguards so Claude models won't help develop new or…",
+   "kicker": "OVERALL TECH"
+  },
   "i-e934c2881d": {
    "headline": "Fortra revokes all Cobalt Strike license keys after cyberattack",
    "line": "UNCONFIRMED · Fortra took the Cobalt Strike download server offline on November 30 and revoked all license keys…",
+   "kicker": "OVERALL TECH"
+  },
+  "i-b188da09bd": {
+   "headline": "Microsoft's December Patch Tuesday fixes a record 1,541 flaws, plus a critical IIS bug dubbed…",
+   "line": "UNCONFIRMED · December 2026 is the largest Patch Tuesday in Microsoft's history: 1,541 vulnerabilities, including…",
    "kicker": "OVERALL TECH"
   },
   "i-36c238d1d2": {
@@ -423,9 +488,24 @@
    "line": "Google says Chrome will stop trusting certificate authority keys using ECDSA P-256 (secp256r1) starting March 15…",
    "kicker": "OVERALL TECH"
   },
+  "i-7aec17824b": {
+   "headline": "Oof, tech really got expensive this year",
+   "line": "The 2026 memory and storage crunch the Verge calls 'RAMaggedon' pushed nearly every big tech company to raise prices.",
+   "kicker": "OVERALL TECH"
+  },
+  "i-c995c13ee8": {
+   "headline": "Microsoft calls for AI laws, warning agents are slipping out of human control",
+   "line": "UNCONFIRMED · Microsoft CEO Satya Nadella called for 'legal limits on the development and use of the most dangerous…",
+   "kicker": "OVERALL TECH"
+  },
   "i-4734da3eb1": {
    "headline": "New York Times sues SpaceX over Grok copyright infringement",
    "line": "UNCONFIRMED · The New York Times sued SpaceX in San Francisco federal court on Monday, alleging its Grok chatbot was…",
+   "kicker": "OVERALL TECH"
+  },
+  "i-af97afb148": {
+   "headline": "Texas Workforce Commission systems down for days amid account hijack reports",
+   "line": "UNCONFIRMED · The Texas Workforce Commission has kept its unemployment benefits portal and several other systems…",
    "kicker": "OVERALL TECH"
   },
   "i-0979af2578": {
