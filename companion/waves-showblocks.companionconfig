@@ -255,7 +255,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_headline",
-                      "value": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum"
+                      "value": "Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday"
                     },
                     "delay": 0
                   },
@@ -265,7 +265,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_chyron",
-                      "value": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum\nLight Reading (Verizon release) \u00b7 CONFIRM BEFORE AIR"
+                      "value": "Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday\nCommunications Daily \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 0
                   },
@@ -285,7 +285,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Chyron",
-                      "text": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum\nLight Reading (Verizon release) \u00b7 CONFIRM BEFORE AIR"
+                      "text": "Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday\nCommunications Daily \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 10
                   },
@@ -295,7 +295,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Headline",
-                      "text": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum"
+                      "text": "Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday"
                     },
                     "delay": 10
                   },
@@ -1200,7 +1200,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_headline",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum\" : ($(internal:custom_waves_block_index) == 2 ? \"WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\" : \"11th WiFi NOW Awards finalists announced\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday\" : ($(internal:custom_waves_block_index) == 2 ? \"WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\" : \"11th WiFi NOW Awards finalists announced\")))))"
                     },
                     "delay": 30
                   },
@@ -1210,7 +1210,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_chyron",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum\\nLight Reading (Verizon release) \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\\nDell'Oro Group \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\\nGulf Coast reporting via rhcjcnews.com \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"11th WiFi NOW Awards finalists announced\\nWi-Fi NOW \u00b7 CONFIRM BEFORE AIR\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday\\nCommunications Daily \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\\nDell'Oro Group \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\\nGulf Coast reporting via rhcjcnews.com \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"11th WiFi NOW Awards finalists announced\\nWi-Fi NOW \u00b7 CONFIRM BEFORE AIR\")))))"
                     },
                     "delay": 30
                   },
@@ -1350,7 +1350,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_headline",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum\" : ($(internal:custom_waves_block_index) == 2 ? \"WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\" : \"11th WiFi NOW Awards finalists announced\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday\" : ($(internal:custom_waves_block_index) == 2 ? \"WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\" : \"11th WiFi NOW Awards finalists announced\")))))"
                     },
                     "delay": 30
                   },
@@ -1360,7 +1360,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_chyron",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum\\nLight Reading (Verizon release) \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\\nDell'Oro Group \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\\nGulf Coast reporting via rhcjcnews.com \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"11th WiFi NOW Awards finalists announced\\nWi-Fi NOW \u00b7 CONFIRM BEFORE AIR\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday\\nCommunications Daily \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs\\nDell'Oro Group \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\\nGulf Coast reporting via rhcjcnews.com \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"11th WiFi NOW Awards finalists announced\\nWi-Fi NOW \u00b7 CONFIRM BEFORE AIR\")))))"
                     },
                     "delay": 30
                   },

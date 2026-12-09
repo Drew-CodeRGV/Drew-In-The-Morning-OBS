@@ -12,7 +12,7 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story | Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum / Light Reading (Verizon release) · CONFIRM BEFORE AIR |
+| 1 | B | Lead story | Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday / Communications Daily · CONFIRM BEFORE AIR |
 | 2 | C | Wireless & Wi-Fi | WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs / Dell'Oro Group · CONFIRM BEFORE AIR |
 | 3 | D | Networking tech | FCC weighs limits on E-Rate discounts used by schools and libraries / Gulf Coast reporting via rhcjcnews.com · CONFIRM BEFORE AIR |
 | 4 | E | Overall tech | Anthropic, OpenAI confirm flaws in cryptography securing the internet / BleepingComputer · CONFIRM BEFORE AIR |
