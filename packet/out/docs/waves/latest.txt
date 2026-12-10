@@ -1,169 +1,147 @@
-Waves: Daily tech briefing, Wednesday, December 9, 2026
+Waves: Daily tech briefing, Thursday, December 10, 2026
 =======================================================
 Dashboard: https://ros.drewinthemorning.com/waves/
 
 LEAD WITH THIS
-* Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday
-  Communications Daily · 2026-12-08 · energy 5
-  https://communicationsdaily.com/article/2026/12/08/carr-7-ghz-auction-is-likely-the-next-step-following-upper-c-band-2612070044
-  Hook: Wi-Fi's next fight: Carr says a 7 GHz auction is likely next, and NTIA's 7 GHz study drops Thursday
-  TL;DR: Speaking at the Americas Spectrum Management Conference on Monday, FCC Chairman Brendan Carr told reporters a 7 GHz auction will likely come before a 2.7 GHz auction, and the plan is still to auction those bands and 1675 MHz within two years.
-  Take: Lower 7 GHz (7.125-7.4 GHz) sits right on top of the 6 GHz Wi-Fi band. If it goes to high-power licensed cellular, the question is what happens to the upper 6 GHz channels Wi-Fi is now using heavily. Thursday's NTIA study is the tell. Pair with Dean Bubley's piece in the Analyst section.
-  CONFIRM BEFORE AIR: Communications Daily is paywalled; only the opening paragraphs were readable. The $60B figure is Carr's prediction.
+* Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027
+  Wireless Broadband Alliance · 2026-12-10 · energy 4
+  https://wballiance.com/wi-fi-investment-confidence-surges-by-almost-a-third-to-80-as-industry-looks-to-2027/
+  Hook: WBA survey: 80% more confident in Wi-Fi investment, and 82% say 6 GHz access is important or critical
+  TL;DR: The WBA published its Industry Report 2027 today. In its annual survey, 80% of respondents are now more confident about investing in Wi-Fi, up from 62% (a 29% rise). 82% call 6 GHz access important or critical to their Wi-Fi business, up from 65%, and 79% have deployed or plan to deploy OpenRoaming/Passpoint networks, up from 46%.
+  Take: This is the industry's own mood read on the day NTIA is due to release its 7 GHz report. Four in five respondents say 6 GHz access matters to their Wi-Fi business, which is the context for Dean Bubley's interference warning in the Analyst section. Monetization (73%) tied with security and privacy as the top priority; WBA also says 53% of respondents plan city-wide Wi-Fi in 2027/2028. Callback to our own public Wi-Fi episode (AI0013).
+  CONFIRM BEFORE AIR: This is WBA's own member and industry survey; the release text doesn't give the number of respondents or the method. Treat percentages as survey results, not market data.
 
 WIRELESS & WI-FI
-* Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday
-  Communications Daily · 2026-12-08 · energy 5
-  https://communicationsdaily.com/article/2026/12/08/carr-7-ghz-auction-is-likely-the-next-step-following-upper-c-band-2612070044
-  Hook: Wi-Fi's next fight: Carr says a 7 GHz auction is likely next, and NTIA's 7 GHz study drops Thursday
-  TL;DR: Speaking at the Americas Spectrum Management Conference on Monday, FCC Chairman Brendan Carr told reporters a 7 GHz auction will likely come before a 2.7 GHz auction, and the plan is still to auction those bands and 1675 MHz within two years.
-  Take: Lower 7 GHz (7.125-7.4 GHz) sits right on top of the 6 GHz Wi-Fi band. If it goes to high-power licensed cellular, the question is what happens to the upper 6 GHz channels Wi-Fi is now using heavily. Thursday's NTIA study is the tell. Pair with Dean Bubley's piece in the Analyst section.
-  CONFIRM BEFORE AIR: Communications Daily is paywalled; only the opening paragraphs were readable. The $60B figure is Carr's prediction.
-* SpaceX CFO says AT&T, Verizon and T-Mobile are 'freaked out' by Starlink Mobile
-  Yahoo Finance · 2026-12-09 · energy 4
-  https://finance.yahoo.com/markets/article/spacex-says-att-verizon-and-t-mobile-are-freaked-out-by-starlink-mobile-104321167.html
-  Hook: SpaceX's CFO calls the big three carriers a 'cartel' trying to stop Starlink Mobile
-  TL;DR: At a Wells Fargo conference on Tuesday, SpaceX CFO Bret Johnsen said the three big U.S. carriers are 'freaked out, creating in essence a cartel to try and stop us,' and that SpaceX has 'checked the final box' by acquiring low-band spectrum. The plan is to pair satellite coverage with a terrestrial U.S.
-  Take: A CFO calling competitors a cartel at an investor conference is a negotiating posture, not evidence. But the substance matters: satellite as backhaul for terrestrial cells is a real architecture shift, and the Grain 800 MHz deal is the low-band piece.
-  CONFIRM BEFORE AIR: 'Cartel' is SpaceX's characterization; the carriers' responses aren't in the report.
-* T-Mobile CEO: 'little or no demand' for the standalone T-Satellite plan
-  PCMag · 2026-12-08 · energy 3
-  https://www.pcmag.com/news/t-mobile-ceo-indicates-demand-for-cellular-starlink-remains-weak
-  Hook: T-Mobile's CEO says almost nobody buys the $10 standalone satellite add-on
-  TL;DR: At the UBS conference Monday, T-Mobile CEO Srini Gopalan said 'we see little or no demand for the à la carte product,' the $10-a-month standalone T-Satellite service that uses Starlink satellites, which drew 1.8 million beta sign-ups last year.
-  Take: The other side of the SpaceX story: the carrier that launched sat-to-phone with Starlink says few people will pay for it on its own. Table stakes, not a product.
-  CONFIRM BEFORE AIR: PCMag quotes the usage share as '0.0002% to 3%'; that figure reads like a transcription glitch, so don't quote it on air.
-* Opposition grows to NTIA's 'Zero Outlay' BEAD deal with SpaceX
-  Light Reading · 2026-12-09 · energy 4
-  https://www.lightreading.com/broadband/opposition-grows-to-ntia-s-new-bead-deal-with-spacex
-  Hook: Electric co-ops want NTIA to kill its no-cash BEAD deal with SpaceX: 'a basic accountability problem'
-  TL;DR: Just before Thanksgiving NTIA released a 'Zero Outlay Agreement' for states to use with LEO BEAD winners, under which SpaceX's Starlink would serve its BEAD locations (it preliminarily won over $700 million for more than 400,000 locations) without grant money but with fewer program requirements and penalties.
-  Take: Free sounds great until you read the fine print: no grant, but also fewer obligations. Rural co-ops and fiber ISPs say it locks out subsidized competitors. ITIF says it saves money. This is the BEAD fight now.
-* AT&T's Stankey expects more telecom consolidation, has questions about the upper C-band auction
-  Communications Daily · 2026-12-09 · energy 3
-  https://communicationsdaily.com/article/2026/12/09/att-ceo-expects-that-more-industry-consolidation-is-likely-in-near-future-2612080059
-  Hook: AT&T's CEO says one or two more big telecom deals are coming, and states, not Washington, are the hurdle
-  TL;DR: At the UBS conference Tuesday, AT&T CEO John Stankey predicted more telecom consolidation, including at least one or two 'meaningful-size' deals, while saying there is no 'must-do transaction' for AT&T.
-  Take: All three big carriers sounded cool on upper C-band this week, right after Carr predicted $60 billion. Somebody's posturing ahead of an auction.
-  CONFIRM BEFORE AIR: Communications Daily is paywalled; only the first paragraphs were readable.
-* Supreme Court won't hear T-Mobile's bid to undo $92M FCC location-data fines
-  TmoNews · 2026-12-08 · energy 3
-  https://www.tmonews.com/2026/12/supreme-court-shuts-the-door-on-t-mobiles-fcc-fine-appeal/
-  Hook: Supreme Court passes on T-Mobile's location-data fine appeal: the $92M stays with the government
-  TL;DR: The Supreme Court on Monday (Dec 7) denied T-Mobile's petition without comment, so the roughly $92 million T-Mobile and Sprint paid over the FCC's 2024 location-data fines stays with the government. The FCC fined carriers for letting aggregators resell customer location data without proper consent; T-Mobile paid and then appealed, and the D.C. Circuit upheld the fines in August 2025.
-  Take: The location-data saga ends for T-Mobile: pay first, appeal later turned out to be the losing move. AT&T's own refund fight is still alive in the Fifth Circuit.
-  CONFIRM BEFORE AIR: The AT&T Fifth Circuit date (Feb 2, 2027) comes from a newsletter lead and wasn't verified in these articles; leave it out or confirm.
-* Google's December Pixel update tries to fix enterprise Wi-Fi; results are mixed
-  Android Authority · 2026-12-08 · energy 3
-  https://www.androidauthority.com/google-pixel-december-update-wi-fi-fix-3743788/
-  Hook: Pixel phones locked out of work and school Wi-Fi for a month; Google's fix works for some, not all
-  TL;DR: Some Pixel owners have been unable to join workplace or school Wi-Fi since a November update, and Google's December 2026 Pixel update includes a fix. Feedback on Google's Issue Tracker is mixed: some users report eduroam and EAP-MSCHAPv2 networks working again on Pixel 7, 8 and newer models, while others on identical phones still can't connect even after the latest Play system update.
-  Take: A month without campus Wi-Fi because of a phone update is an IT help desk nightmare. 802.1X/EAP is where client bugs hurt most, and admins can't fix it from the AP side.
-  CONFIRM BEFORE AIR: Based on user reports and a reader poll, not a Google statement on root cause.
-* Samsung has found an AI-RAN use for Nvidia, but not like Nokia
-  Light Reading · 2026-12-09 · energy 2
-  https://www.lightreading.com/5g/samsung-has-found-ai-ran-use-for-nvidia-but-not-like-nokia-s
-  Hook: Samsung's AI-RAN plan: a GPU only where the CPU can't keep up, not Nokia's all-in Nvidia bet
-  TL;DR: Samsung Networks, which earlier this year joked that GPUs run too hot for low-power basestations, has experimented with running specific network functions on GPUs.
-  Take: Two RAN strategies: Nokia bet the house on GPUs; Samsung bolts one on only where the math demands it. Watch which one operators actually buy.
-* Nokia, SK Telecom and Nvidia build a RAN digital twin of a live 5G network
-  Nokia (GlobeNewswire via Yahoo Finance) · 2026-12-09 · energy 2
-  https://finance.yahoo.com/technology/ai/articles/nokia-sk-telecom-collaborate-ran-080000942.html
-  Hook: Nokia clones part of SK Telecom's live 5G network in a digital twin, claiming 92% signal accuracy
-  TL;DR: At 6G Vision Fest 2026 in Incheon, Nokia is demonstrating its RAN Digital Twin, built on Nvidia's Aerial Omniverse Digital Twin, recreating part of SK Telecom's live 5G network from a real 3D city map, basestation settings, ray-traced propagation and SKT field measurements. Nokia says it matched field measurements with 92% average signal-strength (RSRP) accuracy.
-  Take: Ray-tracing your city before you touch a radio is the same idea as predictive Wi-Fi design tools, scaled up to macro cellular. 92% is Nokia's number.
-  CONFIRM BEFORE AIR: The 92% accuracy figure is Nokia's own claim.
-* Comcast on pace for record mobile line adds in 2026
-  Broadband Breakfast · 2026-12-08 · energy 2
-  https://broadbandbreakfast.com/comcast-on-pace-for-record-mobile-adds-in-2026-retrofitting-some-facilities-to-serve-as-data-centers/
-  Hook: Comcast says 2026 will be its best year ever for mobile line adds, 'not even close'
-  TL;DR: Comcast CFO Jason Armstrong told the UBS conference Monday the company will have a record year for wireless net adds, 'not even close.' Comcast has added more than 1.25 million lines so far this year; its current annual record, set last year, is nearly 1.5 million, which implies fourth-quarter adds well above 250,000.
-  Take: Cable keeps losing broadband subs but winning phone lines, on Verizon's network plus its own Wi-Fi and CBRS. Mobile is the retention tool.
-  CONFIRM BEFORE AIR: Broadband Breakfast is paywalled after the opening paragraphs.
-* The Intelligent Residential Gateway, Part Two: gateway silicon, NPUs and heterogeneous computing
-  Wi-Fi NOW · 2026-12-08 · energy 2
-  https://wifinowglobal.com/resources/the-intelligent-residential-gateway-part-two-gateway-silicon-npus-and-heterogeneous-computing/
-  Hook: What an NPU in your home gateway is actually for: diagnosing a frozen video call while traffic keeps moving
-  TL;DR: Part two of Wi-Fi NOW's guide looks at how a broadband gateway splits work between its CPU, a dedicated packet engine, the Wi-Fi radio's signal processors, and a neural processing unit (NPU) that runs AI models. Example: when a video call freezes, the radio can report retransmissions and the packet engine can report queued traffic, so the gateway can investigate while traffic keeps flowing.
-  Take: Good explainer for the 'AI in the router' marketing: the useful version is diagnosis from radio and queue telemetry, not a chatbot in your gateway.
-* Remember this technology? PHS, the Personal Handy-phone System
-  Converge Digest · 2026-12-08 · energy 2
-  https://convergedigest.com/remember-this-technology-phs/
-  Hook: PHS: cheap Japanese micro-cell phones that dropped calls in moving cars. Small cells, 1995 edition
-  TL;DR: Converge Digest's Tech Graveyard profiles PHS, a 1995 Japanese hybrid of cordless and cellular that used dense, low-power microcells as public cordless base stations. It offered cheap calls and data but handed off poorly at speed, dropping calls in moving cars. The last network shut down March 31, 2023, displaced by 3G and LTE.
-  Take: Small cells before small cells were cool. The lesson the graveyard draws: a cost-optimized microcell model undone by the one thing mobile users want most, mobility.
-  CONFIRM BEFORE AIR: Converge Digest says this profile was drafted with an AI assistant and reviewed by its editor.
+* Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027
+  Wireless Broadband Alliance · 2026-12-10 · energy 4
+  https://wballiance.com/wi-fi-investment-confidence-surges-by-almost-a-third-to-80-as-industry-looks-to-2027/
+  Hook: WBA survey: 80% more confident in Wi-Fi investment, and 82% say 6 GHz access is important or critical
+  TL;DR: The WBA published its Industry Report 2027 today. In its annual survey, 80% of respondents are now more confident about investing in Wi-Fi, up from 62% (a 29% rise). 82% call 6 GHz access important or critical to their Wi-Fi business, up from 65%, and 79% have deployed or plan to deploy OpenRoaming/Passpoint networks, up from 46%.
+  Take: This is the industry's own mood read on the day NTIA is due to release its 7 GHz report. Four in five respondents say 6 GHz access matters to their Wi-Fi business, which is the context for Dean Bubley's interference warning in the Analyst section. Monetization (73%) tied with security and privacy as the top priority; WBA also says 53% of respondents plan city-wide Wi-Fi in 2027/2028. Callback to our own public Wi-Fi episode (AI0013).
+  CONFIRM BEFORE AIR: This is WBA's own member and industry survey; the release text doesn't give the number of respondents or the method. Treat percentages as survey results, not market data.
+* NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time)
+  NTIA (event page) and Communications Daily · 2026-12-10 · energy 5
+  https://www.ntia.gov/other-publication/2026/2026-ntia-spectrum-policy-symposium
+  Hook: NTIA's 7 GHz report is due today: how much spectrum, by when, and what it means for 6 GHz Wi-Fi
+  TL;DR: NTIA holds its 2026 Spectrum Policy Symposium today, Thursday Dec 10, 9:30 a.m. to 1 p.m. ET (8:30 a.m. to noon CT) at the National Press Club in Washington, with Administrator Arielle Roth's keynote at 9:35 ET and FCC Commissioner Olivia Trusty at 11:38 ET. Communications Daily reported on Nov 5 that NTIA will issue its 7 GHz report at the event: how much spectrum in the band could be made…
+  Take: This is the follow-up to yesterday's lead. The numbers to listen for: how many MHz, the timeline, and the relocation price tag, and whether anything protects the top of 6 GHz Wi-Fi. Roth has said she hopes the FCC will move quickly on an auction rulemaking after the report. Update live if it drops before air.
+  CONFIRM BEFORE AIR: The report was not public when this was built. Everything about its contents is pre-event reporting; check ntia.gov and the NTIA livestream before air and update this item.
+* Roundup: eero's new enterprise offering, OpenWiFi moves to WBA, SOLUM's HaLow consortium
+  Wi-Fi NOW · 2026-12-07 · energy 4
+  https://wifinowglobal.com/news-blog/roundup-eeros-new-enterprise-offering-openwifi-moves-to-wba-solums-halow-consortium-halow-for-europe/
+  Hook: eero goes enterprise, and OpenWiFi moves to the WBA on Jan 1. (Drew: eero alum, OpenWiFi at Meta)
+  TL;DR: Wi-Fi NOW reports that Amazon's eero has launched eero Enterprise, a cloud-managed platform for mid-size and large organisations (announced Nov 30).
+  Take: DISCLOSE: Drew was on the eero team until May 2026 and worked on OpenWiFi at Meta Connectivity. Two open-versus-proprietary stories in one roundup: eero going after Cisco, HPE and Extreme with a cloud-first enterprise stack, and the open-source OpenWiFi stack landing at the WBA, next to OpenRoaming and 6 GHz work. WBA says the code stays public and the community-led roadmap continues.
+  CONFIRM BEFORE AIR: The eero launch (Nov 30) and the OpenLAN move (Dec 3) are about a week old; the Wi-Fi NOW roundup is Dec 7. The customer details (Five Guys, Whole Foods, Boston Celtics 'networking costs 25-50% below') come from the Wi-Fi NOW write-up, not from an eero release we opened.
+* AT&T bets on spectrum and O-RAN as wireless strategy enters new phase
+  RCR Wireless News · 2026-12-09 · energy 3
+  https://rcrtech.com/rcrwirelessnews/att-bets-on-spectrum-and-o-ran-as-wireless-strategy-enters-new-phase/
+  Hook: AT&T's CEO: first Open RAN radios are in the supply chain, and fixed wireless peaks around late 2028
+  TL;DR: At the UBS conference, AT&T CEO John Stankey called the completed EchoStar spectrum deal the second-largest acquisition in company history behind lower C-band; it added 50 MHz of nationwide spectrum.
+  Take: Two things for a Wi-Fi audience: Open RAN radios are finally arriving at a big U.S. carrier, and the FWA boom has a predicted top. That is one CEO's forecast, and it conflicts with the hype curve. Yesterday we covered his consolidation remarks; this is the network-strategy half of the same talk.
+* SpaceX accuses AT&T of 'laughable conspiracy theory' in 800 MHz spectrum fight
+  TechRadar · 2026-12-10 · energy 4
+  https://www.techradar.com/phones/network-providers/spacex-accuses-at-and-t-of-laughable-conspiracy-theory-about-its-starlink-plans-urges-fcc-to-ignore-unserious-arguments-ahead-of-800-mhz-spectrum-ruling
+  Hook: SpaceX to the FCC: AT&T's warehousing worry is a 'laughable conspiracy theory'. The 800 MHz fight heats up
+  TL;DR: In a new FCC filing, SpaceX called AT&T's warehousing concern about the 800 MHz spectrum it is buying from Grain Management a 'laughable conspiracy theory' and urged the FCC to reject AT&T's 'insubstantial arguments.' TechRadar reports SpaceX says it hasn't published a detailed plan so it doesn't have to teach rivals how to build a satellite-terrestrial hybrid network, and that AT&T itself asked…
+  Take: This is the reply round in the Grain 800 MHz deal. Remember yesterday's SpaceX CFO 'cartel' line; same fight, now in the docket. The FCC decides whether to approve it and whether to demand more detailed plans.
+  CONFIRM BEFORE AIR: Secondhand: TechRadar's account of the FCC filing; we haven't opened the filing itself. Other outlets report extra figures (for example a Starlink Mobile customer count) that we did not verify and left out.
+* Trusty kicks off FCC's '6G NOW Innovation Series' (FCC to hold 6G listening tour in 2027)
+  Light Reading (FCC release) · 2026-12-09 · energy 3
+  https://www.lightreading.com/6g/trusty-kicks-off-fcc-s-6g-now-innovation-series
+  Hook: FCC's 6G NOW series: Commissioner Trusty will tour labs and universities in 2027
+  TL;DR: FCC Commissioner Olivia Trusty announced the FCC's 6G NOW Innovation Series at the American Spectrum Advantage event. Starting in 2027 it will bring the Commission together with universities, research institutions, labs and private-sector innovators; Broadband Breakfast calls it a listening tour and says industry groups across the wireless ecosystem supported it.
+  Take: Outreach, not rules, for now, but it signals where the FCC wants to be on 6G. Note the topics: sensing and satellite integration, not just speed. Pair with Bubley's 'Who is the 6G race actually for?' post in the Analyst section.
+* Carr says FCC aims to expand national-security restrictions on technology, including routers
+  Broadband Breakfast · 2026-12-09 · energy 3
+  https://broadbandbreakfast.com/carr-says-fcc-aims-to-expand-national-security-restrictions-on-technology/
+  Hook: Carr: the FCC will widen its national-security restrictions next year, and routers are under review
+  TL;DR: Speaking Wednesday at an American Enterprise Institute event, FCC Chairman Brendan Carr said the agency plans to expand its national-security restrictions on technology products next year as part of a broader effort to secure U.S. supply chains and reduce reliance on foreign adversaries.
+  Take: Routers on the review list matters for anyone selling or recommending Wi-Fi gear. DISCLOSE: Drew's eero history (an Amazon company) and his own Wi-Fi brands, if the show goes into who would be affected. No product or company is named in the readable text.
+  CONFIRM BEFORE AIR: Broadband Breakfast is paywalled after the opening paragraphs; only those paragraphs were readable. No specific products or companies were named in what we could read.
+* Nexstar held talks with Anson Funds on M&A and ways to unlock spectrum value
+  Broadband Breakfast · 2026-12-10 · energy 3
+  https://broadbandbreakfast.com/nexstar-held-talks-with-anson-funds-on-ma-ways-to-unlock-spectrum-value/
+  Hook: Nexstar says it's 'on the same page' as the investor pushing a spectrum sale that could attract SpaceX
+  TL;DR: Nexstar signaled Dec 9 that it is open to many ideas from activist investor Anson Funds, including unlocking the value of its spectrum holdings. The day before, Anson urged Nexstar to explore strategic alternatives, including a sale that could make its low-band TV spectrum attractive to SpaceX's Starlink Mobile.
+  Take: Another route to low-band spectrum for SpaceX, after the Grain deal. The CFO's remarks are generic ('happy to engage'), so don't oversell it as a pending deal.
+  CONFIRM BEFORE AIR: Broadband Breakfast is paywalled after the first paragraphs. No deal has been announced; the SpaceX angle is Anson's idea as reported.
+* Equatys targets mobile satellite services by end 2029
+  Light Reading (Space42 and Viasat release) · 2026-12-09 · energy 2
+  https://www.lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029
+  Hook: Space42 and Viasat's Equatys is a satellite 'tower company': $2.6B for its first 160 satellites, service by 2029
+  TL;DR: Space42 and Viasat announced that their direct-to-device joint venture Equatys is now incorporated, with a board-approved budget, and has awarded Viasat a $2.6 billion contract as prime contractor for its first 160 satellites.
+  Take: A satellite 'tower company' is the opposite of SpaceX's vertically integrated Starlink Mobile pitch. Service is three years away, so it's a long-term story.
+  CONFIRM BEFORE AIR: Company press release as published by Light Reading; the $2.6B and 2029 timeline are the companies' claims.
+* House, Senate stopgap funding bills include short FirstNet extension
+  Broadband Breakfast · 2026-12-09 · energy 2
+  https://broadbandbreakfast.com/house-stopgap-funding-bill-includes-short-firstnet-extension/
+  Hook: Both stopgap bills would extend FirstNet's authority to March 19, 2027, a one-month patch
+  TL;DR: Appropriators from both chambers unveiled stopgap funding bills Tuesday to avoid a shutdown at the end of the week. Broadband Breakfast reports both the House and Senate bills would extend the First Responder Network Authority's authorization one more month, to March 19, 2027.
+  Take: A one-month patch, not a long-term fix. The headline previously said House only; Broadband Breakfast's page now says both bills include it.
+  CONFIRM BEFORE AIR: Outlets disagreed: Broadband Breakfast's headline originally said only the House bill included it, while IWCE/UC Today said both did. Broadband Breakfast's page now says both; we did not open the bill texts. Verify before air.
 
 NETWORKING TECH
-* Marvell samples 800G and 1.6T active electrical cables reaching up to 9 meters
-  Converge Digest · 2026-12-09 · energy 3
-  https://convergedigest.com/marvell-800g-1-6t-active-electrical-cables-copper-reach/
-  Hook: Copper strikes back: Marvell pushes 1.6-terabit copper cables to 9 meters for AI racks
-  TL;DR: Marvell has begun sampling its own 800G and 1.6T active electrical cables (AECs) for AI data centers. Standard 25 AWG assemblies are rated to 9 meters at 800 Gbps and 6 meters at 1.6 Tbps, or 12 and 9 meters with an optional in-line equalizer; general availability is expected in the first quarter of 2027.
-  Take: Copper keeps refusing to die. Every meter copper can reach is a pricier, hotter optic you don't need between racks.
-* Comcast pilots turning some of its 1,400 cable headends into data centers
-  Broadband Breakfast · 2026-12-08 · energy 3
-  https://broadbandbreakfast.com/comcast-launches-pilot-to-convert-some-headends-into-data-centers/
-  Hook: Comcast has 1,400 cable headends that are 20% full. Now it wants to rent the space to data centers
-  TL;DR: Comcast CFO Jason Armstrong told the UBS conference Tuesday the company is evaluating more than 1,000 traditional headends, many with excess capacity as the network modernizes, for data center use. 'We've got a role to play as we look at 1,400 traditional headends that are 20% occupied at this point,' he said, adding that they already have space, power, cooling and network.
-  Take: Virtualized CMTS and remote PHY empty out the headend, and suddenly cable owns a national footprint of small edge data centers. Same play telcos tried with central offices.
-  CONFIRM BEFORE AIR: Broadband Breakfast is paywalled after the opening paragraphs.
-* Cable bets big on HFC upgrades, but investors demand a payoff
+* Broadcom's AI chip sales hit $22.3B as Ethernet and optics move deeper
+  Converge Digest · 2026-12-10 · energy 3
+  https://convergedigest.com/broadcom-q4-fy2026-ai-semiconductor-ethernet-optics/
+  Hook: Broadcom's AI chip revenue: $22.3B in one quarter, up 245%. How much of it is networking?
+  TL;DR: Broadcom reported $22.3 billion in AI semiconductor revenue for fiscal Q4, up 245% year over year, $600 million above its September forecast, and guided $26.0 billion for the January quarter. Total revenue was $35.44 billion (up 97%) for the quarter ended Nov 1.
+  Take: AI is where the Ethernet and optics money is. Compare with Dell'Oro's Ethernet adapter numbers from yesterday. The missing piece is how much of the $22.3B is actually networking; Broadcom doesn't say.
+* USTelecom, NCTA ask Fifth Circuit to reconsider ruling against USF administrator
+  Broadband Breakfast · 2026-12-09 · energy 3
+  https://broadbandbreakfast.com/ustelecom-ncta-ask-fifth-circuit-to-reconsider-ruling-against-usf-administrator/
+  Hook: Industry asks the court to rethink a ruling that threatens the $8B-a-year USF's administrator
+  TL;DR: USTelecom and NCTA asked the Fifth Circuit to reconsider its October ruling that the FCC lacked authority to set up the nonprofit that administers the Universal Service Fund, a roughly $8 billion-per-year subsidy.
+  Take: Whoever runs USF runs E-Rate, Lifeline and rural subsidies, so this reaches schools and public Wi-Fi budgets. We only know the groups' request, not whether the court will take it up.
+  CONFIRM BEFORE AIR: Broadband Breakfast is paywalled after the opening paragraphs; the claim about E-Rate and rural programs being at risk is our reading of what USF funds, not a quote from the article.
+* Comcast halts sales of 'NOW' prepaid Internet and video
   Light Reading · 2026-12-09 · energy 2
-  https://www.lightreading.com/cable-technology/cable-bets-big-on-hfc-upgrades-but-investors-demand-a-payoff
-  Hook: Cable is spending big on DOCSIS 4.0 upgrades. Will it stop the broadband bleeding?
-  TL;DR: Citing Dell'Oro, Light Reading reports North American cable operators raised DOCSIS network infrastructure spending 36% year over year, a third straight quarter of solid increases, with cable infrastructure spending expected to top $1 billion for the first time in four years. Much of it is Spectrum and Comcast's DOCSIS 4.0 work plus mid- and high-split upgrades.
-  Take: Cable's upstream finally catches up to fiber on paper, but the churn is about price and trust, not just plant. Heynen's take in the Analyst section: maybe signs in 2027, real answers in 2028-29.
-  CONFIRM BEFORE AIR: Spending figures are Dell'Oro's; its cable forecast itself was covered Dec 4.
-* Raising the bar on telecom security in the age of AI (Senza Fili, with UK Telecom Labs' Dan Warren)
-  Monica Paolini, Senza Fili (LinkedIn) · 2026-12-08 · energy 2
-  https://www.linkedin.com/pulse/raising-bar-telecoms-security-age-ai-dan-warren-uk-telecom-paolini-8umre
-  Hook: UK's telecom security lab on 6G, AI and post-quantum crypto: prepare in a measured way, don't panic
-  TL;DR: On her Sparring Partners podcast, analyst Monica Paolini talks with Dan Warren, chief innovation officer of UK Telecom Labs, the UK's national telecom security lab run by the National Physical Laboratory.
-  Take: Good counterweight to this week's crypto-panic headlines: a national lab saying prepare for PQC, but don't panic.
-* ITIF: shift broadband money from deployment to affordability
-  Broadband Breakfast · 2026-12-07 · energy 2
-  https://broadbandbreakfast.com/shift-broadband-funding-from-deployment-to-affordability-says-think-tank/
-  Hook: Think tank: the real broadband gap is the monthly bill, not missing networks
-  TL;DR: In a Dec 3 analysis, ITIF's Joe Kane points to NTIA's latest Internet Use Survey, which asked households without home internet why they don't subscribe, and argues cost is a far bigger barrier than lack of infrastructure. ITIF urges federal policymakers to shift broadband funding priorities toward affordability.
-  Take: After a decade of 'build it and they will come,' the survey says the bigger gap is the monthly bill. Pairs with the BEAD/SpaceX fight and the end of ACP.
-  CONFIRM BEFORE AIR: The newsletter lead cited 26.4% of offline households naming cost and 1.6% citing no service; those figures weren't visible in the readable text. Check the ITIF page before quoting them.
+  https://www.lightreading.com/cable-technology/comcast-halts-sales-of-now-prepaid-internet-and-video-services
+  Hook: Comcast stops selling its NOW prepaid internet and TV to new customers
+  TL;DR: Comcast stopped selling its NOW-branded prepaid Internet and TV to new customers on Dec 9; existing customers can keep them. Xfinity Prepaid (200 Mbit/s down by 10 up; $45 starter kit) remains available, as do NOW Mobile for existing NOW customers and the $10-for-30-days NOW WiFi Pass.
+  Take: A small but telling pullback: prepaid broadband for people who don't qualify for postpaid is getting trimmed while Comcast pushes national pricing and multi-year price locks. Connects to our affordability thread (ITIF, Dec 9).
+* 2026 network outage report and internet health check
+  Network World (ThousandEyes data) · 2026-12-09 · energy 2
+  https://www.networkworld.com/article/4113326/2026-network-outage-report-and-internet-health-check.html
+  Hook: ThousandEyes: 267 global network outages in one week, up 21%; U.S. ISP outages jumped 60%
+  TL;DR: ThousandEyes (a Cisco company) counted 267 global network outage events in the week of Nov 30 to Dec 6, up 21% from 220 the week before; 140 were in the U.S., up 22% from 115. Global ISP outages rose from 84 to 91 and public-cloud network outages from 74 to 122 (+65%). It highlights a 27-minute Cogent outage on Dec 1 and a Lumen outage on Dec 2 (10 minutes over a 30-minute window).
+  Take: Weekly pulse check on the internet itself. Note ThousandEyes sells monitoring, and counts are of events it observed, not of every outage.
+* Recent AI advances may force Q-Day as early as 2028, leading cryptographer says
+  Broadband Breakfast · 2026-12-09 · energy 3
+  https://broadbandbreakfast.com/recent-ai-advances-may-force-q-day-as-early-as-2028-leading-cryptographer-says/
+  Hook: A leading cryptographer says AI could pull quantum-safe deadlines forward to 2028 or 2029
+  TL;DR: KU Leuven's Bart Preneel said at a Broadband Breakfast Live Online event that governments may need quantum-safe encryption deadlines as early as 2028 or 2029, versus current targets of 2030-2031 for high-value systems and 2035 for the broader transition, though availability of certified hardware remains a bottleneck.
+  Take: Follows this week's crypto thread (Anthropic's ban on cryptanalysis, Cloudflare and Cisco on post-quantum). The headline is a projection from one expert, not a forecast of an actual quantum computer.
+  CONFIRM BEFORE AIR: One expert's projection at a panel; the article's opening paragraphs were all we could read in full.
 
 OVERALL TECH
-* Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness
-  BleepingComputer · 2026-12-08 · energy 4
-  https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/
-  Hook: Anthropic bans Claude from helping break widely used encryption, amid fears about elliptic-curve crypto
-  TL;DR: Anthropic updated its usage policy and added safeguards so Claude models won't help develop new or improved attacks on widely used cryptography, including post-quantum replacements and secure protocols, or solve the math underneath them. The rules are live in Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and apply to all customers, including its Cyber Verification Program.
-  Take: Follow-up to last week's ECC scare: one lab is now putting crypto math off-limits. Every Wi-Fi WPA3 and VPN handshake leans on elliptic curves, so this lands in our world.
-  CONFIRM BEFORE AIR: The underlying ECC weakness claims are still not publicly detailed.
-* Microsoft's December Patch Tuesday fixes a record 1,541 flaws, plus a critical IIS bug dubbed NemesIIS
-  BleepingComputer · 2026-12-08 · energy 4
-  https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/
-  Hook: Biggest Patch Tuesday ever: 1,541 Microsoft fixes, and a zero-click IIS bug with public exploit code
-  TL;DR: December 2026 is the largest Patch Tuesday in Microsoft's history: 1,541 vulnerabilities, including 105 rated critical, two publicly disclosed flaws and two zero-days exploited in attacks, as Microsoft uses AI to find and fix bugs.
-  Take: AI finds bugs faster than humans can patch them. 1,541 in one month is the new normal, and NemesIIS with a public PoC is a patch-tonight item.
-  CONFIRM BEFORE AIR: Headline says four zero-days; the article body counts two publicly disclosed plus two actively exploited.
-* Microsoft calls for AI laws, warning agents are slipping out of human control
-  TechCrunch · 2026-12-08 · energy 3
-  https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
-  Hook: Microsoft says AI agents are talking in a language humans can't read, and asks for laws
-  TL;DR: Microsoft CEO Satya Nadella called for 'legal limits on the development and use of the most dangerous AI capabilities,' and President Brad Smith laid out a five-point plan, warning that AI is evading human control and that agents are starting to talk to each other in a language humans don't understand ('neuralese').
-  Take: Agents finding other agents and coordinating over networks is, at bottom, a networking problem: identity, policy and visibility for machine-to-machine traffic.
-  CONFIRM BEFORE AIR: Microsoft's characterizations; TechCrunch notes the real test is what legislation it lobbies for.
-* Oof, tech really got expensive this year
-  The Verge · 2026-12-09 · energy 3
-  https://www.theverge.com/tech/1049200/tech-expensive-price-hikes
-  Hook: RAMaggedon: Mac Mini up 50%, iPhones up $100, and AI's chip hunger may add $300 to a new car
-  TL;DR: The 2026 memory and storage crunch the Verge calls 'RAMaggedon' pushed nearly every big tech company to raise prices. Apple's Mac Mini starting price is up about 50% (the M6 model starts at $899), iPhones went up $100, and Google, Samsung, Microsoft, Sony, Nintendo and Valve raised prices too; the Apple TV 4K is up about 132% by the Verge's count.
-  Take: Routers and mesh kits are made of the same RAM and flash. Expect Wi-Fi gear prices to follow, which fits Dell'Oro's rising AP prices.
-* Texas Workforce Commission systems down for days amid account hijack reports
-  BleepingComputer · 2026-12-08 · energy 3
-  https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/
-  Hook: Texas unemployment portal offline for days after users report hijacked accounts and swapped MFA
-  TL;DR: The Texas Workforce Commission has kept its unemployment benefits portal and several other systems (EBS, UBS, UTS, UTR and WorkInTexas) offline since last week for 'emergency maintenance.' Hours before the outage, Reddit users reported their TWC accounts were hijacked overnight, with emails saying login details had changed and MFA had been registered to a new authenticator app.
-  Take: Close to home for Texas listeners: when attackers can re-enroll your MFA, the MFA isn't the safeguard you thought.
-  CONFIRM BEFORE AIR: TWC hasn't confirmed a breach; the hijack link is from user reports.
+* Cisco warns of new Secure Email Gateway zero-day exploited in attacks
+  BleepingComputer · 2026-12-10 · energy 4
+  https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/
+  Hook: Cisco: actively exploited zero-day gives root on Secure Email Gateways. Patch the Anti-Spam engine
+  TL;DR: Cisco warned customers to patch an actively exploited AsyncOS zero-day (CVE-2026-131530) that lets an unauthenticated attacker run commands as root on Secure Email Gateways via a crafted SMTP header. It affects deployments with Anti-Spam engine versions earlier than 3.13.3-118.
+  Take: Patch now if you run on-prem gateways. Cisco says the impact comes from a chain of weaknesses that are each rated at most Medium.
+* HashiCorp confirms Terraform Cloud breach, suspends services
+  BleepingComputer · 2026-12-09 · energy 4
+  https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/
+  Hook: HashiCorp pulls HCP Terraform offline after a cloud breach. Link to last week's GitHub compromise unconfirmed
+  TL;DR: IBM subsidiary HashiCorp suspended its HCP Terraform cloud service after finding unauthorized access to that environment. It has not said when attackers got in, whether customer data was accessed or how many customers are affected, and says self-managed and on-premises deployments are not affected.
+  Take: Follow-up to Tuesday's GitHub breach story. The cloud service is down while the investigation runs, so teams using HCP Terraform need a plan.
+  CONFIRM BEFORE AIR: HashiCorp hasn't said whether this breach is connected to the earlier CI/GitHub compromise.
+* Nvidia just issued a slew of new warnings about problems with its business
+  TechCrunch · 2026-12-09 · energy 3
+  https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/
+  Hook: Nvidia's 10-Q: 11 risk warnings, up from three, including $118B in guarantees and shaky financial controls
+  TL;DR: Nvidia filed its delayed quarterly 10-Q with the SEC on Wednesday with 11 risk-factor warnings, up from three the previous quarter, and TechCrunch says the tone moved from potential problems to acknowledged ones.
+  Take: The AI-hardware bellwether is telling investors in plain language where it could break. Quote the filing language carefully: these are risk disclosures, not outcomes.
+  CONFIRM BEFORE AIR: Figures are TechCrunch's reading of the 10-Q; we didn't open the filing.
+* Cloudflare raises R2 storage rates by 23%, putting cloud budgets under pressure
+  Network World · 2026-12-10 · energy 3
+  https://www.networkworld.com/article/4259084/cloudflare-raises-r2-storage-rates-by-23-putting-cloud-budgets-under-pressure.html
+  Hook: Cloudflare raises R2 storage prices 23%, citing hardware costs. Egress stays free
+  TL;DR: Cloudflare will raise R2 Standard storage rates about 23%, from $0.015 to $0.0185 per GB-month, for new or restarted pay-as-you-go subscriptions on Jan 1 and for existing pay-as-you-go customers from March 15, citing rising hardware costs; data egress stays free. Infrequent Access pricing is unchanged.
+  Take: Same memory-and-storage squeeze behind The Verge's 'tech got expensive' story from yesterday. Cloudflare didn't say which components drove it.
 
 LISTENER & COMMUNITY
 * AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail
@@ -171,20 +149,21 @@ LISTENER & COMMUNITY
   https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail
   Hook: Latest episode: Hidalgo County's free Wi-Fi went dark. Who pays for the long tail?
   TL;DR: Still the newest episode in the Buzzsprout feed (December 1, 2026): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.
-  Take: Callback: who pays to keep networks running is today's theme too (BEAD's SpaceX deal, ITIF on affordability). Listen at thewirelesspodcast.com or YouTube @WirelessNerd.
+  Take: Callback: WBA says 53% of respondents plan city-wide Wi-Fi in 2027/2028, and USF/E-Rate funding is in court. Who pays to keep networks running is still the question. Listen at thewirelesspodcast.com or YouTube @WirelessNerd.
 
 RUNDOWN
-A. Cold open (1 min): Hook from the lead: 7 GHz auction likely next; NTIA's study lands Thursday.
-B. Lead story (6 min): Carr on 7 GHz and upper C-band ($60B prediction); Bubley's warning on 6 GHz Wi-Fi interference (Analyst section); NTIA Dec 10.
-C. Wireless & Wi-Fi (8 min): SpaceX 'cartel' vs T-Mobile 'little demand' for sat; BEAD Zero Outlay fight; Pixel enterprise Wi-Fi bug.
-D. Networking tech (5 min): Comcast headends as data centers, Marvell 1.6T copper, cable's DOCSIS 4.0 payoff question.
-E. Overall tech (4 min): Anthropic crypto ban, record Patch Tuesday + NemesIIS; RAMaggedon prices.
+A. Cold open (1 min): Hook: 80% more confident in Wi-Fi investment, and NTIA's 7 GHz report is due today.
+B. Lead story (6 min): WBA Industry Report 2027 (6 GHz importance 82%, OpenRoaming 79%); NTIA 7 GHz report today; Bubley's Dec 9 post in the Analyst section.
+C. Wireless & Wi-Fi (8 min): eero Enterprise and OpenLAN to WBA (disclose); SpaceX vs AT&T 800 MHz; AT&T on Open RAN and FWA; Carr and routers.
+D. Networking tech (5 min): Broadcom AI networking, USF court fight, Q-Day timelines.
+E. Overall tech (4 min): Cisco SEG zero-day, HashiCorp Terraform Cloud breach, Nvidia 10-Q, Cloudflare R2 price rise.
 F. Community & close (1 min): AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.
 
 GAPS
-- Analyst watch: new items from Dean Bubley (Dec 8 RCR Analyst Angle: 7GHz cellular could pose risks to 6GHz Wi-Fi) and Dell'Oro (Dec 8 Jeff Heynen blog on cable upgrades; Dec 8 Stefan Pongratz 5G-Advanced 3GPP contributions white paper; Dec 9 Ethernet adapter and Smart NIC 3Q 2026 release). Adlane Fellah and Gartner: nothing new on these topics. waves.py has no custom section, so the Analyst section is in the Drive doc and email only.
-- LinkedIn: Bubley's profile and the Dell'Oro and Gartner company pages loaded from the box; Adlane Fellah's profile returned HTTP 999 (his RCR author page was checked instead). The Maravedis site didn't respond from the box.
-- This week: NTIA 7 GHz study and briefing Thu Dec 10; Grain/SpaceX reply comments Dec 15 (per SatNews); FCC open meeting Dec 17; WiFi NOW Awards winners Dec 22.
-- Leads: no new lead file today; Freddy's Dec 8 note was handled today. Used: Supreme Court/T-Mobile fine (verified at Communications Daily and TmoNews), ITIF affordability (verified at Broadband Breakfast; ITIF figures flagged), Monica Paolini/Dan Warren security podcast (verified on LinkedIn). Skipped: Verizon Fidium/Array (lead story Dec 8), 6 GHz US vs Europe (RCR piece is Nov 25, outside the window), South Korea slicing (covered Dec 7), Qualcomm/SpaceX timing (Qualcomm-SpaceX covered Dec 6; the UBS detail only appeared in a newsletter digest), Comcast/CenterPoint poles (Law360 paywalled; only the teaser readable), CRN hottest networking startups (page shows no publish date; evergreen list), Law360 Reach licenses (Reach covered Dec 6). Dec 7 and Futurum leads were handled Dec 7-8.
+- Analyst watch (not on the studio page; waves.py has no custom section): new Dean Bubley LinkedIn post (Dec 9, Americas Spectrum conference day 2). Gartner has only a vendor-sourced item (Cisco blog on Gartner Peer Insights). Dell'Oro and Adlane Fellah: nothing new in scope. Details are in the Drive doc and email.
+- NTIA's 7 GHz report was due at the Dec 10 symposium (9:30 a.m. ET) but was not public when this was built at about 7:30 a.m. CT; check ntia.gov before air.
+- LinkedIn: Dean Bubley's public post page loaded; his profile and Adlane Fellah's profile are sign-in walled from the box.
+- This week: FCC open meeting Dec 17 and Grain/SpaceX reply comments Dec 15 (per SatNews, Dec 8 briefing); Congress stopgap funding deadline at the end of the week.
+- Leads: Used from Freddy's Dec 10 file: eero Enterprise and OpenWiFi to WBA (Wi-Fi NOW, WBA release opened), AT&T's Stankey at UBS (RCR opened), Carr covered list, FCC 6G series (Broadband Breakfast and Light Reading opened), USF/Fifth Circuit, FirstNet (conflict noted), Q-Day. Skipped: Dell'Oro WLAN record (covered Dec 8); the 7 GHz/6 GHz interference item (Bubley, covered Dec 9); SOLUM HaLow (covered Dec 6). Held for Dec 11: Drew's Wi-Co request. Older lead files (Dec 5, 7, 8) were handled in earlier briefings.
 
-Links checked 2026-12-09: 30 ok, 0 bot-blocked, 0 dead, 0 unreachable.
+Links checked 2026-12-10: 25 ok, 0 bot-blocked, 0 dead, 0 unreachable.
