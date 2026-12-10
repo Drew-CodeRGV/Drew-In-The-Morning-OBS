@@ -1,0 +1,638 @@
+{
+  "meta": {
+    "date": "2026-12-10",
+    "sample": false,
+    "kicker": "Daily tech briefing",
+    "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-10)",
+    "note": "Stories are Dec 7 to Dec 10, 2026; every page was opened and its date checked. Stories already in the Dec 5-9 packets were not repeated.",
+    "program": "waves",
+    "dateLabel": "Thursday, December 10, 2026",
+    "emailSubject": "Waves: Daily tech briefing, Thursday, December 10, 2026",
+    "emailTo": "drew@drewlentz.com",
+    "fileStem": "WAVES-briefing-2026-12-10"
+  },
+  "lead": "wba-industry-report-2027",
+  "sections": {
+    "wireless": [
+      {
+        "id": "wba-industry-report-2027",
+        "title": "Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027",
+        "source": "Wireless Broadband Alliance",
+        "published": "2026-12-10",
+        "url": "https://wballiance.com/wi-fi-investment-confidence-surges-by-almost-a-third-to-80-as-industry-looks-to-2027/",
+        "tags": [
+          "Wi-Fi",
+          "6 GHz",
+          "OpenRoaming",
+          "AI",
+          "Survey"
+        ],
+        "tldr": "The WBA published its Industry Report 2027 today. In its annual survey, 80% of respondents are now more confident about investing in Wi-Fi, up from 62% (a 29% rise). 82% call 6 GHz access important or critical to their Wi-Fi business, up from 65%, and 79% have deployed or plan to deploy OpenRoaming/Passpoint networks, up from 46%. AI overtook smart-home IoT as the top expected driver of traffic growth (54%, up from 33%), and 38% say AI/ML is already running in production at scale.",
+        "riff": "This is the industry's own mood read on the day NTIA is due to release its 7 GHz report. Four in five respondents say 6 GHz access matters to their Wi-Fi business, which is the context for Dean Bubley's interference warning in the Analyst section. Monetization (73%) tied with security and privacy as the top priority; WBA also says 53% of respondents plan city-wide Wi-Fi in 2027/2028. Callback to our own public Wi-Fi episode (AI0013).",
+        "hook": "WBA survey: 80% more confident in Wi-Fi investment, and 82% say 6 GHz access is important or critical",
+        "energy": 4,
+        "confirm": "This is WBA's own member and industry survey; the release text doesn't give the number of respondents or the method. Treat percentages as survey results, not market data."
+      },
+      {
+        "id": "ntia-7ghz-report-today",
+        "title": "NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time)",
+        "source": "NTIA (event page) and Communications Daily",
+        "published": "2026-12-10",
+        "url": "https://www.ntia.gov/other-publication/2026/2026-ntia-spectrum-policy-symposium",
+        "tags": [
+          "Spectrum",
+          "7 GHz",
+          "6 GHz Wi-Fi",
+          "NTIA"
+        ],
+        "links": [
+          {
+            "label": "Communications Daily (Nov 5): NTIA's Roth says 7 GHz report to be released Dec. 10",
+            "url": "https://communicationsdaily.com/article/2026/11/05/ntias-roth-7-ghz-report-to-be-released-dec-10-2611040006?BC=bc_6aebbfdc0c309"
+          },
+          {
+            "label": "Broadband Breakfast (Nov 3): NTIA to release 7 GHz study at Dec. 10 event",
+            "url": "https://broadbandbreakfast.com/ntia-to-release-7-ghz-study-at-dec-10-event-in-washington/"
+          }
+        ],
+        "tldr": "NTIA holds its 2026 Spectrum Policy Symposium today, Thursday Dec 10, 9:30 a.m. to 1 p.m. ET (8:30 a.m. to noon CT) at the National Press Club in Washington, with Administrator Arielle Roth's keynote at 9:35 ET and FCC Commissioner Olivia Trusty at 11:38 ET. Communications Daily reported on Nov 5 that NTIA will issue its 7 GHz report at the event: how much spectrum in the band could be made available for commercial use, by when, and the estimated cost to relocate federal incumbents. Broadband Breakfast has described the study as covering 275 MHz (7.125-7.4 GHz). When this briefing was built (7:30 a.m. CT) we found no NTIA release or coverage of the report itself.",
+        "riff": "This is the follow-up to yesterday's lead. The numbers to listen for: how many MHz, the timeline, and the relocation price tag, and whether anything protects the top of 6 GHz Wi-Fi. Roth has said she hopes the FCC will move quickly on an auction rulemaking after the report. Update live if it drops before air.",
+        "hook": "NTIA's 7 GHz report is due today: how much spectrum, by when, and what it means for 6 GHz Wi-Fi",
+        "energy": 5,
+        "confirm": "The report was not public when this was built. Everything about its contents is pre-event reporting; check ntia.gov and the NTIA livestream before air and update this item."
+      },
+      {
+        "id": "eero-enterprise-openlan-wba",
+        "title": "Roundup: eero's new enterprise offering, OpenWiFi moves to WBA, SOLUM's HaLow consortium",
+        "source": "Wi-Fi NOW",
+        "published": "2026-12-07",
+        "url": "https://wifinowglobal.com/news-blog/roundup-eeros-new-enterprise-offering-openwifi-moves-to-wba-solums-halow-consortium-halow-for-europe/",
+        "tags": [
+          "eero",
+          "Amazon",
+          "OpenLAN",
+          "OpenWiFi",
+          "WBA",
+          "Enterprise Wi-Fi"
+        ],
+        "links": [
+          {
+            "label": "WBA release (Dec 3): OpenLAN to move from TIP to WBA",
+            "url": "https://wballiance.com/openlan-to-move-from-telecom-infra-project-to-wireless-broadband-alliance/"
+          },
+          {
+            "label": "The Verge (Nov 30): eero launches eero Enterprise and its first switches",
+            "url": "https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi"
+          }
+        ],
+        "tldr": "Wi-Fi NOW reports that Amazon's eero has launched eero Enterprise, a cloud-managed platform for mid-size and large organisations (announced Nov 30). It says Amazon already runs it in 12 fulfilment centres, each with about 1,000 access points serving industrial robots, and that new hardware includes eero's first enterprise Layer 3 switches and the eero Directional 7 Wi-Fi 7 access point for warehouse aisles. Separately, WBA and TIP announced on Dec 3 that OpenLAN (which includes OpenWiFi) moves to WBA on Jan 1, 2027, with 50+ companies and more than 500,000 OpenWiFi access points deployed.",
+        "riff": "DISCLOSE: Drew was on the eero team until May 2026 and worked on OpenWiFi at Meta Connectivity. Two open-versus-proprietary stories in one roundup: eero going after Cisco, HPE and Extreme with a cloud-first enterprise stack, and the open-source OpenWiFi stack landing at the WBA, next to OpenRoaming and 6 GHz work. WBA says the code stays public and the community-led roadmap continues.",
+        "hook": "eero goes enterprise, and OpenWiFi moves to the WBA on Jan 1. (Drew: eero alum, OpenWiFi at Meta)",
+        "energy": 4,
+        "confirm": "The eero launch (Nov 30) and the OpenLAN move (Dec 3) are about a week old; the Wi-Fi NOW roundup is Dec 7. The customer details (Five Guys, Whole Foods, Boston Celtics 'networking costs 25-50% below') come from the Wi-Fi NOW write-up, not from an eero release we opened."
+      },
+      {
+        "id": "att-stankey-ubs-openran-fwa",
+        "title": "AT&T bets on spectrum and O-RAN as wireless strategy enters new phase",
+        "source": "RCR Wireless News",
+        "published": "2026-12-09",
+        "url": "https://rcrtech.com/rcrwirelessnews/att-bets-on-spectrum-and-o-ran-as-wireless-strategy-enters-new-phase/",
+        "tags": [
+          "AT&T",
+          "Open RAN",
+          "FWA",
+          "EchoStar",
+          "Spectrum"
+        ],
+        "tldr": "At the UBS conference, AT&T CEO John Stankey called the completed EchoStar spectrum deal the second-largest acquisition in company history behind lower C-band; it added 50 MHz of nationwide spectrum. He said the first open radios are now entering AT&T's supply chain, with lower price points for smaller configurations, and that he expects fixed wireless penetration across the industry to peak around late 2028 or early 2029 before fiber availability pulls customers over. He also described satellite as complementary, for sparse areas, boats and national parks.",
+        "riff": "Two things for a Wi-Fi audience: Open RAN radios are finally arriving at a big U.S. carrier, and the FWA boom has a predicted top. That is one CEO's forecast, and it conflicts with the hype curve. Yesterday we covered his consolidation remarks; this is the network-strategy half of the same talk.",
+        "hook": "AT&T's CEO: first Open RAN radios are in the supply chain, and fixed wireless peaks around late 2028",
+        "energy": 3
+      },
+      {
+        "id": "spacex-att-800mhz-conspiracy",
+        "title": "SpaceX accuses AT&T of 'laughable conspiracy theory' in 800 MHz spectrum fight",
+        "source": "TechRadar",
+        "published": "2026-12-10",
+        "url": "https://www.techradar.com/phones/network-providers/spacex-accuses-at-and-t-of-laughable-conspiracy-theory-about-its-starlink-plans-urges-fcc-to-ignore-unserious-arguments-ahead-of-800-mhz-spectrum-ruling",
+        "tags": [
+          "SpaceX",
+          "AT&T",
+          "FCC",
+          "Spectrum",
+          "Grain"
+        ],
+        "tldr": "In a new FCC filing, SpaceX called AT&T's warehousing concern about the 800 MHz spectrum it is buying from Grain Management a 'laughable conspiracy theory' and urged the FCC to reject AT&T's 'insubstantial arguments.' TechRadar reports SpaceX says it hasn't published a detailed plan so it doesn't have to teach rivals how to build a satellite-terrestrial hybrid network, and that AT&T itself asked for flexibility to delay service after buying a nationwide 600 MHz license last year.",
+        "riff": "This is the reply round in the Grain 800 MHz deal. Remember yesterday's SpaceX CFO 'cartel' line; same fight, now in the docket. The FCC decides whether to approve it and whether to demand more detailed plans.",
+        "hook": "SpaceX to the FCC: AT&T's warehousing worry is a 'laughable conspiracy theory'. The 800 MHz fight heats up",
+        "energy": 4,
+        "confirm": "Secondhand: TechRadar's account of the FCC filing; we haven't opened the filing itself. Other outlets report extra figures (for example a Starlink Mobile customer count) that we did not verify and left out."
+      },
+      {
+        "id": "fcc-6g-now-innovation-series",
+        "title": "Trusty kicks off FCC's '6G NOW Innovation Series' (FCC to hold 6G listening tour in 2027)",
+        "source": "Light Reading (FCC release)",
+        "published": "2026-12-09",
+        "url": "https://www.lightreading.com/6g/trusty-kicks-off-fcc-s-6g-now-innovation-series",
+        "tags": [
+          "6G",
+          "FCC",
+          "Policy"
+        ],
+        "links": [
+          {
+            "label": "Broadband Breakfast: FCC to Hold 6G Listening Tour in 2027",
+            "url": "https://broadbandbreakfast.com/fcc-to-hold-6g-listening-tour-in-2027/"
+          }
+        ],
+        "tldr": "FCC Commissioner Olivia Trusty announced the FCC's 6G NOW Innovation Series at the American Spectrum Advantage event. Starting in 2027 it will bring the Commission together with universities, research institutions, labs and private-sector innovators; Broadband Breakfast calls it a listening tour and says industry groups across the wireless ecosystem supported it. Technologies to be explored include networks designed around super intelligence, integrated sensing and communications, closer terrestrial-satellite integration and immersive communications.",
+        "riff": "Outreach, not rules, for now, but it signals where the FCC wants to be on 6G. Note the topics: sensing and satellite integration, not just speed. Pair with Bubley's 'Who is the 6G race actually for?' post in the Analyst section.",
+        "hook": "FCC's 6G NOW series: Commissioner Trusty will tour labs and universities in 2027",
+        "energy": 3
+      },
+      {
+        "id": "carr-covered-list-expansion",
+        "title": "Carr says FCC aims to expand national-security restrictions on technology, including routers",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-09",
+        "url": "https://broadbandbreakfast.com/carr-says-fcc-aims-to-expand-national-security-restrictions-on-technology/",
+        "tags": [
+          "FCC",
+          "Routers",
+          "Security",
+          "Covered list"
+        ],
+        "tldr": "Speaking Wednesday at an American Enterprise Institute event, FCC Chairman Brendan Carr said the agency plans to expand its national-security restrictions on technology products next year as part of a broader effort to secure U.S. supply chains and reduce reliance on foreign adversaries. He said the FCC is reviewing categories that could pose risks to critical infrastructure, including routers, power inverters, drones and advanced robotics.",
+        "riff": "Routers on the review list matters for anyone selling or recommending Wi-Fi gear. DISCLOSE: Drew's eero history (an Amazon company) and his own Wi-Fi brands, if the show goes into who would be affected. No product or company is named in the readable text.",
+        "hook": "Carr: the FCC will widen its national-security restrictions next year, and routers are under review",
+        "energy": 3,
+        "confirm": "Broadband Breakfast is paywalled after the opening paragraphs; only those paragraphs were readable. No specific products or companies were named in what we could read."
+      },
+      {
+        "id": "nexstar-anson-spectrum-spacex",
+        "title": "Nexstar held talks with Anson Funds on M&A and ways to unlock spectrum value",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-10",
+        "url": "https://broadbandbreakfast.com/nexstar-held-talks-with-anson-funds-on-ma-ways-to-unlock-spectrum-value/",
+        "tags": [
+          "Nexstar",
+          "SpaceX",
+          "Spectrum",
+          "Broadcasters"
+        ],
+        "tldr": "Nexstar signaled Dec 9 that it is open to many ideas from activist investor Anson Funds, including unlocking the value of its spectrum holdings. The day before, Anson urged Nexstar to explore strategic alternatives, including a sale that could make its low-band TV spectrum attractive to SpaceX's Starlink Mobile. At the Wells Fargo TMT Summit, CFO Lee Ann Gliha said Nexstar and Anson are largely on the same page and did not discuss potential deals in specific terms.",
+        "riff": "Another route to low-band spectrum for SpaceX, after the Grain deal. The CFO's remarks are generic ('happy to engage'), so don't oversell it as a pending deal.",
+        "hook": "Nexstar says it's 'on the same page' as the investor pushing a spectrum sale that could attract SpaceX",
+        "energy": 3,
+        "confirm": "Broadband Breakfast is paywalled after the first paragraphs. No deal has been announced; the SpaceX angle is Anson's idea as reported."
+      },
+      {
+        "id": "equatys-d2d-jv",
+        "title": "Equatys targets mobile satellite services by end 2029",
+        "source": "Light Reading (Space42 and Viasat release)",
+        "published": "2026-12-09",
+        "url": "https://www.lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029",
+        "tags": [
+          "D2D",
+          "Satellite",
+          "Viasat",
+          "Space42"
+        ],
+        "tldr": "Space42 and Viasat announced that their direct-to-device joint venture Equatys is now incorporated, with a board-approved budget, and has awarded Viasat a $2.6 billion contract as prime contractor for its first 160 satellites. Equatys expects commercial service by the end of 2029, supporting more than 100 MHz of globally coordinated MSS spectrum, and plans a neutral shared 'tower company' model that multiple operators can use.",
+        "riff": "A satellite 'tower company' is the opposite of SpaceX's vertically integrated Starlink Mobile pitch. Service is three years away, so it's a long-term story.",
+        "hook": "Space42 and Viasat's Equatys is a satellite 'tower company': $2.6B for its first 160 satellites, service by 2029",
+        "energy": 2,
+        "confirm": "Company press release as published by Light Reading; the $2.6B and 2029 timeline are the companies' claims."
+      },
+      {
+        "id": "firstnet-stopgap-extension",
+        "title": "House, Senate stopgap funding bills include short FirstNet extension",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-09",
+        "url": "https://broadbandbreakfast.com/house-stopgap-funding-bill-includes-short-firstnet-extension/",
+        "tags": [
+          "FirstNet",
+          "Public safety",
+          "Congress"
+        ],
+        "tldr": "Appropriators from both chambers unveiled stopgap funding bills Tuesday to avoid a shutdown at the end of the week. Broadband Breakfast reports both the House and Senate bills would extend the First Responder Network Authority's authorization one more month, to March 19, 2027.",
+        "riff": "A one-month patch, not a long-term fix. The headline previously said House only; Broadband Breakfast's page now says both bills include it.",
+        "hook": "Both stopgap bills would extend FirstNet's authority to March 19, 2027, a one-month patch",
+        "energy": 2,
+        "confirm": "Outlets disagreed: Broadband Breakfast's headline originally said only the House bill included it, while IWCE/UC Today said both did. Broadband Breakfast's page now says both; we did not open the bill texts. Verify before air."
+      }
+    ],
+    "networking": [
+      {
+        "id": "broadcom-ai-q4-fy2026",
+        "title": "Broadcom's AI chip sales hit $22.3B as Ethernet and optics move deeper",
+        "source": "Converge Digest",
+        "published": "2026-12-10",
+        "url": "https://convergedigest.com/broadcom-q4-fy2026-ai-semiconductor-ethernet-optics/",
+        "tags": [
+          "Broadcom",
+          "AI networking",
+          "Ethernet",
+          "Earnings"
+        ],
+        "tldr": "Broadcom reported $22.3 billion in AI semiconductor revenue for fiscal Q4, up 245% year over year, $600 million above its September forecast, and guided $26.0 billion for the January quarter. Total revenue was $35.44 billion (up 97%) for the quarter ended Nov 1. Converge Digest notes the AI business spans custom accelerators plus Ethernet, optical interconnect, DSPs, PCIe and SerDes, with no dollar breakout for networking alone.",
+        "riff": "AI is where the Ethernet and optics money is. Compare with Dell'Oro's Ethernet adapter numbers from yesterday. The missing piece is how much of the $22.3B is actually networking; Broadcom doesn't say.",
+        "hook": "Broadcom's AI chip revenue: $22.3B in one quarter, up 245%. How much of it is networking?",
+        "energy": 3
+      },
+      {
+        "id": "usf-fifth-circuit-rehearing",
+        "title": "USTelecom, NCTA ask Fifth Circuit to reconsider ruling against USF administrator",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-09",
+        "url": "https://broadbandbreakfast.com/ustelecom-ncta-ask-fifth-circuit-to-reconsider-ruling-against-usf-administrator/",
+        "tags": [
+          "USF",
+          "Fifth Circuit",
+          "FCC",
+          "E-Rate"
+        ],
+        "tldr": "USTelecom and NCTA asked the Fifth Circuit to reconsider its October ruling that the FCC lacked authority to set up the nonprofit that administers the Universal Service Fund, a roughly $8 billion-per-year subsidy. Their brief says removing the administrator 'would be like ripping out a car's transmission system, with no replacement parts available, while driving down a statutorily mandated highway.'",
+        "riff": "Whoever runs USF runs E-Rate, Lifeline and rural subsidies, so this reaches schools and public Wi-Fi budgets. We only know the groups' request, not whether the court will take it up.",
+        "hook": "Industry asks the court to rethink a ruling that threatens the $8B-a-year USF's administrator",
+        "energy": 3,
+        "confirm": "Broadband Breakfast is paywalled after the opening paragraphs; the claim about E-Rate and rural programs being at risk is our reading of what USF funds, not a quote from the article."
+      },
+      {
+        "id": "comcast-now-prepaid-halt",
+        "title": "Comcast halts sales of 'NOW' prepaid Internet and video",
+        "source": "Light Reading",
+        "published": "2026-12-09",
+        "url": "https://www.lightreading.com/cable-technology/comcast-halts-sales-of-now-prepaid-internet-and-video-services",
+        "tags": [
+          "Comcast",
+          "Prepaid",
+          "Broadband"
+        ],
+        "tldr": "Comcast stopped selling its NOW-branded prepaid Internet and TV to new customers on Dec 9; existing customers can keep them. Xfinity Prepaid (200 Mbit/s down by 10 up; $45 starter kit) remains available, as do NOW Mobile for existing NOW customers and the $10-for-30-days NOW WiFi Pass. Comcast says the move came from a regular product review; it ended Q3 with 28.34 million residential broadband customers.",
+        "riff": "A small but telling pullback: prepaid broadband for people who don't qualify for postpaid is getting trimmed while Comcast pushes national pricing and multi-year price locks. Connects to our affordability thread (ITIF, Dec 9).",
+        "hook": "Comcast stops selling its NOW prepaid internet and TV to new customers",
+        "energy": 2
+      },
+      {
+        "id": "thousandeyes-outage-report",
+        "title": "2026 network outage report and internet health check",
+        "source": "Network World (ThousandEyes data)",
+        "published": "2026-12-09",
+        "url": "https://www.networkworld.com/article/4113326/2026-network-outage-report-and-internet-health-check.html",
+        "tags": [
+          "Outages",
+          "ISPs",
+          "Cloud",
+          "ThousandEyes"
+        ],
+        "tldr": "ThousandEyes (a Cisco company) counted 267 global network outage events in the week of Nov 30 to Dec 6, up 21% from 220 the week before; 140 were in the U.S., up 22% from 115. Global ISP outages rose from 84 to 91 and public-cloud network outages from 74 to 122 (+65%). It highlights a 27-minute Cogent outage on Dec 1 and a Lumen outage on Dec 2 (10 minutes over a 30-minute window).",
+        "riff": "Weekly pulse check on the internet itself. Note ThousandEyes sells monitoring, and counts are of events it observed, not of every outage.",
+        "hook": "ThousandEyes: 267 global network outages in one week, up 21%; U.S. ISP outages jumped 60%",
+        "energy": 2
+      },
+      {
+        "id": "qday-2028-preneel",
+        "title": "Recent AI advances may force Q-Day as early as 2028, leading cryptographer says",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-09",
+        "url": "https://broadbandbreakfast.com/recent-ai-advances-may-force-q-day-as-early-as-2028-leading-cryptographer-says/",
+        "tags": [
+          "Post-quantum",
+          "Telecom",
+          "Cryptography",
+          "AI"
+        ],
+        "tldr": "KU Leuven's Bart Preneel said at a Broadband Breakfast Live Online event that governments may need quantum-safe encryption deadlines as early as 2028 or 2029, versus current targets of 2030-2031 for high-value systems and 2035 for the broader transition, though availability of certified hardware remains a bottleneck. GSMA Post-Quantum Telco Network Task Force co-founder Zygmunt Lozinski urged crypto-agility. The article ties this to NSA's Dec 2 guidance and to flaws OpenAI and Anthropic researchers disclosed Dec 5.",
+        "riff": "Follows this week's crypto thread (Anthropic's ban on cryptanalysis, Cloudflare and Cisco on post-quantum). The headline is a projection from one expert, not a forecast of an actual quantum computer.",
+        "hook": "A leading cryptographer says AI could pull quantum-safe deadlines forward to 2028 or 2029",
+        "energy": 3,
+        "confirm": "One expert's projection at a panel; the article's opening paragraphs were all we could read in full."
+      }
+    ],
+    "tech": [
+      {
+        "id": "cisco-seg-zeroday-asyncos",
+        "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-10",
+        "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+        "tags": [
+          "Security",
+          "Cisco",
+          "Zero-day"
+        ],
+        "tldr": "Cisco warned customers to patch an actively exploited AsyncOS zero-day (CVE-2026-131530) that lets an unauthenticated attacker run commands as root on Secure Email Gateways via a crafted SMTP header. It affects deployments with Anti-Spam engine versions earlier than 3.13.3-118. Cisco says it has already mitigated cloud instances and contacted affected Secure Email Cloud owners, and Shadowserver tracks 270+ exposed instances.",
+        "riff": "Patch now if you run on-prem gateways. Cisco says the impact comes from a chain of weaknesses that are each rated at most Medium.",
+        "hook": "Cisco: actively exploited zero-day gives root on Secure Email Gateways. Patch the Anti-Spam engine",
+        "energy": 4
+      },
+      {
+        "id": "hashicorp-hcp-terraform-breach",
+        "title": "HashiCorp confirms Terraform Cloud breach, suspends services",
+        "source": "BleepingComputer",
+        "published": "2026-12-09",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+        "tags": [
+          "Security",
+          "HashiCorp",
+          "Supply chain"
+        ],
+        "tldr": "IBM subsidiary HashiCorp suspended its HCP Terraform cloud service after finding unauthorized access to that environment. It has not said when attackers got in, whether customer data was accessed or how many customers are affected, and says self-managed and on-premises deployments are not affected. Two days earlier BleepingComputer reported that attackers compromised two HashiCorp GitHub bot accounts and stole credentials from at least six repositories; HashiCorp hasn't said whether the incidents are related.",
+        "riff": "Follow-up to Tuesday's GitHub breach story. The cloud service is down while the investigation runs, so teams using HCP Terraform need a plan.",
+        "hook": "HashiCorp pulls HCP Terraform offline after a cloud breach. Link to last week's GitHub compromise unconfirmed",
+        "energy": 4,
+        "confirm": "HashiCorp hasn't said whether this breach is connected to the earlier CI/GitHub compromise."
+      },
+      {
+        "id": "nvidia-10q-risk-factors",
+        "title": "Nvidia just issued a slew of new warnings about problems with its business",
+        "source": "TechCrunch",
+        "published": "2026-12-09",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "tags": [
+          "Nvidia",
+          "SEC",
+          "AI",
+          "Export controls"
+        ],
+        "tldr": "Nvidia filed its delayed quarterly 10-Q with the SEC on Wednesday with 11 risk-factor warnings, up from three the previous quarter, and TechCrunch says the tone moved from potential problems to acknowledged ones. They include weak financial controls ('should no longer be relied upon'), possibly material export-compliance fines, new export license rules for Brazil, Indonesia, Malaysia, Singapore and Thailand, and the risk that neocloud customers fail to sell committed capacity, which Nvidia has agreed to buy; Nvidia disclosed $118 billion in guarantees in November.",
+        "riff": "The AI-hardware bellwether is telling investors in plain language where it could break. Quote the filing language carefully: these are risk disclosures, not outcomes.",
+        "hook": "Nvidia's 10-Q: 11 risk warnings, up from three, including $118B in guarantees and shaky financial controls",
+        "energy": 3,
+        "confirm": "Figures are TechCrunch's reading of the 10-Q; we didn't open the filing."
+      },
+      {
+        "id": "cloudflare-r2-price-increase",
+        "title": "Cloudflare raises R2 storage rates by 23%, putting cloud budgets under pressure",
+        "source": "Network World",
+        "published": "2026-12-10",
+        "url": "https://www.networkworld.com/article/4259084/cloudflare-raises-r2-storage-rates-by-23-putting-cloud-budgets-under-pressure.html",
+        "tags": [
+          "Cloudflare",
+          "Cloud pricing",
+          "Storage"
+        ],
+        "tldr": "Cloudflare will raise R2 Standard storage rates about 23%, from $0.015 to $0.0185 per GB-month, for new or restarted pay-as-you-go subscriptions on Jan 1 and for existing pay-as-you-go customers from March 15, citing rising hardware costs; data egress stays free. Infrequent Access pricing is unchanged. Network World notes Wasabi and Backblaze raised prices earlier this year, and an analyst quoted says the assumption that cloud storage only gets cheaper has ended.",
+        "riff": "Same memory-and-storage squeeze behind The Verge's 'tech got expensive' story from yesterday. Cloudflare didn't say which components drove it.",
+        "hook": "Cloudflare raises R2 storage prices 23%, citing hardware costs. Egress stays free",
+        "energy": 3
+      }
+    ],
+    "community": [
+      {
+        "id": "ai0013-latest-episode",
+        "title": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+        "source": "Waves / TelePost.ai (Buzzsprout)",
+        "published": "2026-12-01",
+        "url": "https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail",
+        "tags": [
+          "Waves",
+          "Episode",
+          "Public Wi-Fi"
+        ],
+        "tldr": "Still the newest episode in the Buzzsprout feed (December 1, 2026): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.",
+        "riff": "Callback: WBA says 53% of respondents plan city-wide Wi-Fi in 2027/2028, and USF/E-Rate funding is in court. Who pays to keep networks running is still the question. Listen at thewirelesspodcast.com or YouTube @WirelessNerd.",
+        "hook": "Latest episode: Hidalgo County's free Wi-Fi went dark. Who pays for the long tail?",
+        "energy": 2
+      }
+    ]
+  },
+  "rundown": [
+    {
+      "letter": "A",
+      "title": "Cold open",
+      "minutes": 1,
+      "notes": "Hook: 80% more confident in Wi-Fi investment, and NTIA's 7 GHz report is due today.",
+      "color": "#15171A"
+    },
+    {
+      "letter": "B",
+      "title": "Lead story",
+      "minutes": 6,
+      "section": "lead",
+      "notes": "WBA Industry Report 2027 (6 GHz importance 82%, OpenRoaming 79%); NTIA 7 GHz report today; Bubley's Dec 9 post in the Analyst section.",
+      "color": "#B01010"
+    },
+    {
+      "letter": "C",
+      "title": "Wireless & Wi-Fi",
+      "minutes": 8,
+      "section": "wireless",
+      "picks": 4,
+      "notes": "eero Enterprise and OpenLAN to WBA (disclose); SpaceX vs AT&T 800 MHz; AT&T on Open RAN and FWA; Carr and routers.",
+      "color": "#8C0C0C"
+    },
+    {
+      "letter": "D",
+      "title": "Networking tech",
+      "minutes": 5,
+      "section": "networking",
+      "picks": 3,
+      "notes": "Broadcom AI networking, USF court fight, Q-Day timelines.",
+      "color": "#17544F"
+    },
+    {
+      "letter": "E",
+      "title": "Overall tech",
+      "minutes": 4,
+      "section": "tech",
+      "picks": 2,
+      "notes": "Cisco SEG zero-day, HashiCorp Terraform Cloud breach, Nvidia 10-Q, Cloudflare R2 price rise.",
+      "color": "#4A4E8C"
+    },
+    {
+      "letter": "F",
+      "title": "Community & close",
+      "minutes": 1,
+      "section": "community",
+      "picks": 1,
+      "notes": "AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.",
+      "color": "#5c6b7a"
+    }
+  ],
+  "gaps": [
+    "Analyst watch (not on the studio page; waves.py has no custom section): new Dean Bubley LinkedIn post (Dec 9, Americas Spectrum conference day 2). Gartner has only a vendor-sourced item (Cisco blog on Gartner Peer Insights). Dell'Oro and Adlane Fellah: nothing new in scope. Details are in the Drive doc and email.",
+    "NTIA's 7 GHz report was due at the Dec 10 symposium (9:30 a.m. ET) but was not public when this was built at about 7:30 a.m. CT; check ntia.gov before air.",
+    "LinkedIn: Dean Bubley's public post page loaded; his profile and Adlane Fellah's profile are sign-in walled from the box.",
+    "This week: FCC open meeting Dec 17 and Grain/SpaceX reply comments Dec 15 (per SatNews, Dec 8 briefing); Congress stopgap funding deadline at the end of the week.",
+    "Leads: Used from Freddy's Dec 10 file: eero Enterprise and OpenWiFi to WBA (Wi-Fi NOW, WBA release opened), AT&T's Stankey at UBS (RCR opened), Carr covered list, FCC 6G series (Broadband Breakfast and Light Reading opened), USF/Fifth Circuit, FirstNet (conflict noted), Q-Day. Skipped: Dell'Oro WLAN record (covered Dec 8); the 7 GHz/6 GHz interference item (Bubley, covered Dec 9); SOLUM HaLow (covered Dec 6). Held for Dec 11: Drew's Wi-Co request. Older lead files (Dec 5, 7, 8) were handled in earlier briefings."
+  ],
+  "linkCheck": {
+    "date": "2026-12-10",
+    "ok": 25,
+    "blocked": 0,
+    "dead": 0,
+    "unreachable": 0
+  },
+  "generatedAt": "2026-12-10T07:31:34-06:00",
+  "sources": [
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027",
+      "url": "https://wballiance.com/wi-fi-investment-confidence-surges-by-almost-a-third-to-80-as-industry-looks-to-2027/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time)",
+      "url": "https://www.ntia.gov/other-publication/2026/2026-ntia-spectrum-policy-symposium"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Communications Daily (Nov 5): NTIA's Roth says 7 GHz report to be released Dec. 10",
+      "url": "https://communicationsdaily.com/article/2026/11/05/ntias-roth-7-ghz-report-to-be-released-dec-10-2611040006?BC=bc_6aebbfdc0c309"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Broadband Breakfast (Nov 3): NTIA to release 7 GHz study at Dec. 10 event",
+      "url": "https://broadbandbreakfast.com/ntia-to-release-7-ghz-study-at-dec-10-event-in-washington/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Roundup: eero's new enterprise offering, OpenWiFi moves to WBA, SOLUM's HaLow consortium",
+      "url": "https://wifinowglobal.com/news-blog/roundup-eeros-new-enterprise-offering-openwifi-moves-to-wba-solums-halow-consortium-halow-for-europe/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "WBA release (Dec 3): OpenLAN to move from TIP to WBA",
+      "url": "https://wballiance.com/openlan-to-move-from-telecom-infra-project-to-wireless-broadband-alliance/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "The Verge (Nov 30): eero launches eero Enterprise and its first switches",
+      "url": "https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "AT&T bets on spectrum and O-RAN as wireless strategy enters new phase",
+      "url": "https://rcrtech.com/rcrwirelessnews/att-bets-on-spectrum-and-o-ran-as-wireless-strategy-enters-new-phase/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "SpaceX accuses AT&T of 'laughable conspiracy theory' in 800 MHz spectrum fight",
+      "url": "https://www.techradar.com/phones/network-providers/spacex-accuses-at-and-t-of-laughable-conspiracy-theory-about-its-starlink-plans-urges-fcc-to-ignore-unserious-arguments-ahead-of-800-mhz-spectrum-ruling"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Trusty kicks off FCC's '6G NOW Innovation Series' (FCC to hold 6G listening tour in 2027)",
+      "url": "https://www.lightreading.com/6g/trusty-kicks-off-fcc-s-6g-now-innovation-series"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Broadband Breakfast: FCC to Hold 6G Listening Tour in 2027",
+      "url": "https://broadbandbreakfast.com/fcc-to-hold-6g-listening-tour-in-2027/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Carr says FCC aims to expand national-security restrictions on technology, including routers",
+      "url": "https://broadbandbreakfast.com/carr-says-fcc-aims-to-expand-national-security-restrictions-on-technology/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Nexstar held talks with Anson Funds on M&A and ways to unlock spectrum value",
+      "url": "https://broadbandbreakfast.com/nexstar-held-talks-with-anson-funds-on-ma-ways-to-unlock-spectrum-value/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Equatys targets mobile satellite services by end 2029",
+      "url": "https://www.lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "House, Senate stopgap funding bills include short FirstNet extension",
+      "url": "https://broadbandbreakfast.com/house-stopgap-funding-bill-includes-short-firstnet-extension/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Broadcom's AI chip sales hit $22.3B as Ethernet and optics move deeper",
+      "url": "https://convergedigest.com/broadcom-q4-fy2026-ai-semiconductor-ethernet-optics/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "USTelecom, NCTA ask Fifth Circuit to reconsider ruling against USF administrator",
+      "url": "https://broadbandbreakfast.com/ustelecom-ncta-ask-fifth-circuit-to-reconsider-ruling-against-usf-administrator/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Comcast halts sales of 'NOW' prepaid Internet and video",
+      "url": "https://www.lightreading.com/cable-technology/comcast-halts-sales-of-now-prepaid-internet-and-video-services"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "2026 network outage report and internet health check",
+      "url": "https://www.networkworld.com/article/4113326/2026-network-outage-report-and-internet-health-check.html"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Recent AI advances may force Q-Day as early as 2028, leading cryptographer says",
+      "url": "https://broadbandbreakfast.com/recent-ai-advances-may-force-q-day-as-early-as-2028-leading-cryptographer-says/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "HashiCorp confirms Terraform Cloud breach, suspends services",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Cloudflare raises R2 storage rates by 23%, putting cloud budgets under pressure",
+      "url": "https://www.networkworld.com/article/4259084/cloudflare-raises-r2-storage-rates-by-23-putting-cloud-budgets-under-pressure.html"
+    },
+    {
+      "section": "Listener & Community",
+      "title": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+      "url": "https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail"
+    }
+  ],
+  "_leadItem": {
+    "id": "wba-industry-report-2027",
+    "title": "Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027",
+    "source": "Wireless Broadband Alliance",
+    "published": "2026-12-10",
+    "url": "https://wballiance.com/wi-fi-investment-confidence-surges-by-almost-a-third-to-80-as-industry-looks-to-2027/",
+    "tags": [
+      "Wi-Fi",
+      "6 GHz",
+      "OpenRoaming",
+      "AI",
+      "Survey"
+    ],
+    "tldr": "The WBA published its Industry Report 2027 today. In its annual survey, 80% of respondents are now more confident about investing in Wi-Fi, up from 62% (a 29% rise). 82% call 6 GHz access important or critical to their Wi-Fi business, up from 65%, and 79% have deployed or plan to deploy OpenRoaming/Passpoint networks, up from 46%. AI overtook smart-home IoT as the top expected driver of traffic growth (54%, up from 33%), and 38% say AI/ML is already running in production at scale.",
+    "riff": "This is the industry's own mood read on the day NTIA is due to release its 7 GHz report. Four in five respondents say 6 GHz access matters to their Wi-Fi business, which is the context for Dean Bubley's interference warning in the Analyst section. Monetization (73%) tied with security and privacy as the top priority; WBA also says 53% of respondents plan city-wide Wi-Fi in 2027/2028. Callback to our own public Wi-Fi episode (AI0013).",
+    "hook": "WBA survey: 80% more confident in Wi-Fi investment, and 82% say 6 GHz access is important or critical",
+    "energy": 4,
+    "confirm": "This is WBA's own member and industry survey; the release text doesn't give the number of respondents or the method. Treat percentages as survey results, not market data.",
+    "_desk": "wireless",
+    "_packet_date": "2026-12-10",
+    "_when": 1796882400,
+    "_rmid": "r-4da961820d8dcdc0",
+    "_date_tag": "Dec 10"
+  },
+  "_week": {
+    "found": [
+      "2026-12-10",
+      "2026-12-09",
+      "2026-12-08",
+      "2026-12-07",
+      "2026-12-06",
+      "2026-12-05",
+      "2026-12-04"
+    ],
+    "missing": [],
+    "counts": {
+      "wireless": 50,
+      "networking": 28,
+      "tech": 30,
+      "community": 0
+    }
+  }
+}

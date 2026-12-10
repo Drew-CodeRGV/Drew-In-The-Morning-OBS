@@ -12,11 +12,11 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story | Carr: 7 GHz auction is likely the next step after upper C-band; NTIA's 7 GHz study lands Thursday / Communications Daily · CONFIRM BEFORE AIR |
-| 2 | C | Wireless & Wi-Fi | WLAN market hits record revenue in 3Q 2026 as prices rise; Wi-Fi 7 tops 50% of indoor APs / Dell'Oro Group · CONFIRM BEFORE AIR |
+| 1 | B | Lead story | Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027 / Wireless Broadband Alliance · CONFIRM BEFORE AIR |
+| 2 | C | Wireless & Wi-Fi | NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time) / NTIA (event page) and Communications Daily · CONFIRM BEFORE AIR |
 | 3 | D | Networking tech | FCC weighs limits on E-Rate discounts used by schools and libraries / Gulf Coast reporting via rhcjcnews.com · CONFIRM BEFORE AIR |
 | 4 | E | Overall tech | Anthropic, OpenAI confirm flaws in cryptography securing the internet / BleepingComputer · CONFIRM BEFORE AIR |
-| 5 | F | Community & close | 11th WiFi NOW Awards finalists announced / Wi-Fi NOW · CONFIRM BEFORE AIR |
+| 5 | F | Community & close | Community & close / AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd. |
 
 PREV and NEXT wrap across the Waves blocks only. CLEAR blanks the four WAVES text sources.
 
