@@ -1,0 +1,754 @@
+{
+  "meta": {
+    "date": "2026-12-11",
+    "sample": false,
+    "kicker": "Daily tech briefing",
+    "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-11)",
+    "note": "Stories are Dec 8 to Dec 11, 2026; every page was opened and its date checked. Stories already in the Dec 4-10 packets were not repeated.",
+    "program": "waves",
+    "dateLabel": "Friday, December 11, 2026",
+    "emailSubject": "Waves: Daily tech briefing, Friday, December 11, 2026",
+    "emailTo": "drew@drewlentz.com",
+    "fileStem": "WAVES-briefing-2026-12-11"
+  },
+  "lead": "ntia-fcc-7ghz",
+  "sections": {
+    "wireless": [
+      {
+        "id": "ntia-fcc-7ghz",
+        "title": "NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction",
+        "source": "NTIA, FCC and Broadband Breakfast",
+        "published": "2026-12-10",
+        "url": "https://www.ntia.gov/press-release/2026/ntia-designates-275-megahertz-7-ghz-spectrum-full-power-commercial-licensed-use-delivering-president",
+        "tags": [
+          "Spectrum",
+          "7 GHz",
+          "6G",
+          "NTIA",
+          "FCC",
+          "6 GHz Wi-Fi"
+        ],
+        "links": [
+          {
+            "label": "NTIA 7 GHz Study Report executive summary",
+            "url": "https://www.ntia.gov/report/2026/7-ghz-study-report-executive-summary"
+          },
+          {
+            "label": "FCC news release: FCC Launches Proceeding to Prepare 7 GHz Band for Auction",
+            "url": "https://docs.fcc.gov/public/attachments/DOC-428271A1.txt"
+          },
+          {
+            "label": "FCC fact sheet and draft NPRM (GN Docket 26-319)",
+            "url": "https://docs.fcc.gov/public/attachments/DOC-428273A1.txt"
+          },
+          {
+            "label": "Broadband Breakfast: NTIA Taps Lower 7 GigaHertz Band for Licensed Use",
+            "url": "https://broadbandbreakfast.com/ntia-taps-lower-7-gigahertz-band-for-licensed-use/"
+          },
+          {
+            "label": "Communications Daily (paywalled, Dec 11): Administration Takes Major Step Toward 7 GHz Auction With NTIA Study",
+            "url": "https://communicationsdaily.com/article/2026/12/11/administration-takes-major-step-toward-7-ghz-auction-with-ntia-study-2612100039?BC=bc_6b1b3544d67b0"
+          }
+        ],
+        "tldr": "Yesterday's pending story landed. On Dec 10 NTIA announced it is designating the entire 7125-7400 MHz band (275 MHz) for full-power commercial use, saying its study found all of it can be made available 'with no exclusion zones and only limited coordination zones,' per Administrator Arielle Roth. Same day the FCC released a draft Notice of Proposed Rulemaking to reallocate and auction the band under its Part 27 flexible-use rules; it is on the agenda of the Dec 17 Open Meeting. NTIA also announced an 'Early Entry Coordination Portal' so auction winners can get access before federal users finish moving out. Communications Daily reports (secondhand, paywalled) that the portal would open three years after the auction and that the transition would be fully complete by Year 8.",
+        "riff": "This is the follow-up to yesterday's 'NTIA report due today' item. 7.125 GHz is where the U.S. 6 GHz Wi-Fi band ends, so this is the spectrum right next door. The NTIA release says the 7 GHz work counters efforts 'by our adversaries to steer the world toward the 6 GHz band.' Ask: what do power limits and out-of-band emissions mean for the top of 6 GHz Wi-Fi? The FCC draft itself notes the band currently also carries unlicensed ultra-wideband (UWB) use under Part 15. Dean Bubley's view (Analyst section) is that all this is overhyped. Cross-reference the WBA survey from yesterday: 82% of respondents call 6 GHz access important or critical.",
+        "hook": "NTIA clears all 275 MHz of 7 GHz for licensed use, and the FCC proposes an auction on Dec 17",
+        "energy": 5,
+        "confirm": "The Communications Daily details (portal three years after auction, Year 8 completion, population coverage, 65 vs 71 dBm/MHz power limits) are from a paywalled secondhand report; check ntia.gov's executive summary and fact sheet before quoting them. The FCC item is a public draft, not adopted, and may change before the Dec 17 vote."
+      },
+      {
+        "id": "wico-board-advisors-2027",
+        "title": "Wi-Co names Board of Advisors, joins Wi-Fi Alliance Jan 1, brings back the CWNP Conference Sept 15-16, 2027",
+        "source": "Wi-Co (LinkedIn company page)",
+        "published": "2026-12-10",
+        "url": "https://uk.linkedin.com/company/wireless-co",
+        "tags": [
+          "Wi-Co",
+          "Community",
+          "Wi-Fi Alliance",
+          "CWNP",
+          "Events"
+        ],
+        "links": [
+          {
+            "label": "Wi-Co website: CWNP Conference powered by Wi-Co, Atlanta, Georgia USA, September 2027",
+            "url": "https://wi-co.org"
+          },
+          {
+            "label": "CWNP Conference site",
+            "url": "https://www.cwnpconference.com"
+          }
+        ],
+        "tldr": "In a LinkedIn post on the Wi-Co (Wireless Community) company page, Wi-Co welcomed three new members to its new Board of Advisors: Robert Boardman, Mohammad Ali and Troy Martin, P.Eng. The post lists Wi-Co's plans for 2027: joining the Wi-Fi Alliance on January 1; partnering with CWNP to bring the CWNP Conference back on September 15-16; more local, accessible and affordable events; and a Wi-Co Expert Network ('more on that later'). An earlier Wi-Co post (about Dec 8) says the CWNP Conference returns in September 2027 'powered by Wi-Co' in Atlanta, GA, and wi-co.org says the same. The post does not describe the advisors' roles or backgrounds.",
+        "riff": "Drew asked for this one for today's show. It is a good community story: the grassroots wireless events group now has a board of advisors, a Wi-Fi Alliance membership and the CWNP Conference, which is a big return for the Wi-Fi certification community. Wi-Co's Texas event was Oct 28 with Wi-Fi Alliance CEO Kevin Robinson speaking, which is a natural hook for Drew's Texas listeners. Do not describe the advisors' jobs or histories; the post doesn't say.",
+        "hook": "Wi-Co adds a Board of Advisors, joins the Wi-Fi Alliance Jan 1 and brings back the CWNP Conference Sept 15-16",
+        "energy": 5,
+        "confirm": "Text read from Wi-Co's public LinkedIn company page (we could not find a permalink for this one post, so the link goes to the page); also matches Drew's screenshot. The Wi-Fi Alliance and CWNP sides were not independently confirmed. Advisor roles/backgrounds are not in the post. Atlanta comes from Wi-Co's earlier post and wi-co.org, not from the Dec 10 post. DISCLOSURE: Wi-Co's earlier Texas event post tags Drew Lentz, so state on air Drew's own relationship to Wi-Co, if any; none is in our notes."
+      },
+      {
+        "id": "fcc-7ghz-auction-nprm",
+        "title": "FCC proposes auction of 275 MHz in the 7 GHz band, voting Dec 17",
+        "source": "FCC",
+        "published": "2026-12-10",
+        "url": "https://docs.fcc.gov/public/attachments/DOC-428271A1.txt",
+        "tags": [
+          "FCC",
+          "7 GHz",
+          "Auction",
+          "6G"
+        ],
+        "links": [
+          {
+            "label": "FCC fact sheet and draft NPRM",
+            "url": "https://docs.fcc.gov/public/attachments/DOC-428273A1.txt"
+          },
+          {
+            "label": "FCC December 2026 Open Meeting page",
+            "url": "https://www.fcc.gov/December2026"
+          }
+        ],
+        "tldr": "The FCC announced a proposal to auction 275 megahertz in the 7125-7400 MHz band for 6G-oriented use. The Notice of Proposed Rulemaking would reallocate the band from exclusive federal use to shared federal and commercial fixed and mobile use, license it under Part 27 flexible-use rules, and propose unpaired spectrum blocks. It asks for comment on an early-entry coordination portal, block sizes, and how commercial users coexist with remaining federal operations. Chairman Brendan Carr said it will complement the Upper C-band auction scheduled for April 2027. It was added to the Dec 17 Open Meeting agenda.",
+        "riff": "Short follow-on to the lead. Timeline to watch: Dec 17 vote, then comments, then a rulemaking, then auction. The FCC says the NPRM 'seeks comment' on most of the hard questions, so nothing is decided on power limits or blocks yet.",
+        "hook": "FCC puts a 7 GHz auction proposal on its Dec 17 agenda: 275 MHz, unpaired blocks, early-entry portal",
+        "energy": 4,
+        "confirm": "This is a public draft circulated for tentative consideration, not an adopted action."
+      },
+      {
+        "id": "verizon-samsung-xeon6-vran",
+        "title": "Verizon goes live with Samsung vRAN on Intel Xeon 6 (Granite Rapids-D)",
+        "source": "Light Reading and Converge Digest",
+        "published": "2026-12-10",
+        "url": "https://www.lightreading.com/semiconductors/verizon-debuts-intel-s-granite-rapids-for-5g-with-samsung",
+        "tags": [
+          "vRAN",
+          "Verizon",
+          "Samsung",
+          "Intel",
+          "AI-RAN"
+        ],
+        "links": [
+          {
+            "label": "Converge Digest: Verizon and Samsung Launch Commercial Xeon 6 SoC vRAN Sites",
+            "url": "https://convergedigest.com/verizon-and-samsung-launch-commercial-xeon-6-soc-vran-sites-with-2-5x-capacity-and-live-ai-ran/"
+          }
+        ],
+        "tldr": "Verizon says it is the first U.S. carrier to deploy Samsung's virtualized RAN on Intel's Xeon 6 'Granite Rapids-D' chips in its commercial network, at macro sites and centralized-RAN aggregation sites, though it did not say how many and calls the rollout early. Samsung says the chips deliver 2.5 times the capacity across nine massive MIMO radios on one server and 1.75 times the performance per watt. Light Reading notes the key change is one server per site instead of two, and Omdia's Gabriel Brown calls it 'a big moment' for vRAN. Verizon also said it is testing AI-RAN algorithms and a virtual cell site router.",
+        "riff": "Why a Wi-Fi listener cares: the same trend of general-purpose compute plus AI at the edge shows up in enterprise Wi-Fi. Verizon says it will use the chips for new sites and not replace older Sapphire Rapids servers soon, so for now this is about capacity in dense areas. Ericsson's half of Verizon's network is still being validated for the new chips.",
+        "hook": "Verizon's first Xeon 6 vRAN sites claim 2.5x capacity and 1.75x performance per watt, per Samsung",
+        "energy": 3,
+        "confirm": "The 2.5x and 1.75x figures are Samsung's claims as reported; Verizon didn't say how many sites are live."
+      },
+      {
+        "id": "att-ast-volte-handoff",
+        "title": "AT&T and AST SpaceMobile say a VoLTE call handed off between satellite and cellular without dropping",
+        "source": "DatacenterDynamics (AT&T blog)",
+        "published": "2026-12-11",
+        "url": "https://www.datacenterdynamics.com/en/news/att-touts-ast-spacemobile-volte-calls-hand-off-success/",
+        "tags": [
+          "Satellite",
+          "D2D",
+          "AT&T",
+          "AST SpaceMobile"
+        ],
+        "tldr": "AT&T says native VoLTE calls made this week from outside Midland, Texas, to an AT&T phone in downtown Dallas were the first to hand off seamlessly between a satellite and the terrestrial network. Per AT&T's Robert Walters, a call started on the ground network, moved to an AST SpaceMobile BlueBird satellite, then back, and 'the call never dropped.' The calls lasted a couple of minutes. AT&T says this builds on a handoff milestone announced last month and supports its FirstNet satellite plans.",
+        "riff": "This is an AT&T claim from its own blog, and the test was a couple of minutes of calls. Pair with the SpaceX spectrum item below: the direct-to-device race is about whose satellites and spectrum win.",
+        "hook": "AT&T says a VoLTE call moved satellite to cell and back without dropping, a first, over Texas",
+        "energy": 3,
+        "confirm": "Single-source: AT&T's own claim as relayed by DCD; no independent test."
+      },
+      {
+        "id": "spacex-goldman-no-more-spectrum",
+        "title": "SpaceX says it doesn't need more spectrum to compete with the carriers",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-10",
+        "url": "https://broadbandbreakfast.com/spacex-doesnt-need-more-spectrum-for-mobile-service-exec-says/",
+        "tags": [
+          "SpaceX",
+          "Spectrum",
+          "D2D"
+        ],
+        "tldr": "SpaceX vice president of satellite policy David Goldman said Wednesday that 'with the spectrum components we already have, we feel like we have the necessary parts to be able to build out a network.' A Broadband Breakfast subhead says the company plans a combination of micro and macro cells.",
+        "riff": "Follows our Dec 9 and Dec 10 SpaceX spectrum items (cartel Starlink Mobile, AT&T 800 MHz). Keep it short: the page is paywalled after the first quote, so we only have the one quote and the subhead.",
+        "hook": "SpaceX exec: we already have the spectrum we need to build a mobile network",
+        "energy": 2,
+        "confirm": "Paywalled after the first lines; only the quote and subhead were read."
+      },
+      {
+        "id": "amazon-leo-relativity",
+        "title": "Amazon Leo books 70-plus Relativity Terran R launches, including 28 firm",
+        "source": "Light Reading",
+        "published": "2026-12-10",
+        "url": "https://www.lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches",
+        "tags": [
+          "Amazon Leo",
+          "Satellite",
+          "Launch"
+        ],
+        "tldr": "Amazon Leo signed a deal with Relativity Space for more than 70 launches (28 firm) on the not-yet-flown Terran R rocket, for deployments starting in 2028, adding to 200-plus launches under contract. Amazon has built more than 1,000 satellites and just over 400 are in orbit; it has yet to announce pricing and speeds for a commercial broadband service still slated before the end of the year. Terran R's first flight is expected in 2027.",
+        "riff": "Amazon is also eero's parent, so disclose. Note Leo still has no announced price or speeds with weeks left in the year, and the new rocket hasn't flown.",
+        "hook": "Amazon Leo reserves 70-plus launches on a rocket that hasn't flown yet; commercial service still unpriced",
+        "energy": 2,
+        "confirm": "Disclosure: Drew was on the eero team (an Amazon company) until May 2026."
+      },
+      {
+        "id": "ericsson-fastweb-italy",
+        "title": "Fastweb picks Ericsson as an additional RAN supplier in Italy",
+        "source": "Light Reading (Eurobites)",
+        "published": "2026-12-11",
+        "url": "https://www.lightreading.com/5g/eurobites-ericsson-bags-italian-job",
+        "tags": [
+          "Ericsson",
+          "RAN",
+          "Swisscom",
+          "Fastweb"
+        ],
+        "tldr": "Swisscom's Fastweb unit named Ericsson an additional RAN supplier in Italy under a long-term agreement that also keeps Ericsson as Swisscom's sole core and RAN supplier in Switzerland. The same roundup says France added 240,000 fiber-passed households in the quarter ending Sept 30 (275,000 the quarter before), with fiber to the home passing 43.3 million households, 95.7% coverage.",
+        "riff": "Minor vendor win, but the French fiber numbers show the build slowing as it reaches the last households.",
+        "hook": "Fastweb adds Ericsson as an RAN supplier in Italy; France's fiber now passes 95.7% of homes",
+        "energy": 2
+      },
+      {
+        "id": "att-copper-cpuc-fcc",
+        "title": "AT&T joins California's court fight over the FCC's copper retirement order",
+        "source": "Light Reading",
+        "published": "2026-12-10",
+        "url": "https://www.lightreading.com/regulatory-politics/at-t-joins-california-puc-fcc-copper-fight",
+        "tags": [
+          "AT&T",
+          "Copper",
+          "FCC",
+          "California"
+        ],
+        "tldr": "A judge allowed AT&T to intervene in the California Public Utilities Commission's lawsuit against an FCC order (adopted Nov 20) that lets AT&T retire copper services without state approval, as early as June 1, 2027. The CPUC argues the FCC overstepped its authority. Briefs are due Feb 16, Mar 15 and Apr 14, 2027. AT&T's plan targets the bulk of its copper network by 2030 and covers parts of 21 states; in California it asked to discontinue 60% of wire centers (about 360).",
+        "riff": "Copper retirement affects any Wi-Fi network that rides on DSL or legacy backhaul. The case won't be resolved for months.",
+        "hook": "AT&T intervenes as California sues the FCC over letting it retire copper starting June 2027",
+        "energy": 2
+      },
+      {
+        "id": "nathpo-fcc-pause-rulemaking",
+        "title": "Tribal preservation officers ask FCC to pause tower and broadband historic-review changes",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-09",
+        "url": "https://broadbandbreakfast.com/tribal-preservation-officers-urge-fcc-to-pause-rulemaking/",
+        "tags": [
+          "FCC",
+          "Towers",
+          "Permitting",
+          "NHPA"
+        ],
+        "tldr": "The National Association of Tribal Historic Preservation Officers told the FCC that proposed changes to historic preservation reviews for wireless towers and broadband projects should be put on hold after Congress passed a permitting overhaul, calling the changes 'premature and unlawful' because the legislation alters agencies' obligations under the National Historic Preservation Act.",
+        "riff": "A permitting-speed story for anyone building towers or fiber. Only the opening was readable.",
+        "hook": "Tribal preservation group tells FCC to pause tower and broadband review changes after the permitting law",
+        "energy": 1,
+        "confirm": "Paywalled; only the lede was read."
+      }
+    ],
+    "networking": [
+      {
+        "id": "f5-bigip-apm-zeroday",
+        "title": "F5 warns of BIG-IP APM and AI security zero-days exploited in attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-11",
+        "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+        "tags": [
+          "F5",
+          "Zero-day",
+          "BIG-IP"
+        ],
+        "tldr": "F5 told customers to patch flaws in BIG-IP APM, AI Guardrails and AI Red Team that were exploited as zero-days before patching. The APM flaw affects instances with a Virtual Desktop Infrastructure profile and lets unprivileged attackers run code remotely; the AI product flaw allows server-side request forgery against local HTTP services. CISA has added a flaw to its catalog of exploited vulnerabilities, ordering federal agencies to secure systems within two weeks.",
+        "riff": "Another network-edge security item this week, after Cisco's Secure Email Gateway zero-day (Dec 10). Patch and check exposure.",
+        "hook": "F5 BIG-IP APM and AI security flaws were exploited as zero-days; CISA gives agencies two weeks",
+        "energy": 3
+      },
+      {
+        "id": "panos-saml-flaw",
+        "title": "Palo Alto Networks PAN-OS SAML flaw (CVE-2026-0342) targeted in attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-10",
+        "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+        "tags": [
+          "Palo Alto",
+          "PAN-OS",
+          "SAML"
+        ],
+        "tldr": "Palo Alto Networks says attackers are trying to exploit CVE-2026-0342, an improper signature check in PAN-OS SAML authentication that lets an unauthenticated attacker cause denial of service or make unauthorized requests to internal services. Repeated attempts can force the firewall into maintenance mode. Fixes exist for PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2; the workaround is to stop using SAML for affected services.",
+        "riff": "It hits devices that use SAML authentication on services like the management interface and captive portal.",
+        "hook": "PAN-OS SAML bug is being exploited: firewalls can be knocked into maintenance mode",
+        "energy": 2
+      },
+      {
+        "id": "fortigate-238-exposed",
+        "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+        "source": "BleepingComputer",
+        "published": "2026-12-10",
+        "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+        "tags": [
+          "Fortinet",
+          "FortiGate",
+          "Ransomware"
+        ],
+        "tldr": "SOCRadar found a ransomware affiliate's staging server that exposed stolen administrator sessions for 238 FortiGate firewalls across 27 countries and 60 exported firewall configurations, collected between Oct 3 and Oct 7, 2026. The operator logged in to management interfaces and used rogue admin accounts on more than half of the configurations exported.",
+        "riff": "A reminder to keep firewall management interfaces off the internet and audit admin accounts.",
+        "hook": "Attacker's own exposed server shows 238 hijacked FortiGate firewalls in 27 countries",
+        "energy": 2
+      },
+      {
+        "id": "zayo-nevada-middle-mile",
+        "title": "Zayo breaks ground on 800-mile Nevada open-access middle mile",
+        "source": "Light Reading (The Buildout)",
+        "published": "2026-12-11",
+        "url": "https://www.lightreading.com/broadband/the-buildout-zayo-kicks-off-nevada-middle-mile-project",
+        "tags": [
+          "Zayo",
+          "Middle mile",
+          "Nevada",
+          "BEAD"
+        ],
+        "links": [
+          {
+            "label": "DatacenterDynamics: Zayo breaks ground on Nevada Middle Mile project",
+            "url": "https://www.datacenterdynamics.com/en/news/zayo-breaks-ground-on-nevada-middle-mile-project/"
+          }
+        ],
+        "tldr": "Zayo began building more than 800 miles of open-access fiber along I-80 and US-93 in Nevada, expected to support more than 40,000 unserved and underserved locations. Funding includes $43.5 million from NTIA's Middle Mile grant program for the US-93 route and $66 million from the Treasury Department's Capital Project Funds and the State of Nevada for I-80. The Buildout column this week counts new construction and launches reaching over 89,000 US locations.",
+        "riff": "Middle mile is what rural Wi-Fi and fixed wireless backhaul depend on, which ties back to our Hidalgo County episode.",
+        "hook": "Zayo starts an 800-mile open-access fiber build across Nevada, partly NTIA-funded",
+        "energy": 2
+      },
+      {
+        "id": "cableone-cobank-impasse",
+        "title": "Cable One and CoBank fail to reach financing deal in court",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-10",
+        "url": "https://broadbandbreakfast.com/cable-one-cobank-unable-to-reach-financing-deal/",
+        "tags": [
+          "Cable One",
+          "CoBank",
+          "Financing"
+        ],
+        "tldr": "Cable One and its lender CoBank told a federal judge Wednesday they could not agree on a new financing plan. The judge gave them five days to agree; otherwise he said he would rule on whether to dissolve a restraining order on a separate financing deal Cable One had reached, which CoBank got a judge to impose in October. A related blurb quotes Cable One's attorney saying the company was 'at bankruptcy's doorstep.'",
+        "riff": "A small cable operator in a financing standoff; watch the five-day deadline.",
+        "hook": "Cable One and CoBank can't agree on financing; judge sets a five-day clock",
+        "energy": 2,
+        "confirm": "Paywalled; only the lede and a related-story blurb were read."
+      },
+      {
+        "id": "delloro-heynen-2027",
+        "title": "Dell'Oro's Jeff Heynen: 2027 predictions on AI traffic, fiber rebound and DOCSIS 4.0",
+        "source": "Converge Digest (Dell'Oro)",
+        "published": "2026-12-10",
+        "url": "https://convergedigest.com/delloros-jeff-heynens-2027-predictions-ai-traffic-fiber-rebounddocsis-4-0/",
+        "tags": [
+          "Dell'Oro",
+          "Broadband",
+          "Fiber",
+          "DOCSIS"
+        ],
+        "tldr": "Converge Digest published Dell'Oro vice president Jeff Heynen's three predictions for broadband access and home networking in 2027. The summary says he looks at how AI-generated traffic is changing how ISPs view their networks, whether fiber and PON equipment spending can return to 2022 peak levels, and why a cable technology many have written off may surprise.",
+        "riff": "Only the summary is public, so we can say what he addresses but not his conclusions.",
+        "hook": "Dell'Oro's Heynen previews 2027: AI traffic, a fiber rebound, and a DOCSIS 4.0 surprise",
+        "energy": 2,
+        "confirm": "Teaser only; the predictions themselves are not in the public text."
+      }
+    ],
+    "tech": [
+      {
+        "id": "github-4300-repos",
+        "title": "GitHub says attackers copied about 4,300 internal repos in the May incident",
+        "source": "BleepingComputer",
+        "published": "2026-12-11",
+        "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+        "tags": [
+          "GitHub",
+          "Breach",
+          "Supply chain"
+        ],
+        "tldr": "In an update Thursday, GitHub CISO Alexis Wales said the attackers copied approximately 4,300 internal repositories and ran unauthorized Actions workflows in 11 internal repositories to extract secrets. The attackers used a GitHub CLI OAuth token stolen from an employee laptop through a compromised version of the Nx Console VS Code extension. GitHub says it found no evidence that customer enterprises, organizations or repositories were accessed.",
+        "riff": "Reminder that developer-tool extensions are an attack path. GitHub's 'no customer data' claim is its own investigation's finding.",
+        "hook": "GitHub: attackers copied about 4,300 internal repos in May, via a poisoned VS Code extension",
+        "energy": 3
+      },
+      {
+        "id": "uscybercom-breach",
+        "title": "Hackers reportedly breach US Cyber Command; Pentagon pauses some software development",
+        "source": "BleepingComputer",
+        "published": "2026-12-11",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+        "tags": [
+          "Cyber Command",
+          "Pentagon",
+          "Breach"
+        ],
+        "tldr": "BleepingComputer reports unknown attackers recently breached US Cyber Command, and the Defense Department has stopped software development work in response to a separate attack on its software supply chain. A DoD spokesperson told NBC the downtimes are 'planned, highly coordinated upgrades.' The outlet says it is unclear whether the breach caused damage and that it is part of a wider wave of attacks on US military, intelligence and law enforcement.",
+        "riff": "Secondhand report; DoD describes the downtime as planned upgrades. Don't characterize the breach beyond what is reported.",
+        "hook": "Reported Cyber Command breach and a Pentagon software pause; DoD calls downtimes planned upgrades",
+        "energy": 3,
+        "confirm": "Based on reporting relayed from NBC; BleepingComputer's requests to USCYBERCOM and DoD had no response yet."
+      },
+      {
+        "id": "windows-hello-december-issue",
+        "title": "Microsoft confirms Windows Hello sign-in problems after December updates",
+        "source": "BleepingComputer",
+        "published": "2026-12-11",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+        "tags": [
+          "Microsoft",
+          "Windows Hello",
+          "Intune"
+        ],
+        "tldr": "Microsoft is working on a known issue that prevents some customers from signing in with Windows Hello (face, fingerprint or PIN) after the December updates. It affects Windows 11 Intune-managed devices with the 'EnableESSwithSupportedPeripherals' policy enabled, and Microsoft blames a change to Enhanced Sign-in Security requirements. A workaround is being validated with some affected users.",
+        "riff": "IT-admin-facing: check whether that Intune policy is on.",
+        "hook": "Windows Hello sign-ins fail on some Intune-managed Windows 11 PCs after the December update",
+        "energy": 2
+      },
+      {
+        "id": "passport-data-border-systems",
+        "title": "Passport data of world leaders exposed by flaws in six countries' border systems",
+        "source": "Ars Technica (WIRED)",
+        "published": "2026-12-11",
+        "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+        "tags": [
+          "Security",
+          "Black Hat Europe",
+          "Privacy"
+        ],
+        "tldr": "Researcher Eaton Zveare found flaws in border and visa systems of Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka and Zambia that could expose traveler data and in some cases let an attacker approve or deny visas. He presents the findings today at Black Hat Europe. The systems are now secured. Zveare says the causes were basic oversights such as missing authentication checks, and in two cases he saw evidence others had already accessed the systems.",
+        "riff": "Good example of boring bugs with high stakes. The exposed records included officials and executives.",
+        "hook": "Missing authentication checks exposed passport data of world leaders in six countries' border systems",
+        "energy": 3
+      },
+      {
+        "id": "delloro-dc-capex-95",
+        "title": "Dell'Oro: data center capex up 95% in Q3 2026",
+        "source": "Dell'Oro Group (PR Newswire)",
+        "published": "2026-12-10",
+        "url": "https://www.prnewswire.com/news-releases/data-center-capex-surged-95-percent-in-3q-2026-as-ai-infrastructure-investments-broadened-according-to-delloro-group-302962652.html",
+        "tags": [
+          "Dell'Oro",
+          "Data center",
+          "AI"
+        ],
+        "tldr": "Dell'Oro says worldwide data center capital spending rose 95 percent year over year in 3Q 2026, with the top four U.S. cloud providers up 85 percent. Dell led server OEM revenue, followed by Supermicro and Lenovo, and Dell's server average selling prices nearly tripled year over year. Dell'Oro projects data center IT load will exceed 30 GW in 2026, and names power availability, memory and storage supply, and scrutiny of returns as headwinds.",
+        "riff": "The AI buildout, in the analysts' words. Rising memory prices are part of the jump, per Dell'Oro.",
+        "hook": "Dell'Oro: data center capex up 95% in Q3 2026, with power the growing limit",
+        "energy": 3
+      }
+    ],
+    "community": [
+      {
+        "id": "ai0013-latest-episode",
+        "title": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+        "source": "Waves / TelePost.ai (Buzzsprout)",
+        "published": "2026-12-01",
+        "url": "https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail",
+        "tags": [
+          "Waves",
+          "Episode",
+          "Public Wi-Fi"
+        ],
+        "tldr": "Still the newest episode in the Buzzsprout feed (checked Dec 11, 2026; published Dec 1): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.",
+        "riff": "Callback: Zayo's Nevada middle mile and WBA's 53% planning city-wide Wi-Fi both come back to who pays to keep networks running. Listen at thewirelesspodcast.com or YouTube @WirelessNerd.",
+        "hook": "Latest episode: Hidalgo County's free Wi-Fi went dark. Who pays for the long tail?",
+        "energy": 2
+      }
+    ]
+  },
+  "rundown": [
+    {
+      "letter": "A",
+      "title": "Cold open",
+      "minutes": 1,
+      "notes": "Hook: NTIA clears all of 7 GHz and the FCC proposes an auction; Wi-Co brings back the CWNP Conference.",
+      "color": "#15171A"
+    },
+    {
+      "letter": "B",
+      "title": "Lead story",
+      "minutes": 6,
+      "section": "lead",
+      "notes": "NTIA 275 MHz designation, FCC NPRM Dec 17; Bubley's X post in the Analyst section.",
+      "color": "#B01010"
+    },
+    {
+      "letter": "C",
+      "title": "Wireless & Wi-Fi",
+      "minutes": 8,
+      "section": "wireless",
+      "picks": 4,
+      "notes": "Wi-Co Board of Advisors and CWNP return (check tie); Verizon vRAN; AT&T and AST VoLTE handoff; SpaceX spectrum.",
+      "color": "#8C0C0C"
+    },
+    {
+      "letter": "D",
+      "title": "Networking tech",
+      "minutes": 5,
+      "section": "networking",
+      "picks": 3,
+      "notes": "F5 zero-day, PAN-OS, FortiGate; Zayo Nevada.",
+      "color": "#17544F"
+    },
+    {
+      "letter": "E",
+      "title": "Overall tech",
+      "minutes": 4,
+      "section": "tech",
+      "picks": 2,
+      "notes": "GitHub 4,300 repos, Cyber Command, Dell'Oro capex.",
+      "color": "#4A4E8C"
+    },
+    {
+      "letter": "F",
+      "title": "Community & close",
+      "minutes": 1,
+      "section": "community",
+      "picks": 1,
+      "notes": "AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.",
+      "color": "#5c6b7a"
+    }
+  ],
+  "gaps": [
+    "Analyst watch (not on the studio page; waves.py has no custom section): new Dean Bubley X post (Dec 11) on 6 vs 7 GHz; Dell'Oro Dec 10 releases; Gartner and Adlane Fellah nothing new. Details are in the Drive doc and email.",
+    "Wi-Co: no permalink found for the Dec 10 post; page link used. Wi-Fi Alliance and CWNP sides not independently confirmed.",
+    "No fresh Wi-Fi vendor news (Wi-Fi 7/8, eero, Ubiquiti, Aruba) turned up in the 72-hour window beyond items covered Dec 8-10; the wireless section leans on spectrum, RAN and satellite."
+  ],
+  "linkCheck": {
+    "date": "2026-12-11",
+    "ok": 30,
+    "blocked": 1,
+    "dead": 0,
+    "unreachable": 0
+  },
+  "generatedAt": "2026-12-11T07:29:23-06:00",
+  "sources": [
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction",
+      "url": "https://www.ntia.gov/press-release/2026/ntia-designates-275-megahertz-7-ghz-spectrum-full-power-commercial-licensed-use-delivering-president"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "NTIA 7 GHz Study Report executive summary",
+      "url": "https://www.ntia.gov/report/2026/7-ghz-study-report-executive-summary"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FCC news release: FCC Launches Proceeding to Prepare 7 GHz Band for Auction",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-428271A1.txt"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FCC fact sheet and draft NPRM (GN Docket 26-319)",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-428273A1.txt"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Broadband Breakfast: NTIA Taps Lower 7 GigaHertz Band for Licensed Use",
+      "url": "https://broadbandbreakfast.com/ntia-taps-lower-7-gigahertz-band-for-licensed-use/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Communications Daily (paywalled, Dec 11): Administration Takes Major Step Toward 7 GHz Auction With NTIA Study",
+      "url": "https://communicationsdaily.com/article/2026/12/11/administration-takes-major-step-toward-7-ghz-auction-with-ntia-study-2612100039?BC=bc_6b1b3544d67b0"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Wi-Co names Board of Advisors, joins Wi-Fi Alliance Jan 1, brings back the CWNP Conference Sept 15-16, 2027",
+      "url": "https://uk.linkedin.com/company/wireless-co"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Wi-Co website: CWNP Conference powered by Wi-Co, Atlanta, Georgia USA, September 2027",
+      "url": "https://wi-co.org"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "CWNP Conference site",
+      "url": "https://www.cwnpconference.com"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FCC proposes auction of 275 MHz in the 7 GHz band, voting Dec 17",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-428271A1.txt"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FCC fact sheet and draft NPRM",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-428273A1.txt"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FCC December 2026 Open Meeting page",
+      "url": "https://www.fcc.gov/December2026"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Verizon goes live with Samsung vRAN on Intel Xeon 6 (Granite Rapids-D)",
+      "url": "https://www.lightreading.com/semiconductors/verizon-debuts-intel-s-granite-rapids-for-5g-with-samsung"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Converge Digest: Verizon and Samsung Launch Commercial Xeon 6 SoC vRAN Sites",
+      "url": "https://convergedigest.com/verizon-and-samsung-launch-commercial-xeon-6-soc-vran-sites-with-2-5x-capacity-and-live-ai-ran/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "AT&T and AST SpaceMobile say a VoLTE call handed off between satellite and cellular without dropping",
+      "url": "https://www.datacenterdynamics.com/en/news/att-touts-ast-spacemobile-volte-calls-hand-off-success/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "SpaceX says it doesn't need more spectrum to compete with the carriers",
+      "url": "https://broadbandbreakfast.com/spacex-doesnt-need-more-spectrum-for-mobile-service-exec-says/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Amazon Leo books 70-plus Relativity Terran R launches, including 28 firm",
+      "url": "https://www.lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Fastweb picks Ericsson as an additional RAN supplier in Italy",
+      "url": "https://www.lightreading.com/5g/eurobites-ericsson-bags-italian-job"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "AT&T joins California's court fight over the FCC's copper retirement order",
+      "url": "https://www.lightreading.com/regulatory-politics/at-t-joins-california-puc-fcc-copper-fight"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Tribal preservation officers ask FCC to pause tower and broadband historic-review changes",
+      "url": "https://broadbandbreakfast.com/tribal-preservation-officers-urge-fcc-to-pause-rulemaking/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "F5 warns of BIG-IP APM and AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Palo Alto Networks PAN-OS SAML flaw (CVE-2026-0342) targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Zayo breaks ground on 800-mile Nevada open-access middle mile",
+      "url": "https://www.lightreading.com/broadband/the-buildout-zayo-kicks-off-nevada-middle-mile-project"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "DatacenterDynamics: Zayo breaks ground on Nevada Middle Mile project",
+      "url": "https://www.datacenterdynamics.com/en/news/zayo-breaks-ground-on-nevada-middle-mile-project/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Cable One and CoBank fail to reach financing deal in court",
+      "url": "https://broadbandbreakfast.com/cable-one-cobank-unable-to-reach-financing-deal/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Dell'Oro's Jeff Heynen: 2027 predictions on AI traffic, fiber rebound and DOCSIS 4.0",
+      "url": "https://convergedigest.com/delloros-jeff-heynens-2027-predictions-ai-traffic-fiber-rebounddocsis-4-0/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "GitHub says attackers copied about 4,300 internal repos in the May incident",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Hackers reportedly breach US Cyber Command; Pentagon pauses some software development",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Microsoft confirms Windows Hello sign-in problems after December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Passport data of world leaders exposed by flaws in six countries' border systems",
+      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Dell'Oro: data center capex up 95% in Q3 2026",
+      "url": "https://www.prnewswire.com/news-releases/data-center-capex-surged-95-percent-in-3q-2026-as-ai-infrastructure-investments-broadened-according-to-delloro-group-302962652.html"
+    },
+    {
+      "section": "Listener & Community",
+      "title": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+      "url": "https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail"
+    }
+  ],
+  "_leadItem": {
+    "id": "ntia-fcc-7ghz",
+    "title": "NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction",
+    "source": "NTIA, FCC and Broadband Breakfast",
+    "published": "2026-12-10",
+    "url": "https://www.ntia.gov/press-release/2026/ntia-designates-275-megahertz-7-ghz-spectrum-full-power-commercial-licensed-use-delivering-president",
+    "tags": [
+      "Spectrum",
+      "7 GHz",
+      "6G",
+      "NTIA",
+      "FCC",
+      "6 GHz Wi-Fi"
+    ],
+    "links": [
+      {
+        "label": "NTIA 7 GHz Study Report executive summary",
+        "url": "https://www.ntia.gov/report/2026/7-ghz-study-report-executive-summary"
+      },
+      {
+        "label": "FCC news release: FCC Launches Proceeding to Prepare 7 GHz Band for Auction",
+        "url": "https://docs.fcc.gov/public/attachments/DOC-428271A1.txt"
+      },
+      {
+        "label": "FCC fact sheet and draft NPRM (GN Docket 26-319)",
+        "url": "https://docs.fcc.gov/public/attachments/DOC-428273A1.txt"
+      },
+      {
+        "label": "Broadband Breakfast: NTIA Taps Lower 7 GigaHertz Band for Licensed Use",
+        "url": "https://broadbandbreakfast.com/ntia-taps-lower-7-gigahertz-band-for-licensed-use/"
+      },
+      {
+        "label": "Communications Daily (paywalled, Dec 11): Administration Takes Major Step Toward 7 GHz Auction With NTIA Study",
+        "url": "https://communicationsdaily.com/article/2026/12/11/administration-takes-major-step-toward-7-ghz-auction-with-ntia-study-2612100039?BC=bc_6b1b3544d67b0"
+      }
+    ],
+    "tldr": "Yesterday's pending story landed. On Dec 10 NTIA announced it is designating the entire 7125-7400 MHz band (275 MHz) for full-power commercial use, saying its study found all of it can be made available 'with no exclusion zones and only limited coordination zones,' per Administrator Arielle Roth. Same day the FCC released a draft Notice of Proposed Rulemaking to reallocate and auction the band under its Part 27 flexible-use rules; it is on the agenda of the Dec 17 Open Meeting. NTIA also announced an 'Early Entry Coordination Portal' so auction winners can get access before federal users finish moving out. Communications Daily reports (secondhand, paywalled) that the portal would open three years after the auction and that the transition would be fully complete by Year 8.",
+    "riff": "This is the follow-up to yesterday's 'NTIA report due today' item. 7.125 GHz is where the U.S. 6 GHz Wi-Fi band ends, so this is the spectrum right next door. The NTIA release says the 7 GHz work counters efforts 'by our adversaries to steer the world toward the 6 GHz band.' Ask: what do power limits and out-of-band emissions mean for the top of 6 GHz Wi-Fi? The FCC draft itself notes the band currently also carries unlicensed ultra-wideband (UWB) use under Part 15. Dean Bubley's view (Analyst section) is that all this is overhyped. Cross-reference the WBA survey from yesterday: 82% of respondents call 6 GHz access important or critical.",
+    "hook": "NTIA clears all 275 MHz of 7 GHz for licensed use, and the FCC proposes an auction on Dec 17",
+    "energy": 5,
+    "confirm": "The Communications Daily details (portal three years after auction, Year 8 completion, population coverage, 65 vs 71 dBm/MHz power limits) are from a paywalled secondhand report; check ntia.gov's executive summary and fact sheet before quoting them. The FCC item is a public draft, not adopted, and may change before the Dec 17 vote.",
+    "_desk": "wireless",
+    "_packet_date": "2026-12-11",
+    "_when": 1796882400,
+    "_rmid": "r-12b8c705eb279dfe",
+    "_date_tag": "Dec 10"
+  },
+  "_week": {
+    "found": [
+      "2026-12-11",
+      "2026-12-10",
+      "2026-12-09",
+      "2026-12-08",
+      "2026-12-07",
+      "2026-12-06",
+      "2026-12-05"
+    ],
+    "missing": [],
+    "counts": {
+      "wireless": 52,
+      "networking": 25,
+      "tech": 28,
+      "community": 0
+    }
+  }
+}

@@ -12,7 +12,7 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story | Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027 / Wireless Broadband Alliance · CONFIRM BEFORE AIR |
+| 1 | B | Lead story | NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction / NTIA, FCC and Broadband Breakfast · CONFIRM BEFORE AIR |
 | 2 | C | Wireless & Wi-Fi | NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time) / NTIA (event page) and Communications Daily · CONFIRM BEFORE AIR |
 | 3 | D | Networking tech | FCC weighs limits on E-Rate discounts used by schools and libraries / Gulf Coast reporting via rhcjcnews.com · CONFIRM BEFORE AIR |
 | 4 | E | Overall tech | Anthropic, OpenAI confirm flaws in cryptography securing the internet / BleepingComputer · CONFIRM BEFORE AIR |
