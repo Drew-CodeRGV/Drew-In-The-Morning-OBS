@@ -255,7 +255,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_headline",
-                      "value": "Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027"
+                      "value": "NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction"
                     },
                     "delay": 0
                   },
@@ -265,7 +265,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_chyron",
-                      "value": "Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027\nWireless Broadband Alliance \u00b7 CONFIRM BEFORE AIR"
+                      "value": "NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction\nNTIA, FCC and Broadband Breakfast \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 0
                   },
@@ -285,7 +285,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Chyron",
-                      "text": "Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027\nWireless Broadband Alliance \u00b7 CONFIRM BEFORE AIR"
+                      "text": "NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction\nNTIA, FCC and Broadband Breakfast \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 10
                   },
@@ -295,7 +295,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Headline",
-                      "text": "Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027"
+                      "text": "NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction"
                     },
                     "delay": 10
                   },
@@ -1200,7 +1200,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_headline",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027\" : ($(internal:custom_waves_block_index) == 2 ? \"NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time)\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\" : \"Community & close\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction\" : ($(internal:custom_waves_block_index) == 2 ? \"NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time)\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\" : \"Community & close\")))))"
                     },
                     "delay": 30
                   },
@@ -1210,7 +1210,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_chyron",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027\\nWireless Broadband Alliance \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time)\\nNTIA (event page) and Communications Daily \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\\nGulf Coast reporting via rhcjcnews.com \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"Community & close\\nAI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction\\nNTIA, FCC and Broadband Breakfast \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time)\\nNTIA (event page) and Communications Daily \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\\nGulf Coast reporting via rhcjcnews.com \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"Community & close\\nAI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.\")))))"
                     },
                     "delay": 30
                   },
@@ -1350,7 +1350,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_headline",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027\" : ($(internal:custom_waves_block_index) == 2 ? \"NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time)\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\" : \"Community & close\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction\" : ($(internal:custom_waves_block_index) == 2 ? \"NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time)\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\" : \"Community & close\")))))"
                     },
                     "delay": 30
                   },
@@ -1360,7 +1360,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_chyron",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Wi-Fi Investment Confidence Surges by Almost a Third to 80% as Industry Looks to 2027\\nWireless Broadband Alliance \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time)\\nNTIA (event page) and Communications Daily \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\\nGulf Coast reporting via rhcjcnews.com \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"Community & close\\nAI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction\\nNTIA, FCC and Broadband Breakfast \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time)\\nNTIA (event page) and Communications Daily \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC weighs limits on E-Rate discounts used by schools and libraries\\nGulf Coast reporting via rhcjcnews.com \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Anthropic, OpenAI confirm flaws in cryptography securing the internet\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"Community & close\\nAI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.\")))))"
                     },
                     "delay": 30
                   },
