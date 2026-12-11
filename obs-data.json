@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Thursday, December 10th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Starbase OKs SpaceX deal; city tax to $0, plus Fluidstack data center open house. On the National Desk, The Fed just raised rates. In Trending, Diana's dress: $7.2 million. And in How We'd Talk to Our Kids, Jess and I take on YouTube showing different viewers different thumbnails for the same video, and what makes our kids click. It's 57 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Friday, December 11th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Parks board takes up SpaceX land offer today, plus Group moves to overturn SpaceX gas-plant permit. On the National Desk, Netanyahu is out. In Trending, Don McLean dies at 81. And in How We'd Talk to Our Kids, Jess and I take on Punch the monkey died: helping younger kids with sad news about an animal they loved online. It's 52 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1573,7 +1573,7 @@
     "banner": "3 from the week",
     "script": "Busy week at the Lentz house. We had hip hop class on Tuesday, the winter concert on Tuesday, and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 4–10, 2026",
+    "window": "Dec 5–11, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
@@ -1599,13 +1599,13 @@
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "template": "daily",
     "confirm": [
-      "RGV: Fluidstack data center open house",
-      "National Desk: The Federal Reserve raises key interest rate despite pressure from Trump to cut"
+      "RGV: Group moves to overturn SpaceX gas-plant permit",
+      "National Desk: Gadi Eisenkot unseats Netanyahu to become Israel's prime minister"
     ],
-    "builtFrom": "DITM-briefing-2026-12-10",
+    "builtFrom": "DITM-briefing-2026-12-11",
     "sample": false
   }
 }
