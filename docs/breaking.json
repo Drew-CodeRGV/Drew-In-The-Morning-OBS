@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-10T08:08:37+00:00",
+ "generatedAt": "2026-12-11T19:12:35+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 6,
-  "watch": 8,
-  "stories": 180,
-  "new": 176
+  "alert": 2,
+  "watch": 14,
+  "stories": 167,
+  "new": 163
  },
  "feeds": {
   "ok": 15,
@@ -21,309 +21,304 @@
  },
  "items": [
   {
-   "id": "07fa1ab732e4",
-   "title": "House passes bill that would ban lawmakers from buying stocks",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
-   "source": "NPR News",
-   "sources": [
-    {
-     "name": "NPR News",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0UwWF9heGl3dG0wakY4NVotbUFqQk10V0JOMmRJZ3RwY1lLVEZfaEdrZUo2SVQwYXhJWnk1WUxBQm5hRTJuOGoyWUxxb2hjYmR6Zl9mUU5MY0g5Y2dNWTFWanZ6ZkNxWHBQcUdXU3dkYjVBdGhDLVladmlaSWt3aGE3MUpWQ19odW00WHV6THVWYzZJWXRjeU0wZUpMQkhDRjJnX3JPMGdkSjg?oc=5"
-    }
-   ],
-   "published": "2026-12-10T02:07:07+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 46,
-   "label": "Hot",
-   "uncovered": false,
-   "level": "alert",
-   "matches": [],
-   "why": "Score 46: 2 outlets 12 + recency 14.1 (6h old) + Trends TX 'lawmaker stock purchase ban bill' 20"
-  },
-  {
-   "id": "dbcd244c6d04",
-   "title": "Fire crews clear scene of brush fire near Mission Animal Shelter",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdldBMllVQm9aUXBoRjVyN2swTEJvNTYxRGJXQndhbHlTM3dlTlBlblp2b2xCTFNER2FaR2tBeUptQ1B3ZDdlM0Q2cDNXbFRyMXJyWTRQeG9yYjdDZ3JPOC1SX3BzNUROXzVQWHFtSV91Njl1VzRiZEZvWU1Scnp5cE9fYmFReVUzWk9SdUIwdm1rc25XcEE?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdldBMllVQm9aUXBoRjVyN2swTEJvNTYxRGJXQndhbHlTM3dlTlBlblp2b2xCTFNER2FaR2tBeUptQ1B3ZDdlM0Q2cDNXbFRyMXJyWTRQeG9yYjdDZ3JPOC1SX3BzNUROXzVQWHFtSV91Njl1VzRiZEZvWU1Scnp5cE9fYmFReVUzWk9SdUIwdm1rc25XcEE?oc=5"
-    }
-   ],
-   "published": "2026-12-10T02:09:40+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 20,
-   "label": "Active",
-   "uncovered": false,
-   "level": "alert",
-   "matches": [
-    "fire",
-    "Mission"
-   ],
-   "why": "Score 20: 1 outlet 6 + recency 14.2 (6h old)"
-  },
-  {
-   "id": "31c99fedbcc0",
-   "title": "Suspect in Brownsville fatal shooting over vape products pleads guilty",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcUg5QnRSNTEwVGQ5RTRUYUp0Rk1rYVFPU1JxakJ4N3V4Uzd5TTdXSm1UTXdXVFN3VERhUmZfTmQtTmxQRnJuTmxpSmVGMzRpT2lDNHFhZkZiSTlOaGR0SUVjMTJSUVVTaVp4ZlZZOEY3R1Q1bXRReDZFaFBxWnNycjJSUE9udmFqTW1nY2lKNVNvclF0Mm1HX3RYbU16SWJvcXFLTmlGVjd1aDNNWmFIXw?oc=5",
-   "source": "MyRGV.com",
-   "sources": [
-    {
-     "name": "MyRGV.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcUg5QnRSNTEwVGQ5RTRUYUp0Rk1rYVFPU1JxakJ4N3V4Uzd5TTdXSm1UTXdXVFN3VERhUmZfTmQtTmxQRnJuTmxpSmVGMzRpT2lDNHFhZkZiSTlOaGR0SUVjMTJSUVVTaVp4ZlZZOEY3R1Q1bXRReDZFaFBxWnNycjJSUE9udmFqTW1nY2lKNVNvclF0Mm1HX3RYbU16SWJvcXFLTmlGVjd1aDNNWmFIXw?oc=5"
-    }
-   ],
-   "published": "2026-12-09T20:01:00+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 16,
-   "label": "Active",
-   "uncovered": false,
-   "level": "alert",
-   "matches": [
-    "Brownsville",
-    "shooting"
-   ],
-   "why": "Score 16: 1 outlet 6 + recency 9.9 (12h old)"
-  },
-  {
-   "id": "3e6d4c7104cb",
-   "title": "Mission firefighters fight brush fire on South Conway",
-   "url": "https://www.valleycentral.com/news/local-news/mission-firefighters-fight-brush-fire-on-south-conway/",
+   "id": "42d5e4bf55bb",
+   "title": "Edinburg elementary school evacuated after smoke detected",
+   "url": "https://www.valleycentral.com/news/local-news/edinburg-elementary-school-evacuated-after-smoke-detected/",
    "source": "ValleyCentral (KVEO)",
    "sources": [
     {
      "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/mission-firefighters-fight-brush-fire-on-south-conway/"
+     "url": "https://www.valleycentral.com/news/local-news/edinburg-elementary-school-evacuated-after-smoke-detected/"
     }
    ],
-   "published": "2026-12-09T16:38:57+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 14,
-   "label": "Active",
-   "uncovered": false,
-   "level": "alert",
-   "matches": [
-    "fire",
-    "Harlingen",
-    "Mission"
-   ],
-   "why": "Score 14: 1 outlet 6 + recency 8.2 (15h old)"
-  },
-  {
-   "id": "8c2d75340b6b",
-   "title": "Edinburg officer injured in October shooting discharged from hospital",
-   "url": "https://www.valleycentral.com/news/local-news/edinburg-officer-injured-in-october-shooting-discharged-from-hospital/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/edinburg-officer-injured-in-october-shooting-discharged-from-hospital/"
-    }
-   ],
-   "published": "2026-12-09T00:59:49+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 9,
+   "published": "2026-12-11T18:07:40+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 25,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
    "matches": [
     "Edinburg",
-    "Harlingen",
-    "shooting"
+    "evacuated",
+    "Harlingen"
    ],
-   "why": "Score 9: 1 outlet 6 + recency 3.3 (31h old)"
+   "why": "Score 25: 1 outlet 6 + recency 18.8 (1h old)"
   },
   {
-   "id": "674fd40970d3",
-   "title": "Mandatory evacuation order lifted for Elsa residents affected by chlorine leak",
-   "url": "https://www.valleycentral.com/news/local-news/elsa-orders-mandatory-evacuation-for-residents-affected-by-chlorine-leak/",
+   "id": "b128e5784b1b",
+   "title": "Small fire prompts evacuation at Edinburg North High School, district says",
+   "url": "https://www.valleycentral.com/news/local-news/small-fire-prompts-evacuation-at-edinburg-north-high-school-district-says/",
    "source": "ValleyCentral (KVEO)",
    "sources": [
     {
      "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/elsa-orders-mandatory-evacuation-for-residents-affected-by-chlorine-leak/"
+     "url": "https://www.valleycentral.com/news/local-news/small-fire-prompts-evacuation-at-edinburg-north-high-school-district-says/"
+    },
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc010Q3dIMlJwVmJrejUtTlBLSURxYXNWUHlNSDB4akszdXROWVh1Z0Nkc2tlSDBEYy1sSFEzMFFtaW9Vbmd2MG5yRXRWaUo3dzJJc1hOa2dfXzdYWHRWbElOVFFJWDVLdGk5d3EtbE43Q1pGY2V4S1ZMVkpuQ1I2QnRqUk5NVEJpWnhIb0xkRWFpUQ?oc=5"
     }
    ],
-   "published": "2026-12-08T22:09:31+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 9,
+   "published": "2026-12-10T23:46:17+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 19,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
    "matches": [
+    "Edinburg",
     "evacuation",
+    "fire",
     "Harlingen"
    ],
-   "why": "Score 9: 1 outlet 6 + recency 2.8 (34h old)"
+   "why": "Score 19: 2 outlets 12 + recency 6.5 (19h old)"
   },
   {
-   "id": "b3260341a9e8",
-   "title": "Starbase approves property tax abatement agreement with SpaceX",
-   "url": "https://www.valleycentral.com/news/local-news/starbase-approves-property-tax-abatement-agreement-with-spacex/",
+   "id": "9cefdee3c408",
+   "title": "Melissa Lucio’s execution date set for April amid long-running claims of innocence",
+   "url": "https://www.valleycentral.com/news/local-news/melissa-lucios-execution-date-set-for-april-amid-long-running-claims-of-innocence/",
    "source": "ValleyCentral (KVEO)",
    "sources": [
     {
      "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/starbase-approves-property-tax-abatement-agreement-with-spacex/"
+     "url": "https://www.valleycentral.com/news/local-news/melissa-lucios-execution-date-set-for-april-amid-long-running-claims-of-innocence/"
+    },
+    {
+     "name": "KVUE",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWXVrYmJmTDk4Zy1OS3VLZ3NHZVRsbk55NEtiLWVNWWpYOW93VHByZEw5bHN6Rmc1RzF5Nk5aMjZTVmZtZGZwd0RHS0lNSFl4UDl6NEZWbERHemdaZHAxX2NGeW1DRjVGN05MM0M5c2tuUDFHOXh1V3pYTldlMjVQcXlNQ1o1ZERRV3hnY2paSUt5czY1V2FRaDNVMGg2MG1SMkxRRDNSbEdSa1hidnZfNXhaaEVNRUJVMGtjQkVqY2dnWVlfbnBKeVhKVkRvU19vb1RLUWJhVXZOWGR4SUxwZTNPbzFrU0JWM2hKekJWOG81UWczMGJRMUZNdFdLdGV0NnlmTHpObkEzRlFY?oc=5"
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://feeds.texastribune.org/link/16799/17567363/texas-melissa-lucio-execution-date-set"
     },
     {
      "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOHdMR1M5a0ZpeThKd1Nuc3duWUxhUHVITTMybHltTkN2Sy05WkFVWjdFUXdXTUNjWXJJSEVBUDQ5RGZBem44b25oZm1vam9wNG9fdXFxS19TeEZtQVNZOEw0OWtxcmE3WGxHajdNN2lycG9QWXRsVW9aZHNMVmY1MGg4RVRzV21tVFluQ1lPWW45MnhaV0I3UHloZTJWbFhNeXcwVmQ3YmxiZGlRdlZtWU1CUGMwbFNjMVhaRzhTR1QxMXR4Z1FrMUJVbUhIQmc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFpVd3YzVXhaanB1ODZ0Q0c5QWtsdnRBR1lpSFAyb0Q0OHd2ZGdUbkJBVDRfY3dxR0xTMHd3ODJLTERiQjhyTi13VVVrbjNFZEdYT19Tcktfdlh6WkdIVHZyTkVyUW5uOEtzQzRHYWNvWHFaRVJueEdoSHNmcUxZTDV5SW1NTUNmdkxOTVBRYk1xMDRxS3lsQTNBUGQ?oc=5"
     }
    ],
-   "published": "2026-12-10T05:04:42+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 29,
+   "published": "2026-12-10T22:41:40+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 30,
    "label": "Trending",
    "uncovered": false,
    "level": "watch",
    "matches": [
-    "abatement",
-    "data center",
-    "economic development",
-    "Harlingen",
-    "SpaceX",
-    "Starbase",
-    "tax break"
+    "Cameron",
+    "Cameron County"
    ],
-   "why": "Score 29: 2 outlets 12 + recency 16.8 (3h old)"
+   "why": "Score 30: 4 outlets 24 + recency 6.1 (21h old)"
   },
   {
-   "id": "ed4dd9900f4d",
-   "title": "SpaceX to Build 4.3GW Fuel Cell Plant at Texas Starbase, Capacity Rivals Hokkaido's Summer Peak",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBha0I5MHgyR3cwMmVJXzZyNFBkT3lJSHJ5SHJYS0FFajdsR2gwUGNSSm85Tnotd3BjRVVNTFVFZ1pRaHd1RUFhMlNmU1ZJTXpwdlYxd1lyczc2RU1FaEFJVFRxUFd2dkFKLWJRTUp1ZGhuMU02VHc?oc=5",
-   "source": "BigGo Finance",
+   "id": "c5e151368583",
+   "title": "Fluidstack answers frequently asked questions about its Cameron County data center project",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUW01RTVGbzUzOG1NcXJvdGE3TVJxcnRnZm5QUWcwQ2hlWURjOW83VkhiU3htV2JFc3N2TUNOeUJDdFZKTEkwbjQ3dVZKZFIwaUhBRjlpcXdoNWt3MWNIUXFfTzZWaTJTWG43SnFCSlMwNkNrQUJDXzdfcUhrUWtnbVBodnk4VjFQLVQwRXdXZks3QURPOHFBcWNFeXpJelRIZklVM24wTVlKMTVINXZNQUUzblhhTlZsSlQzUHZXZ3I4TlVXaXZsWjctMmVHdw?oc=5",
+   "source": "Rio Grande Guardian",
    "sources": [
     {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBha0I5MHgyR3cwMmVJXzZyNFBkT3lJSHJ5SHJYS0FFajdsR2gwUGNSSm85Tnotd3BjRVVNTFVFZ1pRaHd1RUFhMlNmU1ZJTXpwdlYxd1lyczc2RU1FaEFJVFRxUFd2dkFKLWJRTUp1ZGhuMU02VHc?oc=5"
+     "name": "Rio Grande Guardian",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUW01RTVGbzUzOG1NcXJvdGE3TVJxcnRnZm5QUWcwQ2hlWURjOW83VkhiU3htV2JFc3N2TUNOeUJDdFZKTEkwbjQ3dVZKZFIwaUhBRjlpcXdoNWt3MWNIUXFfTzZWaTJTWG43SnFCSlMwNkNrQUJDXzdfcUhrUWtnbVBodnk4VjFQLVQwRXdXZks3QURPOHFBcWNFeXpJelRIZklVM24wTVlKMTVINXZNQUUzblhhTlZsSlQzUHZXZ3I4TlVXaXZsWjctMmVHdw?oc=5"
     }
    ],
-   "published": "2026-12-10T04:35:00+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 22,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starbase"
-   ],
-   "why": "Score 22: 1 outlet 6 + recency 16.3 (4h old)"
-  },
-  {
-   "id": "a15c61257953",
-   "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
-   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-   "source": "Spaceflight Now (Starbase / SpaceX)",
-   "sources": [
-    {
-     "name": "Spaceflight Now (Starbase / SpaceX)",
-     "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
-    }
-   ],
-   "published": "2026-12-10T02:03:43+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 20,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Mission",
-    "SpaceX"
-   ],
-   "why": "Score 20: 1 outlet 6 + recency 14.1 (6h old)"
-  },
-  {
-   "id": "6b7654a82f5f",
-   "title": "Gonzalez, Pulido renew search for info after two Valley mosque fires",
-   "url": "https://www.valleycentral.com/news/local-news/gonzalez-pulido-renew-search-for-info-after-two-valley-mosque-fires/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/gonzalez-pulido-renew-search-for-info-after-two-valley-mosque-fires/"
-    }
-   ],
-   "published": "2026-12-10T00:04:28+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 19,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Harlingen",
-    "Rio Grande Valley"
-   ],
-   "why": "Score 19: 1 outlet 6 + recency 12.5 (8h old)"
-  },
-  {
-   "id": "92b769c32701",
-   "title": "SpaceX ships Starship from Texas for first Florida launch - San Antonio Express-News",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM21VTWxnTExmeEJLRXR1ZkFGbzdpTTd5UXh2UXVLbnpBRW5UTjRqMUZJTDZmWlhCcjV5SER2YUlPOWJFZ0oySllLTDRXX1VKTDlMbE91M1FYQW43a0xUbXFfZXhIbl8zS2JscFlEamZnd3E4OHlQdTVKay1Ua2R6ODNDbmJJNF81TTRnSmNjYTZ1aEhUYWJqb2FlODRMdGhJaTQtNV91Y1FnOG1n?oc=5",
-   "source": "San Antonio Express-News",
-   "sources": [
-    {
-     "name": "San Antonio Express-News",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM21VTWxnTExmeEJLRXR1ZkFGbzdpTTd5UXh2UXVLbnpBRW5UTjRqMUZJTDZmWlhCcjV5SER2YUlPOWJFZ0oySllLTDRXX1VKTDlMbE91M1FYQW43a0xUbXFfZXhIbl8zS2JscFlEamZnd3E4OHlQdTVKay1Ua2R6ODNDbmJJNF81TTRnSmNjYTZ1aEhUYWJqb2FlODRMdGhJaTQtNV91Y1FnOG1n?oc=5"
-    }
-   ],
-   "published": "2026-12-09T23:51:09+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 18,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 18: 1 outlet 6 + recency 12.4 (8h old)"
-  },
-  {
-   "id": "874767eb7876",
-   "title": "Fluidstack hosts open house for new Cameron County site",
-   "url": "https://www.valleycentral.com/news/local-news/fluidstack-hosts-open-house-for-new-cameron-county-site/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/fluidstack-hosts-open-house-for-new-cameron-county-site/"
-    }
-   ],
-   "published": "2026-12-09T21:28:53+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 17,
+   "published": "2026-12-11T14:31:55+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 21,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Cameron",
     "Cameron County",
-    "data center",
-    "Harlingen"
+    "data center"
    ],
-   "why": "Score 17: 1 outlet 6 + recency 10.8 (11h old)"
+   "why": "Score 21: 1 outlet 6 + recency 15.3 (5h old)"
   },
   {
-   "id": "0083c38e8e9d",
-   "title": "Humanoid Robots Trade Blows at SpaceX Starbase Before 7,000 SpaceX Employees",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSVdGVjVIN1NWdDBjS3V1NEVtMVkzM2VzMUlrcTBzM2x3VFJpX2ZmcmZ5OEdkeFBWanZmNVBsOTMya1A1SUtidXZXdjlvWjktUDJHSXZkYWdHMlpKVlZRMjNhT1FfeDBycXhzYVNOR0NRNHpnQmMyQ1RaejdoRXNvLWZwVk15Ml92RVhGcVBwMDdwOVRJRXhMeHljZ3hMaFZucnhCaWFuaw?oc=5",
-   "source": "Gadget Review",
+   "id": "8ec336c5999e",
+   "title": "East Rio Hondo Water Supply Corp. Receives $20 Million From Data Center Developer Fluidstack",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRXhKeEZCenBTc0luOG1XdVhMaERfMGRMbHRGQXI1ZDZFcWFCb1BJY0hhb0dacENwaFJOUGxSS1BnWXFEYWdHM21sVnZEQVI3azdQdHBvUkVwUUxPQ1VReUpRSG5UdHVHLXNqNE9BcmdJNXFRNTY5Uk01TWlVWU82ZXpVZjFHekh5bkZVcFdVdExMOGR5dHNxWFlkUkl4LVhySlpmVU82RGdZRXk3Z0Ezdy1EMGdMaXQ5Nkw1b2NEbS1HQktYd0tyd0FHWnZvU00?oc=5",
+   "source": "Rio Grande Guardian",
    "sources": [
     {
-     "name": "Gadget Review",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSVdGVjVIN1NWdDBjS3V1NEVtMVkzM2VzMUlrcTBzM2x3VFJpX2ZmcmZ5OEdkeFBWanZmNVBsOTMya1A1SUtidXZXdjlvWjktUDJHSXZkYWdHMlpKVlZRMjNhT1FfeDBycXhzYVNOR0NRNHpnQmMyQ1RaejdoRXNvLWZwVk15Ml92RVhGcVBwMDdwOVRJRXhMeHljZ3hMaFZucnhCaWFuaw?oc=5"
+     "name": "Rio Grande Guardian",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRXhKeEZCenBTc0luOG1XdVhMaERfMGRMbHRGQXI1ZDZFcWFCb1BJY0hhb0dacENwaFJOUGxSS1BnWXFEYWdHM21sVnZEQVI3azdQdHBvUkVwUUxPQ1VReUpRSG5UdHVHLXNqNE9BcmdJNXFRNTY5Uk01TWlVWU82ZXpVZjFHekh5bkZVcFdVdExMOGR5dHNxWFlkUkl4LVhySlpmVU82RGdZRXk3Z0Ezdy1EMGdMaXQ5Nkw1b2NEbS1HQktYd0tyd0FHWnZvU00?oc=5"
     }
    ],
-   "published": "2026-12-09T18:43:30+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 15,
+   "published": "2026-12-11T14:15:56+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 21,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "data center"
+   ],
+   "why": "Score 21: 1 outlet 6 + recency 15 (5h old)"
+  },
+  {
+   "id": "f2f85073b18a",
+   "title": "PSJA ISD Trustee Roberto F. Loredo dies",
+   "url": "https://www.valleycentral.com/news/local-news/psja-isd-trustee-roberto-f-loredo-dies/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/psja-isd-trustee-roberto-f-loredo-dies/"
+    },
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkwwajdGRmZiNUIzenluLWdKbzhyY3p3dmE1dEpBaUtOQnpBc1hWUE5RRlBteWkxMXZFNXBPMzNyNTZuYWFXbGttWjJDeklNSkRXUFlLZVc1SWlNMXpXYlE1X0h6R1Y0WC1sRkNnVFdRclhJNzBibGpDR09TdGd6aXhScURqYTB5Nl8zZDVUdUZSeXJlVEFySEVBNGt3YnJNbmc?oc=5"
+    }
+   ],
+   "published": "2026-12-10T21:47:53+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 18,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Alamo",
+    "Harlingen",
+    "Pharr",
+    "San Juan",
+    "school board"
+   ],
+   "why": "Score 18: 2 outlets 12 + recency 5.8 (21h old)"
+  },
+  {
+   "id": "92ee36c8ab7f",
+   "title": "More than 100 DWI arrests reported so far in No Refusal Campaign: Hidalgo County DA",
+   "url": "https://www.valleycentral.com/news/local-news/more-than-100-dwi-arrests-reported-so-far-in-no-refusal-campaign-hidalgo-county-da/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/more-than-100-dwi-arrests-reported-so-far-in-no-refusal-campaign-hidalgo-county-da/"
+    }
+   ],
+   "published": "2026-12-11T00:39:21+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Cameron",
+    "Harlingen",
+    "Hidalgo",
+    "Hidalgo County",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 6.8 (19h old)"
+  },
+  {
+   "id": "287c87b544be",
+   "title": "Grupo Frontera bringing El Cruce Fest to McAllen in 2027",
+   "url": "https://www.valleycentral.com/news/local-news/grupo-frontera-bringing-el-cruce-fest-to-mcallen-in-2027/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/grupo-frontera-bringing-el-cruce-fest-to-mcallen-in-2027/"
+    }
+   ],
+   "published": "2026-12-10T23:49:19+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "city manager",
+    "Edinburg",
+    "Harlingen",
+    "McAllen"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 6.5 (19h old)"
+  },
+  {
+   "id": "3dd146052e33",
+   "title": "Black Friday shopping underway across the Rio Grande Valley",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU1pXUk92NDRuY1FGVUxWMnE3ZW1sZEVKZW9veHljWDBjZWgzMUFYeDlIaG5ENkFFR1lGdXI3ZVRrQTlvbEVkX3lmcWp1RmthMV95R0kySDNncW1pV012cldLZTdFSFN1NHBKczBkcGNzd04xTXVzYnB4bGF6UzZwUkdRZmx0TUMwdTBQLUhFV1l0QQ?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU1pXUk92NDRuY1FGVUxWMnE3ZW1sZEVKZW9veHljWDBjZWgzMUFYeDlIaG5ENkFFR1lGdXI3ZVRrQTlvbEVkX3lmcWp1RmthMV95R0kySDNncW1pV012cldLZTdFSFN1NHBKczBkcGNzd04xTXVzYnB4bGF6UzZwUkdRZmx0TUMwdTBQLUhFV1l0QQ?oc=5"
+    }
+   ],
+   "published": "2026-12-11T01:55:22+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Rio Grande Valley"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 7.4 (17h old)"
+  },
+  {
+   "id": "75f7f1ddbd66",
+   "title": "Starbase approves tax abatement deal for SpaceX data center",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFk5MXR1cVlsUTJOV2FZSVVLOGxqbzhuNlZURmhXSVI5VlhrRWVhckt6VDdualZ2OHBKYXlZV19sOTktQ0E2c1QyZTNJMW1sNE9hZTVyN0ZlMnQwTGwwVUlCN3lmcUg0V29vMjhjRElYcWJVMUZFTVlTRmxnNHNhMEFTWlJFcEYydmhmeDVaRUtnc2pZYzZpc05qSld1MG1tRUE?oc=5",
+   "source": "MyRGV.com",
+   "sources": [
+    {
+     "name": "MyRGV.com",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFk5MXR1cVlsUTJOV2FZSVVLOGxqbzhuNlZURmhXSVI5VlhrRWVhckt6VDdualZ2OHBKYXlZV19sOTktQ0E2c1QyZTNJMW1sNE9hZTVyN0ZlMnQwTGwwVUlCN3lmcUg0V29vMjhjRElYcWJVMUZFTVlTRmxnNHNhMEFTWlJFcEYydmhmeDVaRUtnc2pZYzZpc05qSld1MG1tRUE?oc=5"
+    }
+   ],
+   "published": "2026-12-10T23:10:00+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 12,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "abatement",
+    "data center",
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 12: 1 outlet 6 + recency 6.3 (20h old)"
+  },
+  {
+   "id": "2fda4f79a5c5",
+   "title": "Challenge Launched Against Texas Permit for SpaceX Data Center Power Plant",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaG5hSUctVjhyRUdYWjNrOUtTalpZZF8yN1R2emJwenFjUHJiUURjTlFuSGlBekFSSk9oNzQ3MF9WWmJwcGt0UDZrb3dLWE1XSkcxTnVHWTRyc0VrU094b2hCM3BraXg4MEpsa1RkZ3dtYUR6MzhHZ0duaHFZR3gwUndxTUhKWWp1Ym1JUFRHSDQxTHAySGFDS1RiLVZxOG9GbGNnWDFpQlBQUmpvemhR?oc=5",
+   "source": "Earthjustice",
+   "sources": [
+    {
+     "name": "Earthjustice",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaG5hSUctVjhyRUdYWjNrOUtTalpZZF8yN1R2emJwenFjUHJiUURjTlFuSGlBekFSSk9oNzQ3MF9WWmJwcGt0UDZrb3dLWE1XSkcxTnVHWTRyc0VrU094b2hCM3BraXg4MEpsa1RkZ3dtYUR6MzhHZ0duaHFZR3gwUndxTUhKWWp1Ym1JUFRHSDQxTHAySGFDS1RiLVZxOG9GbGNnWDFpQlBQUmpvemhR?oc=5"
+    }
+   ],
+   "published": "2026-12-10T21:14:28+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 12,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "data center",
+    "SpaceX"
+   ],
+   "why": "Score 12: 1 outlet 6 + recency 5.6 (22h old)"
+  },
+  {
+   "id": "f466b07c95be",
+   "title": "SpaceX Company Town Starbase Texas Will Have No Property Taxes",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2xnTE1Id29sMmZ3cmVaUGZ1N0ktZG90MmVSaTJOa3VmZ1RNTnJQM0EtSUFIcnhObFNIemFwb3lHWFhJVWFYWXVjZE82WEtpZnd5YURIT1JrbnRibFhaaVhUQ18wNEhERXdaeGxvUTNpUmdpOENnYjJFRkVaZnE2NHotbFA1WVRtSDYwMXZReTZ2YWNOVFAzRkRsbW1mRzUtTlpZTGl2bHk?oc=5",
+   "source": "NextBigFuture.com",
+   "sources": [
+    {
+     "name": "NextBigFuture.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2xnTE1Id29sMmZ3cmVaUGZ1N0ktZG90MmVSaTJOa3VmZ1RNTnJQM0EtSUFIcnhObFNIemFwb3lHWFhJVWFYWXVjZE82WEtpZnd5YURIT1JrbnRibFhaaVhUQ18wNEhERXdaeGxvUTNpUmdpOENnYjJFRkVaZnE2NHotbFA1WVRtSDYwMXZReTZ2YWNOVFAzRkRsbW1mRzUtTlpZTGl2bHk?oc=5"
+    }
+   ],
+   "published": "2026-12-10T21:41:36+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 12,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -331,29 +326,96 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 9.2 (13h old)"
+   "why": "Score 12: 1 outlet 6 + recency 5.8 (22h old)"
   },
   {
-   "id": "cf47c1457885",
-   "title": "Fluidstack donates $20M for Rio Hondo water upgrades amid data center questions",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX29kZF8yTU1XT2swMlJ1eXBNa2JFZFNVNzU4WTJvTHVzSzh1V1d1V1JtQm00TE9XZE1xQkNYc2QyR05LQTlfQ0JDZHE2QjVzaUJOSkNoYUlHeHdMUDZvUUlEc2FkSDNMSGhtbC1LaW9WRG5FZXFrdzVLellEdlBxOEZmSmVjTkNvYUhpdmhKa3JhUGEzZXQwM0dPbDBGNUVHMXdPcjBrOGY?oc=5",
-   "source": "KRGV",
+   "id": "c7c93eed951a",
+   "title": "Commission revives proposal to sell land in Boca Chica State Park to SpaceX",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbWpLVkgyX0JWbmduN2g5cUpKSklYaU1ZSXpFb0lHbnJFd0llQnF4Z1NWWWkxN1dTSjB1cWxYVk9vM1dQeS1ka2lhZ2lyTmk2R2NJMlNqZWZhdW40NFZFVG9TcDVmV01obUtBeE40akszczJhTTFXZGlfNlkwQWVmTnpac0xxYldEcjZIRzUtenFscjZzY1FVX1pNT045ckpsYm9UbGo4RW51U2FMWUYwTTBfMmk4VHotSFpNVlBsanpJdFhnS1J3?oc=5",
+   "source": "Texas Public Radio | TPR",
    "sources": [
     {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX29kZF8yTU1XT2swMlJ1eXBNa2JFZFNVNzU4WTJvTHVzSzh1V1d1V1JtQm00TE9XZE1xQkNYc2QyR05LQTlfQ0JDZHE2QjVzaUJOSkNoYUlHeHdMUDZvUUlEc2FkSDNMSGhtbC1LaW9WRG5FZXFrdzVLellEdlBxOEZmSmVjTkNvYUhpdmhKa3JhUGEzZXQwM0dPbDBGNUVHMXdPcjBrOGY?oc=5"
+     "name": "Texas Public Radio | TPR",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbWpLVkgyX0JWbmduN2g5cUpKSklYaU1ZSXpFb0lHbnJFd0llQnF4Z1NWWWkxN1dTSjB1cWxYVk9vM1dQeS1ka2lhZ2lyTmk2R2NJMlNqZWZhdW40NFZFVG9TcDVmV01obUtBeE40akszczJhTTFXZGlfNlkwQWVmTnpac0xxYldEcjZIRzUtenFscjZzY1FVX1pNT045ckpsYm9UbGo4RW51U2FMWUYwTTBfMmk4VHotSFpNVlBsanpJdFhnS1J3?oc=5"
     }
    ],
-   "published": "2026-12-09T04:33:14+00:00",
-   "firstSeen": "2026-12-10T08:08:37+00:00",
-   "score": 10,
+   "published": "2026-12-10T20:57:20+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 12,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Boca Chica",
+    "SpaceX"
+   ],
+   "why": "Score 12: 1 outlet 6 + recency 5.5 (22h old)"
+  },
+  {
+   "id": "9100cdc3bcb6",
+   "title": "Lt. Gov.-elect Vikki Goodwin lays out priorities, says she wants to run “collegial” Senate",
+   "url": "https://feeds.texastribune.org/link/16799/17567593/vikki-goodwin-texas-lieutenant-governor-senate-2027-legislative-session",
+   "source": "Texas Tribune",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://feeds.texastribune.org/link/16799/17567593/vikki-goodwin-texas-lieutenant-governor-senate-2027-legislative-session"
+    }
+   ],
+   "published": "2026-12-10T22:44:40+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 12,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "tax break"
+   ],
+   "why": "Score 12: 1 outlet 6 + recency 6.1 (20h old)"
+  },
+  {
+   "id": "93b22237708f",
+   "title": "Images - A Little Love from Home: STARBASE Louisiana send cards to deployed members",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGZMaWR6QW5sa2poaDZBMjdUbDctQ2djaFFsWFM5X1l0VEVwTkV6MUE1MW5VTkVLa3VQdHF2cG5ZaFZTcm5tYklMQ3VkbEduaW1iUjRHN0JCMTVSV3hRcGlqX0dDWXhuakI3VFc3M1ZMNjlWY21QbEhVVmpQM2VSZTdOYV8zMUdLajFaZEpfdlEwTlBEV0ZNZzlRRE1IdFhyVU9Lcy13?oc=5",
+   "source": "DVIDS",
+   "sources": [
+    {
+     "name": "DVIDS",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGZMaWR6QW5sa2poaDZBMjdUbDctQ2djaFFsWFM5X1l0VEVwTkV6MUE1MW5VTkVLa3VQdHF2cG5ZaFZTcm5tYklMQ3VkbEduaW1iUjRHN0JCMTVSV3hRcGlqX0dDWXhuakI3VFc3M1ZMNjlWY21QbEhVVmpQM2VSZTdOYV8zMUdLajFaZEpfdlEwTlBEV0ZNZzlRRE1IdFhyVU9Lcy13?oc=5"
+    }
+   ],
+   "published": "2026-12-10T19:47:00+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 11,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Starbase"
+   ],
+   "why": "Score 11: 1 outlet 6 + recency 5.2 (23h old)"
+  },
+  {
+   "id": "5e5b696d5d43",
+   "title": "Rural water official stands to reap millions as board weighs data center request",
+   "url": "https://feeds.texastribune.org/link/16799/17567362/rural-water-official-stands-to-reap-millions-as-board-weighs-data-center-request",
+   "source": "Texas Tribune",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://feeds.texastribune.org/link/16799/17567362/rural-water-official-stands-to-reap-millions-as-board-weighs-data-center-request"
+    }
+   ],
+   "published": "2026-12-10T18:50:11+00:00",
+   "firstSeen": "2026-12-11T19:12:35+00:00",
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "data center"
    ],
-   "why": "Score 10: 1 outlet 6 + recency 4.1 (28h old)"
+   "why": "Score 11: 1 outlet 6 + recency 4.9 (24h old)"
   }
  ]
 }
