@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Friday, December 11th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Parks board takes up SpaceX land offer today, plus Group moves to overturn SpaceX gas-plant permit. On the National Desk, Netanyahu is out. In Trending, Don McLean dies at 81. And in How We'd Talk to Our Kids, Jess and I take on Punch the monkey died: helping younger kids with sad news about an animal they loved online. It's 52 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Saturday, December 12th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with UTRGV + Baylor Scott & White: teaching hospital, plus Two gorillas moving to Gladys Porter Zoo. On the National Desk, Shutdown averted. In Trending, Spurs fall in Cup final. And in How We'd Talk to Our Kids, Jess and I take on AI chatbots and eating disorders: what parents of teens should know (NPR). It's 64 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1573,7 +1573,7 @@
     "banner": "3 from the week",
     "script": "Busy week at the Lentz house. We had hip hop class on Tuesday, the winter concert on Tuesday, and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 5–11, 2026",
+    "window": "Dec 6–12, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
@@ -1599,13 +1599,14 @@
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "template": "daily",
     "confirm": [
-      "RGV: Group moves to overturn SpaceX gas-plant permit",
-      "National Desk: Gadi Eisenkot unseats Netanyahu to become Israel's prime minister"
+      "RGV: UTRGV + Baylor Scott & White: teaching hospital",
+      "RGV: Two gorillas moving to Gladys Porter Zoo",
+      "National Desk: Funding extension clears Senate, avoiding risk of shutdown"
     ],
-    "builtFrom": "DITM-briefing-2026-12-11",
+    "builtFrom": "DITM-briefing-2026-12-12",
     "sample": false
   }
 }
