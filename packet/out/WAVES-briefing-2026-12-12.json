@@ -1,0 +1,682 @@
+{
+  "meta": {
+    "date": "2026-12-12",
+    "sample": false,
+    "kicker": "Daily tech briefing",
+    "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-12)",
+    "note": "Stories are Dec 8 to Dec 11, 2026; every page was opened and its date checked. Stories already in the Dec 4-11 packets were not repeated.",
+    "program": "waves",
+    "dateLabel": "Saturday, December 12, 2026",
+    "emailSubject": "Waves: Daily tech briefing, Saturday, December 12, 2026",
+    "emailTo": "drew@drewlentz.com",
+    "fileStem": "WAVES-briefing-2026-12-12"
+  },
+  "lead": "droneaware-remote-id-delivery-drones",
+  "sections": {
+    "wireless": [
+      {
+        "id": "droneaware-remote-id-delivery-drones",
+        "title": "Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA noise complaints hit a record",
+        "source": "Ars Technica",
+        "published": "2026-12-11",
+        "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+        "tags": [
+          "Drones",
+          "Remote ID",
+          "Wi-Fi",
+          "Bluetooth",
+          "Texas",
+          "Amazon"
+        ],
+        "tldr": "Ars reports the FAA received a record number of drone noise complaints in 2026 as Amazon, Wing, Zipline and Flytrex expanded delivery service. A volunteer network called DroneAware uses community sensors, often built from about $160 of off-the-shelf hardware, that pick up drones' Remote ID broadcasts over Bluetooth and Wi-Fi. Since about May 2026 it has logged more than 1,900 distinct delivery drones and 63,000 delivery-drone detections; delivery drones were 16% of distinct drones seen but 64% of flights. Dallas-Fort Worth is the busiest area, the only one where all four operators were detected (about 1,250 delivery drones, 36,700 detections). Texas drone noise complaints to the FAA went from 4 in all of 2024 and 13 in 2025 to 23, 46 and 27 in the first three quarters of 2026.",
+        "riff": "This is a wireless story hiding in a drone story: Remote ID is a radio beacon, and anyone with a cheap receiver can hear it. Typical detection range is 1-2 miles in the suburbs, 5+ miles with a mast antenna, but Bluetooth Remote ID from Amazon's drones carries only about 328-984 feet, so Amazon is probably undercounted, per DroneAware's Daniel Taylor. Ask listeners: who's running a receiver? Ties into ADS-B hobby tracking. DroneAware says its data is not a national census.",
+        "hook": "Hobbyists hear delivery drones' Wi-Fi and Bluetooth Remote ID beacons; DFW leads, and Texas noise complaints are surging",
+        "energy": 5,
+        "confirm": "DroneAware's numbers come from a volunteer network with spotty coverage (its founder says it is not a national census); FAA complaint counts were provided to Ars. Disclosure: Amazon (Prime Air) is eero's parent; Drew was on the eero team until May 2026."
+      },
+      {
+        "id": "wfa-roytblat-wifi-ai-spectrum",
+        "title": "Wi-Fi Alliance's regulatory VP: Wi-Fi spectrum is AI infrastructure policy, and upper 6 GHz limits hold it back",
+        "source": "Fierce Network (opinion)",
+        "published": "2026-12-11",
+        "url": "https://www.fierce-network.com/wireless/opinion-missing-layer-ai-infrastructure",
+        "tags": [
+          "Wi-Fi Alliance",
+          "6 GHz",
+          "Spectrum",
+          "AI",
+          "Opinion"
+        ],
+        "tldr": "In a Fierce Network opinion piece, Alex Roytblat, Vice President of Regulatory Affairs at Wi-Fi Alliance, argues that AI inference is moving into factories, hospitals, logistics hubs and stores, and Wi-Fi is often the link. He says the 6 GHz band, 'with up to 1,200 MHz of spectrum,' allows wider channels and better channel reuse, and that 'restricting access to the upper 6 GHz band' limits Wi-Fi for distributed AI. He calls for Wi-Fi spectrum to be treated as part of national AI infrastructure strategies.",
+        "riff": "Lands the day after NTIA designated 7 GHz for licensed use and with the 7 GHz NPRM up Dec 17. It's advocacy from the Wi-Fi industry's trade group, so frame it as their position. Counterpoint: the carrier side argues mid-band licensed spectrum is the 6G priority.",
+        "hook": "Wi-Fi Alliance: treat Wi-Fi spectrum as AI infrastructure; restricting upper 6 GHz holds AI back",
+        "energy": 4,
+        "confirm": "Opinion/advocacy piece by a Wi-Fi Alliance executive; not news reporting."
+      },
+      {
+        "id": "eero-wifi8-reliability-lr",
+        "title": "eero's Eric Johnson on Wi-Fi 8: reliability, not a headline speed jump",
+        "source": "Light Reading (sponsored video, with Omdia's Ruth Brown)",
+        "published": "2026-12-11",
+        "url": "https://www.lightreading.com/wifi/what-to-expect-from-wi-fi-8",
+        "tags": [
+          "Wi-Fi 8",
+          "eero",
+          "Omdia",
+          "802.11bn"
+        ],
+        "tldr": "In a Light Reading video, Omdia's Ruth Brown talks with Eric Johnson, principal product manager at eero, about Wi-Fi 8. Johnson says the physical layer is locked early so vendors can build hardware while protocol changes arrive by firmware. Wi-Fi 8 focuses on reliability: distributed resource units spread a client's signal across the channel to work around 6 GHz low-power limits, multilink operation allows 'make before break' roaming, and unequal modulation lets each MIMO stream run at its own best rate, which he says can raise net throughput 15% to 20%. He argues the bigger payoff is airtime.",
+        "riff": "Good explainer segment: DRU, make-before-break roaming, unequal modulation. Light Reading labels it sponsored content, so it's eero's pitch. Disclose: Drew was on the eero team until May 2026.",
+        "hook": "eero on Wi-Fi 8: DRU, make-before-break roaming and unequal modulation for 15-20% more throughput",
+        "energy": 4,
+        "confirm": "Sponsored content on Light Reading; the 15-20% figure is eero's claim. Date from Light Reading's Wi-Fi listing (Dec 11). DISCLOSURE: Drew was on the eero team (an Amazon company) until May 2026."
+      },
+      {
+        "id": "tmobile-serve-robotics-5g-advanced",
+        "title": "T-Mobile signs multi-year deal to connect 1,700 Serve Robotics delivery robots on 5G Advanced",
+        "source": "Serve Robotics / T-Mobile (GlobeNewswire)",
+        "published": "2026-12-11",
+        "url": "https://finance.yahoo.com/technology/ai/articles/serve-robotics-t-mobile-announce-130000712.html",
+        "tags": [
+          "T-Mobile",
+          "5G Advanced",
+          "Robotics",
+          "Edge AI"
+        ],
+        "tldr": "Serve Robotics and T-Mobile announced a multi-year partnership: Serve will connect its last-mile delivery robots to T-Mobile's network, beginning with 1,700 robots, supporting work with DoorDash, Uber Eats and Grubhub. The companies will jointly develop remote operations, AI-powered virtual supervision and network-aware navigation. In a demo at Dignity Health Sports Park in Carson, California, they say edge AI on T-Mobile's network cut visual perception latency 45% versus the same model in a cloud data center.",
+        "riff": "Uplink is the theme today (see American Tower below). T-Mobile's Chris Sambar: 'Robots on a sidewalk can't pause when the signal drops.' The 45% figure is the companies' own test.",
+        "hook": "T-Mobile will connect 1,700 Serve delivery robots on 5G Advanced; edge AI cut perception latency 45%, they say",
+        "energy": 3,
+        "confirm": "Company press release; the latency figure is their own test."
+      },
+      {
+        "id": "american-tower-ai-uplink-6g",
+        "title": "American Tower CEO: AI apps push uplink past 25%, 800 MHz of spectrum coming, 6G standards in 2029",
+        "source": "RCR Wireless News",
+        "published": "2026-12-10",
+        "url": "https://rcrtech.com/rcrwirelessnews/towers-prepare-for-ai-uplink-spectrum-and-6g/",
+        "tags": [
+          "Towers",
+          "Uplink",
+          "AI",
+          "Spectrum",
+          "6G"
+        ],
+        "tldr": "At the UBS conference, American Tower CEO Steve Vondran said carriers are adding more new sites than at any point in several years and densification is in its 'early innings.' About 800 MHz of spectrum is expected to go to auction in the U.S. over the next several years. Most networks are built for 85% to 90% download traffic, he said, while AI apps have upload traffic closer to or above 25%, so he expects more equipment on towers. He expects 6G standards final in 2029 and deployments starting 2030-2031.",
+        "riff": "From Freddy's newsletter leads. RCR notes most of this is a forecast; software upgrades and uncertain carrier capex could keep the demand on paper. Pair with T-Mobile/Serve on uplink.",
+        "hook": "American Tower: AI traffic is 25%+ uplink on networks built for 85-90% download, and 800 MHz of spectrum is coming",
+        "energy": 3
+      },
+      {
+        "id": "videotron-wifi7-gateways",
+        "title": "Videotron launches XB9 and XER10 Wi-Fi 7 gateways for its GIGA plans",
+        "source": "Videotron (CNW via Cantech Letter)",
+        "published": "2026-12-11",
+        "url": "https://www.cantechletter.com/newswires/videotron-unveils-two-new-wi-fi-7-gateways-for-its-giga-internet-plans/",
+        "tags": [
+          "Wi-Fi 7",
+          "ISP gateways",
+          "Canada"
+        ],
+        "tldr": "Videotron unveiled two Wi-Fi 7 gateways, the XB9 and XER10, available starting Dec 11 to new and existing customers on GIGA or higher plans (1 GIGA, 2 GIGA and 2.5 GIGA symmetrical, depending on network and area). It cites the 6 GHz band, 320 MHz channels, lower latency and more capacity, and notes devices must be Wi-Fi 7 to get the full benefit.",
+        "riff": "ISP gateway refresh season: Canada's 6 GHz is open, so 320 MHz channels are on the table. Quick hit.",
+        "hook": "Videotron rolls out XB9 and XER10 Wi-Fi 7 gateways with 6 GHz and 320 MHz channels",
+        "energy": 2
+      },
+      {
+        "id": "ligado-takings-l-band",
+        "title": "Ligado tells court the government's position on its $50B L-band takings claim threatens all spectrum licenses",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-11",
+        "url": "https://broadbandbreakfast.com/ligado-says-governments-position-in-takings-case-still-threatens-spectrum-licenses/",
+        "tags": [
+          "Ligado",
+          "L-band",
+          "Spectrum",
+          "GPS",
+          "DoD"
+        ],
+        "tldr": "Ligado urged a federal judge to reject the government's argument that the military can use airwaves the FCC licensed to Ligado without paying. Ligado seeks $50 billion, alleging secret Defense Department systems have blocked it from using its 2020 FCC license. DOJ argued that because the FCC expanded Ligado's authorization at no cost, it has fewer property rights than auction winners; Ligado says there's no difference, and allowing uncompensated use 'would fundamentally destabilize the spectrum licensing system.'",
+        "riff": "The big question for every licensee: is an FCC license property against other agencies? USTelecom has said it's watching. Ham angle: L-band neighbors GPS, which is why the fight started.",
+        "hook": "Ligado's $50B fight: can the Pentagon use FCC-licensed L-band without paying? Ligado says licenses are at stake",
+        "energy": 3
+      },
+      {
+        "id": "nebraska-rebid-spacex-bead",
+        "title": "Nebraska will rebid SpaceX's BEAD locations instead of taking the free-service deal",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-11",
+        "url": "https://broadbandbreakfast.com/nebraska-planning-to-rebid-spacex-bead-locations/",
+        "tags": [
+          "BEAD",
+          "SpaceX",
+          "Starlink",
+          "NTIA",
+          "Broadband"
+        ],
+        "tldr": "The Nebraska Broadband Office will rebid SpaceX's BEAD locations rather than sign NTIA's model no-cost agreement with SpaceX, interim head Vicki Kramer told lawmakers: 'Satellite has taken themselves out of the competitive program, and with that taken accountability away.' Officials from two other states told Broadband Breakfast a large majority of states also weren't signing. SpaceX had been set to get about $738 million for 476,000 locations, per a Connected Nation analysis.",
+        "riff": "Follows our Dec 9 'Zero Outlay' opposition item. States want default penalties and proof of service; NTIA guidance caps what they can spend on a rebid.",
+        "hook": "Nebraska rebids SpaceX's BEAD locations: 'Satellite has taken themselves out of the competitive program'",
+        "energy": 3,
+        "confirm": "The 'large majority of states' claim is from two unnamed state officials; SpaceX and NTIA didn't comment."
+      },
+      {
+        "id": "skywave-shortwave-hft-rico",
+        "title": "Appeals court tosses Skywave's racketeering suit over 'experimental' shortwave licenses used for high-speed trading",
+        "source": "U.S. Court of Appeals for the Seventh Circuit (opinion) and Prairie State Wire",
+        "published": "2026-12-09",
+        "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca7-26-01015/pdf/USCOURTS-ca7-26-01015-0.pdf",
+        "tags": [
+          "HF",
+          "Shortwave",
+          "FCC",
+          "Ham radio",
+          "Courts"
+        ],
+        "links": [
+          {
+            "label": "Prairie State Wire: Appeals court tosses racketeering suit over shortwave radio licenses used for high-speed trading",
+            "url": "https://prairiestatewire.com/appeals-court-tosses-racketeering-suit-over-shortwave-radio-licenses-used-for-high-speed-trading"
+          },
+          {
+            "label": "Law360 (paywalled): 7th Circ. Says FCC Review Process Bars Telecom RICO Suit",
+            "url": "https://www.law360.com/articles/2565174/7th-circ-says-fcc-review-process-bars-telecom-rico-suit"
+          }
+        ],
+        "tldr": "On Dec 9 a unanimous Seventh Circuit panel affirmed dismissal of Skywave Networks' RICO suit against William DiSomma and others. Skywave alleged an enterprise with 10Band LLC, which holds FCC 'experimental' shortwave licenses, ran a 'scheme to defraud the FCC' by using them commercially for high-frequency trading. The court said Congress sends any challenge to a radio license's validity to the D.C. Circuit, so the district court lacked jurisdiction 'at least for now.' The opinion notes some firms spend 'hundreds of millions of dollars to shave a few milliseconds' between London and New York.",
+        "riff": "Ham radio angle: HF skywave propagation as a trading edge, and fights over experimental licenses. The ruling is about which court, not whether the licenses were proper.",
+        "hook": "HF skywave for high-frequency trading: appeals court says fights over 'experimental' licenses belong in D.C.",
+        "energy": 3,
+        "confirm": "Freddy's lead and Law360 frame the suit as against Jump Trading; the opinion names William DiSomma et al. and 10Band LLC. Don't name Jump on air without checking."
+      },
+      {
+        "id": "starlink-falcon9-gap-starship16",
+        "title": "Falcon 9 hasn't launched a Starlink since October; Starship Flight 16 could carry V3 satellites as soon as Dec 16",
+        "source": "Ars Technica (Rocket Report)",
+        "published": "2026-12-11",
+        "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+        "tags": [
+          "Starlink",
+          "SpaceX",
+          "Starship",
+          "Satellite"
+        ],
+        "tldr": "Ars' Rocket Report says Falcon 9 hasn't launched any of SpaceX's own Starlink satellites since October, the longest gap since 2022, while SpaceX deployed upgraded Starlink V3 satellites on Starship. Airspace warnings suggest Starship's 16th flight could launch from South Texas as soon as Dec 16 with another batch of V3 satellites, though SpaceX hasn't announced it. At least two more Falcon 9 Starlink flights are planned for late December. SpaceX aims for multiple Starship flights per week by the end of 2027.",
+        "riff": "Starship from South Texas, so local angle for RGV listeners. V3 satellites are the capacity story behind Starlink Mobile ambitions we covered all week.",
+        "hook": "Starlink hasn't flown on Falcon 9 since October; Starship Flight 16 from South Texas could carry V3s Dec 16",
+        "energy": 3,
+        "confirm": "Flight 16 date is inferred from airspace notices; SpaceX hasn't announced it."
+      },
+      {
+        "id": "voyager1-fds-reset",
+        "title": "Voyager 1 is talking again after NASA reset its flight data computer",
+        "source": "Ars Technica",
+        "published": "2026-12-11",
+        "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+        "tags": [
+          "Deep space",
+          "Radio",
+          "NASA",
+          "Voyager"
+        ],
+        "tldr": "On Nov 14 Voyager 1 kept sending its carrier signal but stopped sending science and engineering data. NASA says telemetry resumed after the team reset the flight data subsystem (FDS) and fixed misconfigured 'state vectors'; the cause is still under investigation and science data is paused for now. The team consulted records from 1981 to solve it. Voyager 1 is more than one light-day away, so a command takes over 24 hours each way.",
+        "riff": "Weekend feel-good RF story: a 50-year-old radio link, a carrier with no data, and a fix from 1981 paperwork. Fun for the ham crowd.",
+        "hook": "Voyager 1 kept its carrier but lost data; NASA turned the computer off and on again, using 1981 notes",
+        "energy": 3
+      }
+    ],
+    "networking": [
+      {
+        "id": "ieee-8023dj-16tbe",
+        "title": "IEEE approves 802.3dj: 200G-per-lane signaling and 1.6 Terabit Ethernet",
+        "source": "Converge Digest",
+        "published": "2026-12-10",
+        "url": "https://convergedigest.com/ieee-approves-802-3dj-2026-standard-for-200g-per-lane-signaling-and-1-6-terabit-ethernet/",
+        "tags": [
+          "Ethernet",
+          "IEEE",
+          "1.6T",
+          "AI networking"
+        ],
+        "tldr": "The IEEE SA Standards Board approved IEEE Std 802.3dj-2026 on Dec 9, setting the Ethernet standard for 200 Gb/s per lane (224G-class SerDes) and 1.6 Tb/s Ethernet, per a message from task force chair John D'Ambrosia. It covers 200G, 400G, 800G and 1.6T, including copper twinax reaches of at least 1 meter and backplane PHYs, and adds concatenated FEC to handle the higher loss at PAM4 rates. It passed its last ballot in October with 97% approval.",
+        "riff": "The AI fabric standard everyone's been sampling against is official. Twinax at 1 meter tells you how short the copper runs get at these speeds.",
+        "hook": "It's official: IEEE 802.3dj approves 1.6 Terabit Ethernet and 200G-per-lane signaling",
+        "energy": 4
+      },
+      {
+        "id": "ciena-supply-constrained",
+        "title": "Ciena: the next three years depend on supply, not demand, with an $11B backlog",
+        "source": "Light Reading",
+        "published": "2026-12-11",
+        "url": "https://www.lightreading.com/finance/ciena-still-constrained-by-supply-issues-amid-booming-demand",
+        "tags": [
+          "Ciena",
+          "Optical",
+          "Supply chain",
+          "AI"
+        ],
+        "tldr": "Ciena says hyperscaler and service provider demand keeps growing but industry-wide supply limits cap what it can ship. 'The next three years will be determined not by demand but by our ability to drive more supply capacity,' strategy chief David Rothenstein told Light Reading. CFO Marc Graff put the backlog at about $11 billion, said Ciena deployed about $360 million in Q4 to boost supply, and doesn't expect balance before 2028. Pump lasers and gain blocks are key bottlenecks.",
+        "riff": "Same story as PCB and memory shortages: AI buildout is eating components.",
+        "hook": "Ciena: $11B backlog, and supply, not demand, sets the pace until 2028",
+        "energy": 3
+      },
+      {
+        "id": "optimum-chapter11-report",
+        "title": "Optimum (formerly Altice USA) could file Chapter 11 as soon as next week, Bloomberg reports",
+        "source": "Light Reading (citing Bloomberg)",
+        "published": "2026-12-11",
+        "url": "https://www.lightreading.com/cable-technology/optimum-on-verge-of-bankruptcy-report",
+        "tags": [
+          "Optimum",
+          "Cable",
+          "Bankruptcy"
+        ],
+        "tldr": "Bloomberg reported Optimum could file for Chapter 11 as soon as next week, with controlling shareholder Patrick Drahi possibly getting a payout and keeping equity in a reorganized company. Optimum has skipped interest payments of $76 million and $102 million during talks with an ad hoc creditor group and carries more than $26 billion in debt, with $6.3 billion due in both 2027 and 2028.",
+        "riff": "Cable stress week: Optimum, Cable One, and Comcast pausing NOW earlier. What happens to customers' service? Usually nothing during Chapter 11.",
+        "hook": "Optimum may file Chapter 11 next week, per Bloomberg; $26B+ debt and skipped interest payments",
+        "energy": 3,
+        "confirm": "Secondhand: based on a Bloomberg report; Optimum hadn't filed at build time."
+      },
+      {
+        "id": "cable-one-tro-dissolved",
+        "title": "Judge dissolves restraining order, letting Cable One pursue refinancing despite CoBank",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-11",
+        "url": "https://broadbandbreakfast.com/judges-dissolves-restraining-order-on-cable-one-refinancing/",
+        "tags": [
+          "Cable One",
+          "Cable",
+          "Courts"
+        ],
+        "tldr": "U.S. District Judge Victor Marrero dissolved a restraining order that had blocked Cable One from a new financing deal. Cable One needs to pay $480 million for the 55% of Mega Broadband Investments it doesn't own after GTCR exercised a sale option. Its biggest creditor, CoBank (owed $1.1 billion), had sued; the judge found CoBank hadn't shown 'a concrete, imminent risk' and said the balance of hardships 'tips decidedly' toward Cable One.",
+        "riff": "Update to yesterday's 'talks failed' item: Cable One gets breathing room, not a fix.",
+        "hook": "Cable One wins a reprieve: judge lifts the order blocking its refinancing over CoBank's objections",
+        "energy": 2
+      },
+      {
+        "id": "fidium-copper-retirement",
+        "title": "Fidium files to retire copper in parts of seven states as Verizon's deal looms",
+        "source": "Light Reading",
+        "published": "2026-12-11",
+        "url": "https://www.lightreading.com/broadband/fidium-pushes-copper-retirements-as-verizon-deal-enters-play",
+        "tags": [
+          "Copper retirement",
+          "Fiber",
+          "Verizon",
+          "FCC"
+        ],
+        "tldr": "Fidium (Consolidated Communications), which Verizon agreed to buy last week, has copper shutdown plans underway in parts of seven states. The FCC asked for comments by Dec 15; unless there are objections, the application is deemed granted Dec 31, and Fidium aims to start migrating DSL and phone customers to fiber by Jan 5, 2027. Lifeline-eligible customers keep legacy voice.",
+        "riff": "Copper-off is the theme: AT&T in California, now Fidium. Callback to Verizon's $6.5B Fidium buy (Dec 8).",
+        "hook": "Fidium moves to shut off copper in parts of seven states; FCC deems it granted Dec 31 unless someone objects",
+        "energy": 2
+      },
+      {
+        "id": "ipinfo-state-of-internet-2026",
+        "title": "IPinfo: Amazon, Microsoft and Google now hold more IPv4 than the U.S. military; Starlink is biggest provider in six countries",
+        "source": "IPinfo",
+        "published": "2026-12-08",
+        "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+        "tags": [
+          "IPv4",
+          "RPKI",
+          "Starlink",
+          "Measurement"
+        ],
+        "tldr": "IPinfo's State of the Internet 2026 says that as of Nov 1, Amazon, Microsoft and Google held 305.6 million registered IPv4 addresses versus 299.0 million for the U.S. military, after T-Mobile sold Amazon 9.18 million addresses in February. RPKI-valid routes covered 65.0% of routed IPv4 addresses on Sept 28, up from 53.1%. Starlink lists addresses in 223 countries and territories, is the biggest provider by web requests in six, and was on 37.5% of airline Wi-Fi devices in IPinfo's October sample.",
+        "riff": "From Freddy's alternates. Nerd candy: IPv4 markets, RPKI progress, Starlink on airline Wi-Fi. Numbers are IPinfo's own measurements.",
+        "hook": "Three clouds out-own the U.S. military in IPv4, and Starlink is on 37.5% of airline Wi-Fi devices, IPinfo says",
+        "energy": 3,
+        "confirm": "Published Dec 8, a bit past the 72-hour window; all figures are IPinfo's measurements."
+      }
+    ],
+    "tech": [
+      {
+        "id": "state-cyberattacks-maryland-trump-memo",
+        "title": "Maryland declares a cyber emergency as AI-assisted attacks hit unemployment systems in a dozen-plus states; Trump orders a federal review",
+        "source": "Broadband Breakfast (AP)",
+        "published": "2026-12-11",
+        "url": "https://broadbandbreakfast.com/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+        "tags": [
+          "Cybersecurity",
+          "AI",
+          "States"
+        ],
+        "links": [
+          {
+            "label": "Broadband Breakfast (AP): Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+            "url": "https://broadbandbreakfast.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/"
+          }
+        ],
+        "tldr": "Maryland Gov. Wes Moore became the first governor to declare a state of emergency over cyberattacks that disrupted unemployment or payment systems in more than a dozen states this week; the attacks are believed to have been assisted by AI tools, and the Labor Department is leading a federal criminal investigation. The same day, President Trump signed a memo ordering a cybersecurity review of civilian agencies, requiring states receiving some federal grants to follow basic security protocols, and directing agencies to consider disconnecting some systems from the internet.",
+        "riff": "Follows the Texas Workforce Commission outage we covered Dec 9. 'Disconnect from the internet' is a striking line in a federal memo.",
+        "hook": "Maryland declares a cyber emergency as attacks hit state benefit systems; Trump orders a federal cyber review",
+        "energy": 4,
+        "confirm": "'AI-assisted' is how AP describes what officials believe; attribution is still under investigation."
+      },
+      {
+        "id": "logitech-harmony-outage",
+        "title": "Logitech Harmony cloud outage left universal remotes useless for days",
+        "source": "BleepingComputer",
+        "published": "2026-12-11",
+        "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+        "tags": [
+          "IoT",
+          "Cloud dependence",
+          "Smart home"
+        ],
+        "tldr": "Logitech Harmony users have had a widespread cloud outage since Dec 9, with remotes not responding or acting up to ten minutes late. Logitech told BleepingComputer it took Harmony cloud services offline 'to perform security maintenance' and expected to restore them within 24 hours; it had given no public update for nearly two days before that.",
+        "riff": "Why does a TV remote need the cloud? The classic smart-home dependency rant.",
+        "hook": "Logitech Harmony remotes went dumb for days after the cloud went down for 'security maintenance'",
+        "energy": 3
+      },
+      {
+        "id": "myq-tos-revised",
+        "title": "myQ narrows new terms after asking for 'irrevocable' rights to camera footage for AI training",
+        "source": "Ars Technica",
+        "published": "2026-12-11",
+        "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+        "tags": [
+          "Privacy",
+          "Smart home",
+          "AI"
+        ],
+        "tldr": "myQ's new terms, effective Jan 6, would have given parent Chamberlain Group a 'perpetual, irrevocable, freely sublicensable' license to content from its cameras, including for AI training. After pushback, Chamberlain said it modified the terms to be 'simpler, transparent, and more limited,' narrowed the permissions and clarified opt-in and opt-out. It didn't answer Ars' specific questions.",
+        "riff": "Pairs with Harmony: the smart home you rent from the cloud. Read the ToS before Jan 6.",
+        "hook": "myQ walks back terms that claimed 'irrevocable' rights to your camera footage for AI training",
+        "energy": 3
+      },
+      {
+        "id": "bis-quantum-chip-export-controls",
+        "title": "Commerce imposes worldwide export licensing on four quantum and chip technologies, effective Dec 15",
+        "source": "Converge Digest",
+        "published": "2026-12-11",
+        "url": "https://convergedigest.com/us-imposes-worldwide-export-controls-quantum-semiconductor-bottlenecks/",
+        "tags": [
+          "Export controls",
+          "Quantum",
+          "Semiconductors"
+        ],
+        "tldr": "BIS filed an interim final rule requiring licenses to every destination for large-scale helium refrigeration, cryogenic electronic design (Cryo-ECAD) software, ultra-stable resonator cavities and backside power delivery technology, effective Dec 15, 2026. It adds four new ECCNs and revises four, citing the Intelligence Community's warning that early quantum leaders could 'break current encryption methodology.'",
+        "riff": "Ties to the post-quantum thread (NSA advisory, Q-Day 2028 talk). Worldwide license requirement is unusual: it covers allies too.",
+        "hook": "New U.S. export rule: licenses needed worldwide for quantum fridges, Cryo-ECAD and backside power tech from Dec 15",
+        "energy": 2
+      },
+      {
+        "id": "omdia-smartphones-below-1b",
+        "title": "Omdia: smartphone shipments to fall below 1 billion in 2027 as prices hit records",
+        "source": "Telecompaper (Omdia data)",
+        "published": "2026-12-10",
+        "url": "https://www.telecompaper.com/news/global-smartphone-shipments-to-dip-below-1-bln-in-2027-on-price-surge-omdia--1591510",
+        "tags": [
+          "Smartphones",
+          "Omdia",
+          "Memory prices"
+        ],
+        "tldr": "Omdia projects 2027 smartphone shipments will fall 8.4% to 982.5 million, below 1 billion for the first time since 2013, with average selling price up 6.7% to a record $636. That follows an estimated 13.9% drop to 1,072.4 million units in 2026, when ASP is forecast to jump 27.5% to $596.",
+        "riff": "From Freddy's alternates. Matches 'tech really got expensive this year' (Dec 9). Fewer new phones means slower Wi-Fi 7/8 client adoption.",
+        "hook": "Omdia: smartphone shipments drop below 1 billion in 2027 for the first time since 2013 as prices hit $636",
+        "energy": 2,
+        "confirm": "Telecompaper is paywalled after the first paragraph; numbers are Omdia's as relayed."
+      }
+    ],
+    "community": [
+      {
+        "id": "ai0013-latest-episode",
+        "title": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+        "source": "Waves / TelePost.ai (Buzzsprout)",
+        "published": "2026-12-01",
+        "url": "https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail",
+        "tags": [
+          "Waves",
+          "Episode",
+          "Public Wi-Fi"
+        ],
+        "tldr": "Still the newest episode in the Buzzsprout feed (checked Dec 12, 2026; published Dec 1): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.",
+        "riff": "Callback: Nebraska's BEAD rebid and Fidium's copper shutdown are both about who keeps networks running after the ribbon-cutting. Listen at thewirelesspodcast.com or YouTube @WirelessNerd.",
+        "hook": "Latest episode: Hidalgo County's free Wi-Fi went dark. Who pays for the long tail?",
+        "energy": 2
+      }
+    ]
+  },
+  "rundown": [
+    {
+      "letter": "A",
+      "title": "Cold open",
+      "minutes": 1,
+      "notes": "Hook: hobbyists can hear delivery drones' Remote ID beacons, and DFW is drone central.",
+      "color": "#15171A"
+    },
+    {
+      "letter": "B",
+      "title": "Lead story",
+      "minutes": 6,
+      "section": "lead",
+      "notes": "DroneAware Remote ID network, FAA noise complaints, Texas numbers; disclose Amazon/eero tie.",
+      "color": "#B01010"
+    },
+    {
+      "letter": "C",
+      "title": "Wireless & Wi-Fi",
+      "minutes": 8,
+      "section": "wireless",
+      "picks": 4,
+      "notes": "Wi-Fi Alliance on 6 GHz as AI infrastructure; eero on Wi-Fi 8 (disclose); American Tower uplink; Skywave HF ruling; Voyager 1.",
+      "color": "#8C0C0C"
+    },
+    {
+      "letter": "D",
+      "title": "Networking tech",
+      "minutes": 5,
+      "section": "networking",
+      "picks": 3,
+      "notes": "802.3dj 1.6TbE approved; Ciena supply; Optimum Chapter 11 report.",
+      "color": "#17544F"
+    },
+    {
+      "letter": "E",
+      "title": "Overall tech",
+      "minutes": 4,
+      "section": "tech",
+      "picks": 2,
+      "notes": "State cyberattacks and Trump memo; Harmony and myQ smart-home woes.",
+      "color": "#4A4E8C"
+    },
+    {
+      "letter": "F",
+      "title": "Community & close",
+      "minutes": 1,
+      "section": "community",
+      "picks": 1,
+      "notes": "AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.",
+      "color": "#5c6b7a"
+    }
+  ],
+  "gaps": [
+    "Analyst watch (not on the studio page; waves.py has no custom section): new Dean Bubley LinkedIn post (Dec 10) on BEREC's Network API summary report; Dell'Oro LinkedIn note on Siân Morgan at Wi-Fi Forum 2027; Gartner and Adlane Fellah nothing new. Details are in the Drive doc and email.",
+    "Saturday build: wires were light on Wi-Fi vendor news; no new Wi-Fi Alliance, WBA or Wi-Fi NOW items in the window beyond those covered Dec 8-11.",
+    "Fierce Network refused direct fetches from the box (403); the Roytblat opinion was read in full through the fetch tool."
+  ],
+  "linkCheck": {
+    "date": "2026-12-12",
+    "ok": 25,
+    "blocked": 1,
+    "dead": 0,
+    "unreachable": 0
+  },
+  "generatedAt": "2026-12-12T07:29:07-06:00",
+  "sources": [
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA noise complaints hit a record",
+      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Wi-Fi Alliance's regulatory VP: Wi-Fi spectrum is AI infrastructure policy, and upper 6 GHz limits hold it back",
+      "url": "https://www.fierce-network.com/wireless/opinion-missing-layer-ai-infrastructure"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "eero's Eric Johnson on Wi-Fi 8: reliability, not a headline speed jump",
+      "url": "https://www.lightreading.com/wifi/what-to-expect-from-wi-fi-8"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "T-Mobile signs multi-year deal to connect 1,700 Serve Robotics delivery robots on 5G Advanced",
+      "url": "https://finance.yahoo.com/technology/ai/articles/serve-robotics-t-mobile-announce-130000712.html"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "American Tower CEO: AI apps push uplink past 25%, 800 MHz of spectrum coming, 6G standards in 2029",
+      "url": "https://rcrtech.com/rcrwirelessnews/towers-prepare-for-ai-uplink-spectrum-and-6g/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Videotron launches XB9 and XER10 Wi-Fi 7 gateways for its GIGA plans",
+      "url": "https://www.cantechletter.com/newswires/videotron-unveils-two-new-wi-fi-7-gateways-for-its-giga-internet-plans/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Ligado tells court the government's position on its $50B L-band takings claim threatens all spectrum licenses",
+      "url": "https://broadbandbreakfast.com/ligado-says-governments-position-in-takings-case-still-threatens-spectrum-licenses/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Nebraska will rebid SpaceX's BEAD locations instead of taking the free-service deal",
+      "url": "https://broadbandbreakfast.com/nebraska-planning-to-rebid-spacex-bead-locations/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Appeals court tosses Skywave's racketeering suit over 'experimental' shortwave licenses used for high-speed trading",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca7-26-01015/pdf/USCOURTS-ca7-26-01015-0.pdf"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Prairie State Wire: Appeals court tosses racketeering suit over shortwave radio licenses used for high-speed trading",
+      "url": "https://prairiestatewire.com/appeals-court-tosses-racketeering-suit-over-shortwave-radio-licenses-used-for-high-speed-trading"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Law360 (paywalled): 7th Circ. Says FCC Review Process Bars Telecom RICO Suit",
+      "url": "https://www.law360.com/articles/2565174/7th-circ-says-fcc-review-process-bars-telecom-rico-suit"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Falcon 9 hasn't launched a Starlink since October; Starship Flight 16 could carry V3 satellites as soon as Dec 16",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Voyager 1 is talking again after NASA reset its flight data computer",
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "IEEE approves 802.3dj: 200G-per-lane signaling and 1.6 Terabit Ethernet",
+      "url": "https://convergedigest.com/ieee-approves-802-3dj-2026-standard-for-200g-per-lane-signaling-and-1-6-terabit-ethernet/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Ciena: the next three years depend on supply, not demand, with an $11B backlog",
+      "url": "https://www.lightreading.com/finance/ciena-still-constrained-by-supply-issues-amid-booming-demand"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Optimum (formerly Altice USA) could file Chapter 11 as soon as next week, Bloomberg reports",
+      "url": "https://www.lightreading.com/cable-technology/optimum-on-verge-of-bankruptcy-report"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Judge dissolves restraining order, letting Cable One pursue refinancing despite CoBank",
+      "url": "https://broadbandbreakfast.com/judges-dissolves-restraining-order-on-cable-one-refinancing/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Fidium files to retire copper in parts of seven states as Verizon's deal looms",
+      "url": "https://www.lightreading.com/broadband/fidium-pushes-copper-retirements-as-verizon-deal-enters-play"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "IPinfo: Amazon, Microsoft and Google now hold more IPv4 than the U.S. military; Starlink is biggest provider in six countries",
+      "url": "https://ipinfo.io/blog/state-of-the-internet-2026"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Maryland declares a cyber emergency as AI-assisted attacks hit unemployment systems in a dozen-plus states; Trump orders a federal review",
+      "url": "https://broadbandbreakfast.com/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Broadband Breakfast (AP): Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+      "url": "https://broadbandbreakfast.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Logitech Harmony cloud outage left universal remotes useless for days",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "myQ narrows new terms after asking for 'irrevocable' rights to camera footage for AI training",
+      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Commerce imposes worldwide export licensing on four quantum and chip technologies, effective Dec 15",
+      "url": "https://convergedigest.com/us-imposes-worldwide-export-controls-quantum-semiconductor-bottlenecks/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Omdia: smartphone shipments to fall below 1 billion in 2027 as prices hit records",
+      "url": "https://www.telecompaper.com/news/global-smartphone-shipments-to-dip-below-1-bln-in-2027-on-price-surge-omdia--1591510"
+    },
+    {
+      "section": "Listener & Community",
+      "title": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+      "url": "https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail"
+    }
+  ],
+  "_leadItem": {
+    "id": "droneaware-remote-id-delivery-drones",
+    "title": "Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA noise complaints hit a record",
+    "source": "Ars Technica",
+    "published": "2026-12-11",
+    "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+    "tags": [
+      "Drones",
+      "Remote ID",
+      "Wi-Fi",
+      "Bluetooth",
+      "Texas",
+      "Amazon"
+    ],
+    "tldr": "Ars reports the FAA received a record number of drone noise complaints in 2026 as Amazon, Wing, Zipline and Flytrex expanded delivery service. A volunteer network called DroneAware uses community sensors, often built from about $160 of off-the-shelf hardware, that pick up drones' Remote ID broadcasts over Bluetooth and Wi-Fi. Since about May 2026 it has logged more than 1,900 distinct delivery drones and 63,000 delivery-drone detections; delivery drones were 16% of distinct drones seen but 64% of flights. Dallas-Fort Worth is the busiest area, the only one where all four operators were detected (about 1,250 delivery drones, 36,700 detections). Texas drone noise complaints to the FAA went from 4 in all of 2024 and 13 in 2025 to 23, 46 and 27 in the first three quarters of 2026.",
+    "riff": "This is a wireless story hiding in a drone story: Remote ID is a radio beacon, and anyone with a cheap receiver can hear it. Typical detection range is 1-2 miles in the suburbs, 5+ miles with a mast antenna, but Bluetooth Remote ID from Amazon's drones carries only about 328-984 feet, so Amazon is probably undercounted, per DroneAware's Daniel Taylor. Ask listeners: who's running a receiver? Ties into ADS-B hobby tracking. DroneAware says its data is not a national census.",
+    "hook": "Hobbyists hear delivery drones' Wi-Fi and Bluetooth Remote ID beacons; DFW leads, and Texas noise complaints are surging",
+    "energy": 5,
+    "confirm": "DroneAware's numbers come from a volunteer network with spotty coverage (its founder says it is not a national census); FAA complaint counts were provided to Ars. Disclosure: Amazon (Prime Air) is eero's parent; Drew was on the eero team until May 2026.",
+    "_desk": "wireless",
+    "_packet_date": "2026-12-12",
+    "_when": 1796968800,
+    "_rmid": "r-982b051d582a8331",
+    "_date_tag": "Dec 11"
+  },
+  "_week": {
+    "found": [
+      "2026-12-12",
+      "2026-12-11",
+      "2026-12-10",
+      "2026-12-09",
+      "2026-12-08",
+      "2026-12-07",
+      "2026-12-06"
+    ],
+    "missing": [],
+    "counts": {
+      "wireless": 58,
+      "networking": 31,
+      "tech": 30,
+      "community": 0
+    }
+  }
+}

@@ -12,10 +12,10 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story | NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction / NTIA, FCC and Broadband Breakfast · CONFIRM BEFORE AIR |
-| 2 | C | Wireless & Wi-Fi | NTIA's 7 GHz report is due at today's Spectrum Policy Symposium (not public at build time) / NTIA (event page) and Communications Daily · CONFIRM BEFORE AIR |
-| 3 | D | Networking tech | FCC weighs limits on E-Rate discounts used by schools and libraries / Gulf Coast reporting via rhcjcnews.com · CONFIRM BEFORE AIR |
-| 4 | E | Overall tech | Anthropic, OpenAI confirm flaws in cryptography securing the internet / BleepingComputer · CONFIRM BEFORE AIR |
+| 1 | B | Lead story | Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA… / Ars Technica · CONFIRM BEFORE AIR |
+| 2 | C | Wireless & Wi-Fi | NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction / NTIA, FCC and Broadband Breakfast · CONFIRM BEFORE AIR |
+| 3 | D | Networking tech | IEEE approves 802.3dj: 200G-per-lane signaling and 1.6 Terabit Ethernet / Converge Digest |
+| 4 | E | Overall tech | Maryland declares a cyber emergency as AI-assisted attacks hit unemployment systems in a… / Broadband Breakfast (AP) · CONFIRM BEFORE AIR |
 | 5 | F | Community & close | Community & close / AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd. |
 
 PREV and NEXT wrap across the Waves blocks only. CLEAR blanks the four WAVES text sources.
