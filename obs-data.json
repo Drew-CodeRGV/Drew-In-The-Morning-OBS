@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Saturday, December 12th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with UTRGV + Baylor Scott & White: teaching hospital, plus Two gorillas moving to Gladys Porter Zoo. On the National Desk, Shutdown averted. In Trending, Spurs fall in Cup final. And in How We'd Talk to Our Kids, Jess and I take on AI chatbots and eating disorders: what parents of teens should know (NPR). It's 64 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Sunday, December 13th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Runoffs: new mayors in Mission, Los Fresnos, plus Booster 23 fires all 33 engines; Flight 16 next. On the National Desk, Last House races called. In Trending, Army beats Navy. And in How We'd Talk to Our Kids, Jess and I take on 'That's A.I.': the new insult teens use for anything fake or uncool (NYT). It's 68 and fog/mist outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1570,10 +1570,10 @@
     ]
   },
   "upTo": {
-    "banner": "3 from the week",
-    "script": "Busy week at the Lentz house. We had hip hop class on Tuesday, the winter concert on Tuesday, and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
+    "banner": "4 from the week",
+    "script": "Busy week at the Lentz house. We had hip hop class on Tuesday, the winter concert on Tuesday, tap class on Wednesday, and a Santa event on Sunday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 6–12, 2026",
+    "window": "Dec 7–13, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
@@ -1594,19 +1594,25 @@
         "label": "tap class",
         "category": "dance",
         "count": 1
+      },
+      {
+        "date": "2026-12-13",
+        "label": "a Santa event",
+        "category": "holiday",
+        "count": 1
       }
     ],
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "template": "daily",
     "confirm": [
-      "RGV: UTRGV + Baylor Scott & White: teaching hospital",
-      "RGV: Two gorillas moving to Gladys Porter Zoo",
-      "National Desk: Funding extension clears Senate, avoiding risk of shutdown"
+      "RGV: Runoffs: new mayors in Mission, Los Fresnos",
+      "RGV: Booster 23 fires all 33 engines; Flight 16 next",
+      "National Desk: Republicans win Louisiana runoffs to settle final balance in US House"
     ],
-    "builtFrom": "DITM-briefing-2026-12-12",
+    "builtFrom": "DITM-briefing-2026-12-13",
     "sample": false
   }
 }

@@ -77,3 +77,6 @@ Format: date · name or handle · channel · topic · status
 
 ## 2026-12-12
 - Checked read-only (last 2 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (Instagram DM notification from Monica Guerra (@monguwashacked) to @drewinthemorning, Dec 11, 6:56 PM CT, 1 unread message, topic unknown (notification only); same sender as earlier logged DMs; Instagram posts recap and follow suggestions; Restream payment notice, skipped as financial). No new call-in requests or topic submissions with readable content. status: new (DM content not visible)
+
+## 2026-12-13
+- Checked read-only (last 2 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (Instagram posts/stories recaps for @drewinthemorning Dec 12-13; follow suggestions) and drew@politiquera.com (Instagram recaps/suggestions only). Fast Company search in both accounts (only the Dec 12 issue, already used). No new listener call-in requests or topic submissions. Nothing replied to.
