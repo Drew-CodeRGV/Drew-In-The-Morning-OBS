@@ -1,184 +1,163 @@
-Waves: Daily tech briefing, Saturday, December 12, 2026
-=======================================================
+Waves: Daily tech briefing, Sunday, December 13, 2026
+=====================================================
 Dashboard: https://ros.drewinthemorning.com/waves/
 
 LEAD WITH THIS
-* Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA noise complaints hit a record
-  Ars Technica · 2026-12-11 · energy 5
-  https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/
-  Hook: Hobbyists hear delivery drones' Wi-Fi and Bluetooth Remote ID beacons; DFW leads, and Texas noise complaints are surging
-  TL;DR: Ars reports the FAA received a record number of drone noise complaints in 2026 as Amazon, Wing, Zipline and Flytrex expanded delivery service. A volunteer network called DroneAware uses community sensors, often built from about $160 of off-the-shelf hardware, that pick up drones' Remote ID broadcasts over Bluetooth and Wi-Fi.
-  Take: This is a wireless story hiding in a drone story: Remote ID is a radio beacon, and anyone with a cheap receiver can hear it. Typical detection range is 1-2 miles in the suburbs, 5+ miles with a mast antenna, but Bluetooth Remote ID from Amazon's drones carries only about 328-984 feet, so Amazon is probably undercounted, per DroneAware's Daniel Taylor. Ask listeners: who's running a receiver? Ties into ADS-B hobby tracking. DroneAware says its data is not a national census.
-  CONFIRM BEFORE AIR: DroneAware's numbers come from a volunteer network with spotty coverage (its founder says it is not a national census); FAA complaint counts were provided to Ars. Disclosure: Amazon (Prime Air) is eero's parent; Drew was on the eero team until May 2026.
+* Ericsson shows 6G mobility on 400 MHz of cmWave, and says upper 6 GHz (the U.S. Wi-Fi band) should host first 6G launches
+  Ericsson · 2026-12-10 · energy 5
+  https://www.ericsson.com/en/news/2026/12/ericsson-marks-6g-mobility-milestone-in-pre-standard-trial
+  Hook: Ericsson demos 6G handover on 400 MHz of cmWave and wants upper 6 GHz, today's U.S. Wi-Fi band, for first 6G
+  TL;DR: Ericsson says a moving device on its pre-standard 6G testbed in Kista, Sweden kept its connection as the signal switched between two transmission points across 400 MHz of new centimeter-wave (cmWave) spectrum, an early demo of interruption-free 6G mobility. The trial also tested contention-based uplink transmission, meant to cut uplink delays.
+  Take: This is the Wi-Fi fight in one paragraph. 6.425-7.125 GHz is the upper 6 GHz band that U.S. Wi-Fi uses today, and Ericsson wants it harmonized globally for 6G. Pair with yesterday's Wi-Fi Alliance op-ed (Wi-Fi spectrum is AI infrastructure) and next Wednesday's FCC 7 GHz vote. Note: this is a lab testbed with two transmission points, not a field network. Ask: will the U.S. hold the line on 6 GHz for Wi-Fi while the rest of the world argues about WRC-27?
+  CONFIRM BEFORE AIR: Vendor news post (Dec 10); controlled testbed with no throughput or latency figures published. Ericsson's spectrum recommendation is a global/WRC-27 position, not a U.S. rule change; the U.S. 6 GHz band remains unlicensed for Wi-Fi.
 
 WIRELESS & WI-FI
-* Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA noise complaints hit a record
-  Ars Technica · 2026-12-11 · energy 5
-  https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/
-  Hook: Hobbyists hear delivery drones' Wi-Fi and Bluetooth Remote ID beacons; DFW leads, and Texas noise complaints are surging
-  TL;DR: Ars reports the FAA received a record number of drone noise complaints in 2026 as Amazon, Wing, Zipline and Flytrex expanded delivery service. A volunteer network called DroneAware uses community sensors, often built from about $160 of off-the-shelf hardware, that pick up drones' Remote ID broadcasts over Bluetooth and Wi-Fi.
-  Take: This is a wireless story hiding in a drone story: Remote ID is a radio beacon, and anyone with a cheap receiver can hear it. Typical detection range is 1-2 miles in the suburbs, 5+ miles with a mast antenna, but Bluetooth Remote ID from Amazon's drones carries only about 328-984 feet, so Amazon is probably undercounted, per DroneAware's Daniel Taylor. Ask listeners: who's running a receiver? Ties into ADS-B hobby tracking. DroneAware says its data is not a national census.
-  CONFIRM BEFORE AIR: DroneAware's numbers come from a volunteer network with spotty coverage (its founder says it is not a national census); FAA complaint counts were provided to Ars. Disclosure: Amazon (Prime Air) is eero's parent; Drew was on the eero team until May 2026.
-* Wi-Fi Alliance's regulatory VP: Wi-Fi spectrum is AI infrastructure policy, and upper 6 GHz limits hold it back
-  Fierce Network (opinion) · 2026-12-11 · energy 4
-  https://www.fierce-network.com/wireless/opinion-missing-layer-ai-infrastructure
-  Hook: Wi-Fi Alliance: treat Wi-Fi spectrum as AI infrastructure; restricting upper 6 GHz holds AI back
-  TL;DR: In a Fierce Network opinion piece, Alex Roytblat, Vice President of Regulatory Affairs at Wi-Fi Alliance, argues that AI inference is moving into factories, hospitals, logistics hubs and stores, and Wi-Fi is often the link.
-  Take: Lands the day after NTIA designated 7 GHz for licensed use and with the 7 GHz NPRM up Dec 17. It's advocacy from the Wi-Fi industry's trade group, so frame it as their position. Counterpoint: the carrier side argues mid-band licensed spectrum is the 6G priority.
-  CONFIRM BEFORE AIR: Opinion/advocacy piece by a Wi-Fi Alliance executive; not news reporting.
-* eero's Eric Johnson on Wi-Fi 8: reliability, not a headline speed jump
-  Light Reading (sponsored video, with Omdia's Ruth Brown) · 2026-12-11 · energy 4
-  https://www.lightreading.com/wifi/what-to-expect-from-wi-fi-8
-  Hook: eero on Wi-Fi 8: DRU, make-before-break roaming and unequal modulation for 15-20% more throughput
-  TL;DR: In a Light Reading video, Omdia's Ruth Brown talks with Eric Johnson, principal product manager at eero, about Wi-Fi 8. Johnson says the physical layer is locked early so vendors can build hardware while protocol changes arrive by firmware.
-  Take: Good explainer segment: DRU, make-before-break roaming, unequal modulation. Light Reading labels it sponsored content, so it's eero's pitch. Disclose: Drew was on the eero team until May 2026.
-  CONFIRM BEFORE AIR: Sponsored content on Light Reading; the 15-20% figure is eero's claim. Date from Light Reading's Wi-Fi listing (Dec 11). DISCLOSURE: Drew was on the eero team (an Amazon company) until May 2026.
-* T-Mobile signs multi-year deal to connect 1,700 Serve Robotics delivery robots on 5G Advanced
-  Serve Robotics / T-Mobile (GlobeNewswire) · 2026-12-11 · energy 3
-  https://finance.yahoo.com/technology/ai/articles/serve-robotics-t-mobile-announce-130000712.html
-  Hook: T-Mobile will connect 1,700 Serve delivery robots on 5G Advanced; edge AI cut perception latency 45%, they say
-  TL;DR: Serve Robotics and T-Mobile announced a multi-year partnership: Serve will connect its last-mile delivery robots to T-Mobile's network, beginning with 1,700 robots, supporting work with DoorDash, Uber Eats and Grubhub. The companies will jointly develop remote operations, AI-powered virtual supervision and network-aware navigation.
-  Take: Uplink is the theme today (see American Tower below). T-Mobile's Chris Sambar: 'Robots on a sidewalk can't pause when the signal drops.' The 45% figure is the companies' own test.
-  CONFIRM BEFORE AIR: Company press release; the latency figure is their own test.
-* American Tower CEO: AI apps push uplink past 25%, 800 MHz of spectrum coming, 6G standards in 2029
-  RCR Wireless News · 2026-12-10 · energy 3
-  https://rcrtech.com/rcrwirelessnews/towers-prepare-for-ai-uplink-spectrum-and-6g/
-  Hook: American Tower: AI traffic is 25%+ uplink on networks built for 85-90% download, and 800 MHz of spectrum is coming
-  TL;DR: At the UBS conference, American Tower CEO Steve Vondran said carriers are adding more new sites than at any point in several years and densification is in its 'early innings.' About 800 MHz of spectrum is expected to go to auction in the U.S. over the next several years.
-  Take: From Freddy's newsletter leads. RCR notes most of this is a forecast; software upgrades and uncertain carrier capex could keep the demand on paper. Pair with T-Mobile/Serve on uplink.
-* Videotron launches XB9 and XER10 Wi-Fi 7 gateways for its GIGA plans
-  Videotron (CNW via Cantech Letter) · 2026-12-11 · energy 2
-  https://www.cantechletter.com/newswires/videotron-unveils-two-new-wi-fi-7-gateways-for-its-giga-internet-plans/
-  Hook: Videotron rolls out XB9 and XER10 Wi-Fi 7 gateways with 6 GHz and 320 MHz channels
-  TL;DR: Videotron unveiled two Wi-Fi 7 gateways, the XB9 and XER10, available starting Dec 11 to new and existing customers on GIGA or higher plans (1 GIGA, 2 GIGA and 2.5 GIGA symmetrical, depending on network and area). It cites the 6 GHz band, 320 MHz channels, lower latency and more capacity, and notes devices must be Wi-Fi 7 to get the full benefit.
-  Take: ISP gateway refresh season: Canada's 6 GHz is open, so 320 MHz channels are on the table. Quick hit.
-* Ligado tells court the government's position on its $50B L-band takings claim threatens all spectrum licenses
-  Broadband Breakfast · 2026-12-11 · energy 3
-  https://broadbandbreakfast.com/ligado-says-governments-position-in-takings-case-still-threatens-spectrum-licenses/
-  Hook: Ligado's $50B fight: can the Pentagon use FCC-licensed L-band without paying? Ligado says licenses are at stake
-  TL;DR: Ligado urged a federal judge to reject the government's argument that the military can use airwaves the FCC licensed to Ligado without paying. Ligado seeks $50 billion, alleging secret Defense Department systems have blocked it from using its 2020 FCC license.
-  Take: The big question for every licensee: is an FCC license property against other agencies? USTelecom has said it's watching. Ham angle: L-band neighbors GPS, which is why the fight started.
-* Nebraska will rebid SpaceX's BEAD locations instead of taking the free-service deal
-  Broadband Breakfast · 2026-12-11 · energy 3
-  https://broadbandbreakfast.com/nebraska-planning-to-rebid-spacex-bead-locations/
-  Hook: Nebraska rebids SpaceX's BEAD locations: 'Satellite has taken themselves out of the competitive program'
-  TL;DR: The Nebraska Broadband Office will rebid SpaceX's BEAD locations rather than sign NTIA's model no-cost agreement with SpaceX, interim head Vicki Kramer told lawmakers: 'Satellite has taken themselves out of the competitive program, and with that taken accountability away.' Officials from two other states told Broadband Breakfast a large majority of states also weren't signing.
-  Take: Follows our Dec 9 'Zero Outlay' opposition item. States want default penalties and proof of service; NTIA guidance caps what they can spend on a rebid.
-  CONFIRM BEFORE AIR: The 'large majority of states' claim is from two unnamed state officials; SpaceX and NTIA didn't comment.
-* Appeals court tosses Skywave's racketeering suit over 'experimental' shortwave licenses used for high-speed trading
-  U.S. Court of Appeals for the Seventh Circuit (opinion) and Prairie State Wire · 2026-12-09 · energy 3
-  https://www.govinfo.gov/content/pkg/USCOURTS-ca7-26-01015/pdf/USCOURTS-ca7-26-01015-0.pdf
-  Hook: HF skywave for high-frequency trading: appeals court says fights over 'experimental' licenses belong in D.C.
-  TL;DR: On Dec 9 a unanimous Seventh Circuit panel affirmed dismissal of Skywave Networks' RICO suit against William DiSomma and others. Skywave alleged an enterprise with 10Band LLC, which holds FCC 'experimental' shortwave licenses, ran a 'scheme to defraud the FCC' by using them commercially for high-frequency trading.
-  Take: Ham radio angle: HF skywave propagation as a trading edge, and fights over experimental licenses. The ruling is about which court, not whether the licenses were proper.
-  CONFIRM BEFORE AIR: Freddy's lead and Law360 frame the suit as against Jump Trading; the opinion names William DiSomma et al. and 10Band LLC. Don't name Jump on air without checking.
-* Falcon 9 hasn't launched a Starlink since October; Starship Flight 16 could carry V3 satellites as soon as Dec 16
-  Ars Technica (Rocket Report) · 2026-12-11 · energy 3
-  https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/
-  Hook: Starlink hasn't flown on Falcon 9 since October; Starship Flight 16 from South Texas could carry V3s Dec 16
-  TL;DR: Ars' Rocket Report says Falcon 9 hasn't launched any of SpaceX's own Starlink satellites since October, the longest gap since 2022, while SpaceX deployed upgraded Starlink V3 satellites on Starship. Airspace warnings suggest Starship's 16th flight could launch from South Texas as soon as Dec 16 with another batch of V3 satellites, though SpaceX hasn't announced it.
-  Take: Starship from South Texas, so local angle for RGV listeners. V3 satellites are the capacity story behind Starlink Mobile ambitions we covered all week.
-  CONFIRM BEFORE AIR: Flight 16 date is inferred from airspace notices; SpaceX hasn't announced it.
-* Voyager 1 is talking again after NASA reset its flight data computer
-  Ars Technica · 2026-12-11 · energy 3
-  https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/
-  Hook: Voyager 1 kept its carrier but lost data; NASA turned the computer off and on again, using 1981 notes
-  TL;DR: On Nov 14 Voyager 1 kept sending its carrier signal but stopped sending science and engineering data. NASA says telemetry resumed after the team reset the flight data subsystem (FDS) and fixed misconfigured 'state vectors'; the cause is still under investigation and science data is paused for now. The team consulted records from 1981 to solve it.
-  Take: Weekend feel-good RF story: a 50-year-old radio link, a carrier with no data, and a fix from 1981 paperwork. Fun for the ham crowd.
+* Ericsson shows 6G mobility on 400 MHz of cmWave, and says upper 6 GHz (the U.S. Wi-Fi band) should host first 6G launches
+  Ericsson · 2026-12-10 · energy 5
+  https://www.ericsson.com/en/news/2026/12/ericsson-marks-6g-mobility-milestone-in-pre-standard-trial
+  Hook: Ericsson demos 6G handover on 400 MHz of cmWave and wants upper 6 GHz, today's U.S. Wi-Fi band, for first 6G
+  TL;DR: Ericsson says a moving device on its pre-standard 6G testbed in Kista, Sweden kept its connection as the signal switched between two transmission points across 400 MHz of new centimeter-wave (cmWave) spectrum, an early demo of interruption-free 6G mobility. The trial also tested contention-based uplink transmission, meant to cut uplink delays.
+  Take: This is the Wi-Fi fight in one paragraph. 6.425-7.125 GHz is the upper 6 GHz band that U.S. Wi-Fi uses today, and Ericsson wants it harmonized globally for 6G. Pair with yesterday's Wi-Fi Alliance op-ed (Wi-Fi spectrum is AI infrastructure) and next Wednesday's FCC 7 GHz vote. Note: this is a lab testbed with two transmission points, not a field network. Ask: will the U.S. hold the line on 6 GHz for Wi-Fi while the rest of the world argues about WRC-27?
+  CONFIRM BEFORE AIR: Vendor news post (Dec 10); controlled testbed with no throughput or latency figures published. Ericsson's spectrum recommendation is a global/WRC-27 position, not a U.S. rule change; the U.S. 6 GHz band remains unlicensed for Wi-Fi.
+* Next G Alliance launches a 6G Technology Leadership Coalition with AT&T, Verizon, AWS, Apple, Qualcomm and six others
+  ATIS / Next G Alliance · 2026-12-11 · energy 4
+  https://atis.org/press-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership/
+  Hook: AT&T, Verizon, AWS, Apple and Qualcomm form a 6G coalition: design for deployment economics, and more mid-band
+  TL;DR: ATIS' Next G Alliance launched the 6G Technology Leadership Coalition to align 6G technology work with the business priorities of the North American wireless industry. The eleven convening members are AT&T, Verizon, Amazon Web Services, Apple, Ericsson, Intel, InterDigital, Keysight, Nokia, Qualcomm and Samsung.
+  Take: The carriers are saying out loud that 6G has to pay for itself, which is a different tone from the 5G hype. T-Mobile is not on the convening list. 'Wide mid-band spectrum' is the line that matters to Wi-Fi people: that's 7 GHz now and pressure on 6 GHz later. Pair with the Ericsson lead and the FCC's 6G NOW series (covered Dec 10).
+  CONFIRM BEFORE AIR: Disclosure: AWS (Amazon) is a convening member; Amazon is eero's parent and Drew was on the eero team until May 2026.
+* Ericsson says its AI RAN software is live at more than 60,000 commercial sites
+  Ericsson · 2026-12-11 · energy 3
+  https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions
+  Hook: Ericsson: AI RAN is live at 60,000+ sites via software, with up to 25% more downlink throughput
+  TL;DR: Ericsson says its AI RAN capabilities, switched on by software on existing hardware, are live at more than 60,000 sites in commercial networks in North America, Europe, Asia and the Middle East, and that more than 90% of its Massive MIMO sites are AI-ready.
+  Take: Ericsson's pitch is AI on its own silicon, no extra accelerators, as a shot at the Nvidia GPU approach (Nokia/T-Mobile). 'Up to' numbers from mixed trials, so treat them as best cases.
+  CONFIRM BEFORE AIR: Vendor press release; 'up to' figures come from different deployments and trials, and Ericsson didn't name the operators in the release text we read.
+* 7 GHz fine print: NTIA's model puts 125 MHz in play first, and the upper 150 MHz years later
+  Bez Kabli · 2026-12-12 · energy 3
+  https://www.bez-kabli.pl/en/fccs-7-ghz-auction-plan-could-open-125-mhz-first-for-6g/
+  Hook: 7 GHz arrives in two waves: 125 MHz for about 1 in 4 Americans at first, the upper 150 MHz years later
+  TL;DR: Reading NTIA's 7 GHz study, Bez Kabli reports that the lower 125 MHz (7,125-7,250 MHz) could be usable at license issuance in areas covering roughly one in four Americans, while 0% of Americans would be in areas where the upper 150 MHz (to 7,400 MHz) works without coordination at issuance.
+  Take: Follow-up to Thursday's lead: 'all 275 MHz' is real, but it arrives in two waves, and coastal Navy towns wait longest. NCTA asked regulators to protect the Wi-Fi allocation right below, which is where the FCC's new band starts.
+  CONFIRM BEFORE AIR: Secondary analysis of NTIA's study by a Polish trade site; we didn't open NTIA's full report. Power-limit detail is from the free part of a paywalled Communications Daily story.
+* Follow-up: AST SpaceMobile says voice and data now hand off seamlessly with AT&T, with seven U.S. gateways tied into AT&T's core
+  Converge Digest · 2026-12-13 · energy 2
+  https://convergedigest.com/att-ast-spacemobile-bluebird-volte-satellite-handoff/
+  Hook: Satellite-to-cell calls, round two: 7 U.S. gateways now tie AST's BlueBirds into AT&T's core, but no gap data
+  TL;DR: Converge Digest adds detail to Friday's item: the Texas VoLTE tests ran Dec 8, with calls from AST's facility outside Midland to a standard AT&T phone in Dallas, moving ground-satellite-ground without redialing; they follow an Oct 21 data-handoff demo near Granite Falls, Washington using Ericsson and Nokia technology.
+  Take: Short update, Texas angle (Midland to Dallas). The honest question is the one Converge Digest asks: how long is the audio gap, and does it work in a moving car?
+  CONFIRM BEFORE AIR: Company claims; no independent measurements. The gateway detail is from AST's release as reprinted by ADVFN (we couldn't open Business Wire directly).
+* UK plans low-Earth-orbit satellite Wi-Fi on 1,400+ mainline trains by 2030, starting with GWR
+  The i Paper · 2026-12-10 · energy 3
+  https://inews.co.uk/news/politics/finally-uk-trains-high-speed-wi-fi-4968128
+  Hook: UK trains get LEO satellite Wi-Fi: up to 200 Mbps in trials, 1,400+ trains by 2030, Starlink a possible supplier
+  TL;DR: The i Paper reports the UK will fit LEO satellite-backed Wi-Fi to GWR's entire fleet, covering more than 90% of journeys within two years, and wants it on more than 1,400 mainline trains by 2030 after a pilot on GWR, LNER and SWR services. Train Wi-Fi today rides the same 4G/5G networks as passengers' phones, and the gear is 10 to 15 years old.
+  Take: Same playbook as airline Starlink Wi-Fi. The Wi-Fi inside the carriage is the easy part; the backhaul was always the problem. Will it stay free?
+  CONFIRM BEFORE AIR: Outlets differ on Project Reach scope (Telegraph: 57+ tunnels; i Paper: 70+ tunnels and other areas). The Telegraph (Dec 11) piece is paywalled to the box (HTTP 402/503) and was read via search results, so its link is omitted. No satellite provider has been chosen; Starlink is only mentioned as a possibility.
+* Wi-Fi NOW: the next home gateway may act on its own, if operators set the guardrails
+  Wi-Fi NOW · 2026-12-12 · energy 2
+  https://wifinowglobal.com/resources/the-intelligent-residential-gateway-part-three-from-managed-wi-fi-to-autonomous-home-connectivity/
+  Hook: Wi-Fi NOW: the home gateway could fix your Wi-Fi itself, but only within limits the ISP sets
+  TL;DR: Part Three of Wi-Fi NOW's Intelligent Residential Gateway series argues agentic AI could let a home gateway diagnose a connectivity problem, reason about the cause, pick a remedy, act and verify the result, instead of just flagging issues for a cloud platform. It could pursue goals such as keeping a video call stable or minimizing energy use.
+  Take: Parts One and Two (covered Dec 6 and Dec 9) were the architecture and silicon. This one is the hard part: what should a router be allowed to change without asking? Good listener question.
+  CONFIRM BEFORE AIR: Analysis/feature series, not news. Drew's tie: eero (Amazon) sells home mesh Wi-Fi; Drew was on the eero team until May 2026.
+* GSMA sees a possible direct-to-device spectrum compromise for WRC-27 after Americas talks in Bogotá
+  SatNews (citing Space Intel Report) · 2026-12-12 · energy 2
+  https://satnews.com/2026/12/12/gsma-sees-direct-to-device-spectrum-compromise-ahead-of-wrc-27-following-bogota-talks/
+  Hook: GSMA: Americas talks may have cracked the satellite-to-phone spectrum fight ahead of WRC-27
+  TL;DR: SatNews, citing Space Intel Report, says the GSMA believes the Nov 30-Dec 4 CITEL meeting in Bogotá opened a path to settle the dispute over satellite direct-to-device spectrum rules before WRC-27. Technical work from U.S. and Canadian regulators reportedly built enough consensus on interference protections between terrestrial networks and satellites talking directly to phones.
+  Take: The D2D story keeps moving from 'can it work' (AST/AT&T above) to 'who gets to use which airwaves.' A regional deal in the Americas would matter for Starlink and AST alike.
+  CONFIRM BEFORE AIR: Thirdhand: SatNews summarizing Space Intel Report summarizing GSMA; no GSMA statement opened.
 
 NETWORKING TECH
-* IEEE approves 802.3dj: 200G-per-lane signaling and 1.6 Terabit Ethernet
-  Converge Digest · 2026-12-10 · energy 4
-  https://convergedigest.com/ieee-approves-802-3dj-2026-standard-for-200g-per-lane-signaling-and-1-6-terabit-ethernet/
-  Hook: It's official: IEEE 802.3dj approves 1.6 Terabit Ethernet and 200G-per-lane signaling
-  TL;DR: The IEEE SA Standards Board approved IEEE Std 802.3dj-2026 on Dec 9, setting the Ethernet standard for 200 Gb/s per lane (224G-class SerDes) and 1.6 Tb/s Ethernet, per a message from task force chair John D'Ambrosia. It covers 200G, 400G, 800G and 1.6T, including copper twinax reaches of at least 1 meter and backplane PHYs, and adds concatenated FEC to handle the higher loss at PAM4 rates.
-  Take: The AI fabric standard everyone's been sampling against is official. Twinax at 1 meter tells you how short the copper runs get at these speeds.
-* Ciena: the next three years depend on supply, not demand, with an $11B backlog
-  Light Reading · 2026-12-11 · energy 3
-  https://www.lightreading.com/finance/ciena-still-constrained-by-supply-issues-amid-booming-demand
-  Hook: Ciena: $11B backlog, and supply, not demand, sets the pace until 2028
-  TL;DR: Ciena says hyperscaler and service provider demand keeps growing but industry-wide supply limits cap what it can ship. 'The next three years will be determined not by demand but by our ability to drive more supply capacity,' strategy chief David Rothenstein told Light Reading.
-  Take: Same story as PCB and memory shortages: AI buildout is eating components.
-* Optimum (formerly Altice USA) could file Chapter 11 as soon as next week, Bloomberg reports
-  Light Reading (citing Bloomberg) · 2026-12-11 · energy 3
-  https://www.lightreading.com/cable-technology/optimum-on-verge-of-bankruptcy-report
-  Hook: Optimum may file Chapter 11 next week, per Bloomberg; $26B+ debt and skipped interest payments
-  TL;DR: Bloomberg reported Optimum could file for Chapter 11 as soon as next week, with controlling shareholder Patrick Drahi possibly getting a payout and keeping equity in a reorganized company. Optimum has skipped interest payments of $76 million and $102 million during talks with an ad hoc creditor group and carries more than $26 billion in debt, with $6.3 billion due in both 2027 and 2028.
-  Take: Cable stress week: Optimum, Cable One, and Comcast pausing NOW earlier. What happens to customers' service? Usually nothing during Chapter 11.
-  CONFIRM BEFORE AIR: Secondhand: based on a Bloomberg report; Optimum hadn't filed at build time.
-* Judge dissolves restraining order, letting Cable One pursue refinancing despite CoBank
-  Broadband Breakfast · 2026-12-11 · energy 2
-  https://broadbandbreakfast.com/judges-dissolves-restraining-order-on-cable-one-refinancing/
-  Hook: Cable One wins a reprieve: judge lifts the order blocking its refinancing over CoBank's objections
-  TL;DR: U.S. District Judge Victor Marrero dissolved a restraining order that had blocked Cable One from a new financing deal. Cable One needs to pay $480 million for the 55% of Mega Broadband Investments it doesn't own after GTCR exercised a sale option.
-  Take: Update to yesterday's 'talks failed' item: Cable One gets breathing room, not a fix.
-* Fidium files to retire copper in parts of seven states as Verizon's deal looms
-  Light Reading · 2026-12-11 · energy 2
-  https://www.lightreading.com/broadband/fidium-pushes-copper-retirements-as-verizon-deal-enters-play
-  Hook: Fidium moves to shut off copper in parts of seven states; FCC deems it granted Dec 31 unless someone objects
-  TL;DR: Fidium (Consolidated Communications), which Verizon agreed to buy last week, has copper shutdown plans underway in parts of seven states. The FCC asked for comments by Dec 15; unless there are objections, the application is deemed granted Dec 31, and Fidium aims to start migrating DSL and phone customers to fiber by Jan 5, 2027. Lifeline-eligible customers keep legacy voice.
-  Take: Copper-off is the theme: AT&T in California, now Fidium. Callback to Verizon's $6.5B Fidium buy (Dec 8).
-* IPinfo: Amazon, Microsoft and Google now hold more IPv4 than the U.S. military; Starlink is biggest provider in six countries
-  IPinfo · 2026-12-08 · energy 3
-  https://ipinfo.io/blog/state-of-the-internet-2026
-  Hook: Three clouds out-own the U.S. military in IPv4, and Starlink is on 37.5% of airline Wi-Fi devices, IPinfo says
-  TL;DR: IPinfo's State of the Internet 2026 says that as of Nov 1, Amazon, Microsoft and Google held 305.6 million registered IPv4 addresses versus 299.0 million for the U.S. military, after T-Mobile sold Amazon 9.18 million addresses in February. RPKI-valid routes covered 65.0% of routed IPv4 addresses on Sept 28, up from 53.1%.
-  Take: From Freddy's alternates. Nerd candy: IPv4 markets, RPKI progress, Starlink on airline Wi-Fi. Numbers are IPinfo's own measurements.
-  CONFIRM BEFORE AIR: Published Dec 8, a bit past the 72-hour window; all figures are IPinfo's measurements.
+* SpaceX wins conditional approval for a 6 GW 'Colossus 3' AI campus in Arizona, with multiple fiber routes planned
+  Converge Digest · 2026-12-13 · energy 3
+  https://convergedigest.com/spacex-colossus-3-6gw-arizona-data-center/
+  Hook: SpaceX's Colossus 3: up to 6 GW of AI compute in rural Arizona, approved 7-2, construction from April 2027
+  TL;DR: Cochise County's planning commission voted 7-2 on Dec 9 to approve a special use authorization for SpaceX's proposed $50 billion AI supercomputing campus, Colossus 3, near the Apache Generating Station about 130 km east of Tucson.
+  Take: Ties to the xAI-into-SpaceX story. For networking folks: where does the diverse fiber come from in rural southeast Arizona? Figures are planned, not built.
+  CONFIRM BEFORE AIR: Figures are from SpaceX's application and planning documents; approval is conditional.
+* Recon Analytics: three in four large U.S. businesses say AI is changing their Internet needs, and they want bandwidth
+  Light Reading (Recon Analytics commentary) · 2026-12-11 · energy 3
+  https://www.lightreading.com/ai-machine-learning/ai-s-growing-pull-on-business-internet-requirements
+  Hook: Recon: 3 in 4 big U.S. firms say AI changes their Internet needs, and what they want is more bandwidth
+  TL;DR: Recon Analytics' Daryl Schoolar writes that in its 2026 Business Telecom Pulse survey (2,037 respondents, Sept 3-Oct 7), three in four large businesses (1,000+ employees) say AI is changing their Internet requirements, up 8 points from 2025. Small businesses edged up from 17% to 21%.
+  Take: The AI upsell for ISPs is bigger pipes, not new tech. Lower latency is near the bottom of the list, which undercuts some 5G/edge pitches.
+  CONFIRM BEFORE AIR: Analyst commentary based on Recon Analytics' own survey.
+* Synergy: global colocation revenue hit $20B in Q3, up 18%, as hyperscalers take 42% of the market
+  DatacenterDynamics · 2026-12-11 · energy 2
+  https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/
+  Hook: Colocation hits $20B a quarter, up 18%, as hyperscalers and neoclouds lease whole buildings
+  TL;DR: Synergy Research Group data shows global colocation revenue reached $20 billion in Q3 2026, up 18% year on year; the four-quarter average growth rate rose to 17% from 11%. Hyperscalers account for about 42% of the colocation market, and neoclouds such as Core Scientific, Crusoe, Applied Digital and TeraWulf are 'increasingly influencing' it.
+  Take: Pairs with Colossus 3: everyone is buying or leasing capacity at once.
+  CONFIRM BEFORE AIR: Synergy's numbers as reported by DCD.
+* AI buildout adds circuit boards and substrates to the shortage list
+  Network World · 2026-12-11 · energy 2
+  https://www.networkworld.com/article/4259931/ai-buildout-exacerbates-shortage-of-printed-circuit-boards.html
+  Hook: After memory and optics, AI servers' 40-60-layer boards are squeezing PCB and substrate supply
+  TL;DR: A Global Electronics Association report warns a shortage of printed circuit board materials and manufacturing capacity could disrupt automotive, medical, industrial and defense production. AI server boards can have 40 to 60 or more layers versus about 12 for a typical PC board.
+  Take: Ciena (pump lasers), memory, now boards. Expect it to show up in router and AP prices too, which matches Dell'Oro's 'escalating prices' WLAN note last week.
+* ERCOT: Texas peak power demand could double by 2032 on data centers; 234 projects cleared, 18 disqualified
+  DatacenterDynamics · 2026-12-11 · energy 3
+  https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/
+  Hook: ERCOT: data centers could double Texas peak power demand by 2032; 234 projects cleared to proceed
+  TL;DR: Texas grid operator ERCOT says peak electricity demand could double by 2032 because of data centers, after finishing a review of large-load interconnection requests. It disqualified 18 projects and found 234 viable, and said the risk depends on how fast transmission and generation can be built.
+  Take: Texas angle for Drew's audience: the AI boom's real bottleneck here is power, not fiber.
 
 OVERALL TECH
-* Maryland declares a cyber emergency as AI-assisted attacks hit unemployment systems in a dozen-plus states; Trump orders a federal review
-  Broadband Breakfast (AP) · 2026-12-11 · energy 4
-  https://broadbandbreakfast.com/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/
-  Hook: Maryland declares a cyber emergency as attacks hit state benefit systems; Trump orders a federal cyber review
-  TL;DR: Maryland Gov. Wes Moore became the first governor to declare a state of emergency over cyberattacks that disrupted unemployment or payment systems in more than a dozen states this week; the attacks are believed to have been assisted by AI tools, and the Labor Department is leading a federal criminal investigation.
-  Take: Follows the Texas Workforce Commission outage we covered Dec 9. 'Disconnect from the internet' is a striking line in a federal memo.
-  CONFIRM BEFORE AIR: 'AI-assisted' is how AP describes what officials believe; attribution is still under investigation.
-* Logitech Harmony cloud outage left universal remotes useless for days
-  BleepingComputer · 2026-12-11 · energy 3
-  https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/
-  Hook: Logitech Harmony remotes went dumb for days after the cloud went down for 'security maintenance'
-  TL;DR: Logitech Harmony users have had a widespread cloud outage since Dec 9, with remotes not responding or acting up to ten minutes late. Logitech told BleepingComputer it took Harmony cloud services offline 'to perform security maintenance' and expected to restore them within 24 hours; it had given no public update for nearly two days before that.
-  Take: Why does a TV remote need the cloud? The classic smart-home dependency rant.
-* myQ narrows new terms after asking for 'irrevocable' rights to camera footage for AI training
-  Ars Technica · 2026-12-11 · energy 3
-  https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/
-  Hook: myQ walks back terms that claimed 'irrevocable' rights to your camera footage for AI training
-  TL;DR: myQ's new terms, effective Jan 6, would have given parent Chamberlain Group a 'perpetual, irrevocable, freely sublicensable' license to content from its cameras, including for AI training. After pushback, Chamberlain said it modified the terms to be 'simpler, transparent, and more limited,' narrowed the permissions and clarified opt-in and opt-out. It didn't answer Ars' specific questions.
-  Take: Pairs with Harmony: the smart home you rent from the cloud. Read the ToS before Jan 6.
-* Commerce imposes worldwide export licensing on four quantum and chip technologies, effective Dec 15
-  Converge Digest · 2026-12-11 · energy 2
-  https://convergedigest.com/us-imposes-worldwide-export-controls-quantum-semiconductor-bottlenecks/
-  Hook: New U.S. export rule: licenses needed worldwide for quantum fridges, Cryo-ECAD and backside power tech from Dec 15
-  TL;DR: BIS filed an interim final rule requiring licenses to every destination for large-scale helium refrigeration, cryogenic electronic design (Cryo-ECAD) software, ultra-stable resonator cavities and backside power delivery technology, effective Dec 15, 2026.
-  Take: Ties to the post-quantum thread (NSA advisory, Q-Day 2028 talk). Worldwide license requirement is unusual: it covers allies too.
-* Omdia: smartphone shipments to fall below 1 billion in 2027 as prices hit records
-  Telecompaper (Omdia data) · 2026-12-10 · energy 2
-  https://www.telecompaper.com/news/global-smartphone-shipments-to-dip-below-1-bln-in-2027-on-price-surge-omdia--1591510
-  Hook: Omdia: smartphone shipments drop below 1 billion in 2027 for the first time since 2013 as prices hit $636
-  TL;DR: Omdia projects 2027 smartphone shipments will fall 8.4% to 982.5 million, below 1 billion for the first time since 2013, with average selling price up 6.7% to a record $636. That follows an estimated 13.9% drop to 1,072.4 million units in 2026, when ASP is forecast to jump 27.5% to $596.
-  Take: From Freddy's alternates. Matches 'tech really got expensive this year' (Dec 9). Fewer new phones means slower Wi-Fi 7/8 client adoption.
-  CONFIRM BEFORE AIR: Telecompaper is paywalled after the first paragraph; numbers are Omdia's as relayed.
+* Social Security cuts off state unemployment systems' connections as cyberattacks spread
+  Broadband Breakfast (AP) · 2026-12-12 · energy 4
+  https://broadbandbreakfast.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/
+  Hook: SSA pulls the plug on state unemployment system links to keep the cyberattack wave out
+  TL;DR: The AP reports the Social Security Administration has temporarily suspended connections with state unemployment insurance systems to keep the wave of cyberattacks on states from reaching its data.
+  Take: Follow-up to Maryland's cyber emergency (Dec 12). Cutting the links is the network version of closing the fire doors.
+* Researchers slowed AI attack agents by tempting them with Tetris, Breakout and NetHack
+  BleepingComputer · 2026-12-12 · energy 4
+  https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/
+  Hook: Want to slow an AI hacker? Give it NetHack: game lures cut attack success 21% in Tracebit's test
+  TL;DR: Deception firm Tracebit planted video-game 'lures' (Tetris, Space Invaders, Frogger, Breakout, Pong, NetHack) in a vulnerable AWS environment, promising a canary AWS key as the prize, then had seven AI models attempt a two-hour security assessment. The games cut objectives achieved by 21% and raised time to complete objectives from 27.6 to 74.2 minutes.
+  Take: Honeypots for robots. Fun segment: the AIs wrote their own game bots and then spent the time debugging them.
+  CONFIRM BEFORE AIR: Vendor research (Tracebit) as reported by BleepingComputer.
+* OpenAI missed most November revenue targets, WSJ reports
+  TechCrunch (citing WSJ) · 2026-12-12 · energy 3
+  https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+  Hook: WSJ: OpenAI missed most November revenue targets; enterprise sales came in 42% short
+  TL;DR: TechCrunch, citing The Wall Street Journal, reports OpenAI missed most of its revenue targets in November and growth slowed significantly from the summer. Enterprise sales reportedly missed target by 42%, corporate sales grew only 1% month over month and consumer 6%, and spending by customers such as GitHub, Jane Street and OpenRouter fell sharply.
+  Take: After a week of AI capex headlines (Colossus 3, colocation), a demand-side wobble.
+  CONFIRM BEFORE AIR: Secondhand: WSJ reporting relayed by TechCrunch; OpenAI figures are not public.
+* EVE Online breach links players' characters to their real names
+  BleepingComputer · 2026-12-12 · energy 2
+  https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
+  Hook: EVE Online breach links players' secret alt characters to their real names and birthdays
+  TL;DR: Fenris Creations (formerly CCP Games) says an attacker obtained an internal credential for its login service from one of its websites on Dec 5 and used it to collect account data; it found the breach Dec 9 and replaced the credential. Exposed: emails, usernames, character names, full names and dates of birth, but not passwords or payment data.
+  Take: In EVE, your alt is your opsec. Now it's linked to your name.
+* Ledger tells Bitcoin Taproot users on old app versions to move their funds
+  The Verge · 2026-12-12 · energy 2
+  https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds
+  Hook: Ledger: if you used Taproot with an older Bitcoin app, move your coins today
+  TL;DR: Ledger confirmed a flaw in Ledger Bitcoin app versions older than 2.6.0 that left Taproot (bc1p) users exposed, telling anyone who sent bitcoin from such an address to treat the whole account as at risk and move funds today. Galaxy Research, which identified the flaw, estimated about 1,200 BTC was potentially vulnerable and found 22 Taproot addresses emptied in early December that fit the profile.
+  Take: Hardware wallet, software bug. Quick public-service item.
 
 LISTENER & COMMUNITY
 * AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail
   Waves / TelePost.ai (Buzzsprout) · 2026-12-01 · energy 2
   https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail
   Hook: Latest episode: Hidalgo County's free Wi-Fi went dark. Who pays for the long tail?
-  TL;DR: Still the newest episode in the Buzzsprout feed (checked Dec 12, 2026; published Dec 1): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.
-  Take: Callback: Nebraska's BEAD rebid and Fidium's copper shutdown are both about who keeps networks running after the ribbon-cutting. Listen at thewirelesspodcast.com or YouTube @WirelessNerd.
+  TL;DR: Still the newest episode in the Buzzsprout feed (checked Dec 13, 2026; published Dec 1): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.
+  Take: Callback: the UK is funding train Wi-Fi backhaul, and the question is the same as Hidalgo County's: who pays to keep it running? Listen at thewirelesspodcast.com or YouTube @WirelessNerd.
 
 RUNDOWN
-A. Cold open (1 min): Hook: hobbyists can hear delivery drones' Remote ID beacons, and DFW is drone central.
-B. Lead story (6 min): DroneAware Remote ID network, FAA noise complaints, Texas numbers; disclose Amazon/eero tie.
-C. Wireless & Wi-Fi (8 min): Wi-Fi Alliance on 6 GHz as AI infrastructure; eero on Wi-Fi 8 (disclose); American Tower uplink; Skywave HF ruling; Voyager 1.
-D. Networking tech (5 min): 802.3dj 1.6TbE approved; Ciena supply; Optimum Chapter 11 report.
-E. Overall tech (4 min): State cyberattacks and Trump memo; Harmony and myQ smart-home woes.
+A. Cold open (1 min): Hook: Ericsson wants today's U.S. Wi-Fi band (upper 6 GHz) for the first 6G launches.
+B. Lead story (6 min): Ericsson cmWave 6G mobility trial and its 6.425-7.125 GHz recommendation; tie to Wi-Fi Alliance op-ed and Dec 17 FCC 7 GHz vote.
+C. Wireless & Wi-Fi (8 min): Next G 6G coalition (disclose AWS/Amazon); Ericsson AI RAN 60k sites; 7 GHz two waves; UK train satellite Wi-Fi; agentic home gateway.
+D. Networking tech (5 min): SpaceX Colossus 3; Recon AI business bandwidth; ERCOT Texas demand.
+E. Overall tech (4 min): SSA cuts state links; AI agents vs NetHack.
 F. Community & close (1 min): AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.
 
 GAPS
-- Analyst watch (not on the studio page; waves.py has no custom section): new Dean Bubley LinkedIn post (Dec 10) on BEREC's Network API summary report; Dell'Oro LinkedIn note on Siân Morgan at Wi-Fi Forum 2027; Gartner and Adlane Fellah nothing new. Details are in the Drive doc and email.
-- Saturday build: wires were light on Wi-Fi vendor news; no new Wi-Fi Alliance, WBA or Wi-Fi NOW items in the window beyond those covered Dec 8-11.
-- Fierce Network refused direct fetches from the box (403); the Roytblat opinion was read in full through the fetch tool.
+- Analyst watch (not on the studio page; waves.py has no custom section): new Dean Bubley LinkedIn article (Dec 13) on Differentiated Connectivity; Dell'Oro, Gartner and Adlane Fellah nothing new in scope. Details are in the Drive doc and email.
+- Sunday build: wires were light; no new Wi-Fi Alliance, WBA, FCC or NTIA releases dated Dec 11-13 beyond items already covered. Stories run Dec 10-13.
+- No new lead files in /workspace/waves-daily/leads/ since Dec 11; all earlier leads were already used or skipped in the Dec 8-12 packets.
+- Ericsson's site and Fierce Network refused direct fetches from the box (403); Ericsson pages were read in full through the fetch tool. Business Wire timed out; AST's release was read via ADVFN's reprint in search results.
 
-Links checked 2026-12-12: 25 ok, 1 bot-blocked, 0 dead, 0 unreachable.
+Links checked 2026-12-13: 20 ok, 3 bot-blocked, 0 dead, 0 unreachable.

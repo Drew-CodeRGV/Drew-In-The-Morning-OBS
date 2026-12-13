@@ -12,10 +12,10 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story | Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA… / Ars Technica · CONFIRM BEFORE AIR |
-| 2 | C | Wireless & Wi-Fi | NTIA designates all 275 MHz of the 7 GHz band for full-power commercial use; FCC proposes an auction / NTIA, FCC and Broadband Breakfast · CONFIRM BEFORE AIR |
+| 1 | B | Lead story | Ericsson shows 6G mobility on 400 MHz of cmWave, and says upper 6 GHz (the U.S. Wi-Fi band) should… / Ericsson · CONFIRM BEFORE AIR |
+| 2 | C | Wireless & Wi-Fi | Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA… / Ars Technica · CONFIRM BEFORE AIR |
 | 3 | D | Networking tech | IEEE approves 802.3dj: 200G-per-lane signaling and 1.6 Terabit Ethernet / Converge Digest |
-| 4 | E | Overall tech | Maryland declares a cyber emergency as AI-assisted attacks hit unemployment systems in a… / Broadband Breakfast (AP) · CONFIRM BEFORE AIR |
+| 4 | E | Overall tech | Researchers slowed AI attack agents by tempting them with Tetris, Breakout and NetHack / BleepingComputer · CONFIRM BEFORE AIR |
 | 5 | F | Community & close | Community & close / AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd. |
 
 PREV and NEXT wrap across the Waves blocks only. CLEAR blanks the four WAVES text sources.
