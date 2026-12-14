@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Sunday, December 13th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Runoffs: new mayors in Mission, Los Fresnos, plus Booster 23 fires all 33 engines; Flight 16 next. On the National Desk, Last House races called. In Trending, Army beats Navy. And in How We'd Talk to Our Kids, Jess and I take on 'That's A.I.': the new insult teens use for anything fake or uncool (NYT). It's 68 and fog/mist outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Monday, December 14th, and you're listening to Drew in the Morning with Drew and Jess. Coming up this hour, the local stories everyone's talking about, starting with Cold front: highs near 62, lows near 41, plus Runoffs: new mayors in Mission, Los Fresnos. On the National Desk, G20 at Doral. In Trending, Bills stun Packers. And in How We'd Talk to Our Kids, Jess and I take on 'That's A.I.' and job scams: teens call anything fake 'so AI,' and LinkedIn says Gen Z. It's 62 and mostly sunny outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1570,11 +1570,11 @@
     ]
   },
   "upTo": {
-    "banner": "4 from the week",
-    "script": "Busy week at the Lentz house. We had hip hop class on Tuesday, the winter concert on Tuesday, tap class on Wednesday, and a Santa event on Sunday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
+    "banner": "4 from the week + 2 coming up",
+    "script": "Busy week at the Lentz house. We had hip hop class on Tuesday, the winter concert on Tuesday, tap class on Wednesday, and a Santa event on Sunday. Coming up this week: hip hop class on Tuesday and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
     "window": "Dec 7–13, 2026",
-    "comingWindow": "",
+    "comingWindow": "Dec 14–20, 2026",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
       {
@@ -1602,17 +1602,29 @@
         "count": 1
       }
     ],
-    "coming": []
+    "coming": [
+      {
+        "date": "2026-12-15",
+        "label": "hip hop class",
+        "category": "dance",
+        "count": 1
+      },
+      {
+        "date": "2026-12-16",
+        "label": "tap class",
+        "category": "dance",
+        "count": 1
+      }
+    ]
   },
   "coldOpenMeta": {
-    "date": "2026-12-13",
-    "template": "daily",
+    "date": "2026-12-14",
+    "template": "monday",
     "confirm": [
-      "RGV: Runoffs: new mayors in Mission, Los Fresnos",
-      "RGV: Booster 23 fires all 33 engines; Flight 16 next",
-      "National Desk: Republicans win Louisiana runoffs to settle final balance in US House"
+      "RGV: Cold front: highs near 62, lows near 41",
+      "RGV: Runoffs: new mayors in Mission, Los Fresnos"
     ],
-    "builtFrom": "DITM-briefing-2026-12-13",
+    "builtFrom": "DITM-packet-2026-12-14",
     "sample": false
   }
 }
