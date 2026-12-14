@@ -1,0 +1,163 @@
+Waves: Daily tech briefing, Monday, December 14, 2026
+=====================================================
+Dashboard: https://ros.drewinthemorning.com/waves/
+
+LEAD WITH THIS
+* Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the password, recover WPA3 keys in ~10 seconds
+  oss-security (Openwall) · 2026-12-12 · energy 5
+  https://www.openwall.com/lists/oss-security/2026/12/12/5
+  Hook: MediaTek router driver flaws let attackers join WPA3 networks with no password; no fixed firmware yet
+  TL;DR: Researcher Mohammed al-Ramadany posted eight over-the-air flaws in mt_wifi, MediaTek's proprietary access-point driver, to the oss-security list on Dec 12, without prior coordination with MediaTek.
+  Take: This is the Wi-Fi story of the week: WPA3 is only as good as the code implementing it. mt_wifi runs authentication, SAE and the 4-way handshake inside the kernel instead of hostapd, and that's where it falls over. Practical advice for listeners: update router firmware as soon as your vendor ships a fix, consider OpenWrt where supported, and don't assume 'WPA3' means safe. Notebookcheck notes the Wi-Fi 7 routers he checked use hostapd, so the worst bugs likely don't apply there, and only one router was tested on hardware.
+  CONFIRM BEFORE AIR: Uncoordinated disclosure by one researcher, tested on one router (GL.iNet GL-MT6000); some effects inferred from code. Exact affected models per vendor aren't listed, and no MediaTek or vendor statement was found as of Dec 14 morning (Notebookcheck asked MediaTek and GL.iNet for comment). Don't name specific consumer models as vulnerable on air.
+
+WIRELESS & WI-FI
+* Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the password, recover WPA3 keys in ~10 seconds
+  oss-security (Openwall) · 2026-12-12 · energy 5
+  https://www.openwall.com/lists/oss-security/2026/12/12/5
+  Hook: MediaTek router driver flaws let attackers join WPA3 networks with no password; no fixed firmware yet
+  TL;DR: Researcher Mohammed al-Ramadany posted eight over-the-air flaws in mt_wifi, MediaTek's proprietary access-point driver, to the oss-security list on Dec 12, without prior coordination with MediaTek.
+  Take: This is the Wi-Fi story of the week: WPA3 is only as good as the code implementing it. mt_wifi runs authentication, SAE and the 4-way handshake inside the kernel instead of hostapd, and that's where it falls over. Practical advice for listeners: update router firmware as soon as your vendor ships a fix, consider OpenWrt where supported, and don't assume 'WPA3' means safe. Notebookcheck notes the Wi-Fi 7 routers he checked use hostapd, so the worst bugs likely don't apply there, and only one router was tested on hardware.
+  CONFIRM BEFORE AIR: Uncoordinated disclosure by one researcher, tested on one router (GL.iNet GL-MT6000); some effects inferred from code. Exact affected models per vendor aren't listed, and no MediaTek or vendor statement was found as of Dec 14 morning (Notebookcheck asked MediaTek and GL.iNet for comment). Don't name specific consumer models as vulnerable on air.
+* Verizon and Samsung used a commercial 5G cell to map crowd density at a Dallas fan event, no cameras, in an early ISAC trial
+  RCR Wireless News · 2026-12-14 · energy 4
+  https://rcrwireless.com/20261214/sensors/verizon-samsung-5g-for-sensing
+  Hook: Verizon and Samsung mapped a Dallas crowd with a 5G cell, no cameras: the 6G 'sensing' pitch arrives early
+  TL;DR: Verizon and Samsung trialed integrated sensing and communications (ISAC) on a commercial 5G network at a 'major international soccer fan event' in Dallas over the summer, using RF signals to produce crowd-density heat maps without cameras. They used a CBRS radio unit on a Verizon cell-on-wheels with Samsung's AI-powered vRAN and vCore plus an ISAC application.
+  Take: ISAC is the 6G feature everyone wants to demo on 5G first. Wi-Fi people will recognize it: Wi-Fi sensing (802.11bf) is the same idea at home. The privacy question writes itself: no cameras, but it is still tracking people.
+  CONFIRM BEFORE AIR: Trial details are from Verizon and Samsung interviews with RCR; no accuracy figures were published.
+* FCC week: Wednesday's meeting votes the 7 GHz auction NPRM and a 'light licensing' framework for shared high bands; 7 GHz lobbying window closes 5 p.m. ET today
+  Communications Daily / FCC · 2026-12-14 · energy 3
+  https://communicationsdaily.com/article/2026/12/14/carr-seeks-quick-vote-on-nprm-about-7-ghz-auction-rules-2612110034
+  Hook: FCC votes Wednesday on 7 GHz auction rules and 'light licensing' for shared bands; lobbying window shuts today
+  TL;DR: The FCC's Dec 17 open meeting (10:30 a.m. ET) has three spectrum items: an NPRM to auction 275 MHz at 7125-7400 MHz for full-power licensed use; an NPRM on satellite market-access reciprocity; and a Report and Order plus FNPRM creating a 'light licensing' framework, modeled on the 70/80/90 GHz rules, that would give nationwide non-site licenses with registration in a third-party portal for shared…
+  Take: We've covered the 7 GHz news (Dec 11 and 13); today is the last day to lobby before the vote. The sleeper is light licensing: a portal-based way to share high bands that could matter for fixed wireless and backhaul. Ask: does 7 GHz licensed next door to 6 GHz Wi-Fi need guard bands?
+  CONFIRM BEFORE AIR: Communications Daily is paywalled; only its free preview was read. Agenda items and the sunshine waiver are from the FCC's meeting page. Items are proposals until voted.
+* Ofcom: applications for the UK's 1.4 GHz auction (25 MHz at 1492-1517 MHz) open January 14
+  TelecomLead · 2026-12-14 · energy 2
+  https://telecomlead.com/5g/ofcom-to-open-1-4-ghz-spectrum-auction-applications-on-january-14-2027-to-boost-uk-mobile-coverage-129103
+  Hook: UK's 1.4 GHz auction: applications open Jan 14 for 25 MHz of downlink-only spectrum
+  TL;DR: Ofcom says applications for its 1.4 GHz auction open on Jan 14, 2027, from 10 a.m. to 4 p.m. GMT. The award covers 25 MHz at 1492-1517 MHz, and Ofcom has said it expects to finish the process before the end of February 2027. TelecomLead notes the band suits supplemental downlink (SDL), adding download capacity on top of operators' existing spectrum, with better propagation than 3.5 GHz.
+  Take: Small, quick auction, but it's a downlink-only band: more proof traffic is lopsided. Contrast with American Tower's uplink point last week. Overseas spectrum moves are a regular Waves segment.
+  CONFIRM BEFORE AIR: Reported by TelecomLead (Telecompaper carried the same); Ofcom's own notice wasn't opened.
+* T-Mobile outage reports spiked Sunday night, mostly from 5G Home Internet users
+  Mashable · 2026-12-14 · energy 2
+  https://mashable.com/tech/t-mobile-outage-down-december-2026
+  Hook: T-Mobile outage reports spiked Sunday night, mostly 5G Home Internet, as Meta's apps went down too
+  TL;DR: Mashable reports Downdetector complaints about T-Mobile began around 11 p.m. ET (8 p.m. PT) on Dec 13, with almost 60% of reports tied to T-Mobile 5G Home Internet. The cause wasn't clear and the outage did not appear widespread at the time of writing. Reports came within minutes of the Meta platforms outage spike, which can inflate carrier complaints.
+  Take: Worth a quick mention only if T-Mobile confirms. Lesson for FWA: when it's your home broadband, a blip is a big deal. And when WhatsApp and Instagram die at the same moment, people blame their carrier and their Wi-Fi first.
+  CONFIRM BEFORE AIR: Downdetector reports only; no T-Mobile confirmation or cause found. Overlap with the Meta outage may explain some reports. Treat as unconfirmed.
+* Microsoft ships emergency fix for Windows 11 Bluetooth hands-free calling broken by December update
+  BleepingComputer · 2026-12-14 · energy 2
+  https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/
+  Hook: Windows broke Bluetooth headset calling in December; Microsoft's emergency patch is out
+  TL;DR: Microsoft released out-of-band updates (KB5143899 for Windows 11 26H2/25H2/24H2, Hotpatch KB5143900, KB5143901 for 26H1) to fix Bluetooth Hands-Free Profile (HFP) calling broken by the December KB5135566 security update. Affected PCs could pair with phones but couldn't make or receive calls through apps like Phone Link, and some Bluetooth headset speaker and microphone endpoints went missing.
+  Take: Quick service note for listeners on Windows: if your headset calls broke this month, it wasn't your Bluetooth. Install the out-of-band update.
+* Wi-Fi 7 passes half of enterprise AP revenue, IDC figures cited by Korea's MK show, as factories eye it for robots and AI inspection
+  Maeil Business Newspaper (MK) · 2026-12-14 · energy 3
+  https://www.mk.co.kr/en/it/12233778
+  Hook: IDC numbers via MK: Wi-Fi 7 is now 53% of enterprise AP revenue, and factories are next
+  TL;DR: MK, citing IDC, says Wi-Fi 7's share of centrally managed enterprise access point revenue rose from 11.8% in Q1 2025 to 39.7% in Q4 2025, then 44.5% in Q1 2026 and 53% in Q2 2026. It also cites IDC saying the global enterprise WLAN market grew 23.2% year on year to $3.2 billion in Q2.
+  Take: Wi-Fi 7 is now the default enterprise AP purchase, not a premium option. Pair with Dell'Oro's September 'Wi-Fi 7 surpasses 50%' call. Factory floors are the next battleground between Wi-Fi 7 and private 5G.
+  CONFIRM BEFORE AIR: Secondhand IDC figures, machine-translated Korean article; IDC's release wasn't opened. Confirm figures and quarter labels against IDC before quoting numbers.
+* Explainer: how Europe is splitting upper 6 GHz between Wi-Fi and 6G, and what it means for routers
+  Technology.org · 2026-12-14 · energy 3
+  https://www.technology.org/2026/12/14/upper-6-ghz-band-wifi-vs-mobile-europe-uk/
+  Hook: Europe gives most of upper 6 GHz to mobile; U.S. Wi-Fi keeps all of it. Here's how the split works
+  TL;DR: The piece recaps that Europe gave Wi-Fi 5945-6425 MHz, which fits only one 320 MHz channel, and that the EU's Radio Spectrum Policy Group recommended in November 2025 that 540 MHz of upper 6 GHz (6585-7125 MHz) be prioritised for mobile, with 6425-6585 MHz frozen until after WRC-27.
+  Take: Background for the fight we keep coming back to: Ericsson wants upper 6 GHz for first 6G (Dec 13), the Wi-Fi Alliance says it's AI infrastructure (Dec 12). Europe's answer so far: mostly mobile. The U.S. still has all 1,200 MHz for unlicensed.
+  CONFIRM BEFORE AIR: Explainer/recap piece; the ABI figure is as cited by the article.
+* Airtel switches on Starlink satellite-to-phone messaging in Seychelles, its third market
+  Starlink News · 2026-12-12 · energy 2
+  https://starlink-news.com/2026/12/12/airtel-launches-starlink-satellite-to-mobile-in-seychelles/
+  Hook: Starlink's phone-to-satellite texting goes live in Seychelles via Airtel, its third market
+  TL;DR: Airtel Africa commercially launched Starlink satellite-to-mobile service in Seychelles, the third market under its Starlink Mobile tie-up, according to Malawi Voice and Tech Review Africa reports (Dec 11) summarized by Starlink News. Compatible smartphones get SMS and light-data apps such as WhatsApp and maps where there's no terrestrial coverage.
+  Take: Direct-to-cell keeps spreading country by country through carrier deals; this is the T-Satellite model exported. Light data, not broadband: set expectations.
+  CONFIRM BEFORE AIR: Secondary reporting (Starlink News summarizing two African outlets); Airtel's own release wasn't opened.
+
+NETWORKING TECH
+* An 11-hour Azure Storage failure across regions hit IndiGo, MongoDB Atlas, Snowflake and more
+  Network World · 2026-12-14 · energy 4
+  https://www.networkworld.com/article/4260337/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short.html
+  Hook: Azure Storage went down for 11 hours across regions; multi-region didn't save anyone
+  TL;DR: Microsoft's incident report says Azure Storage was unavailable in multiple regions for about 11 hours after its Host Agent (RDAgent), which manages the storage servers, crashed or failed to start between about 17:20 UTC Dec 13 and 04:30 UTC Dec 14; Microsoft found 'indications of memory corruption within the agent.' More than a dozen services were hit, including SQL Database, Cosmos DB, Key Vault…
+  Take: Geographic redundancy doesn't help when every region runs the same buggy software. That's the networking lesson: diversity means different code paths, not just different data centers. Same night as the Meta outage.
+  CONFIRM BEFORE AIR: Microsoft hadn't named the change behind the failure as of the article.
+* Cloudflare will pull its 1.1.1.1 DNS resolver out of Belgium on Jan 2 rather than build in court-ordered blocking
+  BleepingComputer · 2026-12-13 · energy 3
+  https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/
+  Hook: Cloudflare is pulling 1.1.1.1 out of Belgium rather than block sites for sports broadcasters
+  TL;DR: Cloudflare will withdraw its 1.1.1.1 public resolver from Belgium on Jan 2, 2027, after the Commercial Court of Brussels, at the request of DAZN and The 12th Player, ordered it to block copyright-infringing sites, with penalties up to €100,000 per day.
+  Take: DNS is becoming a policy chokepoint. If you hard-code 1.1.1.1 on routers or in apps, think about what happens when a country loses it.
+* IDC: 800GbE hit 47% of data center Ethernet switch revenue in Q3; campus switching up 19% on Wi-Fi 7 refreshes
+  Converge Digest · 2026-12-12 · energy 3
+  https://convergedigest.com/idc-800gbe-data-center-ethernet-switch-market-q3-2026/
+  Hook: IDC: NVIDIA is the top data center switch vendor and 800GbE is nearly half the market
+  TL;DR: IDC's Quarterly Ethernet Switch Tracker shows 800GbE took 47% of data center Ethernet switch revenue in Q3 2026, up from about 41% in Q2. Total Ethernet switch revenue rose 51.4% to $22.3 billion; data center grew 73% to $15.3 billion. NVIDIA led branded data center vendors at 20.3% share ($3.1 billion, up 203.5%), ahead of Arista (18.5%) and Cisco (17.6%).
+  Take: NVIDIA is now the No. 1 data center switch vendor by IDC's count. For Wi-Fi listeners: campus switching growth is partly Wi-Fi 7 pulling multi-gig ports.
+  CONFIRM BEFORE AIR: IDC figures as reported by Converge Digest.
+* UK's CMA blocks Nexfibre's £2B purchase of altnet Netomnia's parent
+  TelecomTV · 2026-12-14 · energy 2
+  https://www.telecomtv.com/content/access-evolution/uk-s-cma-kills-2bn-nexfibre-netomnia-merger-56875/
+  Hook: UK regulator kills a £2B fiber merger to keep altnets independent
+  TL;DR: The Competition and Markets Authority blocked Nexfibre (owned by InfraVia, Telefónica and Liberty Global, the latter two also owning Virgin Media O2) from buying Substantial Group, parent of Netomnia, Brsk and YouFibre.
+  Take: Regulators still want a third fiber builder alive. The U.S. parallel: consolidation in cable and fiber (Cable One, Optimum) with fewer people saying no.
+* Blair Levin: NTIA's SpaceX BEAD deal lets Starlink skip performance penalties and keeps competitors out
+  Light Reading (The Divide podcast) · 2026-12-14 · energy 3
+  https://www.lightreading.com/broadband/the-divide-blair-levin-on-spacex-s-bead-strategy
+  Hook: Blair Levin on the SpaceX BEAD deal: no money, but also no performance penalties and no competitors
+  TL;DR: On Light Reading's The Divide, former FCC chief of staff Blair Levin says NTIA's model agreement letting Starlink serve its BEAD locations without taking grant money also frees it from performance standards and penalties that bind other providers, while keeping competition out.
+  Take: Follow-up to Nebraska's rebid (Dec 12). Free service sounds great until you ask who enforces speed and uptime. Amazon Leo angle worth watching; note Drew's past eero (Amazon) tie if discussing Leo.
+  CONFIRM BEFORE AIR: Opinion from a podcast guest; summary is from Light Reading's episode write-up. Disclose Drew's eero (Amazon) tie if Amazon Leo comes up.
+
+OVERALL TECH
+* Meta's Instagram, Facebook and WhatsApp went down for hours early Monday; Meta blames an internal technical issue
+  BBC News · 2026-12-14 · energy 3
+  https://www.bbc.co.uk/news/articles/ckedq7xpxql7o
+  Hook: Instagram, WhatsApp and Facebook went dark overnight; Meta says internal issue, now fixed
+  TL;DR: Downdetector logged more than 30,000 reports shortly after 05:00 GMT Monday (11 p.m. CT Sunday) as Instagram, Facebook, WhatsApp, Messenger, Meta AI and its Muse agent failed for users in the U.S., India and elsewhere, mostly between about 04:00 and 08:00 GMT.
+  Take: Two big outages in one night (Meta and Azure). Listeners' first instinct is 'my Wi-Fi is broken'; it isn't. Disclosure: Drew worked on OpenWiFi at Meta Connectivity.
+  CONFIRM BEFORE AIR: Cause not disclosed beyond 'technical issue'. Disclosure: Drew worked on OpenWiFi at Meta Connectivity.
+* Microsoft investigating December Windows 11 update install failures (error 0x800f081f)
+  BleepingComputer · 2026-12-14 · energy 2
+  https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/
+  Hook: December's Windows 11 update is failing at 99% for some PCs; Microsoft is investigating
+  TL;DR: Microsoft is investigating reports that KB5135566 and later updates repeatedly fail to install on Windows 11 24H2 and later, sometimes at 99%, with error 0x800f081f. It says the issue can occur on devices that installed an update released on or after Oct 28, 2026 (such as KB5127936).
+  Take: Pairs with the Bluetooth fix: a rough Patch Tuesday month. IT folks, hold a pilot ring.
+* Deloitte tells U.S. employees attackers accessed payroll records, SSNs and bank details in September
+  BleepingComputer · 2026-12-14 · energy 2
+  https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/
+  Hook: Deloitte says hackers got U.S. staff payroll data: SSNs, bank numbers, pay
+  TL;DR: Deloitte's breach letters, sent Friday, say it detected unauthorized access to internal payroll data on Sept 21, 2026. Exposed data includes names, Social Security numbers, birth dates, bank account and routing numbers or corporate card numbers (no expiry or CVV), and compensation. Deloitte says only its U.S.
+  Take: A firm that audits most of the Fortune 500 took nearly three months to notify staff.
+* Ars: bankrupt companies' employee data is being sold for AI training, as Google bids $10M for Spirit Airlines' records
+  Ars Technica · 2026-12-14 · energy 3
+  https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/
+  Hook: Your old job's emails as AI training data: Google bids $10M for bankrupt Spirit's records
+  TL;DR: Ars reports Google offered $10 million for bankrupt Spirit Airlines' corporate data, including workplace emails, messages and personnel records, to train AI models.
+  Take: Your old employer's email server may be someone's training set. Pairs with Deloitte: employee data is the soft target.
+  CONFIRM BEFORE AIR: Ars' account of the proposed sale; check whether the court approved it before saying it closed.
+
+LISTENER & COMMUNITY
+* AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail
+  Waves / TelePost.ai (Buzzsprout) · 2026-12-01 · energy 2
+  https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail
+  Hook: Latest episode: Hidalgo County's free Wi-Fi went dark. Who pays for the long tail?
+  TL;DR: Still the newest episode in the Buzzsprout feed (checked Dec 14, 2026; published Dec 1): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.
+  Take: Callback: the MediaTek story is the long tail too. Routers nobody updates are the same problem as networks nobody budgets for. Listen at thewirelesspodcast.com or YouTube @WirelessNerd.
+
+RUNDOWN
+A. Cold open (1 min): Hook: a router driver bug means your WPA3 password may not keep anyone out.
+B. Lead story (6 min): MediaTek mt_wifi flaws: auth bypass, WPA3 key recovery, no fixed firmware; what listeners should do (update, OpenWrt).
+C. Wireless & Wi-Fi (8 min): Verizon/Samsung ISAC; FCC Wednesday (7 GHz, light licensing); IDC Wi-Fi 7 53% (confirm); Europe upper 6 GHz split.
+D. Networking tech (5 min): Azure 11-hour storage outage; Cloudflare 1.1.1.1 leaves Belgium; IDC 800GbE / NVIDIA No. 1.
+E. Overall tech (4 min): Meta outage (disclose Meta tie); bankruptcy data sales for AI.
+F. Community & close (1 min): AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.
+
+GAPS
+- Analyst watch: nothing new in the Dec 11-14 window. Dean Bubley's newest item is still his Dec 13 Differentiated Connectivity LinkedIn article (covered Dec 13); Dell'Oro's newest releases are Dec 10 (covered); no new Gartner wired/wireless LAN research; nothing new from Adlane Fellah. LinkedIn returned HTTP 999 for Bubley's and Fellah's profiles; Dell'Oro and Gartner company pages loaded.
+- Monday build after a light weekend: no new Wi-Fi Alliance, WBA (beyond member reposts), NTIA or FCC releases dated Dec 12-14 beyond items already covered. Stories run Dec 12-14.
+- No new lead files in /workspace/waves-daily/leads/ since Dec 11; all earlier leads were already used or skipped in the Dec 8-12 packets.
+- Fierce Network, Mobile World Live and Telecompetitor returned 403 to the box; Reuters returned 401 (Meta outage sourced from BBC). Communications Daily is paywalled (preview only).
+
+Links checked 2026-12-14: 23 ok, 1 bot-blocked, 0 dead, 0 unreachable.

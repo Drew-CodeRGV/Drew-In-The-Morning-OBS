@@ -12,9 +12,9 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story | Ericsson shows 6G mobility on 400 MHz of cmWave, and says upper 6 GHz (the U.S. Wi-Fi band) should… / Ericsson · CONFIRM BEFORE AIR |
+| 1 | B | Lead story | Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the… / oss-security (Openwall) · CONFIRM BEFORE AIR |
 | 2 | C | Wireless & Wi-Fi | Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA… / Ars Technica · CONFIRM BEFORE AIR |
-| 3 | D | Networking tech | IEEE approves 802.3dj: 200G-per-lane signaling and 1.6 Terabit Ethernet / Converge Digest |
+| 3 | D | Networking tech | An 11-hour Azure Storage failure across regions hit IndiGo, MongoDB Atlas, Snowflake and more / Network World · CONFIRM BEFORE AIR |
 | 4 | E | Overall tech | Researchers slowed AI attack agents by tempting them with Tetris, Breakout and NetHack / BleepingComputer · CONFIRM BEFORE AIR |
 | 5 | F | Community & close | Community & close / AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd. |
 
