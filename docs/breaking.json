@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T13:21:34+00:00",
+ "generatedAt": "2026-12-15T07:12:02+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 0,
-  "watch": 15,
-  "stories": 122,
-  "new": 118
+  "alert": 2,
+  "watch": 27,
+  "stories": 156,
+  "new": 127
  },
  "feeds": {
   "ok": 15,
@@ -20,6 +20,340 @@
   "US": 10
  },
  "items": [
+  {
+   "id": "efdcc0c4bf0d",
+   "title": "Man sentenced to 35 years for deadly stabbing outside Brownsville funeral home",
+   "url": "https://www.valleycentral.com/news/local-news/man-sentenced-to-35-years-for-deadly-stabbing-outside-brownsville-funeral-home/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/man-sentenced-to-35-years-for-deadly-stabbing-outside-brownsville-funeral-home/"
+    }
+   ],
+   "published": "2026-12-14T19:45:57+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Brownsville",
+    "Harlingen",
+    "stabbing"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 10.3 (11h old)"
+  },
+  {
+   "id": "a5b46ff49b67",
+   "title": "After-school activities canceled at Mercedes elementary school due to partial power outage",
+   "url": "https://www.valleycentral.com/news/local-news/after-school-activities-canceled-at-mercedes-elementary-school-due-to-partial-power-outage/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/after-school-activities-canceled-at-mercedes-elementary-school-due-to-partial-power-outage/"
+    }
+   ],
+   "published": "2026-12-14T17:16:39+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Harlingen",
+    "Mercedes",
+    "power outage"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 8.9 (14h old)"
+  },
+  {
+   "id": "30d2fc867c78",
+   "title": "FBI seeks truck linked to two Valley mosque fires",
+   "url": "https://www.valleycentral.com/news/local-news/fbi-seeks-truck-linked-to-two-valley-mosque-fires/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/fbi-seeks-truck-linked-to-two-valley-mosque-fires/"
+    },
+    {
+     "name": "Texas Border Business",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejFLTnFuZ2NrV0FMNjFvbmlkYVJMSEwzVjZvV3ZGc1VyRFB6c0R4dWkyWmt2dC16eXBxaUJFdGFQd3dQVzhlWkZWaG92eWVPb1VYNEV0TlpoWkZ6UXJMS2Y5eWFkeV9HQmZpTWFNeWpIem9JRUJ3NjZEbmxNZGprRjk0T09xZ3gwUkwtOHpZTnFYdmNxU3BLczdrZ0xZbmxQek1aTS1udEd4ZjRSbjFHTzBzcV8?oc=5"
+    }
+   ],
+   "published": "2026-12-14T20:06:58+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 23,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 23: 2 outlets 12 + recency 10.5 (11h old)"
+  },
+  {
+   "id": "db4f6f227848",
+   "title": "Chilly mornings, lots of sunshine, and a chance of showers",
+   "url": "https://www.valleycentral.com/weather2/chilly-mornings-lots-of-sunshine-and-a-chance-of-showers/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/weather2/chilly-mornings-lots-of-sunshine-and-a-chance-of-showers/"
+    }
+   ],
+   "published": "2026-12-15T03:25:37+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 22,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 22: 1 outlet 6 + recency 16.1 (4h old)"
+  },
+  {
+   "id": "cf28476dc6cf",
+   "title": "Mission and Los Fresnos mayors-elect prepare to take office",
+   "url": "https://www.valleycentral.com/news/local-news/mission-and-los-fresnos-mayors-elect-prepare-to-take-office/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/mission-and-los-fresnos-mayors-elect-prepare-to-take-office/"
+    }
+   ],
+   "published": "2026-12-15T00:47:24+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 20,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Mission",
+    "Pharr",
+    "Rio Grande Valley",
+    "the Valley"
+   ],
+   "why": "Score 20: 1 outlet 6 + recency 13.8 (6h old)"
+  },
+  {
+   "id": "75acc5bccd65",
+   "title": "Brownsville environmental group seeks reversal of air permit for SpaceX data center",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkdURXBMaEZnN3NFemZkdllqcUhfX3lYdEVYQWZ3SG1tUUY5eWJXYS1WUWxjbHdqUi0wMUVkcEVmbVZmQmtjUTdEY0FoVDU3MzRvVmIxMWw3MXh5N1c3R2FYejRUTjViOVBnSzdrZWE3ejJMYUhEMGVWYVVFOHV5X2ZyRkxpRThwZFFlM3hRZTdUVmk0bFZzRVU3NUNUR1ZXY0FsNU1Hdy04M3hMbGl3?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkdURXBMaEZnN3NFemZkdllqcUhfX3lYdEVYQWZ3SG1tUUY5eWJXYS1WUWxjbHdqUi0wMUVkcEVmbVZmQmtjUTdEY0FoVDU3MzRvVmIxMWw3MXh5N1c3R2FYejRUTjViOVBnSzdrZWE3ejJMYUhEMGVWYVVFOHV5X2ZyRkxpRThwZFFlM3hRZTdUVmk0bFZzRVU3NUNUR1ZXY0FsNU1Hdy04M3hMbGl3?oc=5"
+    }
+   ],
+   "published": "2026-12-15T00:35:44+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 20,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Brownsville",
+    "data center",
+    "SpaceX"
+   ],
+   "why": "Score 20: 1 outlet 6 + recency 13.7 (7h old)"
+  },
+  {
+   "id": "546d9a96b1cf",
+   "title": "Newly expanded auto facility opens doors for Rio Grande Valley students",
+   "url": "https://www.valleycentral.com/news/local-news/newly-expanded-auto-facility-opens-doors-for-rio-grande-valley-students/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/newly-expanded-auto-facility-opens-doors-for-rio-grande-valley-students/"
+    }
+   ],
+   "published": "2026-12-14T22:48:48+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 18,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Mercedes",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 18: 1 outlet 6 + recency 12.3 (8h old)"
+  },
+  {
+   "id": "776a256026d4",
+   "title": "In bipartisan letter, Valley lawmakers urge Trump to fight screwworm outbreak",
+   "url": "https://www.valleycentral.com/news/local-news/in-bipartisan-letter-valley-lawmakers-urge-trump-to-fight-screwworm-outbreak/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/in-bipartisan-letter-valley-lawmakers-urge-trump-to-fight-screwworm-outbreak/"
+    }
+   ],
+   "published": "2026-12-14T20:55:17+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 17,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Rio Grande Valley",
+    "screwworm"
+   ],
+   "why": "Score 17: 1 outlet 6 + recency 11 (10h old)"
+  },
+  {
+   "id": "6553dfacb2c5",
+   "title": "Texas lawmakers say screwworm requires urgency Trump had with COVID-19 vaccine",
+   "url": "https://www.borderreport.com/news/trade/texas-lawmakers-say-screwworm-requires-urgency-trump-had-with-covid-19-vaccine/",
+   "source": "Border Report",
+   "sources": [
+    {
+     "name": "Border Report",
+     "url": "https://www.borderreport.com/news/trade/texas-lawmakers-say-screwworm-requires-urgency-trump-had-with-covid-19-vaccine/"
+    }
+   ],
+   "published": "2026-12-14T20:42:59+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 17,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "screwworm"
+   ],
+   "why": "Score 17: 1 outlet 6 + recency 10.9 (10h old)"
+  },
+  {
+   "id": "80a200bfff21",
+   "title": "Bipartisan Texas lawmakers urge Trump to speed up screwworm eradication efforts as cases surge",
+   "url": "https://feeds.texastribune.org/link/16799/17570002/texas-screwworm-eradication-effort",
+   "source": "Texas Tribune",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://feeds.texastribune.org/link/16799/17570002/texas-screwworm-eradication-effort"
+    }
+   ],
+   "published": "2026-12-14T20:14:56+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 17,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "screwworm"
+   ],
+   "why": "Score 17: 1 outlet 6 + recency 10.6 (11h old)"
+  },
+  {
+   "id": "0679a916ddea",
+   "title": "SpaceX eyes Sunday for next Starship flight",
+   "url": "https://www.valleycentral.com/spacex/spacex-eyes-sunday-for-next-starship-flight/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/spacex/spacex-eyes-sunday-for-next-starship-flight/"
+    }
+   ],
+   "published": "2026-12-14T19:19:23+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "SpaceX",
+    "Starbase",
+    "Starship"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 10.1 (12h old)"
+  },
+  {
+   "id": "1e042fb08635",
+   "title": "'Major step forward': New treatment option for Valley patients with drug-resistant epilepsy",
+   "url": "https://www.valleycentral.com/news/local-news/major-step-forward-new-treatment-option-for-valley-patients-with-drug-resistant-epilepsy/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/major-step-forward-new-treatment-option-for-valley-patients-with-drug-resistant-epilepsy/"
+    }
+   ],
+   "published": "2026-12-14T18:30:00+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 9.6 (13h old)"
+  },
+  {
+   "id": "e692c8d17ae6",
+   "title": "SpaceX schedules 16th flight test for Starship at Boca Chica",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmxhWE5ZblNhSGp3Z3dOVy1HajJYSk1fTFBmaVBBZENXbFNSbUZ0TUlQU1pCYzRVeDF1eGhEX2s4TlFVc2ZfV1RobkhIdTRlTjZ4NDZQaWtTbEtCQzdjaEdOSXdFM1RTdzBIZDVIWHRiV3lnSlEwWFlLY2hUMkU5eFRldEFvZERraDZXdDMwbVM?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmxhWE5ZblNhSGp3Z3dOVy1HajJYSk1fTFBmaVBBZENXbFNSbUZ0TUlQU1pCYzRVeDF1eGhEX2s4TlFVc2ZfV1RobkhIdTRlTjZ4NDZQaWtTbEtCQzdjaEdOSXdFM1RTdzBIZDVIWHRiV3lnSlEwWFlLY2hUMkU5eFRldEFvZERraDZXdDMwbVM?oc=5"
+    }
+   ],
+   "published": "2026-12-14T19:28:29+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Boca Chica",
+    "SpaceX",
+    "Starship"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 10.2 (12h old)"
+  },
+  {
+   "id": "1b031960859f",
+   "title": "SpaceX Starbase Supercomputer Site Cleanup: 13,900 Tires Gone",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0l0Z3pyYzZmVzhsbTdUa1B1SkphYUI2WWx2OXFGRE5ic0xyMVVIb2Y4eEtQYVJONW9PdFZHRFlDeVN0T0g4SjVNSWM1cEZKczBwTVRxTWtrd0ttRG0xZ1N1WmxvTWhkdXpGU0tHTy15VlR0TWtDSE51cnhWT3dXR1l1M1JpN0dKRHZJ?oc=5",
+   "source": "Tesla North",
+   "sources": [
+    {
+     "name": "Tesla North",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0l0Z3pyYzZmVzhsbTdUa1B1SkphYUI2WWx2OXFGRE5ic0xyMVVIb2Y4eEtQYVJONW9PdFZHRFlDeVN0T0g4SjVNSWM1cEZKczBwTVRxTWtrd0ttRG0xZ1N1WmxvTWhkdXpGU0tHTy15VlR0TWtDSE51cnhWT3dXR1l1M1JpN0dKRHZJ?oc=5"
+    }
+   ],
+   "published": "2026-12-14T15:00:45+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 7.9 (16h old)"
+  },
   {
    "id": "d36c5daa615a",
    "title": "First Starship Booster Arrives in Florida",
@@ -140,13 +474,13 @@
    "source": "Spaceflight Now (Starbase / SpaceX)",
    "sources": [
     {
-     "name": "Spaceflight Now",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGQ4dkg5U1NxT2RBblZUajdYX21kMDVNTmg3QmloanBOT0hDNGhpSjV0VFBFMlZmUDlkRHRwSXVmS1RzYnZ2bnZQX1pEM0phYld5ZDJpM0kwUllyTGE4UUR3aE41bXBEUk1RaERXTXZib3VpM014MUdPTjRiNzJDUHMxTnEyNTFHY1dxVlNFLVlkQlFlSkZpOERWQk9KRzVPVWtEUWJETkg2ak4tQlZhYVJnTmJ3ZEwt?oc=5"
+     "name": "Spaceflight Now (Starbase / SpaceX)",
+     "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
     }
    ],
-   "published": "2026-12-14T03:29:06+00:00",
+   "published": "2026-12-14T03:15:41+00:00",
    "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 17,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -154,7 +488,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 17: 1 outlet 6 + recency 11.3 (10h old)"
+   "why": "Score 10: 1 outlet 6 + recency 4 (28h old)"
   },
   {
    "id": "df26f4ac68d9",
@@ -169,14 +503,14 @@
    ],
    "published": "2026-12-14T00:54:00+00:00",
    "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 16,
+   "score": 9,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Rio Grande Valley"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 9.7 (12h old)"
+   "why": "Score 9: 1 outlet 6 + recency 3.5 (30h old)"
   },
   {
    "id": "c23369a03b8a",
@@ -191,7 +525,7 @@
    ],
    "published": "2026-12-14T01:15:02+00:00",
    "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 16,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -199,7 +533,7 @@
     "Mission",
     "SpaceX"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 9.9 (12h old)"
+   "why": "Score 10: 1 outlet 6 + recency 3.5 (30h old)"
   },
   {
    "id": "164a0f9923ad",
@@ -257,9 +591,9 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xUWFrMUgzcHd3TGk4aU5yT3pxVmxvbkpSY0FQRTUzOFp2bzBSOEhmQXQ1WnQ4SVNLMXcwSFZyYlF4UWx2eHhhbFY4cDZMaXpSS1Q0d0xENWJSVTRQS2dZcGFoT2hIV1NhcnlXMXZhZ0NTRWFa?oc=5"
     }
    ],
-   "published": "2026-12-13T21:31:10+00:00",
+   "published": "2026-12-14T17:03:31+00:00",
    "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 14,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -267,7 +601,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 8 (16h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.8 (14h old)"
   },
   {
    "id": "5b4644e0d962",
