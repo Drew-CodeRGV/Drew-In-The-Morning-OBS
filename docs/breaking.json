@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15T07:12:02+00:00",
+ "generatedAt": "2026-12-15T13:47:17+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
   "alert": 2,
-  "watch": 27,
-  "stories": 156,
-  "new": 127
+  "watch": 14,
+  "stories": 148,
+  "new": 57
  },
  "feeds": {
   "ok": 15,
@@ -33,7 +33,7 @@
    ],
    "published": "2026-12-14T19:45:57+00:00",
    "firstSeen": "2026-12-15T07:12:02+00:00",
-   "score": 16,
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
@@ -42,7 +42,7 @@
     "Harlingen",
     "stabbing"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 10.3 (11h old)"
+   "why": "Score 13: 1 outlet 6 + recency 7.1 (18h old)"
   },
   {
    "id": "a5b46ff49b67",
@@ -57,7 +57,7 @@
    ],
    "published": "2026-12-14T17:16:39+00:00",
    "firstSeen": "2026-12-15T07:12:02+00:00",
-   "score": 15,
+   "score": 12,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
@@ -66,34 +66,84 @@
     "Mercedes",
     "power outage"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 8.9 (14h old)"
+   "why": "Score 12: 1 outlet 6 + recency 6.1 (21h old)"
   },
   {
-   "id": "30d2fc867c78",
-   "title": "FBI seeks truck linked to two Valley mosque fires",
-   "url": "https://www.valleycentral.com/news/local-news/fbi-seeks-truck-linked-to-two-valley-mosque-fires/",
-   "source": "ValleyCentral (KVEO)",
+   "id": "fcfc9151ca9a",
+   "title": "SpaceX contractor fined over fatal accident at Starbase - San Antonio Express-News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHphNDNvSkdCUnl1WUt0NEtlOFpYU1dfRW1KUzdmVlNNVWZHX2c2V0JyX2xham91eVZHdHFYV3JZOWZaM0hXZ1J2OUdPZEd0T0o1LXFETUVBRDY3aHVNaE40TXQ0c2gxUTFMTVpVVlhFTERKSXFaMzA4elRhdmtNd0o3OVo1VDhodUxsdklZcTAydTRaVGxNR2luTVZXbTgtOWlDWjJiRQ?oc=5",
+   "source": "San Antonio Express-News",
    "sources": [
     {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/fbi-seeks-truck-linked-to-two-valley-mosque-fires/"
-    },
-    {
-     "name": "Texas Border Business",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejFLTnFuZ2NrV0FMNjFvbmlkYVJMSEwzVjZvV3ZGc1VyRFB6c0R4dWkyWmt2dC16eXBxaUJFdGFQd3dQVzhlWkZWaG92eWVPb1VYNEV0TlpoWkZ6UXJMS2Y5eWFkeV9HQmZpTWFNeWpIem9JRUJ3NjZEbmxNZGprRjk0T09xZ3gwUkwtOHpZTnFYdmNxU3BLczdrZ0xZbmxQek1aTS1udEd4ZjRSbjFHTzBzcV8?oc=5"
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHphNDNvSkdCUnl1WUt0NEtlOFpYU1dfRW1KUzdmVlNNVWZHX2c2V0JyX2xham91eVZHdHFYV3JZOWZaM0hXZ1J2OUdPZEd0T0o1LXFETUVBRDY3aHVNaE40TXQ0c2gxUTFMTVpVVlhFTERKSXFaMzA4elRhdmtNd0o3OVo1VDhodUxsdklZcTAydTRaVGxNR2luTVZXbTgtOWlDWjJiRQ?oc=5"
     }
    ],
-   "published": "2026-12-14T20:06:58+00:00",
-   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "published": "2026-12-15T13:07:30+00:00",
+   "firstSeen": "2026-12-15T13:47:17+00:00",
+   "score": 25,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 25: 1 outlet 6 + recency 19.2 (1h old)"
+  },
+  {
+   "id": "48b9919d74c1",
+   "title": "Laredo lawmaker urges Trump to speed up Edinburg screwworm facility",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWo3dGRIYVlXWlIyM21SN3RMdE96VUtrM0JRX2JDLWl5emtxbEdfeG41UnNtVHZXazE2aHVMX3ZPcnBJNHRHV1hRSHBuUTFBU2VVOHI5RkYzYk9GY01mZGxfNkl2aldseW4zeldSenYteHlqTW1Ockg3ckZfVU5zdFV0aFM5cUZMQmlmS05oQXVMaTN0c0Qwak9zOGIxemJ4c1JFbk9nQ2Frb05vUlV0Rw?oc=5",
+   "source": "Rio Grande Guardian",
+   "sources": [
+    {
+     "name": "Rio Grande Guardian",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWo3dGRIYVlXWlIyM21SN3RMdE96VUtrM0JRX2JDLWl5emtxbEdfeG41UnNtVHZXazE2aHVMX3ZPcnBJNHRHV1hRSHBuUTFBU2VVOHI5RkYzYk9GY01mZGxfNkl2aldseW4zeldSenYteHlqTW1Ockg3ckZfVU5zdFV0aFM5cUZMQmlmS05oQXVMaTN0c0Qwak9zOGIxemJ4c1JFbk9nQ2Frb05vUlV0Rw?oc=5"
+    }
+   ],
+   "published": "2026-12-15T10:46:00+00:00",
+   "firstSeen": "2026-12-15T13:47:17+00:00",
    "score": 23,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
-    "Harlingen",
-    "Rio Grande Valley"
+    "Edinburg",
+    "screwworm"
    ],
-   "why": "Score 23: 2 outlets 12 + recency 10.5 (11h old)"
+   "why": "Score 23: 1 outlet 6 + recency 16.8 (3h old)"
+  },
+  {
+   "id": "68b9ffa3e44a",
+   "title": "FBI searches for truck seen near both Weslaco, Edinburg Islamic center fires",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDFNZ1lram9KMGxKMEJSam96b1Bzd19FZ1ZWbVJVYWE4V01SdElTaTM3bldJSUxoVUh6MS0tWUlwb1d0OTJwOHJQWngwelJKSEJDMkxxT3h0clBhOENDbks4aXhjT0pEZnpoVHVmdTFlQkI5V2t4YzhyY0tVUVVlNV82SEU1TWo1R1EwZk9hQW5od1hSVUZVRDNFUlJwZzNJOC1xaQ?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDFNZ1lram9KMGxKMEJSam96b1Bzd19FZ1ZWbVJVYWE4V01SdElTaTM3bldJSUxoVUh6MS0tWUlwb1d0OTJwOHJQWngwelJKSEJDMkxxT3h0clBhOENDbks4aXhjT0pEZnpoVHVmdTFlQkI5V2t4YzhyY0tVUVVlNV82SEU1TWo1R1EwZk9hQW5od1hSVUZVRDNFUlJwZzNJOC1xaQ?oc=5"
+    },
+    {
+     "name": "MyRGV.com",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEhySkxvWkt4SzJMMXhTdHZKNjVsVUc2RFh1dXFGZXc3Mzc5RGtLYUJNLWNtcFRMck1xV1pwOUFxeE8zenF2SjNmTzlkZXU0QWR1bk9pTXh6cS1VSlhycGk2WGFaaHFJbW5kSWpobjNoUXcxbWo4eDZzQkEtZExURlNmX1BWemZjNWZrVU9DY29lQVlJa2Q1RWpFMzI?oc=5"
+    },
+    {
+     "name": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV0tiUHFfZHcxdnF1RUdrVzZGYzQ3MHJFNW5vSmdjbi1OaTN0Q3RaX21KMS04amkyMVFrUFNrTEF3MFo1UXp4bVlkZVN6cjZzdlNnaGZiT05Edk10ckRtRTF2MXFwS2RQd0g1amhWYnA0TGFQUGhCd2NUa0N1YnYxQTJhNWJNN2FlMS02MFhHRzZ2WFc4Sjd1TExCTlRMeVFxMUFmRk1n?oc=5"
+    }
+   ],
+   "published": "2026-12-15T00:51:00+00:00",
+   "firstSeen": "2026-12-15T07:12:02+00:00",
+   "score": 27,
+   "label": "Trending",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Edinburg",
+    "Weslaco"
+   ],
+   "why": "Score 27: 3 outlets 18 + recency 9.5 (13h old)"
   },
   {
    "id": "db4f6f227848",
@@ -108,7 +158,7 @@
    ],
    "published": "2026-12-15T03:25:37+00:00",
    "firstSeen": "2026-12-15T07:12:02+00:00",
-   "score": 22,
+   "score": 17,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -116,7 +166,7 @@
     "Harlingen",
     "Rio Grande Valley"
    ],
-   "why": "Score 22: 1 outlet 6 + recency 16.1 (4h old)"
+   "why": "Score 17: 1 outlet 6 + recency 11 (10h old)"
   },
   {
    "id": "cf28476dc6cf",
@@ -131,7 +181,7 @@
    ],
    "published": "2026-12-15T00:47:24+00:00",
    "firstSeen": "2026-12-15T07:12:02+00:00",
-   "score": 20,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -141,7 +191,7 @@
     "Rio Grande Valley",
     "the Valley"
    ],
-   "why": "Score 20: 1 outlet 6 + recency 13.8 (6h old)"
+   "why": "Score 15: 1 outlet 6 + recency 9.4 (13h old)"
   },
   {
    "id": "75acc5bccd65",
@@ -154,9 +204,9 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkdURXBMaEZnN3NFemZkdllqcUhfX3lYdEVYQWZ3SG1tUUY5eWJXYS1WUWxjbHdqUi0wMUVkcEVmbVZmQmtjUTdEY0FoVDU3MzRvVmIxMWw3MXh5N1c3R2FYejRUTjViOVBnSzdrZWE3ejJMYUhEMGVWYVVFOHV5X2ZyRkxpRThwZFFlM3hRZTdUVmk0bFZzRVU3NUNUR1ZXY0FsNU1Hdy04M3hMbGl3?oc=5"
     }
    ],
-   "published": "2026-12-15T00:35:44+00:00",
+   "published": "2026-12-15T00:43:17+00:00",
    "firstSeen": "2026-12-15T07:12:02+00:00",
-   "score": 20,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -165,7 +215,7 @@
     "data center",
     "SpaceX"
    ],
-   "why": "Score 20: 1 outlet 6 + recency 13.7 (7h old)"
+   "why": "Score 15: 1 outlet 6 + recency 9.4 (13h old)"
   },
   {
    "id": "546d9a96b1cf",
@@ -180,7 +230,7 @@
    ],
    "published": "2026-12-14T22:48:48+00:00",
    "firstSeen": "2026-12-15T07:12:02+00:00",
-   "score": 18,
+   "score": 14,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -189,7 +239,7 @@
     "Mercedes",
     "Rio Grande Valley"
    ],
-   "why": "Score 18: 1 outlet 6 + recency 12.3 (8h old)"
+   "why": "Score 14: 1 outlet 6 + recency 8.4 (15h old)"
   },
   {
    "id": "776a256026d4",
@@ -204,7 +254,7 @@
    ],
    "published": "2026-12-14T20:55:17+00:00",
    "firstSeen": "2026-12-15T07:12:02+00:00",
-   "score": 17,
+   "score": 14,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -213,7 +263,7 @@
     "Rio Grande Valley",
     "screwworm"
    ],
-   "why": "Score 17: 1 outlet 6 + recency 11 (10h old)"
+   "why": "Score 14: 1 outlet 6 + recency 7.5 (17h old)"
   },
   {
    "id": "6553dfacb2c5",
@@ -228,14 +278,14 @@
    ],
    "published": "2026-12-14T20:42:59+00:00",
    "firstSeen": "2026-12-15T07:12:02+00:00",
-   "score": 17,
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "screwworm"
    ],
-   "why": "Score 17: 1 outlet 6 + recency 10.9 (10h old)"
+   "why": "Score 13: 1 outlet 6 + recency 7.5 (17h old)"
   },
   {
    "id": "80a200bfff21",
@@ -250,14 +300,14 @@
    ],
    "published": "2026-12-14T20:14:56+00:00",
    "firstSeen": "2026-12-15T07:12:02+00:00",
-   "score": 17,
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "screwworm"
    ],
-   "why": "Score 17: 1 outlet 6 + recency 10.6 (11h old)"
+   "why": "Score 13: 1 outlet 6 + recency 7.3 (18h old)"
   },
   {
    "id": "0679a916ddea",
@@ -272,7 +322,7 @@
    ],
    "published": "2026-12-14T19:19:23+00:00",
    "firstSeen": "2026-12-15T07:12:02+00:00",
-   "score": 16,
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -282,7 +332,7 @@
     "Starbase",
     "Starship"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 10.1 (12h old)"
+   "why": "Score 13: 1 outlet 6 + recency 6.9 (18h old)"
   },
   {
    "id": "1e042fb08635",
@@ -297,7 +347,7 @@
    ],
    "published": "2026-12-14T18:30:00+00:00",
    "firstSeen": "2026-12-15T07:12:02+00:00",
-   "score": 16,
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -305,7 +355,7 @@
     "Harlingen",
     "Rio Grande Valley"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 9.6 (13h old)"
+   "why": "Score 13: 1 outlet 6 + recency 6.6 (19h old)"
   },
   {
    "id": "e692c8d17ae6",
@@ -318,9 +368,9 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmxhWE5ZblNhSGp3Z3dOVy1HajJYSk1fTFBmaVBBZENXbFNSbUZ0TUlQU1pCYzRVeDF1eGhEX2s4TlFVc2ZfV1RobkhIdTRlTjZ4NDZQaWtTbEtCQzdjaEdOSXdFM1RTdzBIZDVIWHRiV3lnSlEwWFlLY2hUMkU5eFRldEFvZERraDZXdDMwbVM?oc=5"
     }
    ],
-   "published": "2026-12-14T19:28:29+00:00",
+   "published": "2026-12-14T19:28:45+00:00",
    "firstSeen": "2026-12-15T07:12:02+00:00",
-   "score": 16,
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -329,7 +379,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 10.2 (12h old)"
+   "why": "Score 13: 1 outlet 6 + recency 6.9 (18h old)"
   },
   {
    "id": "1b031960859f",
@@ -353,347 +403,6 @@
     "Starbase"
    ],
    "why": "Score 14: 1 outlet 6 + recency 7.9 (16h old)"
-  },
-  {
-   "id": "d36c5daa615a",
-   "title": "First Starship Booster Arrives in Florida",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LNVJFRk1MS0FXSU1VZjlpQ0NaN2lGejdXS3NpMkpqRzFRenY3aEJObjUweG1JYzFUcTY0azYtX1Ftd1NWQmhWb09VZllZcWJ2ZTdtNWR2RGdVSVluVl8ySnBTM2JCbVU?oc=5",
-   "source": "KeepTrack",
-   "sources": [
-    {
-     "name": "KeepTrack",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LNVJFRk1MS0FXSU1VZjlpQ0NaN2lGejdXS3NpMkpqRzFRenY3aEJObjUweG1JYzFUcTY0azYtX1Ftd1NWQmhWb09VZllZcWJ2ZTdtNWR2RGdVSVluVl8ySnBTM2JCbVU?oc=5"
-    }
-   ],
-   "published": "2026-12-14T09:02:23+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 22,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Starship"
-   ],
-   "why": "Score 22: 1 outlet 6 + recency 15.6 (4h old)"
-  },
-  {
-   "id": "9f40aa708e14",
-   "title": "SpaceX Starship Flight 16 delayed? FAA’s notice to airmen hints at new possible launch date",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkNCMVZkaU5SZlY2ZmhDRk91UnlHQlpZV1NBc0dWMllYXzRvZXd1VEJFemMyMWtkQ2FUTFhYZXRkTEpWd1hwd0lGOE11ZmZtQnJyTlZ4YXpZUFpRbk5hbHhjWnNBZFFLQ05hSjFoWFhhNXV5VkJjMmJHenVneGdoMVFZMzlNaDd3WXV0N09LcWltOTZKMWFkdFllSGdVVFB0SnNPRjdodThwN0FocUU0Mw?oc=5",
-   "source": "Starlust.org",
-   "sources": [
-    {
-     "name": "Starlust.org",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkNCMVZkaU5SZlY2ZmhDRk91UnlHQlpZV1NBc0dWMllYXzRvZXd1VEJFemMyMWtkQ2FUTFhYZXRkTEpWd1hwd0lGOE11ZmZtQnJyTlZ4YXpZUFpRbk5hbHhjWnNBZFFLQ05hSjFoWFhhNXV5VkJjMmJHenVneGdoMVFZMzlNaDd3WXV0N09LcWltOTZKMWFkdFllSGdVVFB0SnNPRjdodThwN0FocUU0Mw?oc=5"
-    }
-   ],
-   "published": "2026-12-14T06:37:31+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 20,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 20: 1 outlet 6 + recency 13.6 (7h old)"
-  },
-  {
-   "id": "ef9c6b97b0a3",
-   "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
-   "source": "Reuters",
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5"
-    }
-   ],
-   "published": "2026-12-14T06:47:39+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 20,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center"
-   ],
-   "why": "Score 20: 1 outlet 6 + recency 13.7 (7h old)"
-  },
-  {
-   "id": "c167be43ef42",
-   "title": "‘Make yourself at home’: NASA chief welcomes SpaceX Starship Flight 17 Booster at Kennedy Space Center",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmxqajNJaXZaa1hjMTdEelhmMl8taXJrWFNVMVFrYy1xZjhTN2VQWE5XN05Jc1Vnc010ZnVEYmdfQ1BJTm1tbnNFZzJVUHNHdzNCMXUxN1hjVWNiNUtaekVXcGViTlRKUlVxQlpiSElsd0hSZlcyQ244Sk91SWo4aEdXNGpDd0RBTTNjclNTZ3ZRRlZUTVFia1ZLMXhOZFpMRHNN?oc=5",
-   "source": "Starlust.org",
-   "sources": [
-    {
-     "name": "Starlust.org",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmxqajNJaXZaa1hjMTdEelhmMl8taXJrWFNVMVFrYy1xZjhTN2VQWE5XN05Jc1Vnc010ZnVEYmdfQ1BJTm1tbnNFZzJVUHNHdzNCMXUxN1hjVWNiNUtaekVXcGViTlRKUlVxQlpiSElsd0hSZlcyQ244Sk91SWo4aEdXNGpDd0RBTTNjclNTZ3ZRRlZUTVFia1ZLMXhOZFpMRHNN?oc=5"
-    }
-   ],
-   "published": "2026-12-14T06:12:09+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 19,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 19: 1 outlet 6 + recency 13.2 (7h old)"
-  },
-  {
-   "id": "cc9f68f9ab0b",
-   "title": "S&P 500 Stock in Focus: Bloom Energy (NYSE:BE) Rallies on a SpaceX Starbase Filing",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaVNOZlZ0MldhdWFsWFd2R1d0aU5VQ0FVb01hZW5mdTVUR1A0SmlTbllJLWVMOTdfNEVjNHNyemFaNFdIZjVicFNJYWdnd1RkYWI2SnRaU0NpN0NnUHFaTWc3WVhWaHE1OVJVdHBfQ21lWVNnRUxGUUJaRjMyR2JJZHRqVS1MMUUtX3lUWmVnZTQ1T1JfN3pKNXRZRmtCbDhoMkk1WGxyZGx5dkc5UHJzY0FsUklidGJEWmRN?oc=5",
-   "source": "Kalkine Media",
-   "sources": [
-    {
-     "name": "Kalkine Media",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaVNOZlZ0MldhdWFsWFd2R1d0aU5VQ0FVb01hZW5mdTVUR1A0SmlTbllJLWVMOTdfNEVjNHNyemFaNFdIZjVicFNJYWdnd1RkYWI2SnRaU0NpN0NnUHFaTWc3WVhWaHE1OVJVdHBfQ21lWVNnRUxGUUJaRjMyR2JJZHRqVS1MMUUtX3lUWmVnZTQ1T1JfN3pKNXRZRmtCbDhoMkk1WGxyZGx5dkc5UHJzY0FsUklidGJEWmRN?oc=5"
-    }
-   ],
-   "published": "2026-12-14T05:17:00+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 19,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starbase"
-   ],
-   "why": "Score 19: 1 outlet 6 + recency 12.5 (8h old)"
-  },
-  {
-   "id": "2b7b33d525ac",
-   "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-   "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-   "source": "Spaceflight Now (Starbase / SpaceX)",
-   "sources": [
-    {
-     "name": "Spaceflight Now (Starbase / SpaceX)",
-     "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
-    }
-   ],
-   "published": "2026-12-14T03:15:41+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 10,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 10: 1 outlet 6 + recency 4 (28h old)"
-  },
-  {
-   "id": "df26f4ac68d9",
-   "title": "Aggressive cold front dropping Valley daytime highs by nearly 30 degrees",
-   "url": "https://www.valleycentral.com/news/local-news/aggressive-cold-front-dropping-valley-daytime-highs-by-nearly-30-degrees/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/aggressive-cold-front-dropping-valley-daytime-highs-by-nearly-30-degrees/"
-    }
-   ],
-   "published": "2026-12-14T00:54:00+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Rio Grande Valley"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 3.5 (30h old)"
-  },
-  {
-   "id": "c23369a03b8a",
-   "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-   "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-   "source": "Spaceflight Now (Starbase / SpaceX)",
-   "sources": [
-    {
-     "name": "Spaceflight Now (Starbase / SpaceX)",
-     "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
-    }
-   ],
-   "published": "2026-12-14T01:15:02+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 10,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Mission",
-    "SpaceX"
-   ],
-   "why": "Score 10: 1 outlet 6 + recency 3.5 (30h old)"
-  },
-  {
-   "id": "164a0f9923ad",
-   "title": "SpaceX's Space-Grade LNG Demand Emerges at 16% of US Export Volume",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEMUktc24zRVRYNC1RUTFvUmF6SFpmeS1rbTROUi1mazZiM2w4aTUzOXpJUzYwaEtNcXFhWWJiamJkd1VtelpvT1Ruc3RIYTdBM3E4UTZ1Mi1Hdm9oX19SMDhwN1A5dURFSnhFZW5aWDhmS3lWSUE?oc=5",
-   "source": "BigGo Finance",
-   "sources": [
-    {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEMUktc24zRVRYNC1RUTFvUmF6SFpmeS1rbTROUi1mazZiM2w4aTUzOXpJUzYwaEtNcXFhWWJiamJkd1VtelpvT1Ruc3RIYTdBM3E4UTZ1Mi1Hdm9oX19SMDhwN1A5dURFSnhFZW5aWDhmS3lWSUE?oc=5"
-    }
-   ],
-   "published": "2026-12-13T23:25:00+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 15,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 15: 1 outlet 6 + recency 8.9 (14h old)"
-  },
-  {
-   "id": "ecb44f9584fc",
-   "title": "Polymarket reports SpaceX private space station plan for 2027 alongside Starship Florida chatter",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBBZXQxOU96ZkE1X1VNUm9mN2dJNEpNbDVhTFp4M1ZDOHBGWFJ3b2VfWndkbGlVX2dhODRTcTlWa29ESzRN?oc=5",
-   "source": "Digg",
-   "sources": [
-    {
-     "name": "Digg",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBBZXQxOU96ZkE1X1VNUm9mN2dJNEpNbDVhTFp4M1ZDOHBGWFJ3b2VfWndkbGlVX2dhODRTcTlWa29ESzRN?oc=5"
-    }
-   ],
-   "published": "2026-12-14T00:04:03+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 15,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 15: 1 outlet 6 + recency 9.3 (13h old)"
-  },
-  {
-   "id": "05a375f58354",
-   "title": "Tesla Roadster Makes A Surprise Appearance At SpaceX Starbase",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xUWFrMUgzcHd3TGk4aU5yT3pxVmxvbkpSY0FQRTUzOFp2bzBSOEhmQXQ1WnQ4SVNLMXcwSFZyYlF4UWx2eHhhbFY4cDZMaXpSS1Q0d0xENWJSVTRQS2dZcGFoT2hIV1NhcnlXMXZhZ0NTRWFa?oc=5",
-   "source": "Motor1.com",
-   "sources": [
-    {
-     "name": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xUWFrMUgzcHd3TGk4aU5yT3pxVmxvbkpSY0FQRTUzOFp2bzBSOEhmQXQ1WnQ4SVNLMXcwSFZyYlF4UWx2eHhhbFY4cDZMaXpSS1Q0d0xENWJSVTRQS2dZcGFoT2hIV1NhcnlXMXZhZ0NTRWFa?oc=5"
-    }
-   ],
-   "published": "2026-12-14T17:03:31+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 15,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starbase"
-   ],
-   "why": "Score 15: 1 outlet 6 + recency 8.8 (14h old)"
-  },
-  {
-   "id": "5b4644e0d962",
-   "title": "UTRGV Graduates First Human Genetics PhD Class in Edinburg",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYUU0TEZuYXZ3Yzh4TGZMdmdUcGc0WGY5ZGc1c2w4dVpPQnIzT0lmazF0VUtIX1poY0NBVml0ZGNiMEQyb2U4cGJ4dGJqRWZkNXh2dEF0Q3VlYUt1bnV5Q09yRXhtdjRyTllwYzgtVDhjT1dReHluUmc0S2owM1FMRDRvWFlpdW40c3llNzZsSUp5MUMxb2RLN2N5NFk?oc=5",
-   "source": "Hoodline",
-   "sources": [
-    {
-     "name": "Hoodline",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYUU0TEZuYXZ3Yzh4TGZMdmdUcGc0WGY5ZGc1c2w4dVpPQnIzT0lmazF0VUtIX1poY0NBVml0ZGNiMEQyb2U4cGJ4dGJqRWZkNXh2dEF0Q3VlYUt1bnV5Q09yRXhtdjRyTllwYzgtVDhjT1dReHluUmc0S2owM1FMRDRvWFlpdW40c3llNzZsSUp5MUMxb2RLN2N5NFk?oc=5"
-    }
-   ],
-   "published": "2026-12-13T15:03:54+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Edinburg",
-    "UTRGV"
-   ],
-   "why": "Score 12: 1 outlet 6 + recency 5.5 (22h old)"
-  },
-  {
-   "id": "2e5b9da911c0",
-   "title": "SpaceX Completes Booster 23 Static Fire as First Florida Booster Arrives",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMWtyZDUtVng1WEFvTm1scS1vWF9FWWkwanR0Z2thTnlYS295TDB4WVBsWllLdC1lVFJJNlhLUkJRTUVuYTZCQS1sMkdacW8yNF9aWTFmc2ppcEtieDVSdTBfSmE1SVhHWnJwRlFLR2dySkNkczE0dFFpSWxFeXpBRllMMFd3aTNRS2ZWaGNYOWVFUVVS?oc=5",
-   "source": "Drive Tesla Canada",
-   "sources": [
-    {
-     "name": "Drive Tesla Canada",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMWtyZDUtVng1WEFvTm1scS1vWF9FWWkwanR0Z2thTnlYS295TDB4WVBsWllLdC1lVFJJNlhLUkJRTUVuYTZCQS1sMkdacW8yNF9aWTFmc2ppcEtieDVSdTBfSmE1SVhHWnJwRlFLR2dySkNkczE0dFFpSWxFeXpBRllMMFd3aTNRS2ZWaGNYOWVFUVVS?oc=5"
-    }
-   ],
-   "published": "2026-12-13T16:46:15+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "fire",
-    "SpaceX"
-   ],
-   "why": "Score 12: 1 outlet 6 + recency 6.1 (21h old)"
-  },
-  {
-   "id": "bf9ae6c3aaa0",
-   "title": "Texas’ potential Boca Chica park sale to SpaceX advances despite Gina Hinojosa’s request for pause - Denton Record-Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZnB3WFYyRjMtVmlvQ3RxaU9GaVZvMFFocUlqOUhZazNGd056RUE5dVRIUV9wbEdZTkxpVmlUdmZoeGVGckZQVkZ0V21ERm04TXVDd1p6TXJVSTJMeEVQMUY4REtheG9PaV9oU2dlSU9mNGNDc1FYa05ldTdBUXVyUS1CQTY0ZDFhWDZDYWFTTmh5dUpKNkFUclBKYWVQWi1RbnRjREdrakFRSnI1TzdmWTh0YU90Y2dLNlRTTDlDSXBuWGdYdWx4bGpsWlFHUjN5c2VfTVVXQUZ2MkNLZGtnRDJuc1BNVnIzbXlhbDM3Vk5fZ2ZsdzZkWG9pSmNPLTRPOEFr?oc=5",
-   "source": "Denton Record-Chronicle",
-   "sources": [
-    {
-     "name": "Denton Record-Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZnB3WFYyRjMtVmlvQ3RxaU9GaVZvMFFocUlqOUhZazNGd056RUE5dVRIUV9wbEdZTkxpVmlUdmZoeGVGckZQVkZ0V21ERm04TXVDd1p6TXJVSTJMeEVQMUY4REtheG9PaV9oU2dlSU9mNGNDc1FYa05ldTdBUXVyUS1CQTY0ZDFhWDZDYWFTTmh5dUpKNkFUclBKYWVQWi1RbnRjREdrakFRSnI1TzdmWTh0YU90Y2dLNlRTTDlDSXBuWGdYdWx4bGpsWlFHUjN5c2VfTVVXQUZ2MkNLZGtnRDJuc1BNVnIzbXlhbDM3Vk5fZ2ZsdzZkWG9pSmNPLTRPOEFr?oc=5"
-    }
-   ],
-   "published": "2026-12-13T14:02:00+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 11,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Boca Chica",
-    "SpaceX"
-   ],
-   "why": "Score 11: 1 outlet 6 + recency 5.2 (23h old)"
-  },
-  {
-   "id": "d2c91e7f572e",
-   "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-   "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-   "source": "Spaceflight Now (Starbase / SpaceX)",
-   "sources": [
-    {
-     "name": "Spaceflight Now (Starbase / SpaceX)",
-     "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/"
-    }
-   ],
-   "published": "2026-12-13T12:59:40+00:00",
-   "firstSeen": "2026-12-14T13:21:34+00:00",
-   "score": 11,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 11: 1 outlet 6 + recency 4.9 (24h old)"
   }
  ]
 }
