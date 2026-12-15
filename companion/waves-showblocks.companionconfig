@@ -255,7 +255,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_headline",
-                      "value": "Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026"
+                      "value": "FCC ID at the point of sale: Amazon, Temu, AliExpress and other marketplaces must show a valid FCC\u2026"
                     },
                     "delay": 0
                   },
@@ -265,7 +265,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_chyron",
-                      "value": "Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026\noss-security (Openwall) \u00b7 CONFIRM BEFORE AIR"
+                      "value": "FCC ID at the point of sale: Amazon, Temu, AliExpress and other marketplaces must show a valid FCC\u2026\nThe Verge \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 0
                   },
@@ -285,7 +285,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Chyron",
-                      "text": "Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026\noss-security (Openwall) \u00b7 CONFIRM BEFORE AIR"
+                      "text": "FCC ID at the point of sale: Amazon, Temu, AliExpress and other marketplaces must show a valid FCC\u2026\nThe Verge \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 10
                   },
@@ -295,7 +295,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Headline",
-                      "text": "Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026"
+                      "text": "FCC ID at the point of sale: Amazon, Temu, AliExpress and other marketplaces must show a valid FCC\u2026"
                     },
                     "delay": 10
                   },
@@ -421,7 +421,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_headline",
-                      "value": "Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA\u2026"
+                      "value": "Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026"
                     },
                     "delay": 0
                   },
@@ -431,7 +431,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_chyron",
-                      "value": "Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA\u2026\nArs Technica \u00b7 CONFIRM BEFORE AIR"
+                      "value": "Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026\noss-security (Openwall) \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 0
                   },
@@ -451,7 +451,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Chyron",
-                      "text": "Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA\u2026\nArs Technica \u00b7 CONFIRM BEFORE AIR"
+                      "text": "Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026\noss-security (Openwall) \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 10
                   },
@@ -461,7 +461,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Headline",
-                      "text": "Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA\u2026"
+                      "text": "Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026"
                     },
                     "delay": 10
                   },
@@ -1200,7 +1200,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_headline",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026\" : ($(internal:custom_waves_block_index) == 2 ? \"Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA\u2026\" : ($(internal:custom_waves_block_index) == 3 ? \"An 11-hour Azure Storage failure across regions hit IndiGo, MongoDB Atlas, Snowflake and more\" : ($(internal:custom_waves_block_index) == 4 ? \"Researchers slowed AI attack agents by tempting them with Tetris, Breakout and NetHack\" : \"Community & close\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"FCC ID at the point of sale: Amazon, Temu, AliExpress and other marketplaces must show a valid FCC\u2026\" : ($(internal:custom_waves_block_index) == 2 ? \"Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026\" : ($(internal:custom_waves_block_index) == 3 ? \"An 11-hour Azure Storage failure across regions hit IndiGo, MongoDB Atlas, Snowflake and more\" : ($(internal:custom_waves_block_index) == 4 ? \"Researchers slowed AI attack agents by tempting them with Tetris, Breakout and NetHack\" : \"Community & close\")))))"
                     },
                     "delay": 30
                   },
@@ -1210,7 +1210,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_chyron",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026\\noss-security (Openwall) \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA\u2026\\nArs Technica \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"An 11-hour Azure Storage failure across regions hit IndiGo, MongoDB Atlas, Snowflake and more\\nNetwork World \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Researchers slowed AI attack agents by tempting them with Tetris, Breakout and NetHack\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"Community & close\\nAI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"FCC ID at the point of sale: Amazon, Temu, AliExpress and other marketplaces must show a valid FCC\u2026\\nThe Verge \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026\\noss-security (Openwall) \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"An 11-hour Azure Storage failure across regions hit IndiGo, MongoDB Atlas, Snowflake and more\\nNetwork World \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Researchers slowed AI attack agents by tempting them with Tetris, Breakout and NetHack\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"Community & close\\nAI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.\")))))"
                     },
                     "delay": 30
                   },
@@ -1350,7 +1350,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_headline",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026\" : ($(internal:custom_waves_block_index) == 2 ? \"Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA\u2026\" : ($(internal:custom_waves_block_index) == 3 ? \"An 11-hour Azure Storage failure across regions hit IndiGo, MongoDB Atlas, Snowflake and more\" : ($(internal:custom_waves_block_index) == 4 ? \"Researchers slowed AI attack agents by tempting them with Tetris, Breakout and NetHack\" : \"Community & close\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"FCC ID at the point of sale: Amazon, Temu, AliExpress and other marketplaces must show a valid FCC\u2026\" : ($(internal:custom_waves_block_index) == 2 ? \"Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026\" : ($(internal:custom_waves_block_index) == 3 ? \"An 11-hour Azure Storage failure across regions hit IndiGo, MongoDB Atlas, Snowflake and more\" : ($(internal:custom_waves_block_index) == 4 ? \"Researchers slowed AI attack agents by tempting them with Tetris, Breakout and NetHack\" : \"Community & close\")))))"
                     },
                     "delay": 30
                   },
@@ -1360,7 +1360,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_chyron",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026\\noss-security (Openwall) \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"Volunteers' $160 Remote ID receivers map the delivery-drone boom, and DFW is the hotspot as FAA\u2026\\nArs Technica \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"An 11-hour Azure Storage failure across regions hit IndiGo, MongoDB Atlas, Snowflake and more\\nNetwork World \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Researchers slowed AI attack agents by tempting them with Tetris, Breakout and NetHack\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"Community & close\\nAI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"FCC ID at the point of sale: Amazon, Temu, AliExpress and other marketplaces must show a valid FCC\u2026\\nThe Verge \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the\u2026\\noss-security (Openwall) \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 3 ? \"An 11-hour Azure Storage failure across regions hit IndiGo, MongoDB Atlas, Snowflake and more\\nNetwork World \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 4 ? \"Researchers slowed AI attack agents by tempting them with Tetris, Breakout and NetHack\\nBleepingComputer \u00b7 CONFIRM BEFORE AIR\" : \"Community & close\\nAI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.\")))))"
                     },
                     "delay": 30
                   },

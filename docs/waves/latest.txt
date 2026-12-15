@@ -1,163 +1,169 @@
-Waves: Daily tech briefing, Monday, December 14, 2026
-=====================================================
+Waves: Daily tech briefing, Tuesday, December 15, 2026
+======================================================
 Dashboard: https://ros.drewinthemorning.com/waves/
 
 LEAD WITH THIS
-* Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the password, recover WPA3 keys in ~10 seconds
-  oss-security (Openwall) · 2026-12-12 · energy 5
-  https://www.openwall.com/lists/oss-security/2026/12/12/5
-  Hook: MediaTek router driver flaws let attackers join WPA3 networks with no password; no fixed firmware yet
-  TL;DR: Researcher Mohammed al-Ramadany posted eight over-the-air flaws in mt_wifi, MediaTek's proprietary access-point driver, to the oss-security list on Dec 12, without prior coordination with MediaTek.
-  Take: This is the Wi-Fi story of the week: WPA3 is only as good as the code implementing it. mt_wifi runs authentication, SAE and the 4-way handshake inside the kernel instead of hostapd, and that's where it falls over. Practical advice for listeners: update router firmware as soon as your vendor ships a fix, consider OpenWrt where supported, and don't assume 'WPA3' means safe. Notebookcheck notes the Wi-Fi 7 routers he checked use hostapd, so the worst bugs likely don't apply there, and only one router was tested on hardware.
-  CONFIRM BEFORE AIR: Uncoordinated disclosure by one researcher, tested on one router (GL.iNet GL-MT6000); some effects inferred from code. Exact affected models per vendor aren't listed, and no MediaTek or vendor statement was found as of Dec 14 morning (Notebookcheck asked MediaTek and GL.iNet for comment). Don't name specific consumer models as vulnerable on air.
+* FCC ID at the point of sale: Amazon, Temu, AliExpress and other marketplaces must show a valid FCC ID for new radio gadgets by June 1, 2027
+  The Verge · 2026-12-14 · energy 4
+  https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok
+  Hook: No FCC ID, no listing: marketplaces must show a valid FCC ID for new radio gadgets by June 1, 2027
+  TL;DR: The Verge reports that by June 1, 2027 the FCC will require every online marketplace to display a valid FCC ID for every new radio-equipped device before purchase; marketplaces with physical access to the goods (warehousing/fulfillment, like Amazon) must start by March 1, 2027.
+  Take: This is the enforcement end of the router-ban story: if a gadget has no valid FCC ID, it shouldn't be listed. Read the fine print, though: the Verge notes many devices ride on an off-the-shelf certified modular radio, so the ID may not tell you who built the box. Listener tip: look up any FCC ID at fcc.gov/oet/ea (or fccid.io) before you buy cheap Wi-Fi gear. Disclose: Drew was on the eero team (an Amazon company) until May 2026, and Amazon is one of the marketplaces named.
+  CONFIRM BEFORE AIR: The rules took effect in October; this is the Verge's Dec 14 explainer, not a new FCC action. Check the March 1 / June 1, 2027 dates against the FCC order text before air.
 
 WIRELESS & WI-FI
-* Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the password, recover WPA3 keys in ~10 seconds
-  oss-security (Openwall) · 2026-12-12 · energy 5
-  https://www.openwall.com/lists/oss-security/2026/12/12/5
-  Hook: MediaTek router driver flaws let attackers join WPA3 networks with no password; no fixed firmware yet
-  TL;DR: Researcher Mohammed al-Ramadany posted eight over-the-air flaws in mt_wifi, MediaTek's proprietary access-point driver, to the oss-security list on Dec 12, without prior coordination with MediaTek.
-  Take: This is the Wi-Fi story of the week: WPA3 is only as good as the code implementing it. mt_wifi runs authentication, SAE and the 4-way handshake inside the kernel instead of hostapd, and that's where it falls over. Practical advice for listeners: update router firmware as soon as your vendor ships a fix, consider OpenWrt where supported, and don't assume 'WPA3' means safe. Notebookcheck notes the Wi-Fi 7 routers he checked use hostapd, so the worst bugs likely don't apply there, and only one router was tested on hardware.
-  CONFIRM BEFORE AIR: Uncoordinated disclosure by one researcher, tested on one router (GL.iNet GL-MT6000); some effects inferred from code. Exact affected models per vendor aren't listed, and no MediaTek or vendor statement was found as of Dec 14 morning (Notebookcheck asked MediaTek and GL.iNet for comment). Don't name specific consumer models as vulnerable on air.
-* Verizon and Samsung used a commercial 5G cell to map crowd density at a Dallas fan event, no cameras, in an early ISAC trial
-  RCR Wireless News · 2026-12-14 · energy 4
-  https://rcrwireless.com/20261214/sensors/verizon-samsung-5g-for-sensing
-  Hook: Verizon and Samsung mapped a Dallas crowd with a 5G cell, no cameras: the 6G 'sensing' pitch arrives early
-  TL;DR: Verizon and Samsung trialed integrated sensing and communications (ISAC) on a commercial 5G network at a 'major international soccer fan event' in Dallas over the summer, using RF signals to produce crowd-density heat maps without cameras. They used a CBRS radio unit on a Verizon cell-on-wheels with Samsung's AI-powered vRAN and vCore plus an ISAC application.
-  Take: ISAC is the 6G feature everyone wants to demo on 5G first. Wi-Fi people will recognize it: Wi-Fi sensing (802.11bf) is the same idea at home. The privacy question writes itself: no cameras, but it is still tracking people.
-  CONFIRM BEFORE AIR: Trial details are from Verizon and Samsung interviews with RCR; no accuracy figures were published.
-* FCC week: Wednesday's meeting votes the 7 GHz auction NPRM and a 'light licensing' framework for shared high bands; 7 GHz lobbying window closes 5 p.m. ET today
-  Communications Daily / FCC · 2026-12-14 · energy 3
-  https://communicationsdaily.com/article/2026/12/14/carr-seeks-quick-vote-on-nprm-about-7-ghz-auction-rules-2612110034
-  Hook: FCC votes Wednesday on 7 GHz auction rules and 'light licensing' for shared bands; lobbying window shuts today
-  TL;DR: The FCC's Dec 17 open meeting (10:30 a.m. ET) has three spectrum items: an NPRM to auction 275 MHz at 7125-7400 MHz for full-power licensed use; an NPRM on satellite market-access reciprocity; and a Report and Order plus FNPRM creating a 'light licensing' framework, modeled on the 70/80/90 GHz rules, that would give nationwide non-site licenses with registration in a third-party portal for shared…
-  Take: We've covered the 7 GHz news (Dec 11 and 13); today is the last day to lobby before the vote. The sleeper is light licensing: a portal-based way to share high bands that could matter for fixed wireless and backhaul. Ask: does 7 GHz licensed next door to 6 GHz Wi-Fi need guard bands?
-  CONFIRM BEFORE AIR: Communications Daily is paywalled; only its free preview was read. Agenda items and the sunshine waiver are from the FCC's meeting page. Items are proposals until voted.
-* Ofcom: applications for the UK's 1.4 GHz auction (25 MHz at 1492-1517 MHz) open January 14
-  TelecomLead · 2026-12-14 · energy 2
-  https://telecomlead.com/5g/ofcom-to-open-1-4-ghz-spectrum-auction-applications-on-january-14-2027-to-boost-uk-mobile-coverage-129103
-  Hook: UK's 1.4 GHz auction: applications open Jan 14 for 25 MHz of downlink-only spectrum
-  TL;DR: Ofcom says applications for its 1.4 GHz auction open on Jan 14, 2027, from 10 a.m. to 4 p.m. GMT. The award covers 25 MHz at 1492-1517 MHz, and Ofcom has said it expects to finish the process before the end of February 2027. TelecomLead notes the band suits supplemental downlink (SDL), adding download capacity on top of operators' existing spectrum, with better propagation than 3.5 GHz.
-  Take: Small, quick auction, but it's a downlink-only band: more proof traffic is lopsided. Contrast with American Tower's uplink point last week. Overseas spectrum moves are a regular Waves segment.
-  CONFIRM BEFORE AIR: Reported by TelecomLead (Telecompaper carried the same); Ofcom's own notice wasn't opened.
-* T-Mobile outage reports spiked Sunday night, mostly from 5G Home Internet users
-  Mashable · 2026-12-14 · energy 2
-  https://mashable.com/tech/t-mobile-outage-down-december-2026
-  Hook: T-Mobile outage reports spiked Sunday night, mostly 5G Home Internet, as Meta's apps went down too
-  TL;DR: Mashable reports Downdetector complaints about T-Mobile began around 11 p.m. ET (8 p.m. PT) on Dec 13, with almost 60% of reports tied to T-Mobile 5G Home Internet. The cause wasn't clear and the outage did not appear widespread at the time of writing. Reports came within minutes of the Meta platforms outage spike, which can inflate carrier complaints.
-  Take: Worth a quick mention only if T-Mobile confirms. Lesson for FWA: when it's your home broadband, a blip is a big deal. And when WhatsApp and Instagram die at the same moment, people blame their carrier and their Wi-Fi first.
-  CONFIRM BEFORE AIR: Downdetector reports only; no T-Mobile confirmation or cause found. Overlap with the Meta outage may explain some reports. Treat as unconfirmed.
-* Microsoft ships emergency fix for Windows 11 Bluetooth hands-free calling broken by December update
-  BleepingComputer · 2026-12-14 · energy 2
-  https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/
-  Hook: Windows broke Bluetooth headset calling in December; Microsoft's emergency patch is out
-  TL;DR: Microsoft released out-of-band updates (KB5143899 for Windows 11 26H2/25H2/24H2, Hotpatch KB5143900, KB5143901 for 26H1) to fix Bluetooth Hands-Free Profile (HFP) calling broken by the December KB5135566 security update. Affected PCs could pair with phones but couldn't make or receive calls through apps like Phone Link, and some Bluetooth headset speaker and microphone endpoints went missing.
-  Take: Quick service note for listeners on Windows: if your headset calls broke this month, it wasn't your Bluetooth. Install the out-of-band update.
-* Wi-Fi 7 passes half of enterprise AP revenue, IDC figures cited by Korea's MK show, as factories eye it for robots and AI inspection
-  Maeil Business Newspaper (MK) · 2026-12-14 · energy 3
-  https://www.mk.co.kr/en/it/12233778
-  Hook: IDC numbers via MK: Wi-Fi 7 is now 53% of enterprise AP revenue, and factories are next
-  TL;DR: MK, citing IDC, says Wi-Fi 7's share of centrally managed enterprise access point revenue rose from 11.8% in Q1 2025 to 39.7% in Q4 2025, then 44.5% in Q1 2026 and 53% in Q2 2026. It also cites IDC saying the global enterprise WLAN market grew 23.2% year on year to $3.2 billion in Q2.
-  Take: Wi-Fi 7 is now the default enterprise AP purchase, not a premium option. Pair with Dell'Oro's September 'Wi-Fi 7 surpasses 50%' call. Factory floors are the next battleground between Wi-Fi 7 and private 5G.
-  CONFIRM BEFORE AIR: Secondhand IDC figures, machine-translated Korean article; IDC's release wasn't opened. Confirm figures and quarter labels against IDC before quoting numbers.
-* Explainer: how Europe is splitting upper 6 GHz between Wi-Fi and 6G, and what it means for routers
-  Technology.org · 2026-12-14 · energy 3
-  https://www.technology.org/2026/12/14/upper-6-ghz-band-wifi-vs-mobile-europe-uk/
-  Hook: Europe gives most of upper 6 GHz to mobile; U.S. Wi-Fi keeps all of it. Here's how the split works
-  TL;DR: The piece recaps that Europe gave Wi-Fi 5945-6425 MHz, which fits only one 320 MHz channel, and that the EU's Radio Spectrum Policy Group recommended in November 2025 that 540 MHz of upper 6 GHz (6585-7125 MHz) be prioritised for mobile, with 6425-6585 MHz frozen until after WRC-27.
-  Take: Background for the fight we keep coming back to: Ericsson wants upper 6 GHz for first 6G (Dec 13), the Wi-Fi Alliance says it's AI infrastructure (Dec 12). Europe's answer so far: mostly mobile. The U.S. still has all 1,200 MHz for unlicensed.
-  CONFIRM BEFORE AIR: Explainer/recap piece; the ABI figure is as cited by the article.
-* Airtel switches on Starlink satellite-to-phone messaging in Seychelles, its third market
-  Starlink News · 2026-12-12 · energy 2
-  https://starlink-news.com/2026/12/12/airtel-launches-starlink-satellite-to-mobile-in-seychelles/
-  Hook: Starlink's phone-to-satellite texting goes live in Seychelles via Airtel, its third market
-  TL;DR: Airtel Africa commercially launched Starlink satellite-to-mobile service in Seychelles, the third market under its Starlink Mobile tie-up, according to Malawi Voice and Tech Review Africa reports (Dec 11) summarized by Starlink News. Compatible smartphones get SMS and light-data apps such as WhatsApp and maps where there's no terrestrial coverage.
-  Take: Direct-to-cell keeps spreading country by country through carrier deals; this is the T-Satellite model exported. Light data, not broadband: set expectations.
-  CONFIRM BEFORE AIR: Secondary reporting (Starlink News summarizing two African outlets); Airtel's own release wasn't opened.
+* FCC ID at the point of sale: Amazon, Temu, AliExpress and other marketplaces must show a valid FCC ID for new radio gadgets by June 1, 2027
+  The Verge · 2026-12-14 · energy 4
+  https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok
+  Hook: No FCC ID, no listing: marketplaces must show a valid FCC ID for new radio gadgets by June 1, 2027
+  TL;DR: The Verge reports that by June 1, 2027 the FCC will require every online marketplace to display a valid FCC ID for every new radio-equipped device before purchase; marketplaces with physical access to the goods (warehousing/fulfillment, like Amazon) must start by March 1, 2027.
+  Take: This is the enforcement end of the router-ban story: if a gadget has no valid FCC ID, it shouldn't be listed. Read the fine print, though: the Verge notes many devices ride on an off-the-shelf certified modular radio, so the ID may not tell you who built the box. Listener tip: look up any FCC ID at fcc.gov/oet/ea (or fccid.io) before you buy cheap Wi-Fi gear. Disclose: Drew was on the eero team (an Amazon company) until May 2026, and Amazon is one of the marketplaces named.
+  CONFIRM BEFORE AIR: The rules took effect in October; this is the Verge's Dec 14 explainer, not a new FCC action. Check the March 1 / June 1, 2027 dates against the FCC order text before air.
+* IDC: enterprise WLAN up 24.4% to $3.3B in Q3; Wi-Fi 7 is now 59.7% of enterprise AP revenue, and Extreme passes RUCKUS
+  IDC · 2026-12-10 · energy 4
+  https://www.idc.com/resource-center/blog/enterprise-wlan-market-grows-24-4-to-3-3-billion-in-3q26-driven-by-accelerating-wi-fi-7-adoption
+  Hook: Wi-Fi 7 is now 60% of enterprise AP revenue, IDC says; Ubiquiti up 48%, Extreme passes RUCKUS
+  TL;DR: IDC says the worldwide enterprise WLAN market grew 24.4% year over year to $3.3 billion in 3Q26, up from 23.2% growth in 2Q26; dependent APs grew 29.0% to $2.8 billion. Wi-Fi 7 dependent APs reached $1.6 billion, 59.7% of that revenue, up 148.6%; Wi-Fi 6 fell to 24.7% and 6E held 15.0%. Vendor shares: Cisco 37.5% ($1.2B, +25.7%), HPE incl.
+  Take: This replaces yesterday's secondhand '53%' figure (that was 2Q26, via Korea's MK): the 3Q number straight from IDC is 59.7%. Wi-Fi 7 is now the default enterprise buy. Watch Ubiquiti at +48% and Extreme into the top five. Wi-Fi NOW also flags memory shortages pushing up gear prices and lead times. Disclose: Drew was on the eero team, and eero now sells an enterprise line; eero isn't named in IDC's top vendors.
+* Rivals SpaceX and Amazon Leo jointly push the FCC to widen 'light licensing' to Lower 37 GHz and 42 GHz ahead of Thursday's vote
+  TESLARATI on X, citing an FCC ex parte filing · 2026-12-14 · energy 3
+  https://x.com/Teslarati/status/2132521843084943574
+  Hook: Starlink and Amazon Leo, on the same side: both want more mmWave in the FCC's light-licensing plan
+  TL;DR: According to posts summarizing a Dec 10 ex parte filing, SpaceX, Amazon (Leo), Comsearch, Airbase and Valo Analytica met FCC staff and commissioners' offices on Dec 8 and 10 and urged the agency to adopt its 'light licensing' plan with changes: include Lower 37 GHz and 42 GHz right away and signal that more millimeter-wave bands will follow.
+  Take: Odd couple: Starlink and Amazon Leo on the same filing. For satellite operators this is about turning on gateways faster; terrestrial carriers like AT&T have been warier. Same Thursday meeting: the 7 GHz auction NPRM, which Light Reading, citing Broadband Breakfast, says could lead to an auction by late 2028. Disclose: eero, where Drew worked until May 2026, is an Amazon company.
+  CONFIRM BEFORE AIR: Secondhand: the FCC ECFS document returned 403 to the box, so the details come from TESLARATI's and Rich Tehrani's X summaries. Open the filing before quoting the bands or the participant list.
+* American Tower and SBA push the FCC to speed $824M in Dish settlement payouts by Dec 31; Crown Castle stands alone against it
+  Light Reading · 2026-12-15 · energy 3
+  https://www.lightreading.com/regulatory-politics/crown-castle-stands-alone-as-tower-rivals-press-fcc-on-824m-dish-payout
+  Hook: Dish's 5G shutdown bill: $824M payout race, and Crown Castle is the lone holdout
+  TL;DR: More than 500 Dish Wireless creditors could collect about $824 million by December 31 if the FCC rewrites the payout rules of the trust it set up as a condition of EchoStar's spectrum sales.
+  Take: The aftermath of Dish shutting down its 5G network is now a fight over who gets paid first. Follow-up to our Dec 8 item on the $804M settlements. Question for the show: what happens to the tower business when a national carrier walks away?
+* Omdia survey (with Morse Micro): 62% of firms already run edge architectures, and Wi-Fi HaLow pitches range plus native IP for vision and industrial IoT
+  Computer Weekly · 2026-12-14 · energy 2
+  https://www.computerweekly.com/news/366655803/Wi-Fi-HaLow-glows-as-enterprises-shift-toward-the-intelligent-edge
+  Hook: Five IoT radios, five gateways: Omdia says Wi-Fi HaLow's sub-GHz native IP fits the intelligent edge
+  TL;DR: Computer Weekly reports on an Omdia whitepaper, developed with HaLow chipmaker Morse Micro, based on a mid-2026 survey of 570 IoT decision-makers in 10 countries. Omdia found 62% of organizations have adopted edge architectures; of those, 78% are past the pilot stage and 87% say deployments meet or beat expectations.
+  Take: HaLow keeps showing up in the rundown. The angle: one IP network for cameras and sensors instead of five radios and five gateways. Note who co-developed the study.
+  CONFIRM BEFORE AIR: Vendor-backed research: the whitepaper was developed with Morse Micro, a HaLow chip vendor. Say so on air.
+* Omdia operator survey: ISPs plan to sell Wi-Fi 8 on coverage and reliability, not speed; about a third plan deployments in 1H 2028
+  Light Reading (Omdia, sponsored content) · 2026-12-14 · energy 2
+  https://www.lightreading.com/wifi/selling-stability-and-real-world-quality-wi-fi-8-s-competitive-edge
+  Hook: Wi-Fi 8 won't be sold on speed: Omdia says ISPs will lead with whole-home coverage and reliability
+  TL;DR: Omdia senior principal analyst Ruth Brown writes that Wi-Fi 8, expected to be certified in early 2028, focuses on reliability and stability. In Omdia's operator survey, 'better whole-home Wi-Fi coverage' (41%) leads the value propositions providers would promote, ahead of reliability in dense environments (35%) and AI-powered self-optimizing networks (34%).
+  Take: Pairs with the IDC story: Wi-Fi 7 is today's buy, and the Wi-Fi 8 pitch is 'it just works', multi-AP coordination over peak speed. Disclose: the Light Reading page is marked Sponsored Content and 'Sponsored by eero'; Drew was on the eero team until May 2026.
+  CONFIRM BEFORE AIR: Sponsored content on Light Reading (page shows 'Sponsored by eero'); Omdia is a Light Reading sister company. Survey sample size isn't given in the post.
+* Nokia to cut more than 200 jobs in Finland, mostly through voluntary packages, report says
+  DatacenterDynamics · 2026-12-15 · energy 2
+  https://www.datacenterdynamics.com/en/news/nokia-to-cut-more-than-200-jobs-in-finland-report/
+  Hook: Nokia trims 200-plus jobs in Finland, mostly voluntary, on the same day it extends its BT deal
+  TL;DR: DCD, citing a Finnish report, says Nokia is set to cut more than 200 jobs in its home market. About half the cuts fall on Espoo staff, about 40% in Tampere and about 10% in Oulu, mostly through financial support packages that employees chose rather than layoffs, according to an employee representative.
+  Take: Same day Nokia lands a BT IP-core extension through 2034 (networking section): growth in IP/optical for AI, belt-tightening at home.
+  CONFIRM BEFORE AIR: Secondhand: DCD cites an unnamed Finnish publication; no Nokia statement. Treat the numbers as reported.
+* Ofcom opens applications for the UK 1.4 GHz 'Upper Block' (1492-1517 MHz) mobile auction on January 14, 2027
+  Compare Broadband Packages (UK) · 2026-12-15 · energy 2
+  https://comparebroadbandpackages.co.uk/guides/news/ofcom-opens-1-4ghz-band-auction-applications-uk-mobile-14-january-2027/
+  Hook: UK mobile spectrum: Ofcom's 1.4 GHz auction applications open January 14, aimed at indoor and rural coverage
+  TL;DR: Ofcom has confirmed that applications for its auction of the 25 MHz 1.4 GHz 'Upper Block' (1492-1517 MHz) will be accepted on January 14, 2027 between 10:00 and 16:00. The lower 1452-1492 MHz portion is already in use; VodafoneThree uses 40 MHz of it mainly as supplemental downlink.
+  Take: Quick international spectrum note on a week when the U.S. is all about 7 GHz. Low-band L-band spectrum is about indoor and rural coverage, not peak speed.
+  CONFIRM BEFORE AIR: Secondhand: from a UK consumer site summarizing a brief Ofcom statement; the Ofcom notice itself wasn't opened. Confirm on ofcom.org.uk.
+* Senza Fili's Monica Paolini with oneM2M's chair: IoT devices and AI agents need the same things, identity, permissions and trust
+  Monica Paolini (Senza Fili) on LinkedIn · 2026-12-14 · energy 2
+  https://www.linkedin.com/pulse/behind-scenes-iot-getting-devices-data-ai-agents-work-monica-paolini-9xgae
+  Hook: Specs in Markdown so AI agents can read them: oneM2M's chair on making IoT devices and agents work together
+  TL;DR: In a Sparring Partners episode, Monica Paolini talks with Roland Hechwartner (Deutsche Telekom; oneM2M Technical Plenary chair) and consultant Ken Figueredo about the standards that let connected devices work together.
+  Take: The 'plumbing' story behind smart homes and smart buildings. The Word-to-Git-and-Markdown move so AI agents can read specs is a fun detail for standards nerds. From Freddy's leads (backup item).
 
 NETWORKING TECH
-* An 11-hour Azure Storage failure across regions hit IndiGo, MongoDB Atlas, Snowflake and more
-  Network World · 2026-12-14 · energy 4
-  https://www.networkworld.com/article/4260337/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short.html
-  Hook: Azure Storage went down for 11 hours across regions; multi-region didn't save anyone
-  TL;DR: Microsoft's incident report says Azure Storage was unavailable in multiple regions for about 11 hours after its Host Agent (RDAgent), which manages the storage servers, crashed or failed to start between about 17:20 UTC Dec 13 and 04:30 UTC Dec 14; Microsoft found 'indications of memory corruption within the agent.' More than a dozen services were hit, including SQL Database, Cosmos DB, Key Vault…
-  Take: Geographic redundancy doesn't help when every region runs the same buggy software. That's the networking lesson: diversity means different code paths, not just different data centers. Same night as the Meta outage.
-  CONFIRM BEFORE AIR: Microsoft hadn't named the change behind the failure as of the article.
-* Cloudflare will pull its 1.1.1.1 DNS resolver out of Belgium on Jan 2 rather than build in court-ordered blocking
-  BleepingComputer · 2026-12-13 · energy 3
-  https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/
-  Hook: Cloudflare is pulling 1.1.1.1 out of Belgium rather than block sites for sports broadcasters
-  TL;DR: Cloudflare will withdraw its 1.1.1.1 public resolver from Belgium on Jan 2, 2027, after the Commercial Court of Brussels, at the request of DAZN and The 12th Player, ordered it to block copyright-infringing sites, with penalties up to €100,000 per day.
-  Take: DNS is becoming a policy chokepoint. If you hard-code 1.1.1.1 on routers or in apps, think about what happens when a country loses it.
-* IDC: 800GbE hit 47% of data center Ethernet switch revenue in Q3; campus switching up 19% on Wi-Fi 7 refreshes
-  Converge Digest · 2026-12-12 · energy 3
-  https://convergedigest.com/idc-800gbe-data-center-ethernet-switch-market-q3-2026/
-  Hook: IDC: NVIDIA is the top data center switch vendor and 800GbE is nearly half the market
-  TL;DR: IDC's Quarterly Ethernet Switch Tracker shows 800GbE took 47% of data center Ethernet switch revenue in Q3 2026, up from about 41% in Q2. Total Ethernet switch revenue rose 51.4% to $22.3 billion; data center grew 73% to $15.3 billion. NVIDIA led branded data center vendors at 20.3% share ($3.1 billion, up 203.5%), ahead of Arista (18.5%) and Cisco (17.6%).
-  Take: NVIDIA is now the No. 1 data center switch vendor by IDC's count. For Wi-Fi listeners: campus switching growth is partly Wi-Fi 7 pulling multi-gig ports.
-  CONFIRM BEFORE AIR: IDC figures as reported by Converge Digest.
-* UK's CMA blocks Nexfibre's £2B purchase of altnet Netomnia's parent
-  TelecomTV · 2026-12-14 · energy 2
-  https://www.telecomtv.com/content/access-evolution/uk-s-cma-kills-2bn-nexfibre-netomnia-merger-56875/
-  Hook: UK regulator kills a £2B fiber merger to keep altnets independent
-  TL;DR: The Competition and Markets Authority blocked Nexfibre (owned by InfraVia, Telefónica and Liberty Global, the latter two also owning Virgin Media O2) from buying Substantial Group, parent of Netomnia, Brsk and YouFibre.
-  Take: Regulators still want a third fiber builder alive. The U.S. parallel: consolidation in cable and fiber (Cable One, Optimum) with fewer people saying no.
-* Blair Levin: NTIA's SpaceX BEAD deal lets Starlink skip performance penalties and keeps competitors out
-  Light Reading (The Divide podcast) · 2026-12-14 · energy 3
-  https://www.lightreading.com/broadband/the-divide-blair-levin-on-spacex-s-bead-strategy
-  Hook: Blair Levin on the SpaceX BEAD deal: no money, but also no performance penalties and no competitors
-  TL;DR: On Light Reading's The Divide, former FCC chief of staff Blair Levin says NTIA's model agreement letting Starlink serve its BEAD locations without taking grant money also frees it from performance standards and penalties that bind other providers, while keeping competition out.
-  Take: Follow-up to Nebraska's rebid (Dec 12). Free service sounds great until you ask who enforces speed and uptime. Amazon Leo angle worth watching; note Drew's past eero (Amazon) tie if discussing Leo.
-  CONFIRM BEFORE AIR: Opinion from a podcast guest; summary is from Light Reading's episode write-up. Disclose Drew's eero (Amazon) tie if Amazon Leo comes up.
+* Cisco's OpenDNS follows Cloudflare out of Belgium (Dec 16) rather than DNS-block piracy sites; Google stays for now
+  Network World · 2026-12-14 · energy 3
+  https://www.networkworld.com/article/4260724/cisco-and-cloudflares-exit-from-belgium-exposes-the-fragility-of-dns-dependencies.html
+  Hook: Now two public DNS resolvers are leaving Belgium: OpenDNS goes Dec 16, Cloudflare Jan 2
+  TL;DR: Network World reports Cisco's OpenDNS will stop serving Belgium as of December 16 after a Brussels commercial court ordered DNS providers to block sports-piracy sites at the request of DAZN and The 12th Player, with penalties of €100,000 a day for noncompliance.
+  Take: Follow-up to yesterday's Cloudflare item: now it's two. Practical question for IT folks: if your devices or routers hard-code 8.8.8.8, 1.1.1.1 or OpenDNS, what happens when a country forces a resolver out?
+* Cloudflare lands an $8.6B deal with an unnamed U.S. AI company, mostly CPU compute for agents
+  DatacenterDynamics · 2026-12-15 · energy 3
+  https://www.datacenterdynamics.com/en/news/cloudflare-secures-86bn-customer-agreement-with-ai-company/
+  Hook: Cloudflare's $8.6B AI deal is about CPUs, not GPUs: it bets AI agents will run at the edge
+  TL;DR: Cloudflare signed an $8.6 billion agreement with an unnamed U.S.-based AI company: a $7.9 billion contract for CPU compute infrastructure plus a pool-of-funds commitment of more than $750 million for cloud services.
+  Take: Everyone talks GPUs; Cloudflare is betting agents eat CPUs at the edge. The 1,000-to-one agent estimate is Cloudflare's own claim.
+* BT extends its Nokia IP core partnership through 2034: FP5 routing, coherent optics and NSP automation for AI-era traffic
+  Wireless Broadband Alliance (BT/Nokia release) · 2026-12-15 · energy 2
+  https://wballiance.com/bt-and-nokia-expand-strategic-partnership-to-boost-network-capacity-and-performance/
+  Hook: BT locks in Nokia for its IP core through 2034, citing AI-driven traffic growth
+  TL;DR: BT and Nokia expanded their strategic partnership for BT's IP Core network and extended it through 2034. BT will deploy Nokia's FP5-powered IP routing, coherent optics and Network Services Platform automation across data center interconnect, core and aggregation transport and edge locations, aiming for more capacity, faster service delivery and AI-assisted operations.
+  Take: Big-carrier core refresh with AI as the justification. Pair with the BT/Ciena quantum-safe trial: BT is busy rebuilding the pipes.
+* BT trials Ciena post-quantum (ML-KEM) Layer 1 encryption on a 510 km Manchester-Croydon fiber route
+  Converge Digest · 2026-12-14 · energy 2
+  https://convergedigest.com/bt-ciena-510-km-ml-kem-optical-encryption/
+  Hook: BT runs quantum-safe encryption across 510 km of fiber, with no quantum hardware involved
+  TL;DR: BT tested Layer 1 encryption over a 510 km fiber route between Manchester and Croydon using Ciena's Waveserver with ML-KEM, the NIST FIPS 203 key-encapsulation mechanism, to set up keys; BT calls it the UK's first intercity quantum-safe connection. Unlike BT's earlier London quantum key distribution network, this is post-quantum cryptography running over normal channels.
+  Take: 'Harvest now, decrypt later' is the reason, per BT's Peter Bell. Ties back to our Q-Day coverage (Dec 10) and Cloudflare's post-quantum plans.
+* Internet2 opens its first Austin packet node: 400 Gbps to TACC's 4,000-GPU Horizon supercomputer via LEARN
+  Converge Digest · 2026-12-14 · energy 2
+  https://convergedigest.com/internet2-horizon-400g/
+  Hook: Texas research network jumps to 1 Tbps: 400G Austin node feeds TACC's 4,000-GPU Horizon
+  TL;DR: Internet2 converted an optical amplifier site in Austin into its first packet node there, giving the Texas Advanced Computing Center a 400 Gbps connection through the Lonestar Education and Research Network (LEARN). The link started carrying traffic in October, ahead of TACC's 4,000-GPU Horizon supercomputer opening to early users in November.
+  Take: Texas story for the Texas show: research networking grows up to match AI-scale compute. El Paso gets a 100G hook too.
+* Microsoft 365 hit again: Teams, SharePoint and OneDrive outage traced to the Azure Front Door routing layer in West Europe
+  TechCrunch · 2026-12-14 · energy 3
+  https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/
+  Hook: Another Microsoft outage: this time Azure Front Door's routing layer took Teams down in Europe
+  TL;DR: On Monday, just after resolving a weekend Azure outage, Microsoft investigated a new issue taking down Microsoft 365 services including Teams, SharePoint Online, OneDrive for Business, Office for the web, the admin center, Defender for Office 365 and Microsoft Graph, mostly reported in Europe.
+  Take: Back-to-back outages: Azure storage (yesterday's item), now the edge routing layer. It's the networking layer people forget until it breaks.
+  CONFIRM BEFORE AIR: TechCrunch's report was published while the incident was still under investigation; check Microsoft's status history for root cause and duration before air.
 
 OVERALL TECH
-* Meta's Instagram, Facebook and WhatsApp went down for hours early Monday; Meta blames an internal technical issue
-  BBC News · 2026-12-14 · energy 3
-  https://www.bbc.co.uk/news/articles/ckedq7xpxql7o
-  Hook: Instagram, WhatsApp and Facebook went dark overnight; Meta says internal issue, now fixed
-  TL;DR: Downdetector logged more than 30,000 reports shortly after 05:00 GMT Monday (11 p.m. CT Sunday) as Instagram, Facebook, WhatsApp, Messenger, Meta AI and its Muse agent failed for users in the U.S., India and elsewhere, mostly between about 04:00 and 08:00 GMT.
-  Take: Two big outages in one night (Meta and Azure). Listeners' first instinct is 'my Wi-Fi is broken'; it isn't. Disclosure: Drew worked on OpenWiFi at Meta Connectivity.
-  CONFIRM BEFORE AIR: Cause not disclosed beyond 'technical issue'. Disclosure: Drew worked on OpenWiFi at Meta Connectivity.
-* Microsoft investigating December Windows 11 update install failures (error 0x800f081f)
-  BleepingComputer · 2026-12-14 · energy 2
-  https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/
-  Hook: December's Windows 11 update is failing at 99% for some PCs; Microsoft is investigating
-  TL;DR: Microsoft is investigating reports that KB5135566 and later updates repeatedly fail to install on Windows 11 24H2 and later, sometimes at 99%, with error 0x800f081f. It says the issue can occur on devices that installed an update released on or after Oct 28, 2026 (such as KB5127936).
-  Take: Pairs with the Bluetooth fix: a rough Patch Tuesday month. IT folks, hold a pilot ring.
-* Deloitte tells U.S. employees attackers accessed payroll records, SSNs and bank details in September
-  BleepingComputer · 2026-12-14 · energy 2
-  https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/
-  Hook: Deloitte says hackers got U.S. staff payroll data: SSNs, bank numbers, pay
-  TL;DR: Deloitte's breach letters, sent Friday, say it detected unauthorized access to internal payroll data on Sept 21, 2026. Exposed data includes names, Social Security numbers, birth dates, bank account and routing numbers or corporate card numbers (no expiry or CVV), and compensation. Deloitte says only its U.S.
-  Take: A firm that audits most of the Fortune 500 took nearly three months to notify staff.
-* Ars: bankrupt companies' employee data is being sold for AI training, as Google bids $10M for Spirit Airlines' records
-  Ars Technica · 2026-12-14 · energy 3
-  https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/
-  Hook: Your old job's emails as AI training data: Google bids $10M for bankrupt Spirit's records
-  TL;DR: Ars reports Google offered $10 million for bankrupt Spirit Airlines' corporate data, including workplace emails, messages and personnel records, to train AI models.
-  Take: Your old employer's email server may be someone's training set. Pairs with Deloitte: employee data is the soft target.
-  CONFIRM BEFORE AIR: Ars' account of the proposed sale; check whether the court approved it before saying it closed.
+* UK's CMA orders Meta to let third-party AI agents back on WhatsApp after Instinct was cut off
+  TechCrunch · 2026-12-15 · energy 3
+  https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/
+  Hook: UK regulator to Meta: let rival AI agents back onto WhatsApp
+  TL;DR: The UK's Competition and Markets Authority told Meta to allow AI agents from other companies on WhatsApp while its antitrust probe continues. The move follows personal assistant Instinct saying it had to stop serving users on WhatsApp after December 14 under Meta's policy banning general-purpose chatbots on the WhatsApp Business API.
+  Take: Messaging apps are becoming the front door for AI agents, and regulators want to keep that door open. Disclose: Drew worked on OpenWiFi at Meta Connectivity.
+* Oracle finishes OpenAI's Abilene, Texas Stargate campus ahead of schedule: 455,000 GB200 GPUs on 832 MW
+  DatacenterDynamics · 2026-12-15 · energy 3
+  https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/
+  Hook: Abilene's Stargate is done: 455,000 Nvidia GPUs on 832 MW in West Texas
+  TL;DR: On its Q2 FY2027 earnings call, Oracle said its Abilene, Texas campus for OpenAI under Stargate is complete and fully operational with 455,000 GB200 GPUs across 832 MW of IT load; the Crusoe-developed site totals eight buildings and 1.2 GW. Oracle reported revenue of $22 billion (up 38%), cloud revenue of $14.3 billion (up 80%) and cloud infrastructure revenue of $10 billion (up 146%).
+  Take: Texas AI build-out, finished. The '35 days from power to revenue' line is the real story: power is the gating factor.
+* Kodiak pulls the safety driver: daily driverless freight runs for Ikea between Dallas and Houston
+  The Verge · 2026-12-14 · energy 3
+  https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas
+  Hook: Driverless 18-wheelers now run nightly between Dallas and Houston, hauling Ikea freight
+  TL;DR: Kodiak AI launched daily driverless freight operations for Ikea between Dallas and Houston, with the first run on December 5 after four years of supervised testing over 800,000 miles and nearly 1,400 loads. It is starting with five driverless trucks making one nightly trip, alongside about 30 human-supervised rigs for partners like Werner, J.B. Hunt and Roehl.
+  Take: I-45 is now a robot-truck corridor. Connectivity angle: these trucks lean on cellular for remote oversight. Ask listeners: would you pass one at night?
+* Fujifilm warns against modified camera firmware as AI-built 'vibe-coded' hacks spread
+  The Verge · 2026-12-15 · energy 3
+  https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software
+  Hook: AI-written camera firmware is going viral, and Fujifilm says it could void your warranty
+  TL;DR: In a statement released Monday, Fujifilm warned that installing anything other than its 'Genuine Software' or modifying camera specifications may damage cameras or void warranties, and that it will not verify third-party firmware or tools.
+  Take: Same theme as router firmware: AI makes hacking your own gear easy, and vendors push back with warranty warnings. Good talkback question.
+* Barnes & Noble warns customers after reviews vendor Yotpo is breached; phishing using order details expected
+  BleepingComputer · 2026-12-15 · energy 2
+  https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/
+  Hook: Barnes & Noble breach via its reviews vendor: watch for phishing that knows your order
+  TL;DR: Barnes & Noble told customers that hackers breached Yotpo, the e-commerce marketing platform behind reviews and ratings on bn.com and papersource.com, exposing names, email addresses, some phone numbers and order details but not payment data. It warned of phishing emails and texts that mention customers' orders, and took its Barnes & Noble Press site offline.
+  Take: Third-party vendor breach again. Holiday-shopping PSA: an email that knows your order isn't proof it's real.
 
 LISTENER & COMMUNITY
 * AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail
   Waves / TelePost.ai (Buzzsprout) · 2026-12-01 · energy 2
   https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail
   Hook: Latest episode: Hidalgo County's free Wi-Fi went dark. Who pays for the long tail?
-  TL;DR: Still the newest episode in the Buzzsprout feed (checked Dec 14, 2026; published Dec 1): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.
-  Take: Callback: the MediaTek story is the long tail too. Routers nobody updates are the same problem as networks nobody budgets for. Listen at thewirelesspodcast.com or YouTube @WirelessNerd.
+  TL;DR: Still the newest episode in the Buzzsprout feed (checked Dec 15, 2026; published Dec 1): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.
+  Take: Callback: who pays for the long tail is the question in the Dish tower-payout story too. Listen at thewirelesspodcast.com or YouTube @WirelessNerd.
 
 RUNDOWN
-A. Cold open (1 min): Hook: a router driver bug means your WPA3 password may not keep anyone out.
-B. Lead story (6 min): MediaTek mt_wifi flaws: auth bypass, WPA3 key recovery, no fixed firmware; what listeners should do (update, OpenWrt).
-C. Wireless & Wi-Fi (8 min): Verizon/Samsung ISAC; FCC Wednesday (7 GHz, light licensing); IDC Wi-Fi 7 53% (confirm); Europe upper 6 GHz split.
-D. Networking tech (5 min): Azure 11-hour storage outage; Cloudflare 1.1.1.1 leaves Belgium; IDC 800GbE / NVIDIA No. 1.
-E. Overall tech (4 min): Meta outage (disclose Meta tie); bankruptcy data sales for AI.
+A. Cold open (1 min): Hook: no FCC ID, no listing. Amazon and Temu must show it by June.
+B. Lead story (6 min): FCC ID marketplace rule: what changes, the exemptions, and how to look up an FCC ID (disclose eero/Amazon).
+C. Wireless & Wi-Fi (8 min): IDC Wi-Fi 7 at 59.7%; SpaceX+Amazon light licensing ahead of Thursday (confirm); Dish $824M payout fight; Omdia Wi-Fi 8 (sponsored by eero, disclose).
+D. Networking tech (5 min): OpenDNS joins Cloudflare leaving Belgium; Cloudflare $8.6B CPU deal; Internet2 Austin 400G (Texas).
+E. Overall tech (4 min): CMA vs Meta on WhatsApp AI agents (disclose Meta); Kodiak driverless Dallas-Houston.
 F. Community & close (1 min): AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd.
 
 GAPS
-- Analyst watch: nothing new in the Dec 11-14 window. Dean Bubley's newest item is still his Dec 13 Differentiated Connectivity LinkedIn article (covered Dec 13); Dell'Oro's newest releases are Dec 10 (covered); no new Gartner wired/wireless LAN research; nothing new from Adlane Fellah. LinkedIn returned HTTP 999 for Bubley's and Fellah's profiles; Dell'Oro and Gartner company pages loaded.
-- Monday build after a light weekend: no new Wi-Fi Alliance, WBA (beyond member reposts), NTIA or FCC releases dated Dec 12-14 beyond items already covered. Stories run Dec 12-14.
-- No new lead files in /workspace/waves-daily/leads/ since Dec 11; all earlier leads were already used or skipped in the Dec 8-12 packets.
-- Fierce Network, Mobile World Live and Telecompetitor returned 403 to the box; Reuters returned 401 (Meta outage sourced from BBC). Communications Daily is paywalled (preview only).
+- Analyst watch (not on the studio page; waves.py has no custom section): new Dean Bubley LinkedIn posts (Dec 14 'Dial AI' on SK Telecom's A.ll voice agent; Dec 12 on the American Spectrum Advantage event) and a new Adlane Fellah/Maravedis Industry Shakers episode (Dec 13, Oregon Rep. Pam Marsh on BEAD). Dell'Oro and Gartner: nothing new in scope. Details are in the Drive doc and email.
+- LinkedIn: Bubley's profile and the Dell'Oro, Gartner and Maravedis company pages loaded; Adlane Fellah's personal profile returned HTTP 999 (Safari and Chrome UAs).
+- Leads: Freddy's Dec 14 file used for light licensing (new angle: SpaceX/Amazon filing), the 7 GHz late-2028 timing (via Light Reading) and the Paolini oneM2M backup; the rest were skipped as already covered (Nebraska BEAD, HPE CX7300, Wi-Fi NOW gateway/Wi-Fi 8 tracker, Ericsson AI RAN, Amazon Leo/Relativity, Ligado, ATIS Next G).
+- Fierce Network, the FCC ECFS filing and Serve Robotics' investor site returned 403 to the box; Broadband Breakfast stories (House PLAN for Broadband Act, Starlink baseline price increases) were paywalled and were not used.
 
-Links checked 2026-12-14: 23 ok, 1 bot-blocked, 0 dead, 0 unreachable.
+Links checked 2026-12-15: 29 ok, 2 bot-blocked, 0 dead, 0 unreachable.
