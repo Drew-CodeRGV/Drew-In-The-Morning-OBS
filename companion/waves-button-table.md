@@ -12,10 +12,10 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story | FCC ID at the point of sale: Amazon, Temu, AliExpress and other marketplaces must show a valid FCC… / The Verge · CONFIRM BEFORE AIR |
+| 1 | B | Lead story | First Wi-Fi 8 plugfest: Wi-Fi Alliance ran 444 tests with 27 companies; most were clean, but many… / Wi-Fi Alliance (The Beacon) · CONFIRM BEFORE AIR |
 | 2 | C | Wireless & Wi-Fi | Researcher drops unpatched MediaTek Wi-Fi driver flaws: join WPA2/WPA3 networks without the… / oss-security (Openwall) · CONFIRM BEFORE AIR |
-| 3 | D | Networking tech | An 11-hour Azure Storage failure across regions hit IndiGo, MongoDB Atlas, Snowflake and more / Network World · CONFIRM BEFORE AIR |
-| 4 | E | Overall tech | Researchers slowed AI attack agents by tempting them with Tetris, Breakout and NetHack / BleepingComputer · CONFIRM BEFORE AIR |
+| 3 | D | Networking tech | Brightspeed files Chapter 11 with $2.5B from lenders to keep its fiber build going under ~$12B of… / Light Reading |
+| 4 | E | Overall tech | Four states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI firms, calling frontier AI… / The Verge |
 | 5 | F | Community & close | Community & close / AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd. |
 
 PREV and NEXT wrap across the Waves blocks only. CLEAR blanks the four WAVES text sources.

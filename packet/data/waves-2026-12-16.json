@@ -1,0 +1,562 @@
+{
+ "meta": {
+  "date": "2026-12-16",
+  "sample": false,
+  "kicker": "Daily tech briefing",
+  "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-16)",
+  "note": "Stories are Dec 11 to Dec 16, 2026, most from Dec 14-16; every page was opened and its date checked (Georgetown, Dec 11, is a Freddy lead outside the 72-hour window). Stories already in the Dec 4-15 packets were not repeated; FCC 7 GHz, Ericsson AI RAN, BT/TalkTalk and Meta/WhatsApp items are follow-ups with new facts."
+ },
+ "lead": "wfa-wifi8-first-interop",
+ "sections": {
+  "wireless": [
+   {
+    "id": "wfa-wifi8-first-interop",
+    "title": "First Wi-Fi 8 plugfest: Wi-Fi Alliance ran 444 tests with 27 companies; most were clean, but many Wi-Fi 7 devices still don't fully use MLO",
+    "source": "Wi-Fi Alliance (The Beacon)",
+    "published": "2026-12-15",
+    "url": "https://www.wi-fi.org/beacon/the-beacon/wi-fi-8-interoperability-testing-gets-early-start",
+    "tags": [
+     "Wi-Fi 8",
+     "Wi-Fi 7",
+     "MLO",
+     "Interoperability",
+     "Wi-Fi Alliance"
+    ],
+    "links": [
+     {
+      "label": "Adlane Fellah, RCR Analyst Angle (Dec 15): Wi-Fi in 2027",
+      "url": "https://rcrwireless.com/20261215/analyst-angle/wi-fi-in-2027-what-to-expect-in-the-year-ahead-analyst-angle"
+     },
+     {
+      "label": "Wi-Fi NOW Tech Watch (Dec 16): Plume on 'Wi-Fi 8 results' with Wi-Fi 7",
+      "url": "https://wifinowglobal.com/news-blog/tech-watch-achieving-wi-fi-8-results-using-wi-fi-7-plume-with-miguel-vicario/"
+     }
+    ],
+    "tldr": "Wi-Fi Alliance says it held its first Interoperability Event that officially included Wi-Fi 8 devices, with people from 27 member companies testing Wi-Fi 8, Wi-Fi 7 and older gear at sites in Beijing, Taipei and Santa Clara. A significant majority of the 444 exploratory tests (no pass/fail) showed no issues, and only three of 22 Wi-Fi CERTIFIED client devices had issues across the event. The gaps it found: some Wi-Fi 8 prototypes had incomplete features or connection failures, a significant portion of Wi-Fi 7 devices did not fully leverage Multi-Link Operation (MLO), and AP-initiated client steering still produces inconsistent experiences.",
+    "riff": "The headline isn't Wi-Fi 8, it's that Wi-Fi 7's signature feature, MLO, still isn't fully used by a lot of shipping devices, and roaming/steering is still messy. That's exactly what Wi-Fi 8 (802.11bn, 'Ultra High Reliability') is meant to fix. Adlane Fellah's 2027 outlook (see Analyst watch) has the timeline: IEEE SA ballot May 2027, final approval May 2028, products late 2027 to early 2028. Plume, meanwhile, pitches 'Wi-Fi 8 results' from Wi-Fi 7 via cloud management. Disclose: Drew was on the eero team (an Amazon company, which competes with Plume in managed home Wi-Fi) until May 2026.",
+    "hook": "First Wi-Fi 8 plugfest: 444 tests mostly clean, but lots of Wi-Fi 7 gear still doesn't fully use MLO",
+    "energy": 5,
+    "confirm": "Wi-Fi Alliance doesn't name the companies, devices or exact dates of the event; don't name vendors on air."
+   },
+   {
+    "id": "fcc-thursday-7ghz-wispa",
+    "title": "FCC votes Thursday on the 7 GHz auction NPRM and 'light licensing'; WISPA asks the agency to consider an unlicensed slice of 7 GHz",
+    "source": "Communications Daily",
+    "published": "2026-12-15",
+    "url": "https://communicationsdaily.com/article/2026/12/15/wispa-wants-changes-to-7-ghz-nprm-2612140050",
+    "tags": [
+     "FCC",
+     "7 GHz",
+     "WISPs",
+     "Unlicensed",
+     "6G"
+    ],
+    "links": [
+     {
+      "label": "FCC December 17 open meeting agenda",
+      "url": "https://www.fcc.gov/December2026"
+     },
+     {
+      "label": "Converge Digest (Dec 15): FCC weighs 275 MHz 7 GHz auction",
+      "url": "https://convergedigest.com/fcc-7-ghz-spectrum-auction-275-mhz-6g/"
+     }
+    ],
+    "tldr": "In an ex parte letter posted Monday in docket 26-319, WISPA asked the FCC to drop the draft 7 GHz NPRM's proposal of partial economic areas (PEAs) as license areas and instead seek comment on which areas to use, and to ask whether part of the 275 MHz should be set aside for unlicensed use, which it says would help smaller companies that can't compete at auction. The FCC's Dec 17 meeting agenda (10:30 a.m. ET) lists the 7125-7400 MHz auction NPRM, a satellite market-access reciprocity NPRM, and a Report and Order creating a 'light licensing' framework for shared satellite spectrum.",
+    "riff": "Tomorrow's the vote. The draft proposes 25 MHz TDD blocks over PEAs, per Converge Digest; WISPA's ask is the small-operator angle, and an unlicensed carve-out right next to 6 GHz Wi-Fi would be a big deal for us. Follow-up to Dec 14-15 items; watch for any change in the final text.",
+    "hook": "FCC votes tomorrow on 7 GHz. WISPs want a slice left unlicensed, and smaller license areas than PEAs",
+    "energy": 4,
+    "confirm": "Communications Daily is paywalled; the WISPA details come from its public teaser. Check WISPA's ex parte in ECFS docket 26-319 before quoting."
+   },
+   {
+    "id": "starlink-dynamic-pricing-virginia-tech",
+    "title": "Virginia Tech: Starlink's dynamic pricing raised baseline costs for new customers at ~36M U.S. locations and cut them at ~3.6M; a third of its BEAD locations pay above baseline",
+    "source": "Broadband Breakfast",
+    "published": "2026-12-14",
+    "url": "https://broadbandbreakfast.com/spacex-raised-some-baseline-prices-in-recent-months-report/",
+    "tags": [
+     "Starlink",
+     "Pricing",
+     "BEAD",
+     "Satellite broadband"
+    ],
+    "links": [
+     {
+      "label": "PCMag (Dec 10): holiday discounts hide surge pricing",
+      "url": "https://www.pcmag.com/news/starlinks-holiday-discounts-are-hiding-the-true-impact-of-surge-pricing"
+     },
+     {
+      "label": "The paper (arXiv, Shaddi Hasan)",
+      "url": "https://arxiv.org/abs/2611.34050"
+     }
+    ],
+    "tldr": "Virginia Tech assistant professor Shaddi Hasan's team surveyed Starlink prices for new customers nationwide in October, November and December and found that since dynamic pricing began, baseline prices rose at nearly 36 million locations and fell at more than 3.5 million (concentrated in parts of Kansas and Missouri). Starlink still lists $55, $85 and $130 plans, but 22.4 million locations see all three at +10% or +20%, and 16.1 million can only buy the $130 Max plan, most of those with a 10-20% bump. Temporary 50%-off promotions mask the increases; of about 446,000 SpaceX BEAD locations the team could verify, about 33% face elevated prices.",
+    "riff": "Surge pricing for satellite internet, mostly in the South and Midwest. The BEAD angle is the story: if Starlink is the only subsidized option in a county, a +20% baseline matters. Only new-customer pricing was measured, not existing subscribers.",
+    "hook": "Starlink's 'dynamic pricing' went up for ~36M U.S. locations and down for ~3.6M, Virginia Tech finds",
+    "energy": 4,
+    "confirm": "Freddy lead. Broadband Breakfast's page didn't render for the box (details from its search snippet and PCMag); the study measured new-customer prices only."
+   },
+   {
+    "id": "rocket-lab-iridium-equatys",
+    "title": "Rocket Lab's direct-to-device week: FCC approves its ~$8B Iridium takeover, and Viasat hands it $591M to build 160 satellite buses for Equatys",
+    "source": "Light Reading",
+    "published": "2026-12-15",
+    "url": "https://www.lightreading.com/regulatory-politics/fcc-approves-rocket-lab-iridium-deal",
+    "tags": [
+     "Satellite",
+     "Direct-to-device",
+     "Iridium",
+     "Rocket Lab",
+     "Viasat",
+     "L-band"
+    ],
+    "links": [
+     {
+      "label": "DCD (Dec 16): Rocket Lab's $591M Viasat contract for Equatys",
+      "url": "https://www.datacenterdynamics.com/en/news/rocket-lab-secures-591m-viasat-contract-to-build-satellites-for-equatys/"
+     }
+    ],
+    "tldr": "The FCC approved RL Space's (Rocket Lab's) application to acquire Iridium, including its licenses for 8 MHz of L-band spectrum for direct-to-device, its 66-satellite constellation and ground facilities, concluding review of the roughly $8 billion deal. Separately, DCD reports Rocket Lab won a $591 million Viasat contract to design and build 160 Flatellite satellite buses for Equatys, the Viasat-Space42 direct-to-device JV, with potential follow-on orders worth about $1 billion; Equatys plans to use more than 100 MHz of globally coordinated MSS spectrum as a neutral 'space tower' company.",
+    "riff": "A launch company now owns a working satellite phone network plus D2D spectrum, and is building someone else's D2D constellation too. The phone-to-satellite race isn't just Starlink and AST anymore.",
+    "hook": "Rocket Lab now owns Iridium, FCC says yes, and it just landed $591M to build D2D satellites for Viasat",
+    "energy": 3
+   },
+   {
+    "id": "japan-mic-6ghz-sp-mode",
+    "title": "Japan's spectrum plan: 6 GHz Wi-Fi gets Standard Power (indoor and outdoor, with AFC) rules this fiscal year; 6G sharing studies start FY2027",
+    "source": "BUSINESS NETWORK (Japan)",
+    "published": "2026-12-15",
+    "url": "https://businessnetwork.jp/article/39058/",
+    "tags": [
+     "Japan",
+     "6 GHz",
+     "Standard Power",
+     "AFC",
+     "6G",
+     "Spectrum"
+    ],
+    "links": [
+     {
+      "label": "Telecompaper (Dec 15): Japan sets out spectrum priorities",
+      "url": "https://www.telecompaper.com/news/japan-sets-out-spectrum-priorities-for-6g-satellite-and-wi-fi-expansion--1591887"
+     },
+     {
+      "label": "MIC: FY2026 Frequency Reorganization Action Plan (PDF, Japanese)",
+      "url": "https://www.soumu.go.jp/main_content/001106135.pdf"
+     }
+    ],
+    "tldr": "Japan's Ministry of Internal Affairs and Communications published its final FY2026 (Reiwa 8) Frequency Reorganization Action Plan on Dec 14, putting 6G first. For wireless LAN, it will put rules in place during FY2026 for Standard Power (SP) mode, allowing indoor and outdoor use, at 5925-6425 MHz and 6570-6870 MHz, and design an AFC system for sharing with incumbents. For 6G, it will speed work on WRC-27 IMT candidates (4400-4800 MHz, 7125-8400 MHz, 14.8-15.35 GHz) and begin sharing studies for the 4 GHz, 6-8 GHz (6425-8400 MHz) and 15 GHz bands from FY2027.",
+    "riff": "Japan joins the Standard Power/AFC club, though only on the lower 6 GHz plus a 6570-6870 slice, not the full upper band the U.S. gives Wi-Fi. Note '6425-8400 MHz' sits on the 6G candidate list: upper 6 GHz is still contested there.",
+    "hook": "Japan will allow outdoor Standard Power 6 GHz Wi-Fi with AFC, while it eyes 6.4-8.4 GHz for 6G",
+    "energy": 3,
+    "confirm": "Freddy lead. Read from the Japanese-language BUSINESS NETWORK article (machine-translated reading); Telecompaper is paywalled after the first paragraph."
+   },
+   {
+    "id": "rip-and-replace-ninth-report",
+    "title": "Rip and replace: FCC tells Congress 58 of 85 recipients (60 of 126 projects) have certified their Huawei/ZTE gear is gone; $1.72B approved",
+    "source": "Inside Towers",
+    "published": "2026-12-16",
+    "url": "https://insidetowers.com/fcc-more-than-two-thirds-of-rip-replace-projects-are-done/",
+    "tags": [
+     "FCC",
+     "Rip and replace",
+     "Huawei",
+     "ZTE",
+     "Rural carriers"
+    ],
+    "links": [
+     {
+      "label": "FCC Wireline Competition Bureau: Ninth Report to Congress (Dec 11)",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-428294A1.txt"
+     },
+     {
+      "label": "Broadband Breakfast (Dec 15)",
+      "url": "https://broadbandbreakfast.com/isps-making-progress-on-rip-and-replace-work-fcc-says/"
+     }
+    ],
+    "tldr": "The FCC's ninth report to Congress on the Secure and Trusted Communications Networks Reimbursement Program says 58 of 85 recipients have filed final certifications for 60 of 126 Priority 1 applications, saying they removed, replaced and disposed of covered Huawei and ZTE gear; 29 applications have started closeout and 19 have finished it. Most remaining recipients got limited extensions past the May 8, 2026 term. As of Nov 30 the FCC had approved about $1.72 billion in reimbursement claims; among unfinished recipients, 17% cite supply-chain delays, 2% labor, 8% weather and 5% permitting.",
+    "riff": "Seven years after the law, a little under half the projects are done by count (60 of 126), even if 'two-thirds of recipients' sounds better. Rural carriers did the heavy lifting.",
+    "hook": "Rip and replace: 60 of 126 Huawei/ZTE removal projects certified done, $1.72B approved, FCC tells Congress",
+    "energy": 2,
+    "confirm": "Freddy lead (Law360 original paywalled); verified against the FCC report text and Inside Towers."
+   },
+   {
+    "id": "upper-c-band-relocation-costs",
+    "title": "Upper C-band clearing: NAB, NCTA, ACA Connects and broadcast engineers want full relocation payments; CTIA wants limits; Summit Ridge picked as clearinghouse",
+    "source": "Inside Towers",
+    "published": "2026-12-16",
+    "url": "https://insidetowers.com/trade-groups-urge-fcc-to-ensure-fair-reimbursement-for-upper-c-band-relocations/",
+    "tags": [
+     "Upper C-band",
+     "FCC",
+     "Auction 115",
+     "Satellite",
+     "Broadcast"
+    ],
+    "links": [
+     {
+      "label": "Communications Daily (Dec 16): Summit Ridge named as possible clearinghouse",
+      "url": "https://communicationsdaily.com/article/2026/12/16/summit-ridge-group-named-as-possible-upper-cband-clearinghouse-2612150042"
+     }
+    ],
+    "tldr": "FCC Auction 115, set for April-July 2027, will reallocate 160 MHz at 4.0-4.16 GHz now used mainly for satellite TV and radio distribution downlinks. Broadcasters (NAB, Society of Broadcast Engineers), cable (NCTA, ACA Connects) want full, timely reimbursement and some accelerated payments, while CTIA, representing the wireless bidders who will pay, wants limits on reimbursable costs and clearinghouse expenses; primary transition deadline is Dec 30, 2030 for the top 75 PEAs. Communications Daily reports the selection committee unanimously chose Summit Ridge Group to run the relocation reimbursement and radio altimeter rebate programs, pending an FCC public notice.",
+    "riff": "Same fight as Lower C-band in 2021: who pays to move the satellite dishes. The radio altimeter rebate line is a reminder aviation is still in this story.",
+    "hook": "Who pays to move the satellite dishes? Upper C-band relocation fight heats up ahead of the 2027 auction",
+    "energy": 2,
+    "confirm": "Freddy lead (Law360 original paywalled). The Summit Ridge detail is from Communications Daily's public teaser."
+   },
+   {
+    "id": "ericsson-ai-ran-bt-softbank",
+    "title": "Follow-up: Ericsson's AI RAN numbers vary: BT saw 26% higher average download throughput in London; SoftBank up to ~50% but ~10% on average; no pricing disclosed",
+    "source": "RCR Wireless News (RCR Daily on LinkedIn)",
+    "published": "2026-12-15",
+    "url": "https://www.linkedin.com/pulse/ericssons-ai-ran-claims-crown-castle-tower-demand-verizon-rkjdc",
+    "tags": [
+     "AI RAN",
+     "Ericsson",
+     "BT",
+     "SoftBank",
+     "5G"
+    ],
+    "links": [
+     {
+      "label": "Ericsson press release (Dec 11)",
+      "url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions"
+     }
+    ],
+    "tldr": "RCR's Christian de Looper notes that Ericsson's AI link-adaptation software, live at more than 60,000 commercial sites, shows uneven results: BT and Ericsson reported 26% higher average download throughput and more than 13% better spectral efficiency in London, while SoftBank's validation found up to about 50% higher user throughput but about 10% on average. Ericsson says over 90% of its Massive MIMO sites are 'AI-ready', but hasn't disclosed subscription pricing, per-site licensing, integration costs or payback.",
+    "riff": "Follow-up to our Dec 13 item: '60,000 sites' is the headline, '10% on average' is the number to remember. Software gains have to beat more spectrum and more sites on price.",
+    "hook": "Ericsson AI RAN reality check: 'up to 50%' faster at SoftBank, but about 10% on average",
+    "energy": 2
+   },
+   {
+    "id": "wisps-squeezed-wave7",
+    "title": "Wave7's Jeff Moore: America's ~2,000 WISPs are squeezed by Starlink, carrier fixed wireless and fiber; their edge is being the hometown ISP",
+    "source": "RCR Wireless News (RCR Daily on LinkedIn)",
+    "published": "2026-12-14",
+    "url": "https://www.linkedin.com/pulse/wisps-face-more-rivals-bell-pushes-profit-ran-ai-goes-ibygc",
+    "tags": [
+     "WISPs",
+     "Fixed wireless",
+     "Starlink",
+     "Rural broadband"
+    ],
+    "tldr": "Writing after his WISPAPALOOZA 2026 keynote, Wave7 Research's Jeff Moore says roughly 2,000 WISPs face three headwinds: Starlink (about 4.1 million U.S. subscribers per Deutsche Bank), carrier fixed wireless (10.6% of residential broadband per Opensignal; Wells Fargo sees a plateau at 18% in 2028) and fiber (available to more than 60% of households per the Fiber Broadband Association). His answer is local 'home field advantage' and diversification into business backup, phone, security and networking services.",
+    "riff": "Pairs with the Starlink pricing story and WISPA's 7 GHz ask: small operators are fighting on price, spectrum and service. RGV listeners know the local-WISP model well.",
+    "hook": "2,000 WISPs vs Starlink, T-Mobile Home Internet and fiber: Wave7 says the hometown ISP can still win",
+    "energy": 2,
+    "confirm": "Freddy lead. Figures are as cited by Moore/RCR from Deutsche Bank, Opensignal, Wells Fargo and FBA."
+   },
+   {
+    "id": "tmobile-lg-software-defined-antenna",
+    "title": "LG and T-Mobile road-test a software-defined antenna for cars on 5G standalone, claiming 20% faster data transmission",
+    "source": "PR Newswire via Yahoo Finance",
+    "published": "2026-12-15",
+    "url": "https://finance.yahoo.com/technology/articles/lg-t-mobile-validate-software-130000213.html",
+    "tags": [
+     "T-Mobile",
+     "5G SA",
+     "Automotive",
+     "Antennas",
+     "LG"
+    ],
+    "links": [
+     {
+      "label": "TelecomTV roundup (Dec 15)",
+      "url": "https://www.telecomtv.com/content/automotive/what-s-up-with-t-mobile-us-lg-deutsche-telekom-amdocs-56882/"
+     }
+    ],
+    "tldr": "LG Electronics says it completed the first real-world driving validation of an automotive smart telematics unit using software-defined antenna (SDA) technology, adapted from its phone antennas, on T-Mobile's commercial 5G standalone network. LG claims a 20% improvement in data transmission speed and says the solution is moving toward automaker integration ahead of a CES 2027 showcase; SDA lets antennas dynamically adjust operating frequencies in a more compact design.",
+    "riff": "Antennas that retune themselves are an RF nerd's dream. Vendor claim, vendor test; no independent numbers yet.",
+    "hook": "Cars with antennas that retune themselves: LG and T-Mobile claim 20% faster 5G SA telematics",
+    "energy": 2,
+    "confirm": "Vendor press release; the 20% figure is LG's own claim with no test details."
+   },
+   {
+    "id": "georgetown-wifi7-cisco",
+    "title": "Georgetown is moving its 237-year-old campus to Cisco Wi-Fi 7 over five years, aiming for resilience over raw speed",
+    "source": "InformationWeek",
+    "published": "2026-12-11",
+    "url": "https://www.informationweek.com/it-leadership/georgetown-cio-modernizes-wi-fi-at-historic-campus",
+    "tags": [
+     "Wi-Fi 7",
+     "Higher education",
+     "Cisco",
+     "Enterprise Wi-Fi"
+    ],
+    "tldr": "Georgetown CIO Douglas Little is running a phased, roughly five-year Wi-Fi 7 refresh across the 104-acre main and medical campus with Cisco, including the Cisco Cloud Control SaaS platform, for about 20,000 students and more than 7,400 staff. Historic buildings limit where APs can go ('We can't just pop an AP up on an ancient beam'), and the goal is robustness and resilience rather than speed; cost wasn't disclosed.",
+    "riff": "Real-world Wi-Fi 7 deployment story to pair with the plugfest lead: the hard part is mounting APs in 200-year-old buildings, not the spec sheet.",
+    "hook": "Wi-Fi 7 vs 200-year-old brick: Georgetown's five-year campus refresh is about resilience, not speed",
+    "energy": 2,
+    "confirm": "Freddy lead; dated Dec 11, older than the usual 72-hour window."
+   }
+  ],
+  "networking": [
+   {
+    "id": "brightspeed-chapter-11",
+    "title": "Brightspeed files Chapter 11 with $2.5B from lenders to keep its fiber build going under ~$12B of debt",
+    "source": "Light Reading",
+    "published": "2026-12-15",
+    "url": "https://www.lightreading.com/broadband/brightspeed-files-chapter-11-with-2-5b-lifeline",
+    "tags": [
+     "Brightspeed",
+     "Fiber",
+     "Bankruptcy",
+     "Broadband"
+    ],
+    "links": [
+     {
+      "label": "DCD (Dec 15)",
+      "url": "https://www.datacenterdynamics.com/en/news/brightspeed-files-for-chapter-11-bankruptcy-secures-25bn-loan/"
+     }
+    ],
+    "tldr": "Brightspeed, the Apollo-backed carve-out of Lumen's copper/fiber footprint in parts of 20 states, filed Chapter 11 in the Southern District of Texas with about $2.5 billion in lender financing, saying its roughly $12 billion of funded debt became unsustainable as fiber spending outpaced fiber revenue growth amid falling copper revenue. It says most of the money will go to completing its fiber build and supporting federal and state subsidy programs, and that it will keep paying vendors. New Street's David Barden still sees Verizon as the most logical buyer.",
+    "riff": "A fiber builder going bankrupt while building fiber. Brightspeed was also on yesterday's list of Dish trust creditors. Question: does a Verizon pickup follow Frontier?",
+    "hook": "Brightspeed files Chapter 11 with $12B in debt, but says the fiber build keeps going on a $2.5B lifeline",
+    "energy": 4
+   },
+   {
+    "id": "bt-talktalk-cleared",
+    "title": "UK government clears BT's £400M rescue of TalkTalk, 48 hours after the CMA blocked a rival altnet deal; VMO2 calls it 'farcical'",
+    "source": "Light Reading",
+    "published": "2026-12-16",
+    "url": "https://www.lightreading.com/regulatory-politics/eurobites-uk-government-greenlights-bt-s-takeover-of-talktalk",
+    "tags": [
+     "BT",
+     "TalkTalk",
+     "UK",
+     "Broadband",
+     "Regulation"
+    ],
+    "links": [
+     {
+      "label": "DCD (Dec 16)",
+      "url": "https://www.datacenterdynamics.com/en/news/dcms-clears-bts-takeover-of-broadband-rival-talktalk-in-uk/"
+     }
+    ],
+    "tldr": "Secretary of State Lisa Nandy cleared BT's £400 million ($509 million) acquisition of failed fixed-line provider TalkTalk, saying further delay could threaten critical services that depend on its network; BT CEO Allison Kirkby said TalkTalk was at immediate risk of liquidation. Virgin Media O2 said waving the deal through 'just 48 hours after the regulator blocked a deal that would increase competition to BT' is 'farcical' and it is considering further action.",
+    "riff": "Follow-up to the CMA blocking Nexfibre/Netomnia (Dec 14): the UK just let the incumbent buy a rival on a rescue argument. Same Eurobites: KPN launches 5G SA in the Netherlands.",
+    "hook": "UK lets BT swallow TalkTalk two days after blocking an altnet deal; Virgin Media O2 calls it farcical",
+    "energy": 3
+   },
+   {
+    "id": "cloudflare-everywhere",
+    "title": "Cloudflare Everywhere: select enterprises and governments can run Workers and Durable Objects in their own data centers",
+    "source": "Network World",
+    "published": "2026-12-15",
+    "url": "https://www.networkworld.com/article/4261250/cloudflare-lets-enterprises-run-workers-on-their-own-servers.html",
+    "tags": [
+     "Cloudflare",
+     "Edge",
+     "Serverless",
+     "AI agents",
+     "Sovereign cloud"
+    ],
+    "tldr": "Cloudflare unveiled Cloudflare Everywhere, which lets select enterprises and sovereign entities run its serverless platform (Workers, Containers, Durable Objects, dedicated infrastructure) in private clouds or on-premises, the first time Workers runs outside Cloudflare's own network. Cloudflare pitches lightweight 'isolates' as a way to run huge numbers of AI agents without a VM or container per agent; it gave no pricing, hardware requirements or wider availability date.",
+    "riff": "Ties to yesterday's $8.6B CPU deal: Cloudflare is betting agents run on CPUs, not GPUs, and now it'll put that runtime in your rack.",
+    "hook": "Cloudflare will run Workers in your own data center, built for armies of AI agents",
+    "energy": 3
+   },
+   {
+    "id": "kt-exchanges-ai-edge",
+    "title": "KT plans to turn its ~3,500 telephone exchanges into AI edge sites, with pilots next year",
+    "source": "DatacenterDynamics",
+    "published": "2026-12-15",
+    "url": "https://www.datacenterdynamics.com/en/news/koreas-kt-looks-to-convert-3500-telephone-exchanges-into-ai-edge-sites/",
+    "tags": [
+     "KT",
+     "Edge computing",
+     "Central offices",
+     "6G",
+     "Korea"
+    ],
+    "tldr": "At 6G Vision Fest 2026, KT network infrastructure research SVP Lee Won-yeol said the company's roughly 3,500 telephone exchanges already have power and fiber, letting it put AI computing close to customers for low-latency 6G-era uses like robots, self-driving cars and AI glasses. KT will reportedly install modular power, cooling and equipment at exchanges and start pilots next year; it plans 6G demonstrations in 2027.",
+    "riff": "Old copper central offices reborn as AI edge sites. U.S. telcos are mostly selling theirs. Which is the better bet?",
+    "hook": "KT wants its 3,500 old phone exchanges reborn as AI edge data centers",
+    "energy": 2
+   },
+   {
+    "id": "plan-for-broadband-act",
+    "title": "House unanimously passes the PLAN for Broadband Act, requiring a national strategy to coordinate federal broadband programs; Senate clock is short",
+    "source": "Rep. Tim Walberg (press release)",
+    "published": "2026-12-14",
+    "url": "https://walberg.house.gov/media/press-releases/house-passes-walberg-and-peters-bipartisan-legislation-improve-digital",
+    "tags": [
+     "Congress",
+     "Broadband policy",
+     "NTIA",
+     "Digital divide"
+    ],
+    "links": [
+     {
+      "label": "Congress.gov: H.R.2805",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2805/all-info"
+     }
+    ],
+    "tldr": "The House unanimously passed the Proper Leadership to Align Networks (PLAN) for Broadband Act from Reps. Tim Walberg (R-MI) and Scott Peters (D-CA), which would require the administration to develop and implement a national strategy to close the digital divide. It's based on a GAO finding that federal broadband efforts are fragmented and duplicative; Peters urged the Senate to act before the end of this Congress.",
+    "riff": "A plan to coordinate the plans. Useful if it untangles BEAD, USDA and FCC programs; meaningless if the Senate runs out the clock.",
+    "hook": "House passes a bill to make Washington write one national broadband plan. Can the Senate move before January?",
+    "energy": 2,
+    "confirm": "Freddy lead. Freddy's summary says NTIA would write the plan and handle permitting coordination; the sponsor's release only says 'the Administration'. Check the bill text before naming NTIA."
+   }
+  ],
+  "tech": [
+   {
+    "id": "states-sue-ai-ultrahazardous",
+    "title": "Four states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI firms, calling frontier AI an 'ultrahazardous activity'",
+    "source": "The Verge",
+    "published": "2026-12-16",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "tags": [
+     "AI",
+     "Lawsuit",
+     "Regulation",
+     "AI safety"
+    ],
+    "tldr": "The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire sued major AI companies, including OpenAI, Anthropic, Google, Meta and SpaceX plus DeepSeek, Moonshot AI and Alibaba, in federal court in Rhode Island, per The Verge citing the New York Times. They argue the most capable models are an 'ultrahazardous activity' like handling biohazardous waste, add negligence, child-privacy and public-nuisance claims, and seek a nationwide preliminary injunction halting development and testing of the most dangerous models.",
+    "riff": "A novel legal theory, and a long shot for a nationwide injunction, but it puts AI on the same legal shelf as explosives. Disclose: Drew worked on OpenWiFi at Meta Connectivity; Meta is a defendant.",
+    "hook": "Four states sue AI giants to halt 'ultrahazardous' AI development, comparing it to nuclear weapons",
+    "energy": 4
+   },
+   {
+    "id": "allstate-ai-cyberattack",
+    "title": "Allstate tells the SEC its weeks-long outage was caused by what it believes were AI-driven cyberattacks",
+    "source": "TechCrunch",
+    "published": "2026-12-15",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "tags": [
+     "Cybersecurity",
+     "AI",
+     "Insurance",
+     "Outage"
+    ],
+    "tldr": "In an SEC filing, Allstate said it identified suspicious activity starting Nov 18, 2026 and now believes it was hit by AI-driven cyberattacks, forcing it to take applications offline and suspend access to systems. It says the full scope is still under investigation but doesn't expect a material financial impact; agents lost business, and leadership has offered agencies financial help.",
+    "riff": "'AI-driven attack' is becoming the new 'sophisticated nation-state actor.' The real lesson is the communication failure: agents and customers were left in the dark.",
+    "hook": "Allstate finally admits its giant outage was a cyberattack, and blames AI-driven hackers",
+    "energy": 3
+   },
+   {
+    "id": "nvidia-pauses-china-chips",
+    "title": "Nvidia reportedly pauses shipments of some China-permitted AI chips amid probes into Jensen Huang",
+    "source": "TechCrunch",
+    "published": "2026-12-15",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "tags": [
+     "Nvidia",
+     "China",
+     "Export controls",
+     "Chips"
+    ],
+    "tldr": "Citing Reuters, TechCrunch reports Nvidia is pausing shipments of four AI chips to China, including the L20, RTX Pro 5000 and RTX Pro 6000D, even though they're permitted under current export controls, and canceled plans to ship small numbers of its new RTX Pro 5500 in December. The move follows investigations into CEO Jensen Huang over alleged diversion of more powerful chips to China; two weeks ago Huang was defending the China strategy.",
+    "riff": "A reversal from the company that lobbied hardest to keep selling to China. Reuters-sourced, anonymous sources.",
+    "hook": "Nvidia reportedly hits pause on AI chips to China, even ones it's allowed to sell",
+    "energy": 3,
+    "confirm": "Single-source report (Reuters via TechCrunch, anonymous sources); Nvidia hadn't confirmed in the article."
+   },
+   {
+    "id": "redsys-breach",
+    "title": "Spain's Redsys payment gateway breached; Spanish media report 500,000 cards may be exposed",
+    "source": "BleepingComputer",
+    "published": "2026-12-15",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "tags": [
+     "Data breach",
+     "Payments",
+     "Spain"
+    ],
+    "tldr": "Redsys, Spain's main card processor used by 1.6 million merchants, said attackers breached part of its e-commerce gateway; the incident was detected Nov 30 and neutralized. Redsys didn't give a number, but Spanish media report about half a million cards may be affected, only for buyers who typed card details manually; it says there's no record of fraud yet.",
+    "riff": "Holiday shopping PSA: saved cards and wallets weren't hit; manual entry was. Use tokenized payments where you can.",
+    "hook": "Spain's biggest card processor breached; up to 500K cards typed in by hand may be exposed",
+    "energy": 2,
+    "confirm": "The 500,000 figure is from Spanish media (El País); Redsys hasn't confirmed a number."
+   },
+   {
+    "id": "meta-muse-india",
+    "title": "Meta launches its Muse AI agent in India, WhatsApp's biggest market, days after cutting rival agents off WhatsApp",
+    "source": "TechCrunch",
+    "published": "2026-12-16",
+    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "tags": [
+     "Meta",
+     "WhatsApp",
+     "AI agents",
+     "India"
+    ],
+    "tldr": "Meta launched its Muse AI agent in India (more than 500 million WhatsApp users), starting on iOS, with integrations including Zomato, Swiggy, MakeMyTrip, Uber Parcel and UPI payments; tiers are ₹1,599 and ₹8,999 a month. It comes right after Meta cut off rival agents such as Instinct and Twin from WhatsApp, which the UK's CMA has ordered Meta to reverse.",
+    "riff": "Follow-up to yesterday's CMA order: Meta is pushing its own agent into its biggest market while fighting to keep rivals out. Disclose: Drew worked on OpenWiFi at Meta Connectivity.",
+    "hook": "Meta pushes its Muse agent into India right after kicking rival AI agents off WhatsApp",
+    "energy": 2
+   }
+  ],
+  "community": [
+   {
+    "id": "ai0013-latest-episode",
+    "title": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+    "source": "Waves / TelePost.ai (Buzzsprout)",
+    "published": "2026-12-01",
+    "url": "https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail",
+    "tags": [
+     "Waves",
+     "Episode",
+     "Public Wi-Fi"
+    ],
+    "tldr": "Still the newest episode in the Buzzsprout feed (checked Dec 16, 2026; published Dec 1): Hidalgo County's free public Wi-Fi went dark, and no one budgeted for the long tail of operating it.",
+    "riff": "Callback: Brightspeed's bankruptcy and the WISP squeeze are the same long-tail problem: building is the easy part, paying to run it is hard. Listen at thewirelesspodcast.com or YouTube @WirelessNerd.",
+    "hook": "Latest episode: Hidalgo County's free Wi-Fi went dark. Who pays for the long tail?",
+    "energy": 2
+   }
+  ]
+ },
+ "rundown": [
+  {
+   "letter": "A",
+   "title": "Cold open",
+   "minutes": 1,
+   "notes": "Hook: the first Wi-Fi 8 plugfest found Wi-Fi 7 still isn't using its best feature."
+  },
+  {
+   "letter": "B",
+   "title": "Lead story",
+   "minutes": 6,
+   "section": "lead",
+   "notes": "Wi-Fi Alliance Wi-Fi 8 interop: 444 tests, MLO gaps, steering; Fellah's 2027 timeline; Plume claim (disclose eero)."
+  },
+  {
+   "letter": "C",
+   "title": "Wireless & Wi-Fi",
+   "minutes": 8,
+   "section": "wireless",
+   "picks": 4,
+   "notes": "FCC 7 GHz vote tomorrow + WISPA unlicensed ask (confirm); Starlink dynamic pricing; Rocket Lab/Iridium/Equatys; Japan 6 GHz SP mode."
+  },
+  {
+   "letter": "D",
+   "title": "Networking tech",
+   "minutes": 5,
+   "section": "networking",
+   "picks": 3,
+   "notes": "Brightspeed Chapter 11; BT-TalkTalk cleared; Cloudflare Everywhere."
+  },
+  {
+   "letter": "E",
+   "title": "Overall tech",
+   "minutes": 4,
+   "section": "tech",
+   "picks": 2,
+   "notes": "States sue AI giants (disclose Meta); Allstate AI-driven attack."
+  },
+  {
+   "letter": "F",
+   "title": "Community & close",
+   "minutes": 1,
+   "section": "community",
+   "picks": 1,
+   "notes": "AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd."
+  }
+ ],
+ "gaps": [
+  "Analyst watch (not on the studio page; waves.py has no custom section): new Adlane Fellah RCR Analyst Angle (Dec 15, 'Wi-Fi in 2027') and a new Dean Bubley LinkedIn post (Dec 15, Druid demo day: private 5G 'bubbles' when backhaul is cut). Dell'Oro and Gartner: nothing new in scope. Details are in the Drive doc and email.",
+  "LinkedIn: Bubley's profile and the Dell'Oro and Gartner company pages loaded from the box; Adlane Fellah's personal profile returned HTTP 999 (Safari and Chrome UAs), so his RCR author page/search was used instead.",
+  "Leads: Freddy's Dec 15 file (arrived after yesterday's build) used for Starlink pricing, PLAN for Broadband Act, WISPA 7 GHz, Upper C-band relocation, rip-and-replace, Ericsson AI RAN BT/SoftBank figures, WISPs/Wave7, Japan MIC and Georgetown. All older lead files were used or skipped in earlier briefings.",
+  "Telecompetitor returned 403 to the box; Broadband Breakfast pages didn't render body text; Communications Daily and Law360 are paywalled (only public teasers used, marked CONFIRM)."
+ ]
+}
