@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Tuesday, December 15th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Starship Flight 16 targets Sun. Dec 20, 3 PM, plus Group asks TCEQ to reverse SpaceX data center air permit. On the National Desk, G20 day two. In Trending, Dunesday. And in How We'd Talk to Our Kids, Jess and I take on Ten Commandments posters in every Texas classroom after Monday's Supreme Court move: what to tell your. It's 46 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Wednesday, December 16th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Pharr Connect fiber showroom opens today 10:30 AM, plus 3 Valley data centers as ERCOT sees demand tripling. On the National Desk, Pretti charge. In Trending, Brunson. And in How We'd Talk to Our Kids, Jess and I take on License-plate cameras are watching the car line: a Texas Tribune reporter pulled Flock photos of her. It's 43 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1571,18 +1571,12 @@
   },
   "upTo": {
     "banner": "3 from the week",
-    "script": "Busy week at the Lentz house. We had tap class on Wednesday, a Santa event on Sunday, and hip hop class on Tuesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
+    "script": "Busy week at the Lentz house. We had a Santa event on Sunday, hip hop class on Tuesday, and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 9–15, 2026",
+    "window": "Dec 10–16, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
-      {
-        "date": "2026-12-09",
-        "label": "tap class",
-        "category": "dance",
-        "count": 1
-      },
       {
         "date": "2026-12-13",
         "label": "a Santa event",
@@ -1594,17 +1588,21 @@
         "label": "hip hop class",
         "category": "dance",
         "count": 1
+      },
+      {
+        "date": "2026-12-16",
+        "label": "tap class",
+        "category": "dance",
+        "count": 1
       }
     ],
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "template": "daily",
-    "confirm": [
-      "RGV: Starship Flight 16 targets Sun. Dec 20, 3 PM"
-    ],
-    "builtFrom": "DITM-briefing-2026-12-15",
+    "confirm": [],
+    "builtFrom": "DITM-briefing-2026-12-16",
     "sample": false
   }
 }
