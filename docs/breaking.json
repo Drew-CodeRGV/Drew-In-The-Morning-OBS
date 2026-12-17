@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T08:14:13+00:00",
+ "generatedAt": "2026-12-17T15:41:48+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 2,
-  "watch": 11,
-  "stories": 170,
-  "new": 160
+  "alert": 4,
+  "watch": 14,
+  "stories": 168,
+  "new": 57
  },
  "feeds": {
   "ok": 16,
@@ -20,6 +20,49 @@
   "US": 10
  },
  "items": [
+  {
+   "id": "7126c0d9bbef",
+   "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5",
+   "source": "Reuters",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5"
+    }
+   ],
+   "published": "2026-12-17T14:39:18+00:00",
+   "firstSeen": "2026-12-17T15:41:48+00:00",
+   "score": 45,
+   "label": "Hot",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [],
+   "why": "Score 45: 1 outlet 6 + recency 18.8 (1h old) + Trends TX 'andy burnham' 20"
+  },
+  {
+   "id": "7b781a039155",
+   "title": "Questions grow about why ICE arrested a Texas nun - ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFlCeVE2X2NFOUJsVF9wVTl4YjJVVlRFOU05WWxTWG0yTXUxaWZHSXlSTnFpenhoRzZ1eHhIRXc4RDlxeWpXaGplbGdWWllHU2wxZWZwN05qek0ydEgya0swWGZWcDlGQ2FvbmduSGpmTHhwZVl5SHZNV2FhWmlOQ2RQM3B5d9IBiwFBVV95cUxOQjRIc0szZDAwUU8wTDl0QkxPSDkxZ0dLeG9Ldl9kam51c05FdTgwVzAzREQzams2ZGkzTkE3VVNyU2t0RXc5dmVkVG13Nk9Tc0xLaXpseXpka1FXVkJxYkNBWGVNR3ZPblVkWUhxcWMwaFZoRGUxTGRLTWtPVmFkVC1LTEM1eXdzNzhv?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "sources": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFlCeVE2X2NFOUJsVF9wVTl4YjJVVlRFOU05WWxTWG0yTXUxaWZHSXlSTnFpenhoRzZ1eHhIRXc4RDlxeWpXaGplbGdWWllHU2wxZWZwN05qek0ydEgya0swWGZWcDlGQ2FvbmduSGpmTHhwZVl5SHZNV2FhWmlOQ2RQM3B5d9IBiwFBVV95cUxOQjRIc0szZDAwUU8wTDl0QkxPSDkxZ0dLeG9Ldl9kam51c05FdTgwVzAzREQzams2ZGkzTkE3VVNyU2t0RXc5dmVkVG13Nk9Tc0xLaXpseXpka1FXVkJxYkNBWGVNR3ZPblVkWUhxcWMwaFZoRGUxTGRLTWtPVmFkVC1LTEM1eXdzNzhv?oc=5"
+    }
+   ],
+   "published": "2026-12-17T08:47:57+00:00",
+   "firstSeen": "2026-12-17T15:41:48+00:00",
+   "score": 19,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "breaking",
+    "breaking news"
+   ],
+   "why": "Score 19: 1 outlet 6 + recency 13.4 (7h old)"
+  },
   {
    "id": "7a45a499b90a",
    "title": "No injuries reported in small fire at Massey's test site at Starbase, SpaceX says",
@@ -37,8 +80,8 @@
    ],
    "published": "2026-12-17T04:17:15+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 28,
-   "label": "Trending",
+   "score": 22,
+   "label": "Active",
    "uncovered": false,
    "level": "alert",
    "matches": [
@@ -49,7 +92,7 @@
     "Starbase",
     "Starship"
    ],
-   "why": "Score 28: 2 outlets 12 + recency 15.9 (4h old)"
+   "why": "Score 22: 2 outlets 12 + recency 10.3 (11h old)"
   },
   {
    "id": "09906eae2532",
@@ -64,7 +107,7 @@
    ],
    "published": "2026-12-16T19:52:49+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 16,
+   "score": 12,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
@@ -72,7 +115,75 @@
     "Edinburg",
     "stabbing"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 9.8 (12h old)"
+   "why": "Score 12: 1 outlet 6 + recency 6.4 (20h old)"
+  },
+  {
+   "id": "ec4fe59a98ff",
+   "title": "Four data centers are coming to this drought-prone Texas county. How much water will they need?",
+   "url": "https://feeds.texastribune.org/link/16799/17571647/texas-data-center-water-use-power-closed-loop-cooling-caldwell",
+   "source": "Texas Tribune",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://feeds.texastribune.org/link/16799/17571647/texas-data-center-water-use-power-closed-loop-cooling-caldwell"
+    }
+   ],
+   "published": "2026-12-17T11:00:00+00:00",
+   "firstSeen": "2026-12-17T15:41:48+00:00",
+   "score": 21,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "data center"
+   ],
+   "why": "Score 21: 1 outlet 6 + recency 15.2 (5h old)"
+  },
+  {
+   "id": "a237b4892686",
+   "title": "We built a 3D model of a data center to illustrate how they use water",
+   "url": "https://feeds.texastribune.org/link/16799/17571648/data-centers-water-use-3d-model-closed-loop",
+   "source": "Texas Tribune",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://feeds.texastribune.org/link/16799/17571648/data-centers-water-use-3d-model-closed-loop"
+    }
+   ],
+   "published": "2026-12-17T11:00:00+00:00",
+   "firstSeen": "2026-12-17T15:41:48+00:00",
+   "score": 21,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "data center"
+   ],
+   "why": "Score 21: 1 outlet 6 + recency 15.2 (5h old)"
+  },
+  {
+   "id": "9f0e8edc8cba",
+   "title": "SpaceX pegs Starbase AI data center pay at $25-$38 an hour, minutes show",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGdMajNuZFptcTB0a2NXcXJQQ3VjNDNvTTRDb25qdktnMU1qNkFabk55Z2FNb2Noc1c5cEZ3WFYwWGVHX3VYdlphdGdGbXd5T1FidkhUWVlhQldzS0hXRExMSDhpd0RoMzJUNHRxRTBZSGs1NDM3NGpNS3Y4VTd4WVFNLXBjTXNyQlNjSUJtTUFtMDhh?oc=5",
+   "source": "MLQ.ai",
+   "sources": [
+    {
+     "name": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGdMajNuZFptcTB0a2NXcXJQQ3VjNDNvTTRDb25qdktnMU1qNkFabk55Z2FNb2Noc1c5cEZ3WFYwWGVHX3VYdlphdGdGbXd5T1FidkhUWVlhQldzS0hXRExMSDhpd0RoMzJUNHRxRTBZSGs1NDM3NGpNS3Y4VTd4WVFNLXBjTXNyQlNjSUJtTUFtMDhh?oc=5"
+    }
+   ],
+   "published": "2026-12-17T08:49:51+00:00",
+   "firstSeen": "2026-12-17T15:41:48+00:00",
+   "score": 19,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "data center",
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 19: 1 outlet 6 + recency 13.5 (7h old)"
   },
   {
    "id": "5ae1ce87dc67",
@@ -109,7 +220,7 @@
    ],
    "published": "2026-12-17T04:16:11+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 22,
+   "score": 16,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -118,7 +229,7 @@
     "La Joya",
     "school board"
    ],
-   "why": "Score 22: 1 outlet 6 + recency 15.9 (4h old)"
+   "why": "Score 16: 1 outlet 6 + recency 10.3 (11h old)"
   },
   {
    "id": "36daec10db7b",
@@ -133,7 +244,7 @@
    ],
    "published": "2026-12-16T15:47:53+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 14,
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -141,7 +252,7 @@
     "Harlingen",
     "Rio Grande Valley"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 7.7 (16h old)"
+   "why": "Score 11: 1 outlet 6 + recency 5 (24h old)"
   },
   {
    "id": "745d7f74f3d0",
@@ -156,14 +267,14 @@
    ],
    "published": "2026-12-17T02:03:37+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 20,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Starbase"
    ],
-   "why": "Score 20: 1 outlet 6 + recency 14 (6h old)"
+   "why": "Score 15: 1 outlet 6 + recency 9.1 (14h old)"
   },
   {
    "id": "e10b6e76f389",
@@ -178,14 +289,14 @@
    ],
    "published": "2026-12-17T00:58:09+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 19,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "UTRGV"
    ],
-   "why": "Score 19: 1 outlet 6 + recency 13.1 (7h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.5 (15h old)"
   },
   {
    "id": "ee7c8ec2567b",
@@ -200,7 +311,7 @@
    ],
    "published": "2026-12-17T01:11:33+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 19,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -208,7 +319,7 @@
     "data center",
     "Harlingen"
    ],
-   "why": "Score 19: 1 outlet 6 + recency 13.3 (7h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.7 (15h old)"
   },
   {
    "id": "ad0fe2c91f0a",
@@ -223,7 +334,7 @@
    ],
    "published": "2026-12-17T01:16:00+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 19,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -232,7 +343,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 19: 1 outlet 6 + recency 13.4 (7h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.7 (14h old)"
   },
   {
    "id": "63525f53484d",
@@ -269,14 +380,14 @@
    ],
    "published": "2026-12-16T16:11:56+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 14,
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "screwworm"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 7.9 (16h old)"
+   "why": "Score 11: 1 outlet 6 + recency 5.1 (23h old)"
   },
   {
    "id": "b55c8aa7900b",
