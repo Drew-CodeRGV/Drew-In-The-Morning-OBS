@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T15:41:48+00:00",
+ "generatedAt": "2026-12-17T16:09:56+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 4,
+  "alert": 3,
   "watch": 14,
-  "stories": 168,
-  "new": 57
+  "stories": 169,
+  "new": 7
  },
  "feeds": {
   "ok": 16,
@@ -20,26 +20,6 @@
   "US": 10
  },
  "items": [
-  {
-   "id": "7126c0d9bbef",
-   "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5",
-   "source": "Reuters",
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5"
-    }
-   ],
-   "published": "2026-12-17T14:39:18+00:00",
-   "firstSeen": "2026-12-17T15:41:48+00:00",
-   "score": 45,
-   "label": "Hot",
-   "uncovered": false,
-   "level": "alert",
-   "matches": [],
-   "why": "Score 45: 1 outlet 6 + recency 18.8 (1h old) + Trends TX 'andy burnham' 20"
-  },
   {
    "id": "7b781a039155",
    "title": "Questions grow about why ICE arrested a Texas nun - ABC News - Breaking News, Latest News and Videos",
@@ -61,7 +41,7 @@
     "breaking",
     "breaking news"
    ],
-   "why": "Score 19: 1 outlet 6 + recency 13.4 (7h old)"
+   "why": "Score 19: 1 outlet 6 + recency 13.1 (7h old)"
   },
   {
    "id": "7a45a499b90a",
@@ -92,7 +72,7 @@
     "Starbase",
     "Starship"
    ],
-   "why": "Score 22: 2 outlets 12 + recency 10.3 (11h old)"
+   "why": "Score 22: 2 outlets 12 + recency 10.1 (12h old)"
   },
   {
    "id": "09906eae2532",
@@ -115,7 +95,7 @@
     "Edinburg",
     "stabbing"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 6.4 (20h old)"
+   "why": "Score 12: 1 outlet 6 + recency 6.2 (20h old)"
   },
   {
    "id": "ec4fe59a98ff",
@@ -137,7 +117,7 @@
    "matches": [
     "data center"
    ],
-   "why": "Score 21: 1 outlet 6 + recency 15.2 (5h old)"
+   "why": "Score 21: 1 outlet 6 + recency 14.8 (5h old)"
   },
   {
    "id": "a237b4892686",
@@ -159,7 +139,7 @@
    "matches": [
     "data center"
    ],
-   "why": "Score 21: 1 outlet 6 + recency 15.2 (5h old)"
+   "why": "Score 21: 1 outlet 6 + recency 14.8 (5h old)"
   },
   {
    "id": "9f0e8edc8cba",
@@ -183,7 +163,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 19: 1 outlet 6 + recency 13.5 (7h old)"
+   "why": "Score 19: 1 outlet 6 + recency 13.1 (7h old)"
   },
   {
    "id": "5ae1ce87dc67",
@@ -229,7 +209,7 @@
     "La Joya",
     "school board"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 10.3 (11h old)"
+   "why": "Score 16: 1 outlet 6 + recency 10.1 (12h old)"
   },
   {
    "id": "36daec10db7b",
@@ -252,7 +232,7 @@
     "Harlingen",
     "Rio Grande Valley"
    ],
-   "why": "Score 11: 1 outlet 6 + recency 5 (24h old)"
+   "why": "Score 11: 1 outlet 6 + recency 4.9 (24h old)"
   },
   {
    "id": "745d7f74f3d0",
@@ -274,7 +254,7 @@
    "matches": [
     "Starbase"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 9.1 (14h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.9 (14h old)"
   },
   {
    "id": "e10b6e76f389",
@@ -289,14 +269,14 @@
    ],
    "published": "2026-12-17T00:58:09+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 15,
+   "score": 14,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "UTRGV"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 8.5 (15h old)"
+   "why": "Score 14: 1 outlet 6 + recency 8.3 (15h old)"
   },
   {
    "id": "ee7c8ec2567b",
@@ -311,7 +291,7 @@
    ],
    "published": "2026-12-17T01:11:33+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 15,
+   "score": 14,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -319,7 +299,7 @@
     "data center",
     "Harlingen"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 8.7 (15h old)"
+   "why": "Score 14: 1 outlet 6 + recency 8.4 (15h old)"
   },
   {
    "id": "ad0fe2c91f0a",
@@ -334,7 +314,7 @@
    ],
    "published": "2026-12-17T01:16:00+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 15,
+   "score": 14,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -343,7 +323,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 8.7 (14h old)"
+   "why": "Score 14: 1 outlet 6 + recency 8.5 (15h old)"
   },
   {
    "id": "63525f53484d",
@@ -358,14 +338,14 @@
    ],
    "published": "2026-12-16T22:32:00+00:00",
    "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 17,
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "screwworm"
    ],
-   "why": "Score 17: 1 outlet 6 + recency 11.4 (10h old)"
+   "why": "Score 13: 1 outlet 6 + recency 7.2 (18h old)"
   },
   {
    "id": "16acdcf43c34",
@@ -387,7 +367,7 @@
    "matches": [
     "screwworm"
    ],
-   "why": "Score 11: 1 outlet 6 + recency 5.1 (23h old)"
+   "why": "Score 11: 1 outlet 6 + recency 5 (24h old)"
   },
   {
    "id": "b55c8aa7900b",
