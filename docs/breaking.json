@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T14:48:29+00:00",
+ "generatedAt": "2026-12-18T15:59:37+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 1,
-  "watch": 14,
+  "alert": 0,
+  "watch": 12,
   "stories": 169,
-  "new": 145
+  "new": 20
  },
  "feeds": {
   "ok": 16,
@@ -21,27 +21,26 @@
  },
  "items": [
   {
-   "id": "7b781a039155",
-   "title": "Questions grow about why ICE arrested a Texas nun - ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFlCeVE2X2NFOUJsVF9wVTl4YjJVVlRFOU05WWxTWG0yTXUxaWZHSXlSTnFpenhoRzZ1eHhIRXc4RDlxeWpXaGplbGdWWllHU2wxZWZwN05qek0ydEgya0swWGZWcDlGQ2FvbmduSGpmTHhwZVl5SHZNV2FhWmlOQ2RQM3B5d9IBiwFBVV95cUxOQjRIc0szZDAwUU8wTDl0QkxPSDkxZ0dLeG9Ldl9kam51c05FdTgwVzAzREQzams2ZGkzTkE3VVNyU2t0RXc5dmVkVG13Nk9Tc0xLaXpseXpka1FXVkJxYkNBWGVNR3ZPblVkWUhxcWMwaFZoRGUxTGRLTWtPVmFkVC1LTEM1eXdzNzhv?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
+   "id": "ea72cd6fd11d",
+   "title": "VAMOS Scholarship Offers $5,000 to South Texas College Graduates Transferring to UTRGV",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1kyRF9UeVFjdm1JWUpIVXcxNjRGY2s3SXk4eTB5aWZEczFMeENKTVI5dUJlVnB0MjNXVld0cFkxQmdQYTJmbXFUV2dpNmtEbzg3RklrcDg2MElDOFZfZ3JiZ21Jd0huV2JCLXZjQ0RUT0h6VnBGWWZQeDNMaklOSU1DMGIwR2tDaGxybzN0UkFNbFhzS1IwbVBfc2dqcWF4SVJLSHdKN0NpR2I1OFVvVVl2QjR4ejFP?oc=5",
+   "source": "Texas Border Business",
    "sources": [
     {
-     "name": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFlCeVE2X2NFOUJsVF9wVTl4YjJVVlRFOU05WWxTWG0yTXUxaWZHSXlSTnFpenhoRzZ1eHhIRXc4RDlxeWpXaGplbGdWWllHU2wxZWZwN05qek0ydEgya0swWGZWcDlGQ2FvbmduSGpmTHhwZVl5SHZNV2FhWmlOQ2RQM3B5d9IBiwFBVV95cUxOQjRIc0szZDAwUU8wTDl0QkxPSDkxZ0dLeG9Ldl9kam51c05FdTgwVzAzREQzams2ZGkzTkE3VVNyU2t0RXc5dmVkVG13Nk9Tc0xLaXpseXpka1FXVkJxYkNBWGVNR3ZPblVkWUhxcWMwaFZoRGUxTGRLTWtPVmFkVC1LTEM1eXdzNzhv?oc=5"
+     "name": "Texas Border Business",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1kyRF9UeVFjdm1JWUpIVXcxNjRGY2s3SXk4eTB5aWZEczFMeENKTVI5dUJlVnB0MjNXVld0cFkxQmdQYTJmbXFUV2dpNmtEbzg3RklrcDg2MElDOFZfZ3JiZ21Jd0huV2JCLXZjQ0RUT0h6VnBGWWZQeDNMaklOSU1DMGIwR2tDaGxybzN0UkFNbFhzS1IwbVBfc2dqcWF4SVJLSHdKN0NpR2I1OFVvVVl2QjR4ejFP?oc=5"
     }
    ],
-   "published": "2026-12-17T08:47:57+00:00",
-   "firstSeen": "2026-12-17T15:41:48+00:00",
-   "score": 19,
+   "published": "2026-12-18T14:21:08+00:00",
+   "firstSeen": "2026-12-18T15:59:37+00:00",
+   "score": 24,
    "label": "Active",
    "uncovered": false,
-   "level": "alert",
+   "level": "watch",
    "matches": [
-    "breaking",
-    "breaking news"
+    "UTRGV"
    ],
-   "why": "Score 19: 1 outlet 6 + recency 13.1 (7h old)"
+   "why": "Score 24: 1 outlet 6 + recency 18.2 (2h old)"
   },
   {
    "id": "983ba184da5c",
@@ -63,7 +62,7 @@
    "matches": [
     "screwworm"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 10.2 (12h old)"
+   "why": "Score 16: 1 outlet 6 + recency 9.5 (13h old)"
   },
   {
    "id": "a877dd62eeb4",
@@ -86,7 +85,7 @@
     "Edinburg",
     "screwworm"
    ],
-   "why": "Score 18: 1 outlet 6 + recency 12.5 (8h old)"
+   "why": "Score 18: 1 outlet 6 + recency 11.7 (9h old)"
   },
   {
    "id": "2726d13b2a4a",
@@ -101,14 +100,14 @@
    ],
    "published": "2026-12-18T02:18:24+00:00",
    "firstSeen": "2026-12-18T14:48:29+00:00",
-   "score": 16,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "UTRGV"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 9.7 (13h old)"
+   "why": "Score 15: 1 outlet 6 + recency 9.1 (14h old)"
   },
   {
    "id": "c296aa3a5d75",
@@ -123,7 +122,7 @@
    ],
    "published": "2026-12-18T02:17:01+00:00",
    "firstSeen": "2026-12-18T14:48:29+00:00",
-   "score": 16,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -131,7 +130,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 9.7 (13h old)"
+   "why": "Score 15: 1 outlet 6 + recency 9.1 (14h old)"
   },
   {
    "id": "231c0f56f889",
@@ -146,7 +145,7 @@
    ],
    "published": "2026-12-18T00:47:49+00:00",
    "firstSeen": "2026-12-18T14:48:29+00:00",
-   "score": 15,
+   "score": 14,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -155,7 +154,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 8.9 (14h old)"
+   "why": "Score 14: 1 outlet 6 + recency 8.3 (15h old)"
   },
   {
    "id": "8452eec485e3",
@@ -179,7 +178,7 @@
     "Rio Grande Valley",
     "UTRGV"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 8.4 (15h old)"
+   "why": "Score 14: 1 outlet 6 + recency 7.8 (16h old)"
   },
   {
    "id": "c46266394be3",
@@ -203,7 +202,7 @@
     "Rio Grande Valley",
     "screwworm"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 8.4 (15h old)"
+   "why": "Score 14: 1 outlet 6 + recency 7.8 (16h old)"
   },
   {
    "id": "da5c1b8efec7",
@@ -218,14 +217,14 @@
    ],
    "published": "2026-12-17T22:21:03+00:00",
    "firstSeen": "2026-12-18T14:48:29+00:00",
-   "score": 14,
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "screwworm"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 7.7 (16h old)"
+   "why": "Score 13: 1 outlet 6 + recency 7.2 (18h old)"
   },
   {
    "id": "60d50220c365",
@@ -263,7 +262,7 @@
    ],
    "published": "2026-12-17T17:06:00+00:00",
    "firstSeen": "2026-12-18T14:48:29+00:00",
-   "score": 12,
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -273,7 +272,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 5.7 (22h old)"
+   "why": "Score 11: 1 outlet 6 + recency 5.3 (23h old)"
   },
   {
    "id": "aec3eabe88af",
@@ -296,75 +295,7 @@
     "Brownsville",
     "Rio Grande Valley"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 5.9 (21h old)"
-  },
-  {
-   "id": "ec4fe59a98ff",
-   "title": "Four data centers are coming to this drought-prone Texas county. How much water will they need?",
-   "url": "https://feeds.texastribune.org/link/16799/17571647/texas-data-center-water-use-power-closed-loop-cooling-caldwell",
-   "source": "Texas Tribune",
-   "sources": [
-    {
-     "name": "Texas Tribune",
-     "url": "https://feeds.texastribune.org/link/16799/17571647/texas-data-center-water-use-power-closed-loop-cooling-caldwell"
-    }
-   ],
-   "published": "2026-12-17T11:00:00+00:00",
-   "firstSeen": "2026-12-17T15:41:48+00:00",
-   "score": 10,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center"
-   ],
-   "why": "Score 10: 1 outlet 6 + recency 4 (28h old)"
-  },
-  {
-   "id": "a237b4892686",
-   "title": "We built a 3D model of a data center to illustrate how they use water",
-   "url": "https://feeds.texastribune.org/link/16799/17571648/data-centers-water-use-3d-model-closed-loop",
-   "source": "Texas Tribune",
-   "sources": [
-    {
-     "name": "Texas Tribune",
-     "url": "https://feeds.texastribune.org/link/16799/17571648/data-centers-water-use-3d-model-closed-loop"
-    }
-   ],
-   "published": "2026-12-17T11:00:00+00:00",
-   "firstSeen": "2026-12-17T15:41:48+00:00",
-   "score": 10,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center"
-   ],
-   "why": "Score 10: 1 outlet 6 + recency 4 (28h old)"
-  },
-  {
-   "id": "9f0e8edc8cba",
-   "title": "SpaceX pegs Starbase AI data center pay at $25-$38 an hour, minutes show",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGdMajNuZFptcTB0a2NXcXJQQ3VjNDNvTTRDb25qdktnMU1qNkFabk55Z2FNb2Noc1c5cEZ3WFYwWGVHX3VYdlphdGdGbXd5T1FidkhUWVlhQldzS0hXRExMSDhpd0RoMzJUNHRxRTBZSGs1NDM3NGpNS3Y4VTd4WVFNLXBjTXNyQlNjSUJtTUFtMDhh?oc=5",
-   "source": "MLQ.ai",
-   "sources": [
-    {
-     "name": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGdMajNuZFptcTB0a2NXcXJQQ3VjNDNvTTRDb25qdktnMU1qNkFabk55Z2FNb2Noc1c5cEZ3WFYwWGVHX3VYdlphdGdGbXd5T1FidkhUWVlhQldzS0hXRExMSDhpd0RoMzJUNHRxRTBZSGs1NDM3NGpNS3Y4VTd4WVFNLXBjTXNyQlNjSUJtTUFtMDhh?oc=5"
-    }
-   ],
-   "published": "2026-12-17T08:49:51+00:00",
-   "firstSeen": "2026-12-17T15:41:48+00:00",
-   "score": 19,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center",
-    "SpaceX",
-    "Starbase"
-   ],
-   "why": "Score 19: 1 outlet 6 + recency 13.1 (7h old)"
+   "why": "Score 12: 1 outlet 6 + recency 5.6 (22h old)"
   }
  ]
 }
