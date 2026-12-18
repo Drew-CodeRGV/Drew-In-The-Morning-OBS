@@ -4,7 +4,7 @@
     "sample": false,
     "kicker": "Daily tech briefing",
     "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-17)",
-    "note": "Stories are Dec 15 to Dec 17, 2026; every page was opened and its date checked. Stories already in the Dec 4-16 packets were not repeated; SpaceX BEAD is a follow-up with new facts.",
+    "note": "Stories are Dec 15 to Dec 17, 2026; every page was opened and its date checked. Stories already in the Dec 4-16 packets were not repeated; SpaceX BEAD is a follow-up with new facts. Dec 18 add, from Drew: SemFio Networks posted that it is a 2027 Wi-Fi Awards finalist for Company Leadership of the Year, and public voting is open.",
     "program": "waves",
     "dateLabel": "Thursday, December 17, 2026",
     "emailSubject": "Waves: Daily tech briefing, Thursday, December 17, 2026",
@@ -14,6 +14,28 @@
   "lead": "att-open-ran-70-nokia",
   "sections": {
     "wireless": [
+      {
+        "id": "semfio-wifi-awards-2027",
+        "title": "SemFio Networks named a 2027 Wi-Fi Awards finalist for Company Leadership of the Year; voting is open",
+        "source": "SemFio Networks (LinkedIn)",
+        "published": "2026-12-18",
+        "url": "https://www.linkedin.com/posts/semfio-networks_wifi-wireless-community-activity-7539706342815723520-6jnV",
+        "tags": [
+          "Wi-Fi",
+          "Awards",
+          "SemFio"
+        ],
+        "links": [
+          {
+            "label": "2027 Wi-Fi Awards voting ballot",
+            "url": "https://www.surveymonkey.com/r/WiFiAwards2027"
+          }
+        ],
+        "tldr": "SemFio Networks posted on Dec 18, 2026 that it was surprised and grateful to be named a 2027 Wi-Fi Awards finalist for Company Leadership of the Year, thanking its team, clients, partners, and the Wi-Fi community. Public voting is now open via The Wi-Fi Awards ballot.",
+        "riff": "Drew asked for this one on today's show. SemFio said it was surprised and grateful to be named a finalist, and it thanked its team, clients, partners, and the Wi-Fi community. Public voting is open.",
+        "hook": "SemFio is a 2027 Wi-Fi Awards finalist for Company Leadership of the Year; voting is open",
+        "energy": 5
+      },
       {
         "id": "att-open-ran-70-nokia",
         "title": "AT&T hits its open RAN goal (70% of traffic on 'open-capable' gear) and brings Nokia back for new 600 MHz radios on Ericsson baseband",
@@ -449,7 +471,7 @@
       "minutes": 8,
       "section": "wireless",
       "picks": 4,
-      "notes": "AST/FirstNet satellite handoff; Skylo stack; Qualcomm AFC data; shark-attack WEA. FCC 7 GHz vote is today.",
+      "notes": "SemFio Networks named a 2027 Wi-Fi Awards finalist for Company Leadership of the Year; voting is open. AST/FirstNet satellite handoff; Skylo stack; Qualcomm AFC data; shark-attack WEA. FCC 7 GHz vote is today.",
       "color": "#8C0C0C"
     },
     {
@@ -487,14 +509,24 @@
     "FCC open meeting today (Dec 17, 10:30 a.m. ET) votes on the 7 GHz auction NPRM and satellite 'light licensing'; previewed Dec 16, outcome not known at build time. AT&T's newsroom returns 403 to the box; Broadband Breakfast pages are paywalled after the lede."
   ],
   "linkCheck": {
-    "date": "2026-12-17",
-    "ok": 25,
+    "date": "2026-12-18",
+    "ok": 27,
     "blocked": 3,
     "dead": 0,
     "unreachable": 0
   },
-  "generatedAt": "2026-12-17T07:21:18-06:00",
+  "generatedAt": "2026-12-18T15:56:46+00:00",
   "sources": [
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "SemFio Networks named a 2027 Wi-Fi Awards finalist for Company Leadership of the Year; voting is open",
+      "url": "https://www.linkedin.com/posts/semfio-networks_wifi-wireless-community-activity-7539706342815723520-6jnV"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "2027 Wi-Fi Awards voting ballot",
+      "url": "https://www.surveymonkey.com/r/WiFiAwards2027"
+    },
     {
       "section": "Wireless & Wi-Fi",
       "title": "AT&T hits its open RAN goal (70% of traffic on 'open-capable' gear) and brings Nokia back for new 600 MHz radios on Ericsson baseband",
@@ -682,7 +714,7 @@
     ],
     "missing": [],
     "counts": {
-      "wireless": 55,
+      "wireless": 56,
       "networking": 33,
       "tech": 31,
       "community": 0
