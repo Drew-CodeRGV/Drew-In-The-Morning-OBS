@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T16:09:56+00:00",
+ "generatedAt": "2026-12-18T14:48:29+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 3,
+  "alert": 1,
   "watch": 14,
   "stories": 169,
-  "new": 7
+  "new": 145
  },
  "feeds": {
   "ok": 16,
@@ -44,58 +44,259 @@
    "why": "Score 19: 1 outlet 6 + recency 13.1 (7h old)"
   },
   {
-   "id": "7a45a499b90a",
-   "title": "No injuries reported in small fire at Massey's test site at Starbase, SpaceX says",
-   "url": "https://www.valleycentral.com/spacex/no-injuries-reported-in-small-fire-at-masseys-test-site-at-starbase-spacex-says/",
-   "source": "ValleyCentral (KVEO)",
+   "id": "983ba184da5c",
+   "title": "Governor-elect Gina Hinojosa discusses New World screwworm outbreak",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTRSWEZSQWVfZ0JDVzZoUG1sVFhrVFg0UFVPbnlUNUdZejJWMjdPOUFsc1E0U1VqTXlaWTNlLWxXVVg2UGk3T254d2t5azF6TEw2cVJmcjE5NG1PVmgyT2ExNndXSmNzb1ZNemdhaDNGcXdraGJ4TUdkdVgtMk1hTmQzNFFYQWd5ZzJiZVRjVTdzYXAzdnhPazFUclUzTjlHdXfSAbYBQVVfeXFMT0h6WHppOXo0QmNjbXZ4Qi01T1dZalVhWE9PM0oyYjZEUWlSOHRHT1l6Sks5NnUtT0Rjc3A0UVZid0ltRVZGREVsTkcxVnRyR1EtTnp6NklZX3FMNlVsTHFPalRwb0dNOGdJajlOQVZSTlJRTmYzaXE0UkFZZ0ZObnhHVV9LYzBlaEN4TkxZWXdnLXNTSm1zZ3ZFdVV0SzZnX3ZzTHpGZWF4YnhWQkRrNzlzTzdBcGc?oc=5",
+   "source": "KBTX News 3",
    "sources": [
     {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/spacex/no-injuries-reported-in-small-fire-at-masseys-test-site-at-starbase-spacex-says/"
-    },
-    {
-     "name": "اسلام تايمز",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2dQSWNEdWo1b0F4emFxMFVVNzE4OERtcXJHOHZTYnF0bW9QajFPM1g0WWRSZTIwLVdXT1JablZOMzRTYWpVb1ZFZnMxcE9ERGJFU2dNSUhUZldybERZRG9jQTkycjZYS3d5NkstajVwem42ZkU5QkR6YTdKWUFSVkJYTUJZTExjZ3ZzLVJuZ1FKNVZ4NDU0Q0xRR0plM2V6WUpKeWRWbEV1QlZhZThRWGh1SzhGX3Nm?oc=5"
+     "name": "KBTX News 3",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTRSWEZSQWVfZ0JDVzZoUG1sVFhrVFg0UFVPbnlUNUdZejJWMjdPOUFsc1E0U1VqTXlaWTNlLWxXVVg2UGk3T254d2t5azF6TEw2cVJmcjE5NG1PVmgyT2ExNndXSmNzb1ZNemdhaDNGcXdraGJ4TUdkdVgtMk1hTmQzNFFYQWd5ZzJiZVRjVTdzYXAzdnhPazFUclUzTjlHdXfSAbYBQVVfeXFMT0h6WHppOXo0QmNjbXZ4Qi01T1dZalVhWE9PM0oyYjZEUWlSOHRHT1l6Sks5NnUtT0Rjc3A0UVZid0ltRVZGREVsTkcxVnRyR1EtTnp6NklZX3FMNlVsTHFPalRwb0dNOGdJajlOQVZSTlJRTmYzaXE0UkFZZ0ZObnhHVV9LYzBlaEN4TkxZWXdnLXNTSm1zZ3ZFdVV0SzZnX3ZzTHpGZWF4YnhWQkRrNzlzTzdBcGc?oc=5"
     }
    ],
-   "published": "2026-12-17T04:17:15+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 22,
+   "published": "2026-12-18T03:09:00+00:00",
+   "firstSeen": "2026-12-18T14:48:29+00:00",
+   "score": 16,
    "label": "Active",
    "uncovered": false,
-   "level": "alert",
+   "level": "watch",
    "matches": [
-    "Brownsville",
-    "fire",
-    "Harlingen",
-    "SpaceX",
-    "Starbase",
-    "Starship"
+    "screwworm"
    ],
-   "why": "Score 22: 2 outlets 12 + recency 10.1 (12h old)"
+   "why": "Score 16: 1 outlet 6 + recency 10.2 (12h old)"
   },
   {
-   "id": "09906eae2532",
-   "title": "Bond denied for suspect charged with stabbing Edinburg teen",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2dHR1BDV3JoUWRXY1VMWXF3RlhPV0xXYW1icTFnZVFxSXhiRV9leHJGejVQTkQ0dm1CNVFVbHJtUTY0WXU4bG1rQmVJTXRIb0pwTlpMRktCM2dkeUZ4b1Q0dWtLbnBIXzNOV0MzWkNGbDRQeE1LekVqT0xEYmF0MEgtYlVpV0EyNEtMM1N3NGN6dw?oc=5",
+   "id": "a877dd62eeb4",
+   "title": "Hinojosa provides brief on Edinburg screwworm facility after House members call on President Trump for action",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1Y4a3ZuNW5lQS14azg0REpzWUV5QUxLcDRDRDhYdWpfSUJYcFVmbU5Sdl9EV1ZWOEpYX2JfRktxUm9QdmtzUnkyaHRIdWZHNDhRVkV3UVNxZVNIN1VyX2hvX0hHX3pWT2EwZ2tLSGpReFJGSDMwSkF1cVEtNmtNQ2NoVml3WXEzVjhsak02VkJhWVpiSGczM3VYOFRZT0RjU1o1YnFkQ2NWeEwyWnBzRVgwQ1NLYVljRUJtMEFfQ19kT05aYjdtWjgtYXJXUW5RUGRPcg?oc=5",
+   "source": "KRIS 6 News Corpus Christi",
+   "sources": [
+    {
+     "name": "KRIS 6 News Corpus Christi",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1Y4a3ZuNW5lQS14azg0REpzWUV5QUxLcDRDRDhYdWpfSUJYcFVmbU5Sdl9EV1ZWOEpYX2JfRktxUm9QdmtzUnkyaHRIdWZHNDhRVkV3UVNxZVNIN1VyX2hvX0hHX3pWT2EwZ2tLSGpReFJGSDMwSkF1cVEtNmtNQ2NoVml3WXEzVjhsak02VkJhWVpiSGczM3VYOFRZT0RjU1o1YnFkQ2NWeEwyWnBzRVgwQ1NLYVljRUJtMEFfQ19kT05aYjdtWjgtYXJXUW5RUGRPcg?oc=5"
+    }
+   ],
+   "published": "2026-12-18T06:39:39+00:00",
+   "firstSeen": "2026-12-18T14:48:29+00:00",
+   "score": 18,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Edinburg",
+    "screwworm"
+   ],
+   "why": "Score 18: 1 outlet 6 + recency 12.5 (8h old)"
+  },
+  {
+   "id": "2726d13b2a4a",
+   "title": "UTRGV expands free English and Spanish autism training for parents",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUW8tdC1OOURrZFlBc3FNSEhRUGU0OVRhb09TaFpDT016UlVVeUJGbDJuMVc4TmdQZUQ5UDZKN1hFUFhrUm1PN0VLTS1DY2Y3MVFBRFVuVFdyczlYX1JNVWlfWTV6NmYtRzdRVzk2WV9Vd0t1czI0d2ltWS1NVDlMVlBaSG5UaHhoMnZ1RFJxSkpldktkNDQ3NEhEOA?oc=5",
    "source": "KRGV",
    "sources": [
     {
      "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2dHR1BDV3JoUWRXY1VMWXF3RlhPV0xXYW1icTFnZVFxSXhiRV9leHJGejVQTkQ0dm1CNVFVbHJtUTY0WXU4bG1rQmVJTXRIb0pwTlpMRktCM2dkeUZ4b1Q0dWtLbnBIXzNOV0MzWkNGbDRQeE1LekVqT0xEYmF0MEgtYlVpV0EyNEtMM1N3NGN6dw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUW8tdC1OOURrZFlBc3FNSEhRUGU0OVRhb09TaFpDT016UlVVeUJGbDJuMVc4TmdQZUQ5UDZKN1hFUFhrUm1PN0VLTS1DY2Y3MVFBRFVuVFdyczlYX1JNVWlfWTV6NmYtRzdRVzk2WV9Vd0t1czI0d2ltWS1NVDlMVlBaSG5UaHhoMnZ1RFJxSkpldktkNDQ3NEhEOA?oc=5"
     }
    ],
-   "published": "2026-12-16T19:52:49+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
+   "published": "2026-12-18T02:18:24+00:00",
+   "firstSeen": "2026-12-18T14:48:29+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "UTRGV"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 9.7 (13h old)"
+  },
+  {
+   "id": "c296aa3a5d75",
+   "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+   "source": "Spaceflight Now (Starbase / SpaceX)",
+   "sources": [
+    {
+     "name": "Spaceflight Now (Starbase / SpaceX)",
+     "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/"
+    }
+   ],
+   "published": "2026-12-18T02:17:01+00:00",
+   "firstSeen": "2026-12-18T14:48:29+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starship"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 9.7 (13h old)"
+  },
+  {
+   "id": "231c0f56f889",
+   "title": "SpaceX Starbase Data Center: $150K Pay, 500 Jobs",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR3NmVjR0NXhtZGJ4d1UxaUg2ZzlqQ29DekR2cXl1d0cxYjVGNUgzOTZPQ3hfWFh1ZU5ERHFWY2tnWnYzYkVpSUF3SkhSQk9jQ01IY0Y2U051c0hrNVdDbnROZzZuLXZYWG9UTzZ6SGdLLWdnUnFIUzJPRUtjcjhQVHo0OFRzVGlOVG1JMWNaWm93cUU?oc=5",
+   "source": "shattered.io",
+   "sources": [
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR3NmVjR0NXhtZGJ4d1UxaUg2ZzlqQ29DekR2cXl1d0cxYjVGNUgzOTZPQ3hfWFh1ZU5ERHFWY2tnWnYzYkVpSUF3SkhSQk9jQ01IY0Y2U051c0hrNVdDbnROZzZuLXZYWG9UTzZ6SGdLLWdnUnFIUzJPRUtjcjhQVHo0OFRzVGlOVG1JMWNaWm93cUU?oc=5"
+    }
+   ],
+   "published": "2026-12-18T00:47:49+00:00",
+   "firstSeen": "2026-12-18T14:48:29+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "data center",
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 8.9 (14h old)"
+  },
+  {
+   "id": "8452eec485e3",
+   "title": "New scholarship offered for STC students transferring to UTRGV",
+   "url": "https://www.valleycentral.com/news/education/new-scholarship-offered-for-stc-students-transferring-to-utrgv/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/education/new-scholarship-offered-for-stc-students-transferring-to-utrgv/"
+    }
+   ],
+   "published": "2026-12-17T23:46:39+00:00",
+   "firstSeen": "2026-12-18T14:48:29+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Rio Grande Valley",
+    "UTRGV"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 8.4 (15h old)"
+  },
+  {
+   "id": "c46266394be3",
+   "title": "'A battle we will be in': Texas governor-elect warns of long fight against screwworm in Edinburg",
+   "url": "https://www.valleycentral.com/news/local-news/a-battle-we-will-be-in-texas-governor-elect-warns-of-long-fight-against-screwworm-in-edinburg/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/a-battle-we-will-be-in-texas-governor-elect-warns-of-long-fight-against-screwworm-in-edinburg/"
+    }
+   ],
+   "published": "2026-12-17T23:43:38+00:00",
+   "firstSeen": "2026-12-18T14:48:29+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Edinburg",
+    "Rio Grande Valley",
+    "screwworm"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 8.4 (15h old)"
+  },
+  {
+   "id": "da5c1b8efec7",
+   "title": "Gina Hinojosa commits to screwworm eradication in visit to sterile fly production facility",
+   "url": "https://feeds.texastribune.org/link/16799/17571948/hinojosa-screwworm-eradication-facility",
+   "source": "Texas Tribune",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://feeds.texastribune.org/link/16799/17571948/hinojosa-screwworm-eradication-facility"
+    }
+   ],
+   "published": "2026-12-17T22:21:03+00:00",
+   "firstSeen": "2026-12-18T14:48:29+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "screwworm"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 7.7 (16h old)"
+  },
+  {
+   "id": "60d50220c365",
+   "title": "Starbase Louisiana: SpaceX president promises no impact on hunting, wildlife - The Current – Lafayette’s Community Voice",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQjRiSXEwc2piZ1ZxNndiSmNwQkFPYWdxZTZfMVNhdlpRTHkta0xFak1VeElrUmdGbDhHeGh2aUs3TElCTGtmczRPNXA4ckVfbVZYdnJnTzZhTG55WWhRbjZKaVltNUMxaHhiM3VVSmFlaXZNbmsxdHAyLXlveHpHTFIwRng1Y1JZcHZtWllLZEdpR1dneTl2N3JVSEpUQlhlV1d0c2tkLTBwZnhwdGNfRQ?oc=5",
+   "source": "The Current – Lafayette’s Community Voice",
+   "sources": [
+    {
+     "name": "The Current – Lafayette’s Community Voice",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQjRiSXEwc2piZ1ZxNndiSmNwQkFPYWdxZTZfMVNhdlpRTHkta0xFak1VeElrUmdGbDhHeGh2aUs3TElCTGtmczRPNXA4ckVfbVZYdnJnTzZhTG55WWhRbjZKaVltNUMxaHhiM3VVSmFlaXZNbmsxdHAyLXlveHpHTFIwRng1Y1JZcHZtWllLZEdpR1dneTl2N3JVSEpUQlhlV1d0c2tkLTBwZnhwdGNfRQ?oc=5"
+    }
+   ],
+   "published": "2026-12-17T21:08:19+00:00",
+   "firstSeen": "2026-12-18T14:48:29+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 7.2 (18h old)"
+  },
+  {
+   "id": "d81ca7948e0b",
+   "title": "SpaceX is preparing for a potential 16th Starship test flight on Sunday, December 20. Here’s what to know: • Launch window opens at 3:00 p.m. and runs through 4:15 p.m. CST • Sonic Booms may be heard in Brownsville, South Padre Island, and",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaVpBZUJtalFpREwzR0pyUkNpcm0yNVhTUktCcXQ3V0xoTjdnT2laODNsLXVCUjFicVNPcGJLdjRxd05adzdkcmM0UzU1ckZhbDJUcE9hN3VyY1RBQUk0MnB6V05aN1MxeFRfcEpoZHNWcUYybjlPd3pyVVlYRF9KZmpRUlpiQ3E1aTJXVUFfNmtkZHVCZm1CWmxobktTS1cxVUdGbzlNZW93Qm9VQUNwTGVZb1JhWDY5Qk5xRDFhUzFTLTFETVFCLWczWDlWclVnbVE?oc=5",
+   "source": "Facebook",
+   "sources": [
+    {
+     "name": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaVpBZUJtalFpREwzR0pyUkNpcm0yNVhTUktCcXQ3V0xoTjdnT2laODNsLXVCUjFicVNPcGJLdjRxd05adzdkcmM0UzU1ckZhbDJUcE9hN3VyY1RBQUk0MnB6V05aN1MxeFRfcEpoZHNWcUYybjlPd3pyVVlYRF9KZmpRUlpiQ3E1aTJXVUFfNmtkZHVCZm1CWmxobktTS1cxVUdGbzlNZW93Qm9VQUNwTGVZb1JhWDY5Qk5xRDFhUzFTLTFETVFCLWczWDlWclVnbVE?oc=5"
+    }
+   ],
+   "published": "2026-12-17T17:06:00+00:00",
+   "firstSeen": "2026-12-18T14:48:29+00:00",
    "score": 12,
    "label": "Active",
    "uncovered": false,
-   "level": "alert",
+   "level": "watch",
    "matches": [
-    "Edinburg",
-    "stabbing"
+    "Brownsville",
+    "South Padre",
+    "SpaceX",
+    "Starship"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 6.2 (20h old)"
+   "why": "Score 12: 1 outlet 6 + recency 5.7 (22h old)"
+  },
+  {
+   "id": "aec3eabe88af",
+   "title": "Texas’ incoming governor is from Brownsville. The Rio Grande Valley Partnership hopes to get her ear",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM09hUkhhVFBLSi1DcnhReU5rNkVGd1FLZ0lLamlhb1R5NG8tSy1pZ3ppV2o5VVhDOGJ5aDJvOXNlMlliN19XQ0RwUEwyNktkS191Y0UwMkJMNGtsdDVENjFiTDVRSG1jeDBsbk1tN2J4MVNJU0kyWm1MRUs5aGhLZDVyODJuRHlkd1dsSWgySjJNbUwwd1NDQVd3cU15SVBmdkNJ?oc=5",
+   "source": "Texas Standard",
+   "sources": [
+    {
+     "name": "Texas Standard",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM09hUkhhVFBLSi1DcnhReU5rNkVGd1FLZ0lLamlhb1R5NG8tSy1pZ3ppV2o5VVhDOGJ5aDJvOXNlMlliN19XQ0RwUEwyNktkS191Y0UwMkJMNGtsdDVENjFiTDVRSG1jeDBsbk1tN2J4MVNJU0kyWm1MRUs5aGhLZDVyODJuRHlkd1dsSWgySjJNbUwwd1NDQVd3cU15SVBmdkNJ?oc=5"
+    }
+   ],
+   "published": "2026-12-17T17:48:16+00:00",
+   "firstSeen": "2026-12-18T14:48:29+00:00",
+   "score": 12,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Brownsville",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 12: 1 outlet 6 + recency 5.9 (21h old)"
   },
   {
    "id": "ec4fe59a98ff",
@@ -110,14 +311,14 @@
    ],
    "published": "2026-12-17T11:00:00+00:00",
    "firstSeen": "2026-12-17T15:41:48+00:00",
-   "score": 21,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "data center"
    ],
-   "why": "Score 21: 1 outlet 6 + recency 14.8 (5h old)"
+   "why": "Score 10: 1 outlet 6 + recency 4 (28h old)"
   },
   {
    "id": "a237b4892686",
@@ -132,14 +333,14 @@
    ],
    "published": "2026-12-17T11:00:00+00:00",
    "firstSeen": "2026-12-17T15:41:48+00:00",
-   "score": 21,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "data center"
    ],
-   "why": "Score 21: 1 outlet 6 + recency 14.8 (5h old)"
+   "why": "Score 10: 1 outlet 6 + recency 4 (28h old)"
   },
   {
    "id": "9f0e8edc8cba",
@@ -164,257 +365,6 @@
     "Starbase"
    ],
    "why": "Score 19: 1 outlet 6 + recency 13.1 (7h old)"
-  },
-  {
-   "id": "5ae1ce87dc67",
-   "title": "SpaceX says Musk can gift shares to children after lock-up waiver",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5",
-   "source": "Reuters",
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5"
-    }
-   ],
-   "published": "2026-12-17T07:33:57+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 25,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 25: 1 outlet 6 + recency 19.2 (1h old)"
-  },
-  {
-   "id": "8db14692a084",
-   "title": "La Joya ISD recognizes bus driver for quick action during encounter with sex offender",
-   "url": "https://www.valleycentral.com/news/local-news/la-joya-isd-recognizes-bus-driver-for-quick-action-during-encounter-with-sex-offender/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/la-joya-isd-recognizes-bus-driver-for-quick-action-during-encounter-with-sex-offender/"
-    }
-   ],
-   "published": "2026-12-17T04:16:11+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 16,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Harlingen",
-    "La Joya",
-    "school board"
-   ],
-   "why": "Score 16: 1 outlet 6 + recency 10.1 (12h old)"
-  },
-  {
-   "id": "36daec10db7b",
-   "title": "Mackenzie Scott's historic donation brings $6 million to Food Bank of the Rio Grande Valley",
-   "url": "https://www.valleycentral.com/news/local-news/mackenzie-scotts-historic-donation-brings-6-million-to-food-bank-of-the-rio-grande-valley/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/mackenzie-scotts-historic-donation-brings-6-million-to-food-bank-of-the-rio-grande-valley/"
-    }
-   ],
-   "published": "2026-12-16T15:47:53+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 11,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Harlingen",
-    "Rio Grande Valley"
-   ],
-   "why": "Score 11: 1 outlet 6 + recency 4.9 (24h old)"
-  },
-  {
-   "id": "745d7f74f3d0",
-   "title": "Gwynne Shotwell Maps Out Starbase Louisiana: Permits by 2027, Launch by 2029",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ0tvRHlWQ056czZ2ODA5Q3FvX3pzWUZsWnZVc0U4ZElGX1NKTGhTczdhd0o4YVk2SmpxRkhWNUozb3BuaGh4V1FmN3dacFUybTM1eXpQbGk1NXNHZnNRM25PU0V6NVBfXzNWQm9tUHlfM05ROW1VU29fZnhLNmZMVGdBUXE5NWxpVG1GeG1CM3pHUTZhdHlxVWhNSWV3Q3dRb0ttRzl0aVVxTUp6eEE?oc=5",
-   "source": "BASENOR",
-   "sources": [
-    {
-     "name": "BASENOR",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ0tvRHlWQ056czZ2ODA5Q3FvX3pzWUZsWnZVc0U4ZElGX1NKTGhTczdhd0o4YVk2SmpxRkhWNUozb3BuaGh4V1FmN3dacFUybTM1eXpQbGk1NXNHZnNRM25PU0V6NVBfXzNWQm9tUHlfM05ROW1VU29fZnhLNmZMVGdBUXE5NWxpVG1GeG1CM3pHUTZhdHlxVWhNSWV3Q3dRb0ttRzl0aVVxTUp6eEE?oc=5"
-    }
-   ],
-   "published": "2026-12-17T02:03:37+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 15,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Starbase"
-   ],
-   "why": "Score 15: 1 outlet 6 + recency 8.9 (14h old)"
-  },
-  {
-   "id": "e10b6e76f389",
-   "title": "UTRGV student creates free app to help students find scholarships",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3F4bFFJTHVva29aZF9rejR3dmVGY1hQbVlvYmZ2VXdTUnJvekEzZFR4YmZLLTNaQWFnUHdaNUdlaDFxZXhWWGhDVFBQVlVBeDhjLXVMaTc1Tnp4VHRfY2RELTlSekNpWVZMOUdydDVQSExvdUNTSVRtN3dBMlVWZF9aTjJyX0tOUUVGWDVONFJhRlh0SVhGcw?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3F4bFFJTHVva29aZF9rejR3dmVGY1hQbVlvYmZ2VXdTUnJvekEzZFR4YmZLLTNaQWFnUHdaNUdlaDFxZXhWWGhDVFBQVlVBeDhjLXVMaTc1Tnp4VHRfY2RELTlSekNpWVZMOUdydDVQSExvdUNTSVRtN3dBMlVWZF9aTjJyX0tOUUVGWDVONFJhRlh0SVhGcw?oc=5"
-    }
-   ],
-   "published": "2026-12-17T00:58:09+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 14,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "UTRGV"
-   ],
-   "why": "Score 14: 1 outlet 6 + recency 8.3 (15h old)"
-  },
-  {
-   "id": "ee7c8ec2567b",
-   "title": "Harlingen residents weigh in on proposed data center rules",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGxkNTh2RVFTOE1MME8zUExya1pKeFdsdnNxRWZ0dFpHczhOc3RJaldDZ0kwWWVOT0xSWUUtanJHRTAwbXNNdGRwcG9BcUEwMTdXc3p6TkN0ME1sWnVFM1RVZEl5V3B6czgtdmtlNlZXbTdhUkhDd1lQenFNNU9xTFBoOUNVZExnVm5iVDhlaw?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGxkNTh2RVFTOE1MME8zUExya1pKeFdsdnNxRWZ0dFpHczhOc3RJaldDZ0kwWWVOT0xSWUUtanJHRTAwbXNNdGRwcG9BcUEwMTdXc3p6TkN0ME1sWnVFM1RVZEl5V3B6czgtdmtlNlZXbTdhUkhDd1lQenFNNU9xTFBoOUNVZExnVm5iVDhlaw?oc=5"
-    }
-   ],
-   "published": "2026-12-17T01:11:33+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 14,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center",
-    "Harlingen"
-   ],
-   "why": "Score 14: 1 outlet 6 + recency 8.4 (15h old)"
-  },
-  {
-   "id": "ad0fe2c91f0a",
-   "title": "Here's how much SpaceX expects to pay workers at its Starbase data center",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZm02QUNkYXRCMFRsTHp6anQzZ21naWhxYVVBck8tTmZ6ZWpQU19keGpwTzRRaktpZ2FDSTFaQnZRRm4xMzAzMUNyQ3ZMWGpYbzFQTF9kRURBOHdqSmZya1JqRUdnOUM3TDFQamFuMkdlT3Jkd3BLTFVMR2ZPT3ZRdW9VdW1zc081bHMtWUJJU0ZXZ2FNdlEyMXc3eXNkRXpHcFdqZQ?oc=5",
-   "source": "Business Insider",
-   "sources": [
-    {
-     "name": "Business Insider",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZm02QUNkYXRCMFRsTHp6anQzZ21naWhxYVVBck8tTmZ6ZWpQU19keGpwTzRRaktpZ2FDSTFaQnZRRm4xMzAzMUNyQ3ZMWGpYbzFQTF9kRURBOHdqSmZya1JqRUdnOUM3TDFQamFuMkdlT3Jkd3BLTFVMR2ZPT3ZRdW9VdW1zc081bHMtWUJJU0ZXZ2FNdlEyMXc3eXNkRXpHcFdqZQ?oc=5"
-    }
-   ],
-   "published": "2026-12-17T01:16:00+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 14,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center",
-    "SpaceX",
-    "Starbase"
-   ],
-   "why": "Score 14: 1 outlet 6 + recency 8.5 (15h old)"
-  },
-  {
-   "id": "63525f53484d",
-   "title": "What now? Valley screwworm detections trigger animal-movement restrictions",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmMzclRfVWd4dEc1N2J0RHNUXzFmVGFOdFdRbXd2eHRfX0k5c25kSXNEVW1PMDNWWnRxTTUxcnE3MnNSVS05aURZY3VJVW5NaGlOSUJveWczY3V5MUd1cnpaUWdfT19idkJEOXRxaHY2Q3c1cDl0SGNfXzBia1lDdDFrVHVjSWk1M3E0dEVNTXdMdENQa3h2UUdIN2g3czF1czVnOVNyQS1EQzlDU1RkWm91RjE?oc=5",
-   "source": "MyRGV.com",
-   "sources": [
-    {
-     "name": "MyRGV.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmMzclRfVWd4dEc1N2J0RHNUXzFmVGFOdFdRbXd2eHRfX0k5c25kSXNEVW1PMDNWWnRxTTUxcnE3MnNSVS05aURZY3VJVW5NaGlOSUJveWczY3V5MUd1cnpaUWdfT19idkJEOXRxaHY2Q3c1cDl0SGNfXzBia1lDdDFrVHVjSWk1M3E0dEVNTXdMdENQa3h2UUdIN2g3czF1czVnOVNyQS1EQzlDU1RkWm91RjE?oc=5"
-    }
-   ],
-   "published": "2026-12-16T22:32:00+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 13,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "screwworm"
-   ],
-   "why": "Score 13: 1 outlet 6 + recency 7.2 (18h old)"
-  },
-  {
-   "id": "16acdcf43c34",
-   "title": "Texas lawmakers ask Trump to 'Operation Warp Speed' screwworm response",
-   "url": "https://www.valleycentral.com/news/texas-politics/texas-lawmakers-ask-trump-to-operation-warp-speed-screwworm-response/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/texas-politics/texas-lawmakers-ask-trump-to-operation-warp-speed-screwworm-response/"
-    }
-   ],
-   "published": "2026-12-16T16:11:56+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 11,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "screwworm"
-   ],
-   "why": "Score 11: 1 outlet 6 + recency 5 (24h old)"
-  },
-  {
-   "id": "b55c8aa7900b",
-   "title": "Committee makes recommendations to Mission animal ordinance",
-   "url": "https://www.valleycentral.com/news/local-news/committee-makes-recommendations-to-mission-animal-ordinance/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/committee-makes-recommendations-to-mission-animal-ordinance/"
-    }
-   ],
-   "published": "2026-12-16T00:15:19+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "city manager",
-    "Harlingen",
-    "Mission"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 3.2 (32h old)"
-  },
-  {
-   "id": "e28d7b4f21c7",
-   "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-   "source": "Spaceflight Now (Starbase / SpaceX)",
-   "sources": [
-    {
-     "name": "Spaceflight Now (Starbase / SpaceX)",
-     "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
-    }
-   ],
-   "published": "2026-12-16T00:39:49+00:00",
-   "firstSeen": "2026-12-17T08:14:13+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Mission",
-    "SpaceX"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 3.2 (32h old)"
   }
  ]
 }
