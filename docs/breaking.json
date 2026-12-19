@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T15:15:42+00:00",
+ "generatedAt": "2026-12-19T19:12:25+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
   "alert": 2,
-  "watch": 8,
-  "stories": 151,
-  "new": 10
+  "watch": 10,
+  "stories": 149,
+  "new": 28
  },
  "feeds": {
   "ok": 15,
@@ -33,7 +33,7 @@
    ],
    "published": "2026-12-19T03:20:36+00:00",
    "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 16,
+   "score": 14,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
@@ -42,7 +42,7 @@
     "Harlingen",
     "stabbing"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 10 (12h old)"
+   "why": "Score 14: 1 outlet 6 + recency 8 (16h old)"
   },
   {
    "id": "d338f1c8d312",
@@ -55,9 +55,9 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTnFXWmQwMHJLVjY1c0ZHX1ZaenBPZHlvZkxkYWxrT0VsNmEwMTVjQlJDSXF5dnhXenhlelRBWElGalZDRGpEeGRMaFpqTm5PQ2lFOERiNnJZUklqY3l1YVJkQW1wSERTdFY3STh5Y3hpYjJiNDVPLXE5SzF6aGhKdW9ha25MOHFhNUUyRFVzQXFoSk1kSFBrOXhB?oc=5"
     }
    ],
-   "published": "2026-12-18T17:24:54+00:00",
+   "published": "2026-12-18T17:27:51+00:00",
    "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 12,
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
@@ -65,7 +65,75 @@
     "fire",
     "Mission"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 5.7 (22h old)"
+   "why": "Score 11: 1 outlet 6 + recency 4.5 (26h old)"
+  },
+  {
+   "id": "05a375f58354",
+   "title": "Tesla Roadster Makes A Surprise Appearance At SpaceX Starbase",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xUWFrMUgzcHd3TGk4aU5yT3pxVmxvbkpSY0FQRTUzOFp2bzBSOEhmQXQ1WnQ4SVNLMXcwSFZyYlF4UWx2eHhhbFY4cDZMaXpSS1Q0d0xENWJSVTRQS2dZcGFoT2hIV1NhcnlXMXZhZ0NTRWFa?oc=5",
+   "source": "Motor1.com",
+   "sources": [
+    {
+     "name": "Motor1.com",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xUWFrMUgzcHd3TGk4aU5yT3pxVmxvbkpSY0FQRTUzOFp2bzBSOEhmQXQ1WnQ4SVNLMXcwSFZyYlF4UWx2eHhhbFY4cDZMaXpSS1Q0d0xENWJSVTRQS2dZcGFoT2hIV1NhcnlXMXZhZ0NTRWFa?oc=5"
+    }
+   ],
+   "published": "2026-12-19T11:04:26+00:00",
+   "firstSeen": "2026-12-19T19:12:25+00:00",
+   "score": 19,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 19: 1 outlet 6 + recency 12.5 (8h old)"
+  },
+  {
+   "id": "46fe4304a3b0",
+   "title": "New Mexico officials, experts convene for New World screwworm summit",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0N1RUpJbEpBcWFsbEoySVNkUF9OaDJIMTJUdUI1YUlNSTZoMllOZ25OMTNiMlRYNndJWUNISVI0YU1iN05YeFVzUVpZTFdGQmxfVG5HdGc0NHlzc3N6dE5oeWt1NzUtN1FDRndvUFVfU0VLYS1pYV84OGd4aFZaWEdBamFGVlNpS3RxNElfU2lPSFBtNzhFMTFlVkhZNl83ejd2WWg1NjNvZw?oc=5",
+   "source": "KDBC",
+   "sources": [
+    {
+     "name": "KDBC",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0N1RUpJbEpBcWFsbEoySVNkUF9OaDJIMTJUdUI1YUlNSTZoMllOZ25OMTNiMlRYNndJWUNISVI0YU1iN05YeFVzUVpZTFdGQmxfVG5HdGc0NHlzc3N6dE5oeWt1NzUtN1FDRndvUFVfU0VLYS1pYV84OGd4aFZaWEdBamFGVlNpS3RxNElfU2lPSFBtNzhFMTFlVkhZNl83ejd2WWg1NjNvZw?oc=5"
+    }
+   ],
+   "published": "2026-12-19T05:27:36+00:00",
+   "firstSeen": "2026-12-19T19:12:25+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "screwworm"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 9 (14h old)"
+  },
+  {
+   "id": "33d5ff3e19fc",
+   "title": "Edinburg vet urges pet owners to check for wounds after screwworm found in dog",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHlUZmJBVEFKeThxN3Bwc19SNUw2N2EybTh4Zm43WXdDTlNQZXdTYy0ydXZGZTMyNDdJY0IyNG5qakZZU216UVoxY2U0UkRYY2NSU2MtRUFfa1J3Y3lyN2JjRGlHb2I0aHhRY1BvSzhFLV90S1N6aWYwR2JGN2FVdXptVTA3RjZQSFhVTmQ4RzZRbWM1UF9zTzBBZXpVSmk3OEhqSnpSbXJ1eE0?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHlUZmJBVEFKeThxN3Bwc19SNUw2N2EybTh4Zm43WXdDTlNQZXdTYy0ydXZGZTMyNDdJY0IyNG5qakZZU216UVoxY2U0UkRYY2NSU2MtRUFfa1J3Y3lyN2JjRGlHb2I0aHhRY1BvSzhFLV90S1N6aWYwR2JGN2FVdXptVTA3RjZQSFhVTmQ4RzZRbWM1UF9zTzBBZXpVSmk3OEhqSnpSbXJ1eE0?oc=5"
+    }
+   ],
+   "published": "2026-12-19T03:08:04+00:00",
+   "firstSeen": "2026-12-19T19:12:25+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Edinburg",
+    "screwworm"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 7.9 (16h old)"
   },
   {
    "id": "58f476d51cd3",
@@ -80,14 +148,14 @@
    ],
    "published": "2026-12-19T08:29:39+00:00",
    "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 20,
+   "score": 17,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Rio Grande Valley"
    ],
-   "why": "Score 20: 1 outlet 6 + recency 13.5 (7h old)"
+   "why": "Score 17: 1 outlet 6 + recency 10.8 (11h old)"
   },
   {
    "id": "7523ab09cee3",
@@ -102,14 +170,14 @@
    ],
    "published": "2026-12-19T06:38:57+00:00",
    "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 18,
+   "score": 16,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "screwworm"
    ],
-   "why": "Score 18: 1 outlet 6 + recency 12.2 (9h old)"
+   "why": "Score 16: 1 outlet 6 + recency 9.7 (13h old)"
   },
   {
    "id": "8615d49d6520",
@@ -124,7 +192,7 @@
    ],
    "published": "2026-12-18T22:46:37+00:00",
    "firstSeen": "2026-12-19T01:05:23+00:00",
-   "score": 14,
+   "score": 12,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -132,22 +200,22 @@
     "Mission",
     "SpaceX"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 7.7 (16h old)"
+   "why": "Score 12: 1 outlet 6 + recency 6.1 (20h old)"
   },
   {
    "id": "50f32eec68ef",
    "title": "Texas data centers to receive $6.6 billion in sales tax breaks over the next two years",
-   "url": "https://feeds.texastribune.org/link/16799/17572566/texas-data-centers-sales-tax-exemption-estimate-2027-2028",
+   "url": "https://feeds.texastribune.org/link/16799/17572976/texas-data-centers-sales-tax-exemption-estimate-2027-2028",
    "source": "Texas Tribune",
    "sources": [
     {
      "name": "Texas Tribune",
-     "url": "https://feeds.texastribune.org/link/16799/17572566/texas-data-centers-sales-tax-exemption-estimate-2027-2028"
+     "url": "https://feeds.texastribune.org/link/16799/17572976/texas-data-centers-sales-tax-exemption-estimate-2027-2028"
     }
    ],
-   "published": "2026-12-18T19:34:51+00:00",
+   "published": "2026-12-19T18:30:00+00:00",
    "firstSeen": "2026-12-19T01:05:23+00:00",
-   "score": 12,
+   "score": 25,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -155,7 +223,7 @@
     "data center",
     "tax break"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 6.4 (20h old)"
+   "why": "Score 25: 1 outlet 6 + recency 19.2 (1h old)"
   },
   {
    "id": "2389cdddc978",
@@ -170,7 +238,7 @@
    ],
    "published": "2026-12-18T18:53:21+00:00",
    "firstSeen": "2026-12-19T01:05:23+00:00",
-   "score": 12,
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -178,7 +246,7 @@
     "Harlingen",
     "Rio Grande Valley"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 6.2 (20h old)"
+   "why": "Score 11: 1 outlet 6 + recency 4.9 (24h old)"
   },
   {
    "id": "b64909fc4a53",
@@ -224,28 +292,6 @@
     "data center"
    ],
    "why": "Score 11: 1 outlet 6 + recency 5.1 (24h old)"
-  },
-  {
-   "id": "ea72cd6fd11d",
-   "title": "VAMOS Scholarship Offers $5,000 to South Texas College Graduates Transferring to UTRGV",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1kyRF9UeVFjdm1JWUpIVXcxNjRGY2s3SXk4eTB5aWZEczFMeENKTVI5dUJlVnB0MjNXVld0cFkxQmdQYTJmbXFUV2dpNmtEbzg3RklrcDg2MElDOFZfZ3JiZ21Jd0huV2JCLXZjQ0RUT0h6VnBGWWZQeDNMaklOSU1DMGIwR2tDaGxybzN0UkFNbFhzS1IwbVBfc2dqcWF4SVJLSHdKN0NpR2I1OFVvVVl2QjR4ejFP?oc=5",
-   "source": "Texas Border Business",
-   "sources": [
-    {
-     "name": "Texas Border Business",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1kyRF9UeVFjdm1JWUpIVXcxNjRGY2s3SXk4eTB5aWZEczFMeENKTVI5dUJlVnB0MjNXVld0cFkxQmdQYTJmbXFUV2dpNmtEbzg3RklrcDg2MElDOFZfZ3JiZ21Jd0huV2JCLXZjQ0RUT0h6VnBGWWZQeDNMaklOSU1DMGIwR2tDaGxybzN0UkFNbFhzS1IwbVBfc2dqcWF4SVJLSHdKN0NpR2I1OFVvVVl2QjR4ejFP?oc=5"
-    }
-   ],
-   "published": "2026-12-18T14:21:08+00:00",
-   "firstSeen": "2026-12-18T15:59:37+00:00",
-   "score": 17,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "UTRGV"
-   ],
-   "why": "Score 17: 1 outlet 6 + recency 10.8 (11h old)"
   }
  ]
 }
