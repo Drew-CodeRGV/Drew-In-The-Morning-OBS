@@ -1,18 +1,18 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T15:59:37+00:00",
+ "generatedAt": "2026-12-19T01:05:23+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
   "alert": 0,
-  "watch": 12,
-  "stories": 169,
-  "new": 20
+  "watch": 18,
+  "stories": 179,
+  "new": 95
  },
  "feeds": {
-  "ok": 16,
-  "failed": 6,
+  "ok": 15,
+  "failed": 7,
   "total": 22
  },
  "trends": {
@@ -20,6 +20,120 @@
   "US": 10
  },
  "items": [
+  {
+   "id": "8615d49d6520",
+   "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+   "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+   "source": "Spaceflight Now (Starbase / SpaceX)",
+   "sources": [
+    {
+     "name": "Spaceflight Now (Starbase / SpaceX)",
+     "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/"
+    }
+   ],
+   "published": "2026-12-18T22:46:37+00:00",
+   "firstSeen": "2026-12-19T01:05:23+00:00",
+   "score": 23,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Mission",
+    "SpaceX"
+   ],
+   "why": "Score 23: 1 outlet 6 + recency 17.5 (2h old)"
+  },
+  {
+   "id": "50f32eec68ef",
+   "title": "Texas data centers to receive $6.6 billion in sales tax breaks over the next two years",
+   "url": "https://feeds.texastribune.org/link/16799/17572566/texas-data-centers-sales-tax-exemption-estimate-2027-2028",
+   "source": "Texas Tribune",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://feeds.texastribune.org/link/16799/17572566/texas-data-centers-sales-tax-exemption-estimate-2027-2028"
+    }
+   ],
+   "published": "2026-12-18T19:34:51+00:00",
+   "firstSeen": "2026-12-19T01:05:23+00:00",
+   "score": 21,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "data center",
+    "tax break"
+   ],
+   "why": "Score 21: 1 outlet 6 + recency 14.5 (6h old)"
+  },
+  {
+   "id": "2389cdddc978",
+   "title": "Forever Family: Jude",
+   "url": "https://www.valleycentral.com/community/cbs4-cares/4ever-family/forever-family-jude/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/community/cbs4-cares/4ever-family/forever-family-jude/"
+    }
+   ],
+   "published": "2026-12-18T18:53:21+00:00",
+   "firstSeen": "2026-12-19T01:05:23+00:00",
+   "score": 20,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 20: 1 outlet 6 + recency 14 (6h old)"
+  },
+  {
+   "id": "b64909fc4a53",
+   "title": "Governor-Elect Hinojosa Briefed in Edinburg on Federal Screwworm Response",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeEZMcXJyb0RkZzVybW5uUDhSbHpDN0c1WWp4Y05JRklOamcxVU5ReHcyN3Q3QWZLdmFfa2VYQmlWRGlnaFViRUtpM3VaR3dzSWJFQ3R5aERPeVZIdjRVNnJaZTFscGxBMzRmNkhwRzhhbG83cWVHUmxIc3lWLUw1WFM0UDVOZEpTVzFTYUt3cTZMWUVxSEtaR0swQkxUZEp3YktmUkFHTEt2UQ?oc=5",
+   "source": "Texas Border Business",
+   "sources": [
+    {
+     "name": "Texas Border Business",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeEZMcXJyb0RkZzVybW5uUDhSbHpDN0c1WWp4Y05JRklOamcxVU5ReHcyN3Q3QWZLdmFfa2VYQmlWRGlnaFViRUtpM3VaR3dzSWJFQ3R5aERPeVZIdjRVNnJaZTFscGxBMzRmNkhwRzhhbG83cWVHUmxIc3lWLUw1WFM0UDVOZEpTVzFTYUt3cTZMWUVxSEtaR0swQkxUZEp3YktmUkFHTEt2UQ?oc=5"
+    }
+   ],
+   "published": "2026-12-18T17:26:17+00:00",
+   "firstSeen": "2026-12-19T01:05:23+00:00",
+   "score": 19,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Edinburg",
+    "screwworm"
+   ],
+   "why": "Score 19: 1 outlet 6 + recency 12.9 (8h old)"
+  },
+  {
+   "id": "f477e2931fc1",
+   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZTktZWZNMnl6clJsTDBBUE01bDJBMzhEYThCendSSE43Rk1ObG1YLXdTYmppTDc3NExCamEyN2lRRHlDMHNNR1VRRkVPY3NIdlB0ZUc0WXVOT3BubnNnclloc0xMN21fUWdUSl9qOGpRR2VZWVB6em40TnlLSG9scmhfRUhqazVuZUZheEpUbTlLaFJfVWM4VThBdE13WmczR0o1UjI1Qjh2RkhCTFE?oc=5",
+   "source": "AP News",
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZTktZWZNMnl6clJsTDBBUE01bDJBMzhEYThCendSSE43Rk1ObG1YLXdTYmppTDc3NExCamEyN2lRRHlDMHNNR1VRRkVPY3NIdlB0ZUc0WXVOT3BubnNnclloc0xMN21fUWdUSl9qOGpRR2VZWVB6em40TnlLSG9scmhfRUhqazVuZUZheEpUbTlLaFJfVWM4VThBdE13WmczR0o1UjI1Qjh2RkhCTFE?oc=5"
+    }
+   ],
+   "published": "2026-12-18T14:09:00+00:00",
+   "firstSeen": "2026-12-19T01:05:23+00:00",
+   "score": 17,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "data center"
+   ],
+   "why": "Score 17: 1 outlet 6 + recency 10.6 (11h old)"
+  },
   {
    "id": "ea72cd6fd11d",
    "title": "VAMOS Scholarship Offers $5,000 to South Texas College Graduates Transferring to UTRGV",
@@ -33,36 +147,37 @@
    ],
    "published": "2026-12-18T14:21:08+00:00",
    "firstSeen": "2026-12-18T15:59:37+00:00",
-   "score": 24,
+   "score": 17,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "UTRGV"
    ],
-   "why": "Score 24: 1 outlet 6 + recency 18.2 (2h old)"
+   "why": "Score 17: 1 outlet 6 + recency 10.8 (11h old)"
   },
   {
    "id": "983ba184da5c",
-   "title": "Governor-elect Gina Hinojosa discusses New World screwworm outbreak",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTRSWEZSQWVfZ0JDVzZoUG1sVFhrVFg0UFVPbnlUNUdZejJWMjdPOUFsc1E0U1VqTXlaWTNlLWxXVVg2UGk3T254d2t5azF6TEw2cVJmcjE5NG1PVmgyT2ExNndXSmNzb1ZNemdhaDNGcXdraGJ4TUdkdVgtMk1hTmQzNFFYQWd5ZzJiZVRjVTdzYXAzdnhPazFUclUzTjlHdXfSAbYBQVVfeXFMT0h6WHppOXo0QmNjbXZ4Qi01T1dZalVhWE9PM0oyYjZEUWlSOHRHT1l6Sks5NnUtT0Rjc3A0UVZid0ltRVZGREVsTkcxVnRyR1EtTnp6NklZX3FMNlVsTHFPalRwb0dNOGdJajlOQVZSTlJRTmYzaXE0UkFZZ0ZObnhHVV9LYzBlaEN4TkxZWXdnLXNTSm1zZ3ZFdVV0SzZnX3ZzTHpGZWF4YnhWQkRrNzlzTzdBcGc?oc=5",
-   "source": "KBTX News 3",
+   "title": "Gov.-elect Gina Hinojosa tours $800M sterile fly facility in Edinburg amid screwworm outbreak",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSTd3N01xX19KNnk5dUd6T3F3QnVQYU9ONUJqTlRlMC1mY2RTX3VRTkpKeFZNSVRqSXhaMkFKa2liekFaWEQ2d1FpcUV6ZEQ5R3dLZzZ2M0tQSzM5aU9UWEk0X0s5V2VKOW1oWTRlaWhsZHluX3k2bE44LTc3TzJQYTBkOTdWcy1LbzFJQWFmZVJpNGhQX3ZURHh2RzZrMmw2QmhSWWZXX0FuS3V5VFNmN2VUcVFMRmhzX1lPM0M5M3g5TFRUV2ppcQ?oc=5",
+   "source": "KRGV",
    "sources": [
     {
-     "name": "KBTX News 3",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTRSWEZSQWVfZ0JDVzZoUG1sVFhrVFg0UFVPbnlUNUdZejJWMjdPOUFsc1E0U1VqTXlaWTNlLWxXVVg2UGk3T254d2t5azF6TEw2cVJmcjE5NG1PVmgyT2ExNndXSmNzb1ZNemdhaDNGcXdraGJ4TUdkdVgtMk1hTmQzNFFYQWd5ZzJiZVRjVTdzYXAzdnhPazFUclUzTjlHdXfSAbYBQVVfeXFMT0h6WHppOXo0QmNjbXZ4Qi01T1dZalVhWE9PM0oyYjZEUWlSOHRHT1l6Sks5NnUtT0Rjc3A0UVZid0ltRVZGREVsTkcxVnRyR1EtTnp6NklZX3FMNlVsTHFPalRwb0dNOGdJajlOQVZSTlJRTmYzaXE0UkFZZ0ZObnhHVV9LYzBlaEN4TkxZWXdnLXNTSm1zZ3ZFdVV0SzZnX3ZzTHpGZWF4YnhWQkRrNzlzTzdBcGc?oc=5"
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSTd3N01xX19KNnk5dUd6T3F3QnVQYU9ONUJqTlRlMC1mY2RTX3VRTkpKeFZNSVRqSXhaMkFKa2liekFaWEQ2d1FpcUV6ZEQ5R3dLZzZ2M0tQSzM5aU9UWEk0X0s5V2VKOW1oWTRlaWhsZHluX3k2bE44LTc3TzJQYTBkOTdWcy1LbzFJQWFmZVJpNGhQX3ZURHh2RzZrMmw2QmhSWWZXX0FuS3V5VFNmN2VUcVFMRmhzX1lPM0M5M3g5TFRUV2ppcQ?oc=5"
     }
    ],
-   "published": "2026-12-18T03:09:00+00:00",
+   "published": "2026-12-17T18:49:02+00:00",
    "firstSeen": "2026-12-18T14:48:29+00:00",
-   "score": 16,
+   "score": 9,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
+    "Edinburg",
     "screwworm"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 9.5 (13h old)"
+   "why": "Score 9: 1 outlet 6 + recency 3.5 (30h old)"
   },
   {
    "id": "a877dd62eeb4",
@@ -77,7 +192,7 @@
    ],
    "published": "2026-12-18T06:39:39+00:00",
    "firstSeen": "2026-12-18T14:48:29+00:00",
-   "score": 18,
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -85,7 +200,7 @@
     "Edinburg",
     "screwworm"
    ],
-   "why": "Score 18: 1 outlet 6 + recency 11.7 (9h old)"
+   "why": "Score 13: 1 outlet 6 + recency 6.9 (18h old)"
   },
   {
    "id": "2726d13b2a4a",
@@ -100,14 +215,14 @@
    ],
    "published": "2026-12-18T02:18:24+00:00",
    "firstSeen": "2026-12-18T14:48:29+00:00",
-   "score": 15,
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "UTRGV"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 9.1 (14h old)"
+   "why": "Score 11: 1 outlet 6 + recency 5.4 (23h old)"
   },
   {
    "id": "c296aa3a5d75",
@@ -122,7 +237,7 @@
    ],
    "published": "2026-12-18T02:17:01+00:00",
    "firstSeen": "2026-12-18T14:48:29+00:00",
-   "score": 15,
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -130,7 +245,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 9.1 (14h old)"
+   "why": "Score 11: 1 outlet 6 + recency 5.4 (23h old)"
   },
   {
    "id": "231c0f56f889",
@@ -169,7 +284,7 @@
    ],
    "published": "2026-12-17T23:46:39+00:00",
    "firstSeen": "2026-12-18T14:48:29+00:00",
-   "score": 14,
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -178,7 +293,7 @@
     "Rio Grande Valley",
     "UTRGV"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 7.8 (16h old)"
+   "why": "Score 11: 1 outlet 6 + recency 4.6 (25h old)"
   },
   {
    "id": "c46266394be3",
@@ -189,11 +304,15 @@
     {
      "name": "ValleyCentral (KVEO)",
      "url": "https://www.valleycentral.com/news/local-news/a-battle-we-will-be-in-texas-governor-elect-warns-of-long-fight-against-screwworm-in-edinburg/"
+    },
+    {
+     "name": "BorderReport",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRXFYRklTZ3RlcFpXbU9IU3M0U1loNjNnTlJYZWo5ajdlMFlsa1duenhPcUI2UW1UU2xhWndSNVBPb3ktZHh1NkU0a3FkN19MQU1yRGRhc0lvVFFUMkpXV0xBX0w4ODhQQnBUZ1B4aDA5NGgxZVJoZG5OcW5pbU9nYUJlWENvXzRlbi1VSzZXU2swWHBJNzJRcUUwNXk1Q3ZsYkRLUzR1V05ORlZPWmNEcWs3d3dzUTViTURpaEZZZk5jaFB6MWRV0gHMAUFVX3lxTFBfNVBNQVJodUIwd0VmSzBXVGtIOXY4S042bDhTZDl1Y0toY2N1STk0dzhfMFpqWDFFWlNrTFhBM2o2Uk1UNC1jdk1YRkVUbXRMdEFmMmpyb244Z1hkajlEcnJxSktnNGxidERqdjB5UnhRRzViaWZ5U1N0TlRSNi1oX1R1VnhPYVN4UVgyb1JGd0lFRFp5MUE3V0oydE9Ka0JjZThWQmNDcjI4Qmtoc19odEZQdGhweWhEYjRWekZIX3NwOTl0MlJvSTFSbA?oc=5"
     }
    ],
-   "published": "2026-12-17T23:43:38+00:00",
+   "published": "2026-12-18T16:14:50+00:00",
    "firstSeen": "2026-12-18T14:48:29+00:00",
-   "score": 14,
+   "score": 24,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -202,7 +321,34 @@
     "Rio Grande Valley",
     "screwworm"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 7.8 (16h old)"
+   "why": "Score 24: 2 outlets 12 + recency 12 (9h old)"
+  },
+  {
+   "id": "7e28fe895fe4",
+   "title": "Trial set for Raymondville mother charged with manslaughter in infant daughter's death",
+   "url": "https://www.valleycentral.com/news/local-news/trial-set-for-raymondville-mother-charged-with-manslaughter-in-infant-daughters-death/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/trial-set-for-raymondville-mother-charged-with-manslaughter-in-infant-daughters-death/"
+    },
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHg3NGpaaVJ6eFJteHFTUnYwQm9QSURwWE5FdkQ3NVBtZldFdU44RHBhZ01ZSHR0a1hnWDNEV1NQN2k2RVFuYXJhT19DLTQzRGF0eGhkQm94cWRvVkdxcHlGQVMxdlpoXzlQb1cwakppODRoZDVxN3cwVjdDWGM3aGZzWlRtaFlxMUo1SU5zNDkxZTJDX3gyOHpZZXlfNV9JdDRDd25QSGU?oc=5"
+    }
+   ],
+   "published": "2026-12-18T23:58:05+00:00",
+   "firstSeen": "2026-12-18T14:48:29+00:00",
+   "score": 31,
+   "label": "Trending",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Raymondville"
+   ],
+   "why": "Score 31: 2 outlets 12 + recency 18.7 (1h old)"
   },
   {
    "id": "da5c1b8efec7",
@@ -217,14 +363,14 @@
    ],
    "published": "2026-12-17T22:21:03+00:00",
    "firstSeen": "2026-12-18T14:48:29+00:00",
-   "score": 13,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "screwworm"
    ],
-   "why": "Score 13: 1 outlet 6 + recency 7.2 (18h old)"
+   "why": "Score 10: 1 outlet 6 + recency 4.3 (27h old)"
   },
   {
    "id": "60d50220c365",
