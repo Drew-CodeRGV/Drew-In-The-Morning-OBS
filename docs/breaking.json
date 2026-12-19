@@ -1,18 +1,18 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T19:12:25+00:00",
+ "generatedAt": "2026-12-19T21:01:47+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 2,
+  "alert": 5,
   "watch": 10,
-  "stories": 149,
-  "new": 28
+  "stories": 103,
+  "new": 10
  },
  "feeds": {
-  "ok": 15,
-  "failed": 7,
+  "ok": 12,
+  "failed": 10,
   "total": 22
  },
  "trends": {
@@ -20,6 +20,75 @@
   "US": 10
  },
  "items": [
+  {
+   "id": "979f5285711f",
+   "title": "Harlingen police seek suspect in fatal shooting",
+   "url": "https://www.valleycentral.com/news/local-news/harlingen-police-seek-suspect-in-fatal-shooting/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/harlingen-police-seek-suspect-in-fatal-shooting/"
+    }
+   ],
+   "published": "2026-12-19T20:19:06+00:00",
+   "firstSeen": "2026-12-19T21:01:47+00:00",
+   "score": 25,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Harlingen",
+    "shooting"
+   ],
+   "why": "Score 25: 1 outlet 6 + recency 19.2 (1h old)"
+  },
+  {
+   "id": "2c776a08e385",
+   "title": "EXPLAINER: How McAllen Border Patrol agent can face state charges in deadly Minnesota shooting",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXFXemthLUh3OVVmUkRxaWFEQ0VqbXpWMGpENjNWTW5aV1ZxcTVITElySEJoT0t5QmNnX1gzSnpMTkpUVUF6NW0xSVhCZDNRVU1aT1hQNEg5S2c1UmRoUU1NakdqSEdQSFBZdHlYaERXbmxvQUJ4a2hDR2RyZE1UV29jajRlR3pTQW5zWEVyR3BpcjI3N1M3cTc3c0ItQ05iMkp4OHlpQzFLVlhQa1hlc1FGRkxnaHlHa0NUUw?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXFXemthLUh3OVVmUkRxaWFEQ0VqbXpWMGpENjNWTW5aV1ZxcTVITElySEJoT0t5QmNnX1gzSnpMTkpUVUF6NW0xSVhCZDNRVU1aT1hQNEg5S2c1UmRoUU1NakdqSEdQSFBZdHlYaERXbmxvQUJ4a2hDR2RyZE1UV29jajRlR3pTQW5zWEVyR3BpcjI3N1M3cTc3c0ItQ05iMkp4OHlpQzFLVlhQa1hlc1FGRkxnaHlHa0NUUw?oc=5"
+    }
+   ],
+   "published": "2026-12-19T20:16:44+00:00",
+   "firstSeen": "2026-12-19T21:01:47+00:00",
+   "score": 25,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "McAllen",
+    "shooting"
+   ],
+   "why": "Score 25: 1 outlet 6 + recency 19.2 (1h old)"
+  },
+  {
+   "id": "f8caf4b0da57",
+   "title": "Edinburg police officer injured in shooting discharged from hospital – KVEO-TV",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFJNLURhOTdSZ1J1eUNCRG1CcVJDZ1ItUVhocGJLaWJ5dVFIdHJvRTl0bW1keHBmMmlfTFBNNEt5cFlncWhYdC16c1MwNllPM2tuWGZBRHV1SVZhdDhZVWJ0WGE0QVh2d3ZxZFVCTElpem5MRWhIZWN5VUdGNUFUaFFMMVlPYnF3UFJteE0taUVIUnBtSkJ4UGU0U3ZhRC1mUG9KWl9BYy1hTWkzVzFyQXZwQnc?oc=5",
+   "source": "ValleyCentral.com",
+   "sources": [
+    {
+     "name": "ValleyCentral.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFJNLURhOTdSZ1J1eUNCRG1CcVJDZ1ItUVhocGJLaWJ5dVFIdHJvRTl0bW1keHBmMmlfTFBNNEt5cFlncWhYdC16c1MwNllPM2tuWGZBRHV1SVZhdDhZVWJ0WGE0QVh2d3ZxZFVCTElpem5MRWhIZWN5VUdGNUFUaFFMMVlPYnF3UFJteE0taUVIUnBtSkJ4UGU0U3ZhRC1mUG9KWl9BYy1hTWkzVzFyQXZwQnc?oc=5"
+    }
+   ],
+   "published": "2026-12-19T07:16:50+00:00",
+   "firstSeen": "2026-12-19T21:01:47+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Edinburg",
+    "shooting"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 9 (14h old)"
+  },
   {
    "id": "1a008d655b81",
    "title": "Brownsville stabbing suspect arrested, one hospitalized",
@@ -29,12 +98,16 @@
     {
      "name": "ValleyCentral (KVEO)",
      "url": "https://www.valleycentral.com/news/local-news/brownsville-stabbing-suspect-arrested-one-hospitalized/"
+    },
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS1RMMW9sM000aUtNaGZnNkJhaDNaOXdybHN0Z3UtSDI4cUNXYXViSFdKMnlVX09KS0FybDltbk0wVzVEN2lRS1g5U25TX1JiSDdyRUI0M2I0VnhUa09VVTMxYmdpMERoMVFYUE02MDlRTGN2TnpLTzJZMFNXa0JvNkxxRHUyc1llMUhZT1ZDVzZhN3NWQkExSQ?oc=5"
     }
    ],
-   "published": "2026-12-19T03:20:36+00:00",
+   "published": "2026-12-19T18:09:01+00:00",
    "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 14,
-   "label": "Active",
+   "score": 29,
+   "label": "Trending",
    "uncovered": false,
    "level": "alert",
    "matches": [
@@ -42,7 +115,7 @@
     "Harlingen",
     "stabbing"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 8 (16h old)"
+   "why": "Score 29: 2 outlets 12 + recency 16.9 (3h old)"
   },
   {
    "id": "d338f1c8d312",
@@ -55,9 +128,9 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTnFXWmQwMHJLVjY1c0ZHX1ZaenBPZHlvZkxkYWxrT0VsNmEwMTVjQlJDSXF5dnhXenhlelRBWElGalZDRGpEeGRMaFpqTm5PQ2lFOERiNnJZUklqY3l1YVJkQW1wSERTdFY3STh5Y3hpYjJiNDVPLXE5SzF6aGhKdW9ha25MOHFhNUUyRFVzQXFoSk1kSFBrOXhB?oc=5"
     }
    ],
-   "published": "2026-12-18T17:27:51+00:00",
+   "published": "2026-12-18T17:24:02+00:00",
    "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 11,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
@@ -65,7 +138,7 @@
     "fire",
     "Mission"
    ],
-   "why": "Score 11: 1 outlet 6 + recency 4.5 (26h old)"
+   "why": "Score 10: 1 outlet 6 + recency 4.1 (28h old)"
   },
   {
    "id": "05a375f58354",
@@ -80,7 +153,7 @@
    ],
    "published": "2026-12-19T11:04:26+00:00",
    "firstSeen": "2026-12-19T19:12:25+00:00",
-   "score": 19,
+   "score": 17,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -88,7 +161,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 19: 1 outlet 6 + recency 12.5 (8h old)"
+   "why": "Score 17: 1 outlet 6 + recency 11.3 (10h old)"
   },
   {
    "id": "46fe4304a3b0",
@@ -148,14 +221,14 @@
    ],
    "published": "2026-12-19T08:29:39+00:00",
    "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 17,
+   "score": 16,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Rio Grande Valley"
    ],
-   "why": "Score 17: 1 outlet 6 + recency 10.8 (11h old)"
+   "why": "Score 16: 1 outlet 6 + recency 9.7 (13h old)"
   },
   {
    "id": "7523ab09cee3",
@@ -170,14 +243,14 @@
    ],
    "published": "2026-12-19T06:38:57+00:00",
    "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 16,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "screwworm"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 9.7 (13h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.7 (14h old)"
   },
   {
    "id": "8615d49d6520",
@@ -200,7 +273,7 @@
     "Mission",
     "SpaceX"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 6.1 (20h old)"
+   "why": "Score 12: 1 outlet 6 + recency 5.5 (22h old)"
   },
   {
    "id": "50f32eec68ef",
@@ -215,7 +288,7 @@
    ],
    "published": "2026-12-19T18:30:00+00:00",
    "firstSeen": "2026-12-19T01:05:23+00:00",
-   "score": 25,
+   "score": 23,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -223,7 +296,7 @@
     "data center",
     "tax break"
    ],
-   "why": "Score 25: 1 outlet 6 + recency 19.2 (1h old)"
+   "why": "Score 23: 1 outlet 6 + recency 17.3 (3h old)"
   },
   {
    "id": "2389cdddc978",
@@ -238,7 +311,7 @@
    ],
    "published": "2026-12-18T18:53:21+00:00",
    "firstSeen": "2026-12-19T01:05:23+00:00",
-   "score": 11,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -246,7 +319,7 @@
     "Harlingen",
     "Rio Grande Valley"
    ],
-   "why": "Score 11: 1 outlet 6 + recency 4.9 (24h old)"
+   "why": "Score 10: 1 outlet 6 + recency 4.4 (26h old)"
   },
   {
    "id": "b64909fc4a53",
