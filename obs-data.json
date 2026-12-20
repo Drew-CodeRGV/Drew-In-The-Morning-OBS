@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Thursday, December 17th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Food Bank RGV gets $6M from MacKenzie Scott, plus Ethics panel: censure + $600K fine for Cuellar. On the National Desk, Epstein veto. In Trending, TikTok fine. And in How We'd Talk to Our Kids, Jess and I take on Europe just fined TikTok about $2 billion over 'addictive design': a good opener on scrolling habits. It's 55 and mostly cloudy outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Sunday, December 20th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Starship Flight 16 eyes Sunday 3 PM launch, plus UTRGV + Baylor Scott & White 80-bed hospital. On the National Desk, Congress overhauls college sports. In Trending, 'Dunesday' box office mania. And in How We'd Talk to Our Kids, Jess and I take on Gen Alpha's weirdest 2026 slang words ('6-7' and friends) plus the Gladys Porter Zoo baby zebra. It's 58 and cloudy outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1570,19 +1570,13 @@
     ]
   },
   "upTo": {
-    "banner": "3 from the week",
-    "script": "Busy week at the Lentz house. We had a Santa event on Sunday, hip hop class on Tuesday, and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
+    "banner": "2 from the week",
+    "script": "Here's our week at the Lentz house: hip hop class on Tuesday and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 11–17, 2026",
+    "window": "Dec 14–20, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
-      {
-        "date": "2026-12-13",
-        "label": "a Santa event",
-        "category": "holiday",
-        "count": 1
-      },
       {
         "date": "2026-12-15",
         "label": "hip hop class",
@@ -1599,13 +1593,10 @@
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-17",
+    "date": "2026-12-20",
     "template": "daily",
-    "confirm": [
-      "National Desk: Trump vetoes Epstein transparency bill, as lawmakers look to override",
-      "Trending: EU fines TikTok ~$2B, 'addictive design'"
-    ],
-    "builtFrom": "DITM-briefing-2026-12-17",
+    "confirm": [],
+    "builtFrom": "DITM-briefing-2026-12-20",
     "sample": false
   }
 }
