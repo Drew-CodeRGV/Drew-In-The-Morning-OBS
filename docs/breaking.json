@@ -1,18 +1,18 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T21:01:47+00:00",
+ "generatedAt": "2026-12-20T11:57:50+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
   "alert": 5,
-  "watch": 10,
-  "stories": 103,
-  "new": 10
+  "watch": 9,
+  "stories": 123,
+  "new": 66
  },
  "feeds": {
-  "ok": 12,
-  "failed": 10,
+  "ok": 15,
+  "failed": 7,
   "total": 22
  },
  "trends": {
@@ -21,27 +21,28 @@
  },
  "items": [
   {
-   "id": "979f5285711f",
-   "title": "Harlingen police seek suspect in fatal shooting",
-   "url": "https://www.valleycentral.com/news/local-news/harlingen-police-seek-suspect-in-fatal-shooting/",
-   "source": "ValleyCentral (KVEO)",
+   "id": "99b6d7aa6c2f",
+   "title": "South Texas bracing for more flash flooding; governor bolsters emergency response - ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORFVxSm5CTzRZRUhqb1JvRTJrbWtYNWRTcjR0NVNFaDlxWWloVFVJaEtmOFhkUzZCUnk5NWx5SmJrX2R1UzZidUlDV0VkRDdFd214VDVvMFlSRWowU1UzeDNCVnRrcGozOXVzUTV3dFVQSllWX1ZBV3ZNUWY4dTB0V0VKWHgwTEdIYkxQTDV1V3M5YUUzZ0x6cTd0Y3FsSjdXUmFFT20zd9IBrAFBVV95cUxPcU94dVM0UW1PRzg0YnVZZ0w5Z202YVVPNDZrSWxhWHhySVNrS01ZX1RJb19JT3g2dHJHMkxTYXR2eFRTc3o2dzB1NXlMUllRX1BKa0VGZnJXVloxZG5LNHBfdmk5TkxQVVo5QjF0SkFIZndXSml5MzJOMkFZbTM1cjliVWpfT3FUQlJMYUhZclVzb2hvaHFpenk4Vkd0YUlXWjZRclhieklqamVY?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
    "sources": [
     {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/harlingen-police-seek-suspect-in-fatal-shooting/"
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORFVxSm5CTzRZRUhqb1JvRTJrbWtYNWRTcjR0NVNFaDlxWWloVFVJaEtmOFhkUzZCUnk5NWx5SmJrX2R1UzZidUlDV0VkRDdFd214VDVvMFlSRWowU1UzeDNCVnRrcGozOXVzUTV3dFVQSllWX1ZBV3ZNUWY4dTB0V0VKWHgwTEdIYkxQTDV1V3M5YUUzZ0x6cTd0Y3FsSjdXUmFFT20zd9IBrAFBVV95cUxPcU94dVM0UW1PRzg0YnVZZ0w5Z202YVVPNDZrSWxhWHhySVNrS01ZX1RJb19JT3g2dHJHMkxTYXR2eFRTc3o2dzB1NXlMUllRX1BKa0VGZnJXVloxZG5LNHBfdmk5TkxQVVo5QjF0SkFIZndXSml5MzJOMkFZbTM1cjliVWpfT3FUQlJMYUhZclVzb2hvaHFpenk4Vkd0YUlXWjZRclhieklqamVY?oc=5"
     }
    ],
-   "published": "2026-12-19T20:19:06+00:00",
-   "firstSeen": "2026-12-19T21:01:47+00:00",
-   "score": 25,
+   "published": "2026-12-20T09:22:44+00:00",
+   "firstSeen": "2026-12-20T11:57:50+00:00",
+   "score": 23,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
    "matches": [
-    "Harlingen",
-    "shooting"
+    "breaking",
+    "breaking news",
+    "flooding"
    ],
-   "why": "Score 25: 1 outlet 6 + recency 19.2 (1h old)"
+   "why": "Score 23: 1 outlet 6 + recency 17.2 (3h old)"
   },
   {
    "id": "2c776a08e385",
@@ -101,13 +102,13 @@
     },
     {
      "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS1RMMW9sM000aUtNaGZnNkJhaDNaOXdybHN0Z3UtSDI4cUNXYXViSFdKMnlVX09KS0FybDltbk0wVzVEN2lRS1g5U25TX1JiSDdyRUI0M2I0VnhUa09VVTMxYmdpMERoMVFYUE02MDlRTGN2TnpLTzJZMFNXa0JvNkxxRHUyc1llMUhZT1ZDVzZhN3NWQkExSQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVGxiUnVYNGZCM05aWG5HN3k4RWR1cEZ1OVJTMlNLbHZYSmxKQlBURUpoajlaam9KdXdXYTU4NDJCYW1VVFFQVXFtcmh4LWJGeVpRcGhqOXhGUU11R1VRMjVMa01xZGNwRmhaRDE5YTVoQVpPMXdpUE9nb0o3bXBZelNHZ2JaWldHYjlNdHdWUTlIdVNZNjlz?oc=5"
     }
    ],
    "published": "2026-12-19T18:09:01+00:00",
    "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 29,
-   "label": "Trending",
+   "score": 19,
+   "label": "Active",
    "uncovered": false,
    "level": "alert",
    "matches": [
@@ -115,7 +116,7 @@
     "Harlingen",
     "stabbing"
    ],
-   "why": "Score 29: 2 outlets 12 + recency 16.9 (3h old)"
+   "why": "Score 19: 2 outlets 12 + recency 7.1 (18h old)"
   },
   {
    "id": "d338f1c8d312",
@@ -141,6 +142,101 @@
    "why": "Score 10: 1 outlet 6 + recency 4.1 (28h old)"
   },
   {
+   "id": "fa11ae06bba6",
+   "title": "SpaceX stacks Starship Flight 16 at Starbase ahead of double-catch attempt; How to watch live",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1NxbExIVnN0OVJyek9XQmgzbnp6ZUtnR0tlWU9zdjhTNmFvX1BsYThTUGU4V3ZET1E5YWpIS2FwenZEMEZDSHJoRUVRV3BuWk53d3pZQjdQVHpvX2VYVmdYdlhPY2tnV0VQSWRWS3VJdFp0S2M5UUQ5TmFxT2ZQWTB2T3dyYjhUVEVtZkxCUTdrczJUWnQxRnk0UlFPQVNMdVl0QWhMTWR0U1VuWGlQcGtZb2Y?oc=5",
+   "source": "Starlust.org",
+   "sources": [
+    {
+     "name": "Starlust.org",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1NxbExIVnN0OVJyek9XQmgzbnp6ZUtnR0tlWU9zdjhTNmFvX1BsYThTUGU4V3ZET1E5YWpIS2FwenZEMEZDSHJoRUVRV3BuWk53d3pZQjdQVHpvX2VYVmdYdlhPY2tnV0VQSWRWS3VJdFp0S2M5UUQ5TmFxT2ZQWTB2T3dyYjhUVEVtZkxCUTdrczJUWnQxRnk0UlFPQVNMdVl0QWhMTWR0U1VuWGlQcGtZb2Y?oc=5"
+    }
+   ],
+   "published": "2026-12-19T23:07:12+00:00",
+   "firstSeen": "2026-12-20T11:57:50+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starbase",
+    "Starship"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 9.5 (13h old)"
+  },
+  {
+   "id": "63d22137d905",
+   "title": "Starship 16th flight test could still launch Sunday at Boca Chica, weather permitting",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUVFMDAyWVp4MTNJRHNPa2lzM2Zrby1IbDhtNFIwUldXZ2x2OFpFcTJPN3h5WmZRWnAzclBGeFdndUNJVVI4V3lCb213TzNHOVVlVGVhWkdidkFSRE1HQWhHdGZteFNMLWkyN2J4MWQzaXVrOFEtc0U0N0pRRVFJM1l6bXEtanhGZW5fLXdEalJKc2lCVVNrSUprU2Z1UzEwbzF1bFl3bXNmOFBpd3d2SA?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUVFMDAyWVp4MTNJRHNPa2lzM2Zrby1IbDhtNFIwUldXZ2x2OFpFcTJPN3h5WmZRWnAzclBGeFdndUNJVVI4V3lCb213TzNHOVVlVGVhWkdidkFSRE1HQWhHdGZteFNMLWkyN2J4MWQzaXVrOFEtc0U0N0pRRVFJM1l6bXEtanhGZW5fLXdEalJKc2lCVVNrSUprU2Z1UzEwbzF1bFl3bXNmOFBpd3d2SA?oc=5"
+    }
+   ],
+   "published": "2026-12-20T02:32:45+00:00",
+   "firstSeen": "2026-12-20T11:57:50+00:00",
+   "score": 18,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Boca Chica",
+    "Starship"
+   ],
+   "why": "Score 18: 1 outlet 6 + recency 11.6 (9h old)"
+  },
+  {
+   "id": "a7154f522026",
+   "title": "Elon Musk: Still 'some chance' Starship could launch Sunday",
+   "url": "https://www.valleycentral.com/spacex/elon-musk-still-some-chance-starship-could-launch-sunday/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/spacex/elon-musk-still-some-chance-starship-could-launch-sunday/"
+    }
+   ],
+   "published": "2026-12-20T00:23:41+00:00",
+   "firstSeen": "2026-12-20T11:57:50+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Cameron",
+    "Cameron County",
+    "Harlingen",
+    "SpaceX",
+    "Starship"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 10.3 (12h old)"
+  },
+  {
+   "id": "e9c64a4586bf",
+   "title": "UTRGV partners with Baylor Scott and White to establish specialty hospital",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjZyNFNBZ3FBZm1jak8wdE8tU0dqejAxSk5TeTRGbzY1UF9hQ2tSd2tWbldrR0tIRzY0SWN3MERZZkM1V25UVzN2ZW16QVJRUEhjZGQ4a1dPNjBsR0loaFowa1JKQ280ZElXU2Z0NEtiXzRzOUp0RUJ4SE4yY3E0SURlYTZCYTE5YUtIMjU5aXMwd2lmWGRNcF9VRE1oS2o5a0Vlbl9n?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjZyNFNBZ3FBZm1jak8wdE8tU0dqejAxSk5TeTRGbzY1UF9hQ2tSd2tWbldrR0tIRzY0SWN3MERZZkM1V25UVzN2ZW16QVJRUEhjZGQ4a1dPNjBsR0loaFowa1JKQ280ZElXU2Z0NEtiXzRzOUp0RUJ4SE4yY3E0SURlYTZCYTE5YUtIMjU5aXMwd2lmWGRNcF9VRE1oS2o5a0Vlbl9n?oc=5"
+    }
+   ],
+   "published": "2026-12-19T17:38:40+00:00",
+   "firstSeen": "2026-12-20T11:57:50+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "UTRGV"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 6.9 (18h old)"
+  },
+  {
    "id": "05a375f58354",
    "title": "Tesla Roadster Makes A Surprise Appearance At SpaceX Starbase",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xUWFrMUgzcHd3TGk4aU5yT3pxVmxvbkpSY0FQRTUzOFp2bzBSOEhmQXQ1WnQ4SVNLMXcwSFZyYlF4UWx2eHhhbFY4cDZMaXpSS1Q0d0xENWJSVTRQS2dZcGFoT2hIV1NhcnlXMXZhZ0NTRWFa?oc=5",
@@ -151,7 +247,7 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xUWFrMUgzcHd3TGk4aU5yT3pxVmxvbkpSY0FQRTUzOFp2bzBSOEhmQXQ1WnQ4SVNLMXcwSFZyYlF4UWx2eHhhbFY4cDZMaXpSS1Q0d0xENWJSVTRQS2dZcGFoT2hIV1NhcnlXMXZhZ0NTRWFa?oc=5"
     }
    ],
-   "published": "2026-12-19T11:04:26+00:00",
+   "published": "2026-12-20T00:57:29+00:00",
    "firstSeen": "2026-12-19T19:12:25+00:00",
    "score": 17,
    "label": "Active",
@@ -161,7 +257,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 17: 1 outlet 6 + recency 11.3 (10h old)"
+   "why": "Score 17: 1 outlet 6 + recency 10.6 (11h old)"
   },
   {
    "id": "46fe4304a3b0",
@@ -221,14 +317,14 @@
    ],
    "published": "2026-12-19T08:29:39+00:00",
    "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 16,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Rio Grande Valley"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 9.7 (13h old)"
+   "why": "Score 10: 1 outlet 6 + recency 4.1 (27h old)"
   },
   {
    "id": "7523ab09cee3",
@@ -243,128 +339,14 @@
    ],
    "published": "2026-12-19T06:38:57+00:00",
    "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 15,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "screwworm"
-   ],
-   "why": "Score 15: 1 outlet 6 + recency 8.7 (14h old)"
-  },
-  {
-   "id": "8615d49d6520",
-   "title": "SpaceX launches Amazon Leo satellites from Florida",
-   "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-   "source": "Spaceflight Now (Starbase / SpaceX)",
-   "sources": [
-    {
-     "name": "Spaceflight Now (Starbase / SpaceX)",
-     "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/"
-    }
-   ],
-   "published": "2026-12-18T22:46:37+00:00",
-   "firstSeen": "2026-12-19T01:05:23+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Mission",
-    "SpaceX"
-   ],
-   "why": "Score 12: 1 outlet 6 + recency 5.5 (22h old)"
-  },
-  {
-   "id": "50f32eec68ef",
-   "title": "Texas data centers to receive $6.6 billion in sales tax breaks over the next two years",
-   "url": "https://feeds.texastribune.org/link/16799/17572976/texas-data-centers-sales-tax-exemption-estimate-2027-2028",
-   "source": "Texas Tribune",
-   "sources": [
-    {
-     "name": "Texas Tribune",
-     "url": "https://feeds.texastribune.org/link/16799/17572976/texas-data-centers-sales-tax-exemption-estimate-2027-2028"
-    }
-   ],
-   "published": "2026-12-19T18:30:00+00:00",
-   "firstSeen": "2026-12-19T01:05:23+00:00",
-   "score": 23,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center",
-    "tax break"
-   ],
-   "why": "Score 23: 1 outlet 6 + recency 17.3 (3h old)"
-  },
-  {
-   "id": "2389cdddc978",
-   "title": "Forever Family: Jude",
-   "url": "https://www.valleycentral.com/community/cbs4-cares/4ever-family/forever-family-jude/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/community/cbs4-cares/4ever-family/forever-family-jude/"
-    }
-   ],
-   "published": "2026-12-18T18:53:21+00:00",
-   "firstSeen": "2026-12-19T01:05:23+00:00",
    "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
-    "Harlingen",
-    "Rio Grande Valley"
-   ],
-   "why": "Score 10: 1 outlet 6 + recency 4.4 (26h old)"
-  },
-  {
-   "id": "b64909fc4a53",
-   "title": "Governor-Elect Hinojosa Briefed in Edinburg on Federal Screwworm Response",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeEZMcXJyb0RkZzVybW5uUDhSbHpDN0c1WWp4Y05JRklOamcxVU5ReHcyN3Q3QWZLdmFfa2VYQmlWRGlnaFViRUtpM3VaR3dzSWJFQ3R5aERPeVZIdjRVNnJaZTFscGxBMzRmNkhwRzhhbG83cWVHUmxIc3lWLUw1WFM0UDVOZEpTVzFTYUt3cTZMWUVxSEtaR0swQkxUZEp3YktmUkFHTEt2UQ?oc=5",
-   "source": "Texas Border Business",
-   "sources": [
-    {
-     "name": "Texas Border Business",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeEZMcXJyb0RkZzVybW5uUDhSbHpDN0c1WWp4Y05JRklOamcxVU5ReHcyN3Q3QWZLdmFfa2VYQmlWRGlnaFViRUtpM3VaR3dzSWJFQ3R5aERPeVZIdjRVNnJaZTFscGxBMzRmNkhwRzhhbG83cWVHUmxIc3lWLUw1WFM0UDVOZEpTVzFTYUt3cTZMWUVxSEtaR0swQkxUZEp3YktmUkFHTEt2UQ?oc=5"
-    }
-   ],
-   "published": "2026-12-18T17:26:17+00:00",
-   "firstSeen": "2026-12-19T01:05:23+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Edinburg",
     "screwworm"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 5.7 (22h old)"
-  },
-  {
-   "id": "f477e2931fc1",
-   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZTktZWZNMnl6clJsTDBBUE01bDJBMzhEYThCendSSE43Rk1ObG1YLXdTYmppTDc3NExCamEyN2lRRHlDMHNNR1VRRkVPY3NIdlB0ZUc0WXVOT3BubnNnclloc0xMN21fUWdUSl9qOGpRR2VZWVB6em40TnlLSG9scmhfRUhqazVuZUZheEpUbTlLaFJfVWM4VThBdE13WmczR0o1UjI1Qjh2RkhCTFE?oc=5",
-   "source": "AP News",
-   "sources": [
-    {
-     "name": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZTktZWZNMnl6clJsTDBBUE01bDJBMzhEYThCendSSE43Rk1ObG1YLXdTYmppTDc3NExCamEyN2lRRHlDMHNNR1VRRkVPY3NIdlB0ZUc0WXVOT3BubnNnclloc0xMN21fUWdUSl9qOGpRR2VZWVB6em40TnlLSG9scmhfRUhqazVuZUZheEpUbTlLaFJfVWM4VThBdE13WmczR0o1UjI1Qjh2RkhCTFE?oc=5"
-    }
-   ],
-   "published": "2026-12-18T14:09:00+00:00",
-   "firstSeen": "2026-12-19T01:05:23+00:00",
-   "score": 11,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center"
-   ],
-   "why": "Score 11: 1 outlet 6 + recency 5.1 (24h old)"
+   "why": "Score 10: 1 outlet 6 + recency 3.7 (29h old)"
   }
  ]
 }
