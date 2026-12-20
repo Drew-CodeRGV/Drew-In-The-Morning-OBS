@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20T11:57:50+00:00",
+ "generatedAt": "2026-12-20T15:28:55+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 5,
-  "watch": 9,
-  "stories": 123,
-  "new": 66
+  "alert": 3,
+  "watch": 12,
+  "stories": 129,
+  "new": 30
  },
  "feeds": {
   "ok": 15,
@@ -33,7 +33,7 @@
    ],
    "published": "2026-12-20T09:22:44+00:00",
    "firstSeen": "2026-12-20T11:57:50+00:00",
-   "score": 23,
+   "score": 20,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
@@ -42,7 +42,7 @@
     "breaking news",
     "flooding"
    ],
-   "why": "Score 23: 1 outlet 6 + recency 17.2 (3h old)"
+   "why": "Score 20: 1 outlet 6 + recency 14.1 (6h old)"
   },
   {
    "id": "2c776a08e385",
@@ -91,55 +91,98 @@
    "why": "Score 15: 1 outlet 6 + recency 9 (14h old)"
   },
   {
-   "id": "1a008d655b81",
-   "title": "Brownsville stabbing suspect arrested, one hospitalized",
-   "url": "https://www.valleycentral.com/news/local-news/brownsville-stabbing-suspect-arrested-one-hospitalized/",
-   "source": "ValleyCentral (KVEO)",
+   "id": "53c07e30ac40",
+   "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+   "source": "Spaceflight Now (Starbase / SpaceX)",
    "sources": [
     {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/brownsville-stabbing-suspect-arrested-one-hospitalized/"
-    },
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVGxiUnVYNGZCM05aWG5HN3k4RWR1cEZ1OVJTMlNLbHZYSmxKQlBURUpoajlaam9KdXdXYTU4NDJCYW1VVFFQVXFtcmh4LWJGeVpRcGhqOXhGUU11R1VRMjVMa01xZGNwRmhaRDE5YTVoQVpPMXdpUE9nb0o3bXBZelNHZ2JaWldHYjlNdHdWUTlIdVNZNjlz?oc=5"
+     "name": "Spaceflight Now (Starbase / SpaceX)",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
     }
    ],
-   "published": "2026-12-19T18:09:01+00:00",
-   "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 19,
+   "published": "2026-12-20T14:24:25+00:00",
+   "firstSeen": "2026-12-20T15:28:55+00:00",
+   "score": 25,
    "label": "Active",
    "uncovered": false,
-   "level": "alert",
+   "level": "watch",
    "matches": [
-    "Brownsville",
-    "Harlingen",
-    "stabbing"
+    "Mission",
+    "SpaceX",
+    "Starship"
    ],
-   "why": "Score 19: 2 outlets 12 + recency 7.1 (18h old)"
+   "why": "Score 25: 1 outlet 6 + recency 18.8 (1h old)"
   },
   {
-   "id": "d338f1c8d312",
-   "title": "Mission fire chief alleges political retaliation following demotion",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTnFXWmQwMHJLVjY1c0ZHX1ZaenBPZHlvZkxkYWxrT0VsNmEwMTVjQlJDSXF5dnhXenhlelRBWElGalZDRGpEeGRMaFpqTm5PQ2lFOERiNnJZUklqY3l1YVJkQW1wSERTdFY3STh5Y3hpYjJiNDVPLXE5SzF6aGhKdW9ha25MOHFhNUUyRFVzQXFoSk1kSFBrOXhB?oc=5",
+   "id": "b7d4f0d3d994",
+   "title": "SpaceX Plans Starship Flight 16’s First Double Catch at Starbase: 9 outlets compared",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUHRBUnJKMU5VT1ZXbzdfUFUwVDBBb2Q2NVBiZkRYYlBpTTZTWnZZQzFYX2tZcXIxcEJTOVBNMy1NUE8wZmNOaGRmTURXc0t3N3BzSFUxcnd1ZzJIa25MT1lVR2VtclBMZnpQbVJJVHpLVXV3WnRfdVJIQVRNdlNjZE5lM2lwMEo3U3NXc2V0QzVMU0lCLXlmYThOZ2tDQTdsSkI4Z0k0Rks3U2RQRW1TcUpvaWVIc2E3Wk5fNWtGb3d6U1dCR2Q0WjAxaXk4QlNPN0J3?oc=5",
+   "source": "NewsCord",
+   "sources": [
+    {
+     "name": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUHRBUnJKMU5VT1ZXbzdfUFUwVDBBb2Q2NVBiZkRYYlBpTTZTWnZZQzFYX2tZcXIxcEJTOVBNMy1NUE8wZmNOaGRmTURXc0t3N3BzSFUxcnd1ZzJIa25MT1lVR2VtclBMZnpQbVJJVHpLVXV3WnRfdVJIQVRNdlNjZE5lM2lwMEo3U3NXc2V0QzVMU0lCLXlmYThOZ2tDQTdsSkI4Z0k0Rks3U2RQRW1TcUpvaWVIc2E3Wk5fNWtGb3d6U1dCR2Q0WjAxaXk4QlNPN0J3?oc=5"
+    }
+   ],
+   "published": "2026-12-20T10:24:30+00:00",
+   "firstSeen": "2026-12-20T15:28:55+00:00",
+   "score": 21,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starbase",
+    "Starship"
+   ],
+   "why": "Score 21: 1 outlet 6 + recency 14.9 (5h old)"
+  },
+  {
+   "id": "1130e2a68e65",
+   "title": "RGV reaction to UTRGV men’s soccer shifting to club status",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSlVYYWw4VmRHbWJRS3ZaanBLci1kZ18ySDRzeDNMQ3lXcTU0Yk56RGM1UjRlV05Mck9XbnZfRzNCRHFWMzRSVWQwMkx2Ny1zRHFEcmgyaEZFMEZ3X0ljY015eXNaTjJTY1EtcnhtYlMwRHdlbC1lbWJ5STNoQmJaQzhITmh2akxmMzdBOGdFV2JNXzNpaTllT2RTTlpVMFVO?oc=5",
    "source": "KRGV",
    "sources": [
     {
      "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTnFXWmQwMHJLVjY1c0ZHX1ZaenBPZHlvZkxkYWxrT0VsNmEwMTVjQlJDSXF5dnhXenhlelRBWElGalZDRGpEeGRMaFpqTm5PQ2lFOERiNnJZUklqY3l1YVJkQW1wSERTdFY3STh5Y3hpYjJiNDVPLXE5SzF6aGhKdW9ha25MOHFhNUUyRFVzQXFoSk1kSFBrOXhB?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSlVYYWw4VmRHbWJRS3ZaanBLci1kZ18ySDRzeDNMQ3lXcTU0Yk56RGM1UjRlV05Mck9XbnZfRzNCRHFWMzRSVWQwMkx2Ny1zRHFEcmgyaEZFMEZ3X0ljY015eXNaTjJTY1EtcnhtYlMwRHdlbC1lbWJ5STNoQmJaQzhITmh2akxmMzdBOGdFV2JNXzNpaTllT2RTTlpVMFVO?oc=5"
     }
    ],
-   "published": "2026-12-18T17:24:02+00:00",
-   "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 10,
+   "published": "2026-12-20T07:26:10+00:00",
+   "firstSeen": "2026-12-20T15:28:55+00:00",
+   "score": 19,
    "label": "Active",
    "uncovered": false,
-   "level": "alert",
+   "level": "watch",
    "matches": [
-    "fire",
-    "Mission"
+    "RGV",
+    "UTRGV"
    ],
-   "why": "Score 10: 1 outlet 6 + recency 4.1 (28h old)"
+   "why": "Score 19: 1 outlet 6 + recency 12.6 (8h old)"
+  },
+  {
+   "id": "f225cc9f8995",
+   "title": "Mission CISD FFA students take extra precautions against New World Screwworm",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEJCZFNKSjFJVWZ5aFVXVEQyallaRk5XYko3ZlFkTWtYVUZyZjRtS1FjQk9WeGdIV05nYkpxUE5mQ2RpcWlqS09lNHVPWGx0ZHJWb3lYSnVqZkkwb2JOamM5YXliOTVPdjNYX1NLMU50dVBCVFp4N2l6U0Z5LXJpQktSQkVhZ0tjYmF2Z1JaaC1vR2JIZlA3Xzh3bGJWNW9KbHFpbVVR?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEJCZFNKSjFJVWZ5aFVXVEQyallaRk5XYko3ZlFkTWtYVUZyZjRtS1FjQk9WeGdIV05nYkpxUE5mQ2RpcWlqS09lNHVPWGx0ZHJWb3lYSnVqZkkwb2JOamM5YXliOTVPdjNYX1NLMU50dVBCVFp4N2l6U0Z5LXJpQktSQkVhZ0tjYmF2Z1JaaC1vR2JIZlA3Xzh3bGJWNW9KbHFpbVVR?oc=5"
+    }
+   ],
+   "published": "2026-12-20T00:33:02+00:00",
+   "firstSeen": "2026-12-20T15:28:55+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Mission",
+    "screwworm"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 8.4 (15h old)"
   },
   {
    "id": "fa11ae06bba6",
@@ -154,7 +197,7 @@
    ],
    "published": "2026-12-19T23:07:12+00:00",
    "firstSeen": "2026-12-20T11:57:50+00:00",
-   "score": 16,
+   "score": 14,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -163,7 +206,7 @@
     "Starbase",
     "Starship"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 9.5 (13h old)"
+   "why": "Score 14: 1 outlet 6 + recency 7.8 (16h old)"
   },
   {
    "id": "63d22137d905",
@@ -178,7 +221,7 @@
    ],
    "published": "2026-12-20T02:32:45+00:00",
    "firstSeen": "2026-12-20T11:57:50+00:00",
-   "score": 18,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -186,7 +229,7 @@
     "Boca Chica",
     "Starship"
    ],
-   "why": "Score 18: 1 outlet 6 + recency 11.6 (9h old)"
+   "why": "Score 15: 1 outlet 6 + recency 9.5 (13h old)"
   },
   {
    "id": "a7154f522026",
@@ -201,7 +244,7 @@
    ],
    "published": "2026-12-20T00:23:41+00:00",
    "firstSeen": "2026-12-20T11:57:50+00:00",
-   "score": 16,
+   "score": 14,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -212,7 +255,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 10.3 (12h old)"
+   "why": "Score 14: 1 outlet 6 + recency 8.4 (15h old)"
   },
   {
    "id": "e9c64a4586bf",
@@ -227,14 +270,41 @@
    ],
    "published": "2026-12-19T17:38:40+00:00",
    "firstSeen": "2026-12-20T11:57:50+00:00",
-   "score": 13,
+   "score": 12,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "UTRGV"
    ],
-   "why": "Score 13: 1 outlet 6 + recency 6.9 (18h old)"
+   "why": "Score 12: 1 outlet 6 + recency 5.7 (22h old)"
+  },
+  {
+   "id": "a8a1fb00555f",
+   "title": "McAllen Boys Freshman Basketball @ Harlingen South",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYm9KZ2h1YXQ1SFpBQXBGT3UtUkQzdkRDbXM3YTBtX0ZGVk9VMzR1Ni1qWDdFdkFKRklGOXRteGpuUG9Nb2YxUlE2R0NDSENqelNlUndGRGlnOEZnMEQ4M1FGMUE0ZVVDdzkybHBqbXR5LU54VWlXa005OFdOT2xEQkxlSDhjeXFQLVVuMW5LYmdJTDhoM1M1eWtMelR6U2l5V3hSTVpOdU4zdkR3eko1cnp0NnVOaE9ROHh6bmRJT2o5UTkzY3Axd1N3?oc=5",
+   "source": "MaxPreps",
+   "sources": [
+    {
+     "name": "MaxPreps",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYm9KZ2h1YXQ1SFpBQXBGT3UtUkQzdkRDbXM3YTBtX0ZGVk9VMzR1Ni1qWDdFdkFKRklGOXRteGpuUG9Nb2YxUlE2R0NDSENqelNlUndGRGlnOEZnMEQ4M1FGMUE0ZVVDdzkybHBqbXR5LU54VWlXa005OFdOT2xEQkxlSDhjeXFQLVVuMW5LYmdJTDhoM1M1eWtMelR6U2l5V3hSTVpOdU4zdkR3eko1cnp0NnVOaE9ROHh6bmRJT2o5UTkzY3Axd1N3?oc=5"
+    },
+    {
+     "name": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjhEX0JrSFFoWU1lRFUxSHhzM1o1MXp3cktnNlJrWXdYQWw1UGJRVEdFUndMVWNLc3JYZ1Q5NTJFa3hhdV9RQ0x5T2NiTWRWbmNsSU9oNEt4bzVQdkRMdHFKSGdIaHdidTJVN0p0cXJrY1JVaVZoT3pvMDQxYkVGT3c5ZUozeDA1SjFKT1N5dGhaZw?oc=5"
+    }
+   ],
+   "published": "2026-12-20T11:42:17+00:00",
+   "firstSeen": "2026-12-20T11:57:50+00:00",
+   "score": 28,
+   "label": "Trending",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "McAllen"
+   ],
+   "why": "Score 28: 2 outlets 12 + recency 16.1 (4h old)"
   },
   {
    "id": "05a375f58354",
@@ -249,7 +319,7 @@
    ],
    "published": "2026-12-20T00:57:29+00:00",
    "firstSeen": "2026-12-19T19:12:25+00:00",
-   "score": 17,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -257,7 +327,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 17: 1 outlet 6 + recency 10.6 (11h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.6 (15h old)"
   },
   {
    "id": "46fe4304a3b0",
@@ -303,50 +373,6 @@
     "screwworm"
    ],
    "why": "Score 14: 1 outlet 6 + recency 7.9 (16h old)"
-  },
-  {
-   "id": "58f476d51cd3",
-   "title": "SFA vs. UT Rio Grande Valley: Start Time, Streaming Live, TV Channel, How to Watch",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVVlEZjZzOHBWdHUzTmtZSUlnd3hFNHlFSDhUb2FlWW96aElneDU2elRjSTMwdXQ1a29vc1B0ZHhCM1hIbDBwMnBXellpUVNWaEV5SEUtbUZGdkc2TXVPckRzRXo3ZS02cjk3eGgwZFotcEZMMmdRbm9rVXdwNWxuc1M0bzBxMGFSbGtFUnNOeFpxejNHUjRQLThIV1ZVVy0zZVNidnBKeUdOMml6V2hOT0hxSW00TE9xeGppS1ppTFAxOW83a2ROc3VGM1Ntdw?oc=5",
-   "source": "Bleacher Nation",
-   "sources": [
-    {
-     "name": "Bleacher Nation",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVVlEZjZzOHBWdHUzTmtZSUlnd3hFNHlFSDhUb2FlWW96aElneDU2elRjSTMwdXQ1a29vc1B0ZHhCM1hIbDBwMnBXellpUVNWaEV5SEUtbUZGdkc2TXVPckRzRXo3ZS02cjk3eGgwZFotcEZMMmdRbm9rVXdwNWxuc1M0bzBxMGFSbGtFUnNOeFpxejNHUjRQLThIV1ZVVy0zZVNidnBKeUdOMml6V2hOT0hxSW00TE9xeGppS1ppTFAxOW83a2ROc3VGM1Ntdw?oc=5"
-    }
-   ],
-   "published": "2026-12-19T08:29:39+00:00",
-   "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 10,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Rio Grande Valley"
-   ],
-   "why": "Score 10: 1 outlet 6 + recency 4.1 (27h old)"
-  },
-  {
-   "id": "7523ab09cee3",
-   "title": "Summit targets screwworm threat to New Mexico agriculture",
-   "url": "https://www.borderreport.com/news/environment/summit-targets-screwworm-threat-to-new-mexico-agriculture/",
-   "source": "Border Report",
-   "sources": [
-    {
-     "name": "Border Report",
-     "url": "https://www.borderreport.com/news/environment/summit-targets-screwworm-threat-to-new-mexico-agriculture/"
-    }
-   ],
-   "published": "2026-12-19T06:38:57+00:00",
-   "firstSeen": "2026-12-19T13:56:49+00:00",
-   "score": 10,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "screwworm"
-   ],
-   "why": "Score 10: 1 outlet 6 + recency 3.7 (29h old)"
   }
  ]
 }
