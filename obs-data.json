@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Thursday, December 17th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Food Bank RGV gets $6M from MacKenzie Scott, plus Ethics panel: censure + $600K fine for Cuellar. On the National Desk, Epstein veto. In Trending, TikTok fine. And in How We'd Talk to Our Kids, Jess and I take on Europe just fined TikTok about $2 billion over 'addictive design': a good opener on scrolling habits. It's 55 and mostly cloudy outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Monday, December 21st, and you're listening to Drew in the Morning with Drew and Jess. Coming up this hour, the local stories everyone's talking about, starting with Starship Flight 16 retries today at 3 p.m. CT, plus Pharr Connect opens fiber showroom, 1,400+ trained. On the National Desk, 'Dunesday' just broke the all-time box office record with $443 million. In Trending, Sci-fi legend Lance Henriksen has died at 86. And in How We'd Talk to Our Kids, Jess and I take on Record-shattering 'Dunesday' weekend ($443M domestic!), Timothée Chalamet's SNL AI plea, and Gladys Porter Zoo's baby zebra. It's 78 and patchy fog then mostly sunny outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1570,19 +1570,13 @@
     ]
   },
   "upTo": {
-    "banner": "3 from the week",
-    "script": "Busy week at the Lentz house. We had a Santa event on Sunday, hip hop class on Tuesday, and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
+    "banner": "2 from the week + 2 coming up",
+    "script": "Here's our week at the Lentz house: hip hop class on Tuesday and tap class on Wednesday. Coming up this week: hip hop class on Tuesday and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 11–17, 2026",
-    "comingWindow": "",
+    "window": "Dec 14–20, 2026",
+    "comingWindow": "Dec 21–27, 2026",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
-      {
-        "date": "2026-12-13",
-        "label": "a Santa event",
-        "category": "holiday",
-        "count": 1
-      },
       {
         "date": "2026-12-15",
         "label": "hip hop class",
@@ -1596,16 +1590,26 @@
         "count": 1
       }
     ],
-    "coming": []
+    "coming": [
+      {
+        "date": "2026-12-22",
+        "label": "hip hop class",
+        "category": "dance",
+        "count": 1
+      },
+      {
+        "date": "2026-12-23",
+        "label": "tap class",
+        "category": "dance",
+        "count": 1
+      }
+    ]
   },
   "coldOpenMeta": {
-    "date": "2026-12-17",
-    "template": "daily",
-    "confirm": [
-      "National Desk: Trump vetoes Epstein transparency bill, as lawmakers look to override",
-      "Trending: EU fines TikTok ~$2B, 'addictive design'"
-    ],
-    "builtFrom": "DITM-briefing-2026-12-17",
+    "date": "2026-12-21",
+    "template": "monday",
+    "confirm": [],
+    "builtFrom": "DITM-packet-2026-12-21",
     "sample": false
   }
 }
