@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T01:00:07+00:00",
+ "generatedAt": "2026-12-21T07:09:14+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 4,
+  "alert": 5,
   "watch": 18,
-  "stories": 113,
-  "new": 59
+  "stories": 109,
+  "new": 30
  },
  "feeds": {
   "ok": 15,
@@ -21,41 +21,69 @@
  },
  "items": [
   {
+   "id": "082afc02ed08",
+   "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
+   "source": "AP News",
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn?oc=5"
+    }
+   ],
+   "published": "2026-12-21T05:24:39+00:00",
+   "firstSeen": "2026-12-21T07:09:14+00:00",
+   "score": 50,
+   "label": "Hot",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [],
+   "why": "Score 50: 2 outlets 12 + recency 18.1 (2h old) + Trends TX 'frankie valli' 20"
+  },
+  {
    "id": "733ce5bbee47",
    "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNS2FFLTJLWklxT2FWTkNTM2s2U1pCX005ZnlXVVFZT2d0NVFkbngtSHF3bU5nZlY2bTBvRF9USlNnRzl4R2Q1b2F5by00OGt4WjRyZlRVMHRtRWtBQW81QV9KQ2NEYXp1QXJteEdJVGxvSXdpUmVvTHdCckVhOUNmVlpIR0tPTVEzdEpFWTJCb0ZaODQ2RzJpMFNYVzRsTXA1azBndF90QWRSa01Qd3dRS0VyckdFTXIwT1BSYTZ5TDNxbGUxSHNsdTk5M1ZLR29Dc09hTWFDVW5IVV9JQWNrazgyQUw0d3hlOERETlNxdnBiY093?oc=5",
-   "source": "Idaho State Journal",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYUllVEJmVUpFTzNxRU1keFFwY0NKdGgtQmQwRFZTLTFzX1QyaWg0a25Od0t0YzFIVHFGN0dBM28tUXgybk1VLWUxb0dmRG1NWGlvVEdGaVdra29YaXVJdjBNR1FveE5fYmpxdlVVWl9QMUlyVWRyazBGRWlsTnloYTZ6NVE?oc=5",
+   "source": "Temple Daily Telegram",
    "sources": [
+    {
+     "name": "Temple Daily Telegram",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYUllVEJmVUpFTzNxRU1keFFwY0NKdGgtQmQwRFZTLTFzX1QyaWg0a25Od0t0YzFIVHFGN0dBM28tUXgybk1VLWUxb0dmRG1NWGlvVEdGaVdra29YaXVJdjBNR1FveE5fYmpxdlVVWl9QMUlyVWRyazBGRWlsTnloYTZ6NVE?oc=5"
+    },
     {
      "name": "Idaho State Journal",
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNS2FFLTJLWklxT2FWTkNTM2s2U1pCX005ZnlXVVFZT2d0NVFkbngtSHF3bU5nZlY2bTBvRF9USlNnRzl4R2Q1b2F5by00OGt4WjRyZlRVMHRtRWtBQW81QV9KQ2NEYXp1QXJteEdJVGxvSXdpUmVvTHdCckVhOUNmVlpIR0tPTVEzdEpFWTJCb0ZaODQ2RzJpMFNYVzRsTXA1azBndF90QWRSa01Qd3dRS0VyckdFTXIwT1BSYTZ5TDNxbGUxSHNsdTk5M1ZLR29Dc09hTWFDVW5IVV9JQWNrazgyQUw0d3hlOERETlNxdnBiY093?oc=5"
     },
     {
-     "name": "CTPost",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWTJnNkE1aFBQQ0Z5VTBnZVVqYjc5SHlabXo4cE1hekhwY3RJUW5qS2laUzA3Z3Y1S1BtZllwTTl3eUxGYmgxNjNaTGI3Z2R2ZkVfcDB5N08tSEs0MFl1VV9GeWhkVlU3OUtoT1BmZVlibUVnc1dxRUlEVG5EWVBZc0NCd2pxMHlnTHBMMXZxZ2NpcWhXRUpqTU00MW5ScUU?oc=5"
+     "name": "Cleburne Times-Review",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWjljOEViMkptbVkwSnRqZzJyUHAwSmJaV1NHUnBuLXhKZ0dPUXZ4Ql9YcGw4RXFlOEpqRFZFOGZiUkRJaVVManVjOHYyR1VGbHdsejc3X3lXY01KakZjSEJjY19DUkUtX0YtSUhyUTJRbFhaektzMWtQbGxnVHY1Z3ZYRVpadGlrSks1czhSc3FmV1Zza3RQaEZPaXNZSW1Wcm5OWG9RelJPNTZLVGlFRENpRTNMNmNvZFIwa3YxMHdjb2Z3U0k2LWpHc0wwd2U1MGR3TUNBSWU4Q1ZYSERnMHZLMDJHMVVDMTQ5R3pB?oc=5"
     },
     {
-     "name": "Temple Daily Telegram",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYUllVEJmVUpFTzNxRU1keFFwY0NKdGgtQmQwRFZTLTFzX1QyaWg0a25Od0t0YzFIVHFGN0dBM28tUXgybk1VLWUxb0dmRG1NWGlvVEdGaVdra29YaXVJdjBNR1FveE5fYmpxdlVVWl9QMUlyVWRyazBGRWlsTnloYTZ6NVE?oc=5"
+     "name": "Eagle-Tribune",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNVBIcjU3VHZOX2Y3b0JUZ1h4RWZMSmFaVUFrRy1tRlczTUFhRHdyamd5T2wtcWxGLTN5ei1zbi10djhWazkzeFRodjdQZ2RRcnRJMHR5UlAzckRFdV95bGdCNWtzaDUxaFduZ2tWdTRrS3hvYUF5cVhwVXRRcFFYVi15bGdPOGVSVDJKX1Vsb011aG11aDFiU1ZEcm1KSDhTVTUtc0k5WmpBaHlCQkI2QzJma0NwMFRWOXBsSGZ3bHpObkNKUnRsNldiV0xNV2pnTlNiX2N0REtNZVVON2d6OHl1NnZxdw?oc=5"
     },
     {
      "name": "Ottumwa Courier",
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONzd0Z1BtczRKOU8wZ01HZU4tOW03VFRqN01lZGhoUnFVVEM0ZUpnTzJnbnJOaDNuMlFzaHFQYmFuN3ZhSmtsVHU0Q3VoSlQyUHI4eEhKT2laMHR5SlR3YWJkVmZlMFl2b3d1a1gzaXpqZXdGVkZFX1B5VGJGWmdwMWRwMHo2ZldZd1owQ3U2REg0UlNQZU5MQmtVdFZwMEVwMmc3S19PQVpKTzVmcl9TR2txUWppZzBvbHEzNEIySlBtdDZGejVRUHZMZElyenZDcGpHdm5FczJRanR0cXoyc1Q4dl9qNV9hWTUyajRMSmpFNjZiZi1XQw?oc=5"
     },
     {
-     "name": "KSAT",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaWh5NGZKbV9uUFByUC1UamhVUUgzOUN1ZnQ4T1kxcmticzU2bzhXeVc2WWhfU1dPX2RTUVJFeVVqZzZfUFlBaER2WGtWejVEVTBkQ1RiRWZQWnpDZDNVS0tNNEp4MFNRT0pQeDRoeFhOWkItM2o5ajNlcjFNdkVzdGVYVFBXZG5RdDN2Q1VMRTdEYUk4d2wxQTVRam1QYTBUUmNvSXRZdzZyaUY0d0h0Mg?oc=5"
+     "name": "WKMG",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMjd2OHJBNUM4b2poelFDcGNsdldyYS1WN1JqWnc3S242QUtyZnA1c3c2aW9tZzNhQllLdHlYRDNVMXI1T1JCRmktc2ZvVVVkMnBfY2I4eDZmZ1Nvb1dzQmU3SkZ3ZkF0NDZwVUVxc21NV0hsSGpUSzFXNEluWWZUU0ZCTWNWMGd0WmozdE5wTWJrNmdOR08wX1duUDR4MjdJR3lMOXo0dDd6Q3p2R0NLRA?oc=5"
     },
     {
-     "name": "Athens Daily Review",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS1Bxd2lNenU0WDVUNnFsWHpxUEdMSkJVeW56QzZHYjBGa1ZXR05BWDZYbVBLb0RVUV9tTWtMRFdkNV9xaFJpRjVNVE5qQnY2ZHc2b3BrWDZOOEZaYWhLUjlqVzV0bHhwVzhMM3h4WDZRcGN1S0FDQTRBZ3ZYQ01MZDR4UEJLdXB0MWpUcmNJWHM3cHg5Nk9jWnppRUlXT29IbTg0dC1RbnM2LUR0TmN4c2tqRVhKVFlxTjlIRmI5OHN3bGpiSF83SmlGck9xLWFGdGJEck1GZnhZemdPSVh3cmJRM2pqQ2J1?oc=5"
+     "name": "Palestineherald.com",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObmM1eVNfVFlVYkhlRngwUGxiVFFWVTlxSHNNZE5ySDJsY2ZmSno3NnBpd200eXRTZXh3LWtRejY2LUZGMGh3djZFMDYwT2hjMUZLTXpsTXFyV2s3SzZyS21XdkNJUGp2a0tmeDBVbGZqMWV1eElQMHB1UkFXYVdscnJvaUhXZWxqZDR5Y1gzX2paVkhzY09uUHIzbW1YUE9FX3lza3NJc2dFLWpRQlFnR2NNSkRhaG5hbDV5czNZRVNkcktSdkE4b1BGUUNoWUQ0WVBrX2o5eFRVbmZJYnN1dWc2c0hqV3FLTVQ5cQ?oc=5"
     },
     {
-     "name": "KarloBag.eu",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdmxUTXdZWDRxekc0M0lWQjdVUjB1cGhJY3BXbUdDU2pCUk1QeGpXN2NLUjVCaTYxM180TTRSTWNJaWNqZGZwOFVXNHk1d0hQN0llbS1KQzk2enUzdUpCeTFHMU1PUjNXeEdwaHp4a0NOLW9KeTdfY19rYllTQXhvcTdUX1JSeDA3S0hYUWxDMms5QlVtVXZUMmFhbnhrM19rM09PdnpRWmpWRlp2bEZRRzAtNkJpeTVSc2V0Yg?oc=5"
+     "name": "RiverBender.com",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZS2Ixc0VvNE9kUGZ1bzRmNExjak5lUXdBWTRtQmhoWjh1MFh0ZlIwU3Z4a3RQbHgzTmZvbnBXaUh6RU1EbXJMcjgxQi1tTk15S2pDOFhrWXlYemFCcTNjZGoydGg4NDZQ?oc=5"
     }
    ],
-   "published": "2026-12-20T23:54:25+00:00",
+   "published": "2026-12-21T06:02:58+00:00",
    "firstSeen": "2026-12-21T01:00:07+00:00",
    "score": 49,
    "label": "Hot",
@@ -65,7 +93,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 49: 7 outlets 30 + recency 18.8 (1h old)"
+   "why": "Score 49: 10 outlets 30 + recency 18.8 (1h old)"
   },
   {
    "id": "3e7877fc0af2",
@@ -78,9 +106,9 @@
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSWdyeE0xVl91NXhaYzZwNFhnZ1NoYmRjYVI0TGI4QXBVZ3hNTE9qcGZldjBxY2JIMEN3bnkwOGZzTmtMQURSMWdiR1htRnJ1Sm9LTkVRMTBoR29PY3gzRUFZcnJvNW5WSGRjM0JFOGxQem1VRTRwbXZ0cV9zLXZwWkk5a3VQa2plWFlJQ05IVzhSU0UyQnoySXVnTmY3cDB5SUNLa1o1MjYxYWtTWUswejdmX2pXQzlfWkJWc2V3?oc=5"
     }
    ],
-   "published": "2026-12-20T22:00:00+00:00",
+   "published": "2026-12-20T18:30:00+00:00",
    "firstSeen": "2026-12-21T01:00:07+00:00",
-   "score": 23,
+   "score": 16,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
@@ -89,22 +117,22 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 23: 1 outlet 6 + recency 16.8 (3h old)"
+   "why": "Score 16: 1 outlet 6 + recency 9.6 (13h old)"
   },
   {
    "id": "c6a7f15588ef",
    "title": "2 suspects arrested in connection with deadly Harlingen shooting",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGNjWmNXWVNxWU5LMnlmaGhJUDNlYmZHQUNmYjZ6bElWUG1RaVpLZG0xSG9DbnppdmcxYnZDVHJhYjRzdTVaMkNjUTlNa25raTlHRTNTQUdwNnBpcXdMNDNqTE5ETlExZHBMTGVMZXluX0hxc0RNeGJjVFJnQWhGQXJ5NmtwcTE0UkxsbU80QzNUZWtXUGc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdnNtZUJaZ0FJS0xzcW1GSFE4bGR6b3d0SHVIYkFVN1FmX3htZ054Q3daX1ZoLTI5cXF6TWI1R0V2ZW9LMG53YTh4N0RkM0d4OWE2cUNKSVAxdHpkZ3FzUU5KZGJoSzBYRS04eU9wT0JfUkVFd1I1WG9ncHFHQ3ZYTV9LcXIwS095VHh5bjl5dDBHZHNY?oc=5",
    "source": "KRGV",
    "sources": [
     {
      "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGNjWmNXWVNxWU5LMnlmaGhJUDNlYmZHQUNmYjZ6bElWUG1RaVpLZG0xSG9DbnppdmcxYnZDVHJhYjRzdTVaMkNjUTlNa25raTlHRTNTQUdwNnBpcXdMNDNqTE5ETlExZHBMTGVMZXluX0hxc0RNeGJjVFJnQWhGQXJ5NmtwcTE0UkxsbU80QzNUZWtXUGc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdnNtZUJaZ0FJS0xzcW1GSFE4bGR6b3d0SHVIYkFVN1FmX3htZ054Q3daX1ZoLTI5cXF6TWI1R0V2ZW9LMG53YTh4N0RkM0d4OWE2cUNKSVAxdHpkZ3FzUU5KZGJoSzBYRS04eU9wT0JfUkVFd1I1WG9ncHFHQ3ZYTV9LcXIwS095VHh5bjl5dDBHZHNY?oc=5"
     }
    ],
-   "published": "2026-12-20T16:54:35+00:00",
+   "published": "2026-12-20T16:54:34+00:00",
    "firstSeen": "2026-12-21T01:00:07+00:00",
-   "score": 19,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
@@ -112,7 +140,7 @@
     "Harlingen",
     "shooting"
    ],
-   "why": "Score 19: 1 outlet 6 + recency 12.5 (8h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.8 (14h old)"
   },
   {
    "id": "99b6d7aa6c2f",
@@ -139,34 +167,27 @@
    "why": "Score 20: 1 outlet 6 + recency 14.1 (6h old)"
   },
   {
-   "id": "f738517d93e3",
-   "title": "Mission man dies in deadly auto-pedestrian crash",
-   "url": "https://www.valleycentral.com/news/local-news/mission-man-dies-in-deadly-auto-pedestrian-crash/",
-   "source": "ValleyCentral (KVEO)",
+   "id": "e96a8fbdbff5",
+   "title": "Preparations continue for the 16th test flight from the SpaceX launch complex in Starbase",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcElWY3daR0VrM3YzZlRXUWhLNVZaV1M2clpySGZPb1RjSDdwa05odjBpU1pDRGlocXZBZWN3NlhGVUJNeFY2QnRRdl9MTV90NTI4Ty1IODVENGthRjBXVEpnbmhYNmtySXhxekpfc0YyVE8xN1JrTldQUk5ZbUJKd01aTDNpMEVWcGE5MFU1X1psRTBndDNTczNGOUFSR2FIcGwxLVdJbEd6UmFRdWd0ZzNidzkybUtjQUdGdmt3eXVIOHc1TGU2TTlLRlBfeVhZaW82YjBSVFhzNDdnRGRlbExzdXFwd0tfSVJnVmhvTzR4Vl95ZUZYajFQOTg0MVFmQkU0VUY3ZkdKWF9vQ2lacW5odzA1UQ?oc=5",
+   "source": "The Lufkin Daily News",
    "sources": [
     {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/mission-man-dies-in-deadly-auto-pedestrian-crash/"
-    },
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHVpQXpoNkMwekg0NXBTWkpDOVZ2dTctdFRoOHI1S2lXZURjWEhJMFJ6MnJBeDk0VEVYT3lNdko4YkpQZ2REa1JxNVljZ1VRYmN0cXVaZDdISWlhQm04SUVZNGpQbjdTZ2tpTm93MEtNa0ZlU0tzNV9xZmVGcW00ajJOQjQwbjRDT0lPZVdQc0J5Zw?oc=5"
+     "name": "The Lufkin Daily News",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcElWY3daR0VrM3YzZlRXUWhLNVZaV1M2clpySGZPb1RjSDdwa05odjBpU1pDRGlocXZBZWN3NlhGVUJNeFY2QnRRdl9MTV90NTI4Ty1IODVENGthRjBXVEpnbmhYNmtySXhxekpfc0YyVE8xN1JrTldQUk5ZbUJKd01aTDNpMEVWcGE5MFU1X1psRTBndDNTczNGOUFSR2FIcGwxLVdJbEd6UmFRdWd0ZzNidzkybUtjQUdGdmt3eXVIOHc1TGU2TTlLRlBfeVhZaW82YjBSVFhzNDdnRGRlbExzdXFwd0tfSVJnVmhvTzR4Vl95ZUZYajFQOTg0MVFmQkU0VUY3ZkdKWF9vQ2lacW5odzA1UQ?oc=5"
     }
    ],
-   "published": "2026-12-20T22:25:03+00:00",
-   "firstSeen": "2026-12-21T01:00:07+00:00",
-   "score": 29,
-   "label": "Trending",
+   "published": "2026-12-20T21:06:45+00:00",
+   "firstSeen": "2026-12-21T07:09:14+00:00",
+   "score": 17,
+   "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
-    "Harlingen",
-    "Hidalgo",
-    "Hidalgo County",
-    "Mission",
-    "Palmview"
+    "SpaceX",
+    "Starbase"
    ],
-   "why": "Score 29: 2 outlets 12 + recency 17.2 (3h old)"
+   "why": "Score 17: 1 outlet 6 + recency 11.2 (10h old)"
   },
   {
    "id": "ab968cf93a1f",
@@ -203,7 +224,7 @@
    ],
    "published": "2026-12-20T22:38:23+00:00",
    "firstSeen": "2026-12-21T01:00:07+00:00",
-   "score": 23,
+   "score": 18,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -213,7 +234,7 @@
     "Starbase",
     "Starship"
    ],
-   "why": "Score 23: 1 outlet 6 + recency 17.4 (2h old)"
+   "why": "Score 18: 1 outlet 6 + recency 12.2 (9h old)"
   },
   {
    "id": "40998ac2b6d8",
@@ -228,7 +249,7 @@
    ],
    "published": "2026-12-20T20:59:25+00:00",
    "firstSeen": "2026-12-21T01:00:07+00:00",
-   "score": 22,
+   "score": 17,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -237,7 +258,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 22: 1 outlet 6 + recency 15.9 (4h old)"
+   "why": "Score 17: 1 outlet 6 + recency 11.1 (10h old)"
   },
   {
    "id": "4147d4f426dd",
@@ -252,7 +273,7 @@
    ],
    "published": "2026-12-20T21:26:59+00:00",
    "firstSeen": "2026-12-21T01:00:07+00:00",
-   "score": 22,
+   "score": 17,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -260,22 +281,26 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 22: 1 outlet 6 + recency 16.3 (4h old)"
+   "why": "Score 17: 1 outlet 6 + recency 11.4 (10h old)"
   },
   {
    "id": "70b1a66f0e12",
-   "title": "SpaceX postpones Starship test flight over launchpad glitch",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
-   "source": "Reuters",
+   "title": "SpaceX postpones 16th Starship flight test after propellant leak",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS0VTaWxJWjVscU1YMEdFUm80S1FqMXhJNXpSYk1iMnhFXzZIS2IzcVdmMEFlMktWWUFDdDMzbnNid3JhRXMwZ3h4T09PZjgwaTNDS1VnOFVNbGl1eHIwUEdVTVctRXNua21LaUdrTzcxRURJaDV6Zlh6YWp6VTZPdDFMUVA4NXQ0QTBQbnZYWmd3Vlc3eVNsNEpXVGQwSzJOWnpQU2FtLVJsbV8tNDctQ0pIQjV1OG5LX1ZuTllR?oc=5",
+   "source": "CGTN",
    "sources": [
+    {
+     "name": "CGTN",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS0VTaWxJWjVscU1YMEdFUm80S1FqMXhJNXpSYk1iMnhFXzZIS2IzcVdmMEFlMktWWUFDdDMzbnNid3JhRXMwZ3h4T09PZjgwaTNDS1VnOFVNbGl1eHIwUEdVTVctRXNua21LaUdrTzcxRURJaDV6Zlh6YWp6VTZPdDFMUVA4NXQ0QTBQbnZYWmd3Vlc3eVNsNEpXVGQwSzJOWnpQU2FtLVJsbV8tNDctQ0pIQjV1OG5LX1ZuTllR?oc=5"
+    },
     {
      "name": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5"
     }
    ],
-   "published": "2026-12-20T21:36:57+00:00",
+   "published": "2026-12-21T01:24:36+00:00",
    "firstSeen": "2026-12-21T01:00:07+00:00",
-   "score": 22,
+   "score": 26,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -283,7 +308,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 22: 1 outlet 6 + recency 16.4 (3h old)"
+   "why": "Score 26: 2 outlets 12 + recency 14.4 (6h old)"
   },
   {
    "id": "efa499d8677f",
@@ -298,7 +323,7 @@
    ],
    "published": "2026-12-20T17:09:00+00:00",
    "firstSeen": "2026-12-21T01:00:07+00:00",
-   "score": 19,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -306,7 +331,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 19: 1 outlet 6 + recency 12.7 (8h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.9 (14h old)"
   },
   {
    "id": "f7fc9fbbce20",
@@ -321,7 +346,7 @@
    ],
    "published": "2026-12-20T16:29:12+00:00",
    "firstSeen": "2026-12-21T01:00:07+00:00",
-   "score": 18,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -329,7 +354,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 18: 1 outlet 6 + recency 12.2 (9h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.6 (15h old)"
   },
   {
    "id": "3ba26f00d66d",
@@ -387,18 +412,14 @@
      "url": "https://www.valleycentral.com/spacex/spacex-reschedules-starship-flight-16/"
     },
     {
-     "name": "Spaceflight Now",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV3FZd0Zxa01BME9GNEdBR0dhcHVYRDhjbUk4YmlDcTdvb2VKWThFcXJWZ2ZzMDAtdjNCWExWY2NyNWswTDljaVRvdnNIM1RZaURFYmdXcW9tUzktaE1EU0huSVlfTjFHZElQREZjbEVYUlhrd0ZLQmluUHZab2lOLXV0c0wtWWRPZnpTS25xQXF3TDR4d0E1OVRIQnl4S1FqZUVZUlBCNS1CTmk3emxRUm40cw?oc=5"
-    },
-    {
-     "name": "Inquisitr",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1TnZWYjNnQ3pBVmRpcFNJcTlYYTN2TWdsclJZQ3YtTGhrb001YS14ZmJaT3REeUF0Q0RmVEN2VXNKU0tMSENTaEljZ25LT19kTW5ZOXdheWVab3o2RGhtYjJQbDZBTzlMczBsaUVqWUhPUlRI?oc=5"
+     "name": "Spaceflight Now (Starbase / SpaceX)",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
     }
    ],
-   "published": "2026-12-20T21:40:15+00:00",
+   "published": "2026-12-20T21:03:03+00:00",
    "firstSeen": "2026-12-20T15:28:55+00:00",
-   "score": 34,
-   "label": "Trending",
+   "score": 23,
+   "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
@@ -408,7 +429,7 @@
     "Starbase",
     "Starship"
    ],
-   "why": "Score 34: 3 outlets 18 + recency 16.5 (3h old)"
+   "why": "Score 23: 2 outlets 12 + recency 11.2 (10h old)"
   },
   {
    "id": "b7d4f0d3d994",
@@ -423,7 +444,7 @@
    ],
    "published": "2026-12-20T10:24:30+00:00",
    "firstSeen": "2026-12-20T15:28:55+00:00",
-   "score": 15,
+   "score": 12,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -432,7 +453,7 @@
     "Starbase",
     "Starship"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 8.6 (15h old)"
+   "why": "Score 12: 1 outlet 6 + recency 6 (21h old)"
   },
   {
    "id": "1130e2a68e65",
@@ -517,7 +538,7 @@
    ],
    "published": "2026-12-20T02:32:45+00:00",
    "firstSeen": "2026-12-20T11:57:50+00:00",
-   "score": 11,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -525,7 +546,7 @@
     "Boca Chica",
     "Starship"
    ],
-   "why": "Score 11: 1 outlet 6 + recency 5.5 (22h old)"
+   "why": "Score 10: 1 outlet 6 + recency 3.8 (29h old)"
   },
   {
    "id": "a7154f522026",
@@ -540,7 +561,7 @@
    ],
    "published": "2026-12-20T00:23:41+00:00",
    "firstSeen": "2026-12-20T11:57:50+00:00",
-   "score": 11,
+   "score": 9,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -551,7 +572,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 11: 1 outlet 6 + recency 4.8 (25h old)"
+   "why": "Score 9: 1 outlet 6 + recency 3.4 (31h old)"
   },
   {
    "id": "e9c64a4586bf",
