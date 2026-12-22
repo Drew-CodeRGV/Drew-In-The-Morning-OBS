@@ -12,11 +12,11 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story | AT&T hits its open RAN goal (70% of traffic on 'open-capable' gear) and brings Nokia back for new… / Light Reading · CONFIRM BEFORE AIR |
-| 2 | C | Wireless & Wi-Fi | First Wi-Fi 8 plugfest: Wi-Fi Alliance ran 444 tests with 27 companies; most were clean, but many… / Wi-Fi Alliance (The Beacon) · CONFIRM BEFORE AIR |
-| 3 | D | Networking tech | Cisco discloses a CVSS 10 ASA/FTD VPN flaw already exploited since November; fixes were in… / BleepingComputer |
-| 4 | E | Overall tech | A researcher could remotely control ~15 million Govee smart home accounts and find owners'… / The Verge |
-| 5 | F | Community & close | Community & close / AI0013 callback; thewirelesspodcast.com, YouTube @WirelessNerd. |
+| 1 | B | Lead story | Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business / Amazon (About Amazon) · CONFIRM BEFORE AIR |
+| 2 | C | Wireless & Wi-Fi | Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo… / Amazon (About Amazon) |
+| 3 | D | Networking tech | Attackers exploit Juniper Networks Session Smart Conductor command injection flaw / Five Nines |
+| 4 | E | Overall tech | NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs / Network World · CONFIRM BEFORE AIR |
+| 5 | F | Community & close | AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail / Waves with Wireless Nerd (latest episode) |
 
 PREV and NEXT wrap across the Waves blocks only. CLEAR blanks the four WAVES text sources.
 
