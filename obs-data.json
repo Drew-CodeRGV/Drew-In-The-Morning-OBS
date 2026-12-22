@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Sunday, December 20th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Starship Flight 16 eyes Sunday 3 PM launch, plus UTRGV + Baylor Scott & White 80-bed hospital. On the National Desk, Congress overhauls college sports. In Trending, 'Dunesday' box office mania. And in How We'd Talk to Our Kids, Jess and I take on Gen Alpha's weirdest 2026 slang words ('6-7' and friends) plus the Gladys Porter Zoo baby zebra. It's 58 and cloudy outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Tuesday, December 22nd, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Starship catches booster; ship catch today, plus Save Our Shrimpers Act passes Senate. On the National Desk, 2 SpaceX shares hit millions of kids' Trump Accounts. In Trending, Tommy DeVito shocks Chiefs on MNF. And in How We'd Talk to Our Kids, Jess and I take on 2 SpaceX shares landing in millions of kids' Trump Accounts, AI agents trying to plan a. It's 68 and fog outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1571,21 +1571,21 @@
   },
   "upTo": {
     "banner": "2 from the week",
-    "script": "Here's our week at the Lentz house: hip hop class on Tuesday and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
+    "script": "Here's our week at the Lentz house: tap class on Wednesday and hip hop class on Tuesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 14–20, 2026",
+    "window": "Dec 16–22, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
       {
-        "date": "2026-12-15",
-        "label": "hip hop class",
+        "date": "2026-12-16",
+        "label": "tap class",
         "category": "dance",
         "count": 1
       },
       {
-        "date": "2026-12-16",
-        "label": "tap class",
+        "date": "2026-12-22",
+        "label": "hip hop class",
         "category": "dance",
         "count": 1
       }
@@ -1593,10 +1593,10 @@
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-20",
+    "date": "2026-12-22",
     "template": "daily",
     "confirm": [],
-    "builtFrom": "DITM-briefing-2026-12-20",
+    "builtFrom": "DITM-briefing-2026-12-22",
     "sample": false
   }
 }
