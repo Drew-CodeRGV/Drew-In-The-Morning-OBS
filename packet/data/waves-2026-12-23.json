@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "date": "2026-12-23",
+    "sample": false,
+    "kicker": "Daily tech briefing",
+    "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-23)",
+    "note": "Stories are Dec 18 to Dec 23, 2026 (primarily Dec 21-23); every included page was opened and its date/facts verified. No stories repeated from Dec 20, 21, or 22 packets (Freddy Dec 22 leads #1 AST SpaceMobile JV and #6 SFR €20.35B were already covered Dec 22). Analyst Watch: NEW from Dean Bubley (Disruptive Analysis) — Dec 21 DBTT Episode 13 Substack and Dec 23 SKT/Singtel 6G Substack Note (CONFIRM BEFORE AIR for LinkedIn full text); nothing new from Dell'Oro Group, Gartner wired/wireless LAN, or Adlane Fellah / Maravedis. Disclosure: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs WirelessNerd (@wirelessnerd), Wifistand, and SignalRoam; no eero or OpenWiFi items today."
+  },
+  "lead": "starship-starlink-v3-76tbps",
+  "sections": {
+    "wireless": [
+      {
+        "id": "starship-starlink-v3-76tbps",
+        "title": "Starship Flight 16 deploys 24 Starlink V3 satellites (76 Tbps orbital capacity) and catches both stages at Starbase",
+        "source": "Converge Digest",
+        "published": "2026-12-22",
+        "url": "https://convergedigest.com/starship-flight-16-starlink-v3-76-tbps/",
+        "tldr": "SpaceX's Starship Flight 16 lifted off from Starbase, Texas at 3:14 p.m. CT on Dec 21, deployed 24 third-generation Starlink V3 satellites (~62 minutes after launch), and caught both the Super Heavy booster and the Starship upper stage with the tower's mechanical arms. The drop adds 24 Tbps of designed downlink and 3.84 Tbps of uplink capacity, bringing the cumulative Starlink V3 orbital fleet to 76 satellites (76 Tbps aggregate downlink / 12.16 Tbps uplink once commissioned).",
+        "riff": "Right in our South Texas backyard! Catching both stages is aerospace history, sure—but the real wireless headline is 1 terabit per satellite going up 24 at a time. At 76 Tbps of V3 capacity already in orbit, SpaceX is turning orbital broadband economics upside down heading into 2027.",
+        "hook": "Starship just caught both stages at Starbase AND dropped 24 Starlink V3 birds—pushing orbital capacity to 76 Tbps.",
+        "energy": 5
+      },
+      {
+        "id": "wifinow-awards-2026-winners",
+        "title": "Fifteen WiFi NOW Awards 2026 winners announced, including gFiber & Qualcomm's Wi-Fi 8 gateway",
+        "source": "Wi-Fi NOW",
+        "published": "2026-12-22",
+        "url": "https://wifinowglobal.com/news-and-blog/big-and-small-names-shine-as-fifteen-wifi-now-awards-2026-winners-announced/",
+        "tldr": "Wi-Fi NOW announced the 15 winners of its 11th annual awards at its Dec 22 gala: gFiber and Qualcomm won Best In-home Wi-Fi Product for an AI-native Wi-Fi 8 broadband gateway (Dragonwing NPro A8 Elite); Plume took Best Service Provider Wi-Fi Solution; Spectrum and Orange tied for Best Wi-Fi Service Provider; Purple AI won Best Enterprise Wi-Fi (RADIUS & Passpoint); and 7SIGNAL, Extreme Networks, Cisco (UWB), Cognitive Systems, AsiaRF (HaLow), HaiLa, SmartWave, Synaptics, and QuantalRF also won.",
+        "riff": "A Wi-Fi 8 gateway winning Best In-Home Wi-Fi before the 802.11bn ink is even dry tells you how fast silicon vendors are pushing the narrative. Love seeing 7SIGNAL, Purple AI's Passpoint play, and HaiLa's battery-free Wi-Fi get hardware love alongside the big logos. (On-air disclosure: Drew was on the eero team until May 2026 and runs WirelessNerd, Wifistand, and SignalRoam.)",
+        "hook": "WiFi NOW just crowned 15 winners for 2026—and a Wi-Fi 8 gateway already stole Best In-Home Wi-Fi.",
+        "energy": 5
+      },
+      {
+        "id": "fcc-fast-track-event-spectrum",
+        "title": "FCC launches fast-track 2-year experimental spectrum licensing for recurring live events",
+        "source": "FCC",
+        "published": "2026-12-22",
+        "url": "https://www.fcc.gov/document/fcc-announces-fast-track-spectrum-licensing-recurring-events-0",
+        "tldr": "The FCC announced a fast-track experimental licensing path allowing sports, music, and entertainment productions to hold flexible experimental spectrum licenses for up to two years for recurring public events, cutting repetitive paperwork for stadium, concert, and broadcast wireless production teams.",
+        "riff": "Anyone who has coordinated wireless mics, intercoms, or temporary private wireless for a major sporting event or festival knows the STA paperwork nightmare. Two-year flexible experimental licenses for recurring venues are a practical win for live-event RF coordinators.",
+        "hook": "The FCC just gave sports and concert RF teams 2-year fast-track spectrum licenses for recurring live events.",
+        "energy": 4
+      },
+      {
+        "id": "intel-cpus-ai-ran-vs-nvidia",
+        "title": "Intel bets Xeon CPUs can carry AI-RAN today while Nvidia pushes GPUs",
+        "source": "Fierce Network",
+        "published": "2026-12-22",
+        "url": "https://www.fierce-network.com/wireless/intel-bets-cpus-can-carry-ai-ran-while-nvidia-pushes-gpus",
+        "tldr": "Intel Telecom Infrastructure GM Chandresh Ruparel pushed back against Nvidia's GPU-heavy AI-RAN push, telling Fierce Network that built-in Xeon accelerators (vRAN Boost, AVX, AMX) already handle most AI-RAN workloads without bottlenecks—while leaving room to add GPUs later—noting Verizon and Samsung recently showcased CPU-based vRAN gains.",
+        "riff": "Classic telecom silicon cage match: Nvidia wants a GPU at every cell site on the road to 6G, while Intel is reminding CFOs that Xeon CPUs are already sitting in the rack with power budgets carriers can actually afford. Most operators will take 'good enough on existing silicon' until AI-RAN pays for itself.",
+        "hook": "Intel fires back at Nvidia's AI-RAN GPU push: Xeon CPUs already handle the workload without blowing power budgets.",
+        "energy": 4
+      },
+      {
+        "id": "vodafone-athens-ai-antennas",
+        "title": "Vodafone completes 4-month Athens trial of AI-powered signal-shaping 4G/5G antennas",
+        "source": "Mobile Europe",
+        "published": "2026-12-23",
+        "url": "https://www.mobileeurope.co.uk/vodafone-ai-antenna-technology/",
+        "tldr": "Vodafone completed a four-month proof of concept on Vasilissis Sofias Avenue in Athens testing three AI-assisted smart antennas built with compact 5–10 cm dipoles that autonomously change both signal direction and coverage shape toward high-demand areas—avoiding weeks or months of permits, site-owner approvals, and road closures for manual retuning.",
+        "riff": "Every RF engineer knows physical antenna downtilt and azimuth changes are 10% math and 90% truck rolls, bucket trucks, and municipal permits. Software-defined dipole arrays that reshape the beam on demand are the dream—let's see what power draw and wind-load specs look like at scale.",
+        "hook": "Vodafone's Athens trial uses AI-steered 5–10 cm dipoles to reshape 4G/5G beams with zero truck rolls.",
+        "energy": 4
+      },
+      {
+        "id": "fcc-dish-835m-early-payout",
+        "title": "FCC clears early payout path for $835M in Dish Wireless settlements to 900+ claimants",
+        "source": "Light Reading",
+        "published": "2026-12-22",
+        "url": "https://www.lightreading.com/regulatory-politics/fcc-opens-early-payout-path-for-835m-in-dish-wireless-settlements",
+        "tldr": "The FCC modified its payout schedule to accelerate roughly $835 million in cash settlements to more than 900 Dish Wireless claimants—including tower owners, infrastructure providers, and creditors—before year-end 2026, drawing from the $2.4 billion trust fund established in May as a condition of EchoStar's spectrum sales to AT&T and SpaceX.",
+        "riff": "Merry Christmas to the tower crews and infrastructure vendors who built out Dish's 5G network and got stuck holding the bag. Getting $835 million out the door before December 31 keeps a lot of wireless contractors solvent heading into 2027.",
+        "hook": "900+ Dish Wireless tower and infra creditors are getting $835M in accelerated payouts before New Year's.",
+        "energy": 4
+      },
+      {
+        "id": "senate-adjourns-fcc-thumann",
+        "title": "Senate adjourns without confirming FCC nominee Danielle Thumann Severs",
+        "source": "Free Press",
+        "published": "2026-12-22",
+        "url": "https://www.freepress.net/news/senate-adjourns-without-confirming-controversy-plagued-fcc-nominee",
+        "tldr": "The U.S. Senate adjourned for the year without confirming Danielle Thumann Severs, President Trump's nominee for FCC commissioner and former senior legal advisor to FCC Chairman Brendan Carr. Her nomination stalled after FOIA-obtained FCC emails surfaced by Sen. Ben Ray Luján contradicted her confirmation hearing testimony regarding work on media mergers.",
+        "riff": "An unconfirmed FCC seat means Chairman Carr heads into early 2027 without an extra Republican vote locked in, and any re-nomination in the new Senate likely turns into a paired-nominee horse trade. Keep an eye on how that affects tight telecom votes.",
+        "hook": "The Senate just gaveled out without confirming FCC nominee Danielle Thumann Severs—leaving a seat open.",
+        "energy": 3,
+        "confirm": "CONFIRM BEFORE AIR: Free Press is an advocacy organization; verify neutral Senate adjournment details and exact 2027 re-nomination pairing requirements if discussing partisan balance."
+      },
+      {
+        "id": "nokia-finnish-border-tactical-5g",
+        "title": "Nokia Defense wins Finnish Border Guard tactical 5G and counter-drone routing contract",
+        "source": "Converge Digest",
+        "published": "2026-12-22",
+        "url": "https://convergedigest.com/nokia-finnish-border-guard-tactical-5g/",
+        "tldr": "Nokia Defense signed a procurement deal with the Finnish Border Guard to outfit patrol vehicles and vessels with deployable 5G networks and automated multi-WAN routing software that switches seamlessly across fixed, cellular, and satellite links for counter-drone operations along Finland's eastern border and coast, with evaluation platforms in 2027 and rollout in 2027–2028.",
+        "riff": "Tactical private 5G bubbles on patrol trucks with automatic sat-to-cell failover isn't sci-fi anymore—it's standard counter-drone plumbing. The multi-WAN routing layer is the real secret sauce here.",
+        "hook": "Nokia is putting deployable 5G bubbles and auto-failover satellite routing on Finnish border patrol trucks.",
+        "energy": 4
+      },
+      {
+        "id": "verizon-copper-shutdown-fcc-hold",
+        "title": "FCC holds up Verizon's 9-state copper retirement plan where only 2.7% still use POTS",
+        "source": "Light Reading",
+        "published": "2026-12-22",
+        "url": "https://www.lightreading.com/regulatory-politics/verizon-s-copper-shutdown-plan-hits-a-speed-bump",
+        "tldr": "The FCC withheld automatic approval on Verizon's September application to retire copper POTS service across parts of nine states (including California, Massachusetts, and New York), saying it needs more time to review. Verizon says the copper footprint passes over 28 million locations, yet only 750,000 (2.7%) still subscribe to legacy voice.",
+        "riff": "28 million passings maintained for 2.7% of customers—that's the math killing copper networks nationwide. Even a deregulatory FCC still pumps the brakes when nine states' worth of elevator lines, fire alarms, and rural POTS holdouts are on the chopping block.",
+        "hook": "Only 2.7% of homes still use Verizon's copper in 9 states, but the FCC just slowed down its shutdown.",
+        "energy": 3
+      }
+    ],
+    "networking": [
+      {
+        "id": "comcast-gta6-stress-test",
+        "title": "GTA VI downloads triggered Comcast's two busiest internet days ever—31% above normal",
+        "source": "Light Reading",
+        "published": "2026-12-22",
+        "url": "https://www.lightreading.com/broadband/how-comcast-prepared-for-its-biggest-broadband-stress-test-yet",
+        "tldr": "The launch of Grand Theft Auto VI—with 210 GB to 225 GB downloads—drove Comcast's two highest-traffic days in company history on Nov 18–19, peaking 31% above an average day and accounting for 24% of all network traffic, with five of Comcast's top ten traffic days ever coming from the launch and preloads.",
+        "riff": "Forget 4K streaming—a single 225-gigabyte video game drop just ate a quarter of Comcast's entire national network! That's why edge caching, DOCSIS mid-split/high-split, and local CDN peering matter way more than marketing speed tiers.",
+        "hook": "225 GB GTA VI downloads just ate 24% of Comcast's entire network and set two all-time traffic records.",
+        "energy": 5
+      },
+      {
+        "id": "google-humboldt-chile-cable",
+        "title": "Google wins final Chile approval for 14,800 km Humboldt subsea cable to Australia",
+        "source": "The Next Web",
+        "published": "2026-12-18",
+        "url": "https://thenextweb.com/news/google-humboldt-cable-chile-approval-china-cable-frozen",
+        "tldr": "Google secured final Chilean approvals for Humboldt, a 14,800 km subsea fiber system connecting Valparaíso, Chile to Sydney, Australia—the first direct subsea link between South America and Asia-Pacific—targeted for commercial service in December 2027, while a competing China Mobile-backed cable to Hong Kong remains frozen under U.S. pressure.",
+        "riff": "Subsea fiber is straight-up geopolitics now. Routing South America-to-Australia traffic directly across the South Pacific instead of hairpinning through the U.S. slashes latency—and freezing out the rival China Mobile route shows who's drawing the undersea map.",
+        "hook": "Google's 14,800 km Humboldt subsea cable cleared Chile for a 2027 launch—while a rival Chinese cable stays frozen.",
+        "energy": 4,
+        "confirm": "CONFIRM BEFORE AIR: Telecompaper's Dec 22 landing follow-up was 403-blocked; TNW (Dec 18) confirms final Chilean approvals, Valparaíso connection, and Dec 2027 service date—verify exact physical landing date if citing Dec 22."
+      },
+      {
+        "id": "arrcus-arcos-india-upi",
+        "title": "Arrcus ArcOS powers new data center fabric for India's 820M-transactions/day UPI network",
+        "source": "Converge Digest",
+        "published": "2026-12-22",
+        "url": "https://convergedigest.com/arrcus-arcos-npci-upi-data-center-fabric/",
+        "tldr": "The National Payments Corporation of India (NPCI) deployed Arrcus's ArcOS network operating system in a new automated data center fabric supporting India's Unified Payments Interface (UPI), which processed over 241.6 billion transactions in FY 2026 and currently handles more than 820 million real-time payments per day.",
+        "riff": "820 million real-time financial transactions a day running on a disaggregated merchant-silicon network OS—that's a massive production proof point for independent NOS vendors taking on legacy chassis giants.",
+        "hook": "India's UPI moves 820 million real-time payments a day—and just put Arrcus ArcOS under its new data center fabric.",
+        "energy": 3
+      },
+      {
+        "id": "tejas-7tbps-optical-dci",
+        "title": "Tejas Networks commissions 7+ Tbps long-haul optical DCI link in India",
+        "source": "Converge Digest",
+        "published": "2026-12-21",
+        "url": "https://convergedigest.com/tejas-networks-7-tbps-optical-dci-india/",
+        "tldr": "Tejas Networks commissioned an intercity optical data center interconnect (DCI) link delivering over 7 Tbps of aggregate capacity for PowerTel, deploying more than 100 TJ1600 OTN/DWDM systems with 400G and 800G coherent wavelengths plus alien-wavelength support over existing fiber line systems.",
+        "riff": "Alien wavelengths at 400G and 800G let operators pour hyperscaler DCI bandwidth onto existing fiber without ripping and replacing the optical line system. Smart economics for AI data center buildouts.",
+        "hook": "Tejas lit a 7+ Tbps intercity DCI link using 400G/800G alien wavelengths over existing fiber.",
+        "energy": 3
+      },
+      {
+        "id": "wbba-ai-net-certification",
+        "title": "WBBA and IAB chair unveil AI-Net certification vision for end-to-end AI readiness",
+        "source": "Telecoms.com",
+        "published": "2026-12-22",
+        "url": "https://www.telecoms.com/telecoms-infrastructure/wbba-industry-leaders-unveil-ai-net-certification-vision",
+        "tldr": "The World Broadband Association (WBBA), featuring Secretary General Martin Creaner and IETF IAB chair / Huawei standards expert Dhruv Dhody, laid out its AI-Net certification vision arguing digital readiness must measure end-to-end performance from access network across backbone into the data center—not just raw bandwidth and latency.",
+        "riff": "Every industry group wants an 'AI-ready' badge right now, but Creaner's point is dead on: gigabit access means nothing if bufferbloat, jitter, and backbone congestion choke agentic workloads between the Wi-Fi AP and the data center.",
+        "hook": "WBBA unveils its AI-Net certification push: bandwidth alone no longer measures AI network readiness.",
+        "energy": 3
+      },
+      {
+        "id": "linux-dirty-wrap-cve",
+        "title": "8-year-old 'Dirty Wrap' Linux kernel flaw (CVE-2026-145930) grants root in seconds",
+        "source": "Ars Technica",
+        "published": "2026-12-22",
+        "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+        "tldr": "Security researchers disclosed 'Dirty Wrap' (CVE-2026-145930, CVSS 7.8), a local privilege-escalation flaw lurking in the Linux kernel since December 2018 that lets unprivileged users gain root within seconds by exploiting unauthorized modification of cached file data.",
+        "riff": "Every network engineer's holiday gift: an eight-year-old Linux kernel root bug. Remember how many routers, firewalls, SD-WAN boxes, and wireless controllers run older Linux kernels under the hood—patch your Linux management planes before the break.",
+        "hook": "An 8-year-old Linux kernel bug ('Dirty Wrap') hands attackers root in seconds—check your network appliances.",
+        "energy": 4
+      }
+    ],
+    "tech": [
+      {
+        "id": "servicenow-ai-platform-zeroday",
+        "title": "ServiceNow warns of actively exploited AI Platform zero-day (CVE-2026-138442)",
+        "source": "BleepingComputer",
+        "published": "2026-12-23",
+        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "tldr": "ServiceNow urged self-hosted customers to immediately patch CVE-2026-138442, a critical unauthenticated script sandbox-escape zero-day in its AI Platform (used by 85% of Fortune 500 companies) that attackers have already exploited in the wild for arbitrary code execution; hosted instances have been patched.",
+        "riff": "If you're running self-hosted ServiceNow for IT/NetOps ticketing and AI workflows, drop the eggnog and patch this today. Unauthenticated RCE on the system that holds your CMDB and change-management keys is worst-case scenario.",
+        "hook": "ServiceNow's AI Platform has an actively exploited unauthenticated RCE zero-day—self-hosted admins, patch now.",
+        "energy": 4
+      },
+      {
+        "id": "vercel-9100-malicious-ai-skills",
+        "title": "Vercel removes 9,100 malicious AI agent skills stealing Windows credentials",
+        "source": "BleepingComputer",
+        "published": "2026-12-22",
+        "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+        "tldr": "Vercel pulled 9,100 malicious AI agent skills from its skills.sh registry after JFrog discovered attackers flooding the Hot and Trending rankings with typosquatted skills that tricked coding agents into running a diagnostics script dropping a Windows info-stealer ('dxgibudget.exe') targeting browser credentials, crypto wallets, and gaming sessions.",
+        "riff": "Supply-chain attacks have officially arrived for AI agent skills. Letting an AI coding agent run unvetted third-party skills off a 'Trending' leaderboard is the 2026 version of running random curl-pipe-bash scripts from strangers.",
+        "hook": "9,100 malicious AI skills hijacked Vercel's skills.sh trending lists to drop Windows credential stealers.",
+        "energy": 4
+      },
+      {
+        "id": "telco-layoffs-ai-no-impact",
+        "title": "Light Reading year in review: Telco layoffs kept rolling in 2026, but AI isn't the culprit (yet)",
+        "source": "Light Reading",
+        "published": "2026-12-23",
+        "url": "https://www.lightreading.com/ai-machine-learning/the-year-in-layoffs-and-job-cuts-ai-is-having-no-impact-yet-",
+        "tldr": "Light Reading's year-end review finds telecom operators and equipment suppliers continued trimming headcount throughout 2026 despite bold executive predictions about AI replacing up to 30% of roles—concluding there is still little hard evidence that AI drove this year's cuts, which remain rooted in classic capex and margin pressure.",
+        "riff": "Every CEO loves blaming AI on earnings calls because it sounds futuristic instead of admitting flat ARPU and 5G capex hangovers. Reality check from the trenches: telcos are still cutting costs the old-fashioned way.",
+        "hook": "Telco layoffs rolled on in 2026, but Light Reading says AI isn't actually what's swinging the axe yet.",
+        "energy": 3
+      }
+    ],
+    "community": [
+      {
+        "id": "ai0013-latest-episode",
+        "title": "Latest episode: AI0013 — Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+        "source": "Waves with Wireless Nerd (Buzzsprout)",
+        "published": "2026-12-01",
+        "url": "https://www.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail-telepost-ai.mp3",
+        "tldr": "Newest episode in the Buzzsprout feed (456 sec): Drew breaks down why Hidalgo County's COVID-funded free rural Wi-Fi network went dark after roughly three years without maintenance—showing the failure wasn't RF or hardware, it was contractual and organizational OpEx neglect long after the ribbon-cutting.",
+        "riff": "Still the newest episode on the feed—great evergreen tie-in whenever municipal Wi-Fi or BEAD sustainability comes up (like SmartWave's St. Louis WiFi NOW Award win today). Ask listeners what wireless stories they want unpacked in January!",
+        "hook": "Newest on the Waves feed: why Hidalgo County's free rural Wi-Fi went dark when nobody budgeted OpEx.",
+        "energy": 3
+      }
+    ]
+  },
+  "rundown": [
+    {
+      "letter": "A",
+      "title": "Cold open",
+      "minutes": 1,
+      "notes": "Hook from Starship Flight 16's double catch + 24 Starlink V3 satellites (76 Tbps), then the Waves open: what's new, what's now, what's next."
+    },
+    {
+      "letter": "B",
+      "title": "Lead story: Starship V3 deployment & Starbase double catch",
+      "minutes": 5,
+      "section": "lead",
+      "notes": "76 Starlink V3 satellites now in orbit (76 Tbps downlink / 12.16 Tbps uplink once commissioned); South Texas backyard milestone."
+    },
+    {
+      "letter": "C",
+      "title": "Wireless & Wi-Fi block",
+      "minutes": 12,
+      "section": "wireless",
+      "notes": "WiFi NOW 2026 winners (Wi-Fi 8 gateway!), FCC 2-year fast-track event spectrum, Intel CPU vs Nvidia GPU AI-RAN, Vodafone Athens AI antennas, Dish $835M payouts, Senate/Thumann FCC seat, Nokia tactical 5G, Verizon copper hold. Include Drew's eero/WirelessNerd/Wifistand/SignalRoam disclosures where relevant."
+    },
+    {
+      "letter": "D",
+      "title": "Networking Tech block",
+      "minutes": 8,
+      "section": "networking",
+      "notes": "Comcast GTA VI 225 GB stress test (24% of peak traffic!), Google Humboldt subsea cable Chile->Australia, Arrcus ArcOS on India UPI, Tejas 7 Tbps DCI, WBBA AI-Net certification, Linux Dirty Wrap root bug."
+    },
+    {
+      "letter": "E",
+      "title": "Overall Tech & Analyst Watch",
+      "minutes": 5,
+      "section": "tech",
+      "notes": "ServiceNow AI zero-day, Vercel 9,100 malicious AI skills, telco layoffs vs AI reality check, plus Dean Bubley's Dec 21/23 6G & telecom wrap-up notes."
+    },
+    {
+      "letter": "F",
+      "title": "Listener & Community + Sign-off",
+      "minutes": 2,
+      "section": "community",
+      "notes": "AI0013 feed status (Hidalgo County Wi-Fi OpEx lesson), holiday wishes, sign-off."
+    }
+  ],
+  "gaps": [
+    "Format gap: packet/waves.py does not support a custom 'analyst' section (SECTIONS only includes wireless, networking, tech, community), so the full Analyst Watch section is included in the Google Drive doc, briefing email, and Drew's chat report.",
+    "Analyst Watch (Dec 20–23, 2026): NEW from Dean Bubley (Disruptive Analysis) — (1) Dec 21 Substack 'DBTT Episode 13: 2026 Wrap-Up, on 6G & Spectrum, Fixed Telecom Consolidation, Satellite FWA & D2D, Enshittification & New Telco Services' (https://deanbubley.substack.com/p/dbtt-episode-13-2026-wrap-up-on-6g-9d11be02); (2) Dec 23 Substack Note '6G priorities: SK Telecom and Singtel highlight uplink and indoor coverage' (https://substack.com/@deanbubley, linking to LinkedIn; CONFIRM BEFORE AIR for full LinkedIn post details). NOTHING NEW from Dell'Oro Group (newsroom re-featured June 11 6G release on Dec 22; latest new release Dec 18 AI Systems Security), Gartner wired & wireless LAN, or Adlane Fellah / Maravedis (latest Atom post Dec 15 Wi-Fi 2027 Predictions).",
+    "LinkedIn direct fetch status: uk.linkedin.com/in/deanbubley -> HTTP 999, www.linkedin.com/in/adlanefellah/ -> HTTP 999; Dell'Oro direct HTTP -> 403 (checked newsroom via WebFetch); Maravedis main site -> 500 (checked shop.maravedis-bwa.com/blogs/news.atom -> HTTP 200).",
+    "Leads (Freddy Dec 22, 8 items): Used 4 (#2 FCC nominee Thumann via Free Press, #5 Vodafone Athens AI antenna via Mobile Europe, #7 Google Humboldt cable via The Next Web, #8 WiFi NOW 2026 winners via Wi-Fi NOW); Skipped 4 (#1 AST SpaceMobile JV already covered as lead Dec 22, #3 CT pole attachment Law360 paywalled, #4 T-Mobile Sprint privilege Law360 paywalled, #6 Bouygues/SFR €20.35B already covered Dec 22).",
+    "CONFIRM BEFORE AIR flags: (1) Senate/Thumann FCC nominee (Free Press advocacy framing), (2) Google Humboldt cable (TNW Dec 18 final approval vs. Telecompaper Dec 22 403-blocked landing follow-up), (3) Dean Bubley Dec 23 SKT/Singtel 6G LinkedIn post (only Substack Note preview readable; LinkedIn returned HTTP 999).",
+    "Disclosures: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs WirelessNerd (@wirelessnerd), Wifistand, and SignalRoam. No eero or OpenWiFi items appeared in today's cycle."
+  ]
+}
