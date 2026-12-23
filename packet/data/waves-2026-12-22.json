@@ -1,0 +1,338 @@
+{
+  "meta": {
+    "date": "2026-12-22",
+    "sample": false,
+    "kicker": "Daily tech briefing",
+    "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-22)",
+    "note": "Stories are Dec 17 to Dec 22, 2026 (primarily Dec 18-22); every included page was opened and its date/facts verified. No stories repeated from Dec 17, 20, or 21 packets (FCC AT&T $75M consent decree is distinct from Dec 21's $59M state AG settlement; House 331-0 chip export vote is a follow-up sending 3 bills to Trump). Analyst Watch: nothing new since Dec 18-19 across Dean Bubley (Disruptive Analysis), Dell'Oro Group, Gartner wired/wireless LAN, and Adlane Fellah (Maravedis). Disclosure: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs WirelessNerd (@wirelessnerd), Wifistand, and SignalRoam; no eero or OpenWiFi items today."
+  },
+  "lead": "att-tmo-vzw-jv-ast-spacemobile",
+  "sections": {
+    "wireless": [
+      {
+        "id": "att-tmo-vzw-jv-ast-spacemobile",
+        "title": "AT&T, T-Mobile, and Verizon D2D joint venture taps AST SpaceMobile as its first strategic satellite partner",
+        "source": "Verizon (Official Newsroom)",
+        "published": "2026-12-21",
+        "url": "https://www.verizon.com/about/news/att-tmobile-verizon-jv-selects-ast-spacemobile-satellite-partner",
+        "tldr": "The joint venture formed by AT&T, T-Mobile, and Verizon (announced in May, formalized in October) agreed in principle to make AST SpaceMobile its first strategic direct-to-device (D2D) satellite partner. The service will run on carrier terrestrial spectrum with existing unmodified phones to fill dead zones such as rural highways, national parks, and open water, and Light Reading notes the non-exclusive deal sent AST shares up 14% Monday. AST SpaceMobile currently has 13 satellites in orbit and has demonstrated peak speeds near 100 Mbps to standard smartphones, though financial terms and deployment timing were not disclosed.",
+        "riff": "When all three U.S. carriers sit down at the same table and pick a non-exclusive satellite partner, that is a loud signal they want real leverage beyond Starlink. The carrier spectrum plus unmodified-phone promise is the right architecture; now watch the launch cadence because 13 birds do not cover a continent all day.",
+        "hook": "AT&T, T-Mobile, and Verizon's JV just picked AST SpaceMobile as its first satellite partner.",
+        "energy": 5,
+        "confirm": "Financial terms, commercial launch timeline, and whether T-Mobile's existing Starlink D2D deal changes were not disclosed — note JV is non-exclusive and existing carrier agreements stay in place."
+      },
+      {
+        "id": "ookla-wba-d2d-satellite-height",
+        "title": "Ookla study: Satellite elevation sharply drives Starlink Mobile drop rates, while AST BlueBirds show short daily passes",
+        "source": "Wireless Broadband Alliance / Ookla",
+        "published": "2026-12-18",
+        "url": "https://wballiance.com/ookla-a-satellites-height-in-the-sky-shapes-phone-service-on-starlink-mobile-and-ast-spacemobile/",
+        "tldr": "Combining crowdsourced Android scans across 22 countries and ~230 hours of RootMetrics drive tests on T-Mobile in the U.S., Ookla found that 78% of dropped Starlink Mobile links occurred in a 1-second peak window every 15 seconds, versus 7% at T-Mobile's terrestrial 4G edge. When the phone's serving satellite was highest in the sky 15 seconds later, 14% of open connections dropped; with one other satellite higher, 50% dropped; with two or more, 74% dropped. On AST SpaceMobile's 12 operational BlueBirds in November 2026, at Denver's latitude (~40°N) at least one sat stayed 25°+ up for just under two hours per day in roughly four-minute passes.",
+        "riff": "This is the RF reality check every D2D slide deck skips. Geometry still wins: elevation angle, beam handoff cadence, and constellation density explain why a call drops far better than peak-speed tweets ever will. Pairing this with the carrier JV news is pure RF-nerd gold.",
+        "hook": "Ookla drive tests show why D2D drops: 74% drop rate when two satellites sit higher than yours.",
+        "energy": 4
+      },
+      {
+        "id": "tp-link-arqorem-us-rebrand",
+        "title": "TP-Link Systems rebrands its U.S. corporate entity as Arqorem, keeps TP-Link name on routers",
+        "source": "The Verge",
+        "published": "2026-12-18",
+        "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+        "tldr": "Irvine, California-based TP-Link Systems renamed its U.S. corporate parent to Arqorem in an effort to distance itself from Chinese TP-Link Technologies, from which it separated in 2024, amid ongoing U.S. scrutiny of foreign routers. The company reaffirmed commitments to invest $1 billion in U.S. R&D and stand up domestic manufacturing with U.S. partner Key Tronic. Consumer and enterprise product brands — TP-Link Wi-Fi routers, Tapo, Omada, and Aginet — remain unchanged under the Arqorem umbrella.",
+        "riff": "Changing the letterhead on the door while keeping the router logo on the shelf tells you how brutal Washington politics have become for consumer Wi-Fi hardware. The real test isn't the new name, it's whether domestic Key Tronic production and supply-chain separation satisfy regulators and enterprise buyers.",
+        "hook": "TP-Link Systems rebrands its U.S. parent to Arqorem, but keeps TP-Link on routers.",
+        "energy": 4
+      },
+      {
+        "id": "astrolight-2000km-optical-sat-link",
+        "title": "Astrolight demonstrates 2,000 km portable laser-communications link to orbit during NATO sea exercise",
+        "source": "DatacenterDynamics",
+        "published": "2026-12-22",
+        "url": "https://www.datacenterdynamics.com/en/news/astrolight-tests-2000km-satellite-link-at-sea-suggests-small-optical-terminals-are-the-future/",
+        "tldr": "Lithuanian laser-comms vendor Astrolight established an optical link between its compact, portable POLARIS terminal and an orbiting ATLAS-1 laser payload at a maximum distance of roughly 2,000 km (1,242 miles) during a NATO exercise. CTO Dalius Petrulionis said narrow directional laser beams are nearly impossible to jam or intercept compared to RF, making small mobile terminals attractive even though weather affects optical paths. Astrolight previously tested POLARIS terrestrial links in NATO's REPMUS and DiBaX exercises in 2025 and 2026.",
+        "riff": "Every time jamming and spoofing headlines spike, free-space optics gets a fresh look. You still have to fight clouds, so RF isn't going away, but shrinking a 2,000-km space-to-sea laser terminal out of giant fixed ground stations into something portable is legitimately wild engineering.",
+        "hook": "A portable optical terminal just locked a laser link to orbit from 2,000 km away at sea.",
+        "energy": 4
+      },
+      {
+        "id": "att-fcc-75m-cyber-consent-decree",
+        "title": "AT&T agrees to $75M cybersecurity investment and $15M Treasury payment to settle FCC 2024 breach probe",
+        "source": "FCC",
+        "published": "2026-12-21",
+        "url": "https://www.fcc.gov/document/fcc-announces-consent-decree-att-data-breach-violations",
+        "tldr": "The FCC announced a Consent Decree resolving its investigation into AT&T's July 2024 Snowflake third-party cloud data breach affecting wireless customers under CPNI rules. AT&T agreed to invest at least $75 million in cybersecurity and data-security enhancements, follow a compliance plan, and pay a $15 million voluntary contribution to the U.S. Treasury (per the FCC release text published via Light Reading). This federal settlement is separate from the $59 million multistate settlement with 43 attorneys general reported in yesterday's briefing.",
+        "riff": "Add $75 million in required cyber spend plus $15 million to Treasury on top of last week's $59 million state AG deal, and that one third-party cloud workspace keeps getting more expensive. It's a stark reminder for every telecom ops team that vendor cloud misconfigurations land on the carrier's CPNI tab.",
+        "hook": "FCC locks in a $75M cyber-spend consent decree with AT&T over the 2024 Snowflake breach.",
+        "energy": 3
+      },
+      {
+        "id": "fcc-peerless-kyup-1-38m-nal",
+        "title": "FCC proposes $1.38M fine against Peerless Networks in first 'Know Your Upstream Provider' enforcement",
+        "source": "FCC",
+        "published": "2026-12-18",
+        "url": "https://www.fcc.gov/document/fcc-proposes-13m-fine-know-your-upstream-provider-violations",
+        "tldr": "The FCC issued a Notice of Apparent Liability proposing a $1,379,946 penalty against Peerless Networks (now officially Infobip Voice) for allegedly failing to vet upstream customers transmitting high volumes of illegal robocalls onto U.S. networks. It marks the Commission's first enforcement action under its 'Know Your Upstream Provider' (KYUP) rules. Beyond the proposed fine, the FCC began steps that could remove the company from the Robocall Mitigation Database and potentially revoke its international Section 214 authority.",
+        "riff": "A $1.38 million fine is headline-grabbing, but getting kicked out of the Robocall Mitigation Database is the real existential hammer for a voice provider. The FCC is signaling it will go after intermediate pipes, not just the scam call centers hiding behind them.",
+        "hook": "First KYUP enforcement: FCC proposes $1.38M fine against Peerless over illegal robocalls.",
+        "energy": 3
+      },
+      {
+        "id": "fcc-stronger-robocall-blocking-fnprm",
+        "title": "FCC proposes stronger robocall-blocking rules to expand protections for landlines and basic mobile phones",
+        "source": "FCC",
+        "published": "2026-12-18",
+        "url": "https://www.fcc.gov/document/fcc-proposes-stronger-robocall-blocking-rules-protect-consumers-0",
+        "tldr": "The FCC released a Further Notice of Proposed Rulemaking (FCC-26-92, Dockets 17-59 and 17-97, adopted Dec 17 and released Dec 18) proposing to strengthen and extend mandatory robocall-blocking rules. The proposal specifically targets improved call screening and blocking options for consumers using landlines and basic mobile phones without smartphone apps. Statements from Chairman Brendan Carr and Commissioner Trusty accompanied the release.",
+        "riff": "Smartphone users have been leaning on OS-level spam screens for years while landline and basic-phone users kept getting slammed. Putting more of the burden directly into the carrier network is overdue — watch the implementation comments from smaller rural ILECs and VoIP shops.",
+        "hook": "FCC opens FCC-26-92 to extend stronger robocall blocking to landlines and basic phones.",
+        "energy": 2,
+        "confirm": "Only the official FCC summary page was reviewed; check the full FCC-26-92 FNPRM PDF for exact vote tally, proposed mandates, and comment deadlines before quoting specifics."
+      },
+      {
+        "id": "sfr-french-trio-binding-deal",
+        "title": "Bouygues Telecom, Free-Iliad, and Orange sign binding €20.35B ($21.8B) agreement to acquire Altice's SFR",
+        "source": "DatacenterDynamics",
+        "published": "2026-12-21",
+        "url": "https://www.datacenterdynamics.com/en/news/french-trio-sign-binding-agreement-to-snap-up-sfr/",
+        "tldr": "France's three rival operators signed a binding agreement with Altice France to jointly buy SFR for €20.35 billion ($21.8 billion), advancing their June MoU and shrinking the market from four mobile operators to three. Ownership splits 42% for Bouygues Telecom (which also takes B2B), 31% for Free-Iliad, and 27% for Orange, with consumer mobile and broadband assets divided among the consortium. The breakthrough came after agreements with three trade unions guaranteeing employment for 8,000 affected workers for up to 24 months post-close, including 5,000 permanent offers.",
+        "riff": "Four-to-three mobile consolidation is back in full swing across Europe, and France just put binding ink on one of the biggest breakups in telecom history. Watch how regulators weigh consumer pricing promises against the capital needed to keep building 5G and fiber.",
+        "hook": "France shrinks to 3 carriers: Bouygues, Free-Iliad, and Orange sign €20.35B SFR buyout.",
+        "energy": 4
+      },
+      {
+        "id": "flo-networks-axtel-mxn-12-9b-bid",
+        "title": "El Paso-based Flō Networks (Transtelco) raises bid for Mexico's Axtel to MXN 12.9B",
+        "source": "Flō Networks (Official Newsroom)",
+        "published": "2026-12-18",
+        "url": "https://flo.net/newsroom/flo-networks-tops-competing-axtel-offer-with-mxn-4-65-per-cpo/",
+        "tldr": "Transtelco Holding, doing business as Flō Networks (headquartered in El Paso, Texas, and Mexico City), raised its all-cash tender offer for Mexican telecom and fiber operator Axtel to MXN 4.65 per CPO (and MXN 1.473 per Controladora Axtel share), valuing Axtel's equity at roughly MXN 12.9 billion. The revised bid tops rival 4 Tech Plus by 9.4% and represents a 67.2% premium over Axtel's 30-day volume-weighted average price prior to the first offer. Flō says the offer is backed by binding financing commitments for up to 99.99% of Axtel's equity.",
+        "riff": "Cross-border fiber nerds, pay attention: a Texas-based operator bidding nearly 13 billion pesos for Axtel is a big play on U.S.-Mexico enterprise and data-center corridors. That matters right in our backyard along the border where cross-haul capacity keeps getting tighter.",
+        "hook": "El Paso's Flō Networks tops rival with MXN 12.9B all-cash bid for Mexico's Axtel.",
+        "energy": 3
+      },
+      {
+        "id": "hawk-ridge-array-digital-sale",
+        "title": "Activist investor Hawk Ridge urges Array Digital Infrastructure to sell its 4,450+ U.S. towers and remaining assets",
+        "source": "DatacenterDynamics",
+        "published": "2026-12-21",
+        "url": "https://www.datacenterdynamics.com/en/news/hawk-ridge-urges-array-digital-infrastructure-to-explore-sale-of-remaining-assets/",
+        "tldr": "Hawk Ridge Capital Management, which owns nearly 7% of Array Digital Infrastructure (~24% of non-TDS public shares), published an open letter urging the board to sell its remaining tower portfolio and wireless assets after Verizon agreed to buy Array's C-Band spectrum for $1.5 billion. Hawk Ridge estimates Array is worth $55–$69 per share — 60% to 99% above its current trading price — valuing the 4,450+ tower portfolio at $2.1B–$3.2B and other wireless assets at $1.6B. Array was spun out of TDS from the former UScellular business in August 2025.",
+        "riff": "Once you sell off a regional carrier's spectrum piece by piece, Wall Street inevitably comes knocking for the steel left standing. Losing UScellular as an independent wireless brand was already bittersweet; now even the fifth-largest U.S. tower portfolio is in play.",
+        "hook": "Investor pushes former UScellular tower arm Array Digital to sell 4,450+ U.S. towers.",
+        "energy": 3
+      },
+      {
+        "id": "trendforce-q3-smartphone-output-down",
+        "title": "TrendForce: Global smartphone production dropped 19.9% YoY in 3Q26 as soaring memory prices squeezed output",
+        "source": "TrendForce",
+        "published": "2026-12-17",
+        "url": "https://www.trendforce.com/presscenter/news/20261217-13359.html",
+        "tldr": "According to TrendForce, depleted low-cost memory inventories and rising contract memory prices helped drag global smartphone production down to 263 million units in Q3 2026 — a 4.5% quarterly drop and a sharp 19.9% year-over-year decline during what is usually a strong peak season. TrendForce forecasts full-year 2026 production of 1.06 to 1.08 billion units even with Apple's new iPhone lineup supporting Q4 volume. Note: published Dec 17, included to clear Freddy's Dec 21 lead.",
+        "riff": "When DRAM and NAND prices spike because AI data centers eat the supply chain, handset makers feel the hangover right away. Fewer new phones shipping also stretches out how fast Wi-Fi 7 and newer 5G modem features actually show up in real-world user networks.",
+        "hook": "Memory costs sting: TrendForce says Q3 smartphone output fell 19.9% YoY to 263M units.",
+        "energy": 3
+      }
+    ],
+    "networking": [
+      {
+        "id": "aws-efav5-1-6tbps-gpu-networking",
+        "title": "AWS details dual-chip Nitro v7 EFAv5 architecture delivering 1.6 Tbps scale-out networking per GPU",
+        "source": "Converge Digest",
+        "published": "2026-12-21",
+        "url": "https://convergedigest.com/aws-efav5-architecture-1-6-tbps-per-gpu-networking/",
+        "tldr": "AWS engineers detailed the fifth-generation Elastic Fabric Adapter (EFAv5), which uses a dual-SoC Nitro v7 card (2 x 800 Gbps interfaces) to deliver 1.6 Tbps of scale-out bandwidth per GPU — 4x EFAv4's bandwidth and up to 10x its message rate. On an EC2 P7n UltraServer packing 72 NVIDIA Vera Rubin GPUs, aggregate scale-out bandwidth reaches 115.2 Tbps, with 73% lower latency than original EFA and SRD tuned for distances up to 800 miles. AWS is also extending EFAv5 across Trainium3SR, Trainium4, and Graviton5 C9gn instances, supporting 900,000+ EFA interfaces in a single flat VPC.",
+        "riff": "We are officially in the era where the network fabric defines how fast an AI cluster actually trains — AWS's engineers literally wrote that training waits on the slowest link. Two 800G pipes per card and 900,000+ interfaces in a flat VPC is insane scale-out plumbing.",
+        "hook": "AWS unpacks EFAv5: dual-chip Nitro v7 pushes 1.6 Tbps per GPU, 115.2 Tbps per rack.",
+        "energy": 5
+      },
+      {
+        "id": "ntt-dsf-75-6tbps-5x-fiber",
+        "title": "NTT pushes 75.6 Tbps over 30-year-old dispersion-shifted optical fiber — 5x normal capacity without re-laying cable",
+        "source": "XenoSpectrum",
+        "published": "2026-12-18",
+        "url": "https://xenospectrum.com/en/ntt-dsf-u-band-5x-capacity/",
+        "tldr": "NTT announced it transmitted 75.6 Tbps over 140.8 km of 30-year-old dispersion-shifted fiber (DSF) on Japan's Miura Peninsula — about 5x conventional capacity — without digging up or replacing the glass. By combining bulk wavelength-band conversion with previously unused S-band and U-band wavelengths alongside the traditional 4 THz L-band, NTT achieved 10 THz-class coherent transmission while reusing existing transceivers and amplifiers. In a separate 1,052 km lab test (Tokyo–Nagoya–Osaka scale), NTT achieved ~3x conventional capacity; maintaining 5x over long-haul backbone distances is not yet proven.",
+        "riff": "Every operator sitting on 1990s glass wishes they could wave a wand and get 5x more bits without trenching permits. S- and U-band conversion on 30-year-old DSF isn't a silver bullet yet over 1,000+ km, but turning stranded fiber into 75.6 Tbps is magic-trick optical engineering.",
+        "hook": "NTT squeezed 75.6 Tbps — 5x normal capacity — through 30-year-old fiber without digging.",
+        "energy": 4
+      },
+      {
+        "id": "linux-7-4-tcp-hardware-offload",
+        "title": "Linux 7.4 ships with BIG TCP gains, hardware packet pacing, cellular ROCCET congestion control, and Meta NIC support",
+        "source": "Network World",
+        "published": "2026-12-21",
+        "url": "https://www.networkworld.com/article/4262743/linux-7-4-boosts-tcp-performance-and-advances-network-hardware-offload.html",
+        "tldr": "Linus Torvalds released Linux 7.4 on Dec 20 — the final major kernel of 2026, packing nearly 24,000 commits from ~3,500 contributors (1,000+ first-timers). Networking highlights include enhanced BIG TCP batching, hardware packet pacing offload to NICs, ~10% faster Linux bridge VLAN forwarding with lower CPU usage, and TCP ROCCET, a new congestion-control algorithm targeting bufferbloat on cellular links. It also adds support for Meta's second-generation custom NIC and disables legacy bridge netfilter in user namespaces ahead of its planned 2027 removal.",
+        "riff": "Since Linux sits under most modern NOSes, routers, and cloud hosts, kernel 7.4 is quietly a networking Christmas present. Keep an eye on TCP ROCCET for cellular bufferbloat — and note Torvalds's dry comment about the uptick in AI-prompted fixes swelling the commit count.",
+        "hook": "Linux 7.4 lands with BIG TCP boosts, NIC packet pacing, and ROCCET for cellular latency.",
+        "energy": 4
+      },
+      {
+        "id": "sparkle-bezeq-mizdor-subsea-cable",
+        "title": "TIM's Sparkle and Israel's Bezeq sign binding contract to build MizdOr subsea cable linking Milan and Haifa",
+        "source": "DatacenterDynamics",
+        "published": "2026-12-22",
+        "url": "https://www.datacenterdynamics.com/en/news/sparkle-inks-contract-for-new-subsea-cable-linking-italy-and-israel/",
+        "tldr": "Telecom Italia's subsea unit Sparkle signed a binding agreement with Bezeq to build MizdOr, a new Italy-to-Israel subsea cable system linking Milan's digital hub with Haifa with a 25-year design life. Sparkle will construct and manage the subsea system while Bezeq builds and maintains the Israeli terrestrial crossing, investing roughly NIS 240 million ($72M) over three years. Signed Dec 14 in Rome and announced Dec 22, closing awaits regulatory approvals including Israel's competition authority by June 2027.",
+        "riff": "Mediterranean subsea diversity matters a lot more when geopolitics and anchor drags keep putting older routes in the news. Milan-to-Haifa gives both regional traffic and Europe-to-Middle-East transit a fresh diverse leg once regulators clear it.",
+        "hook": "Sparkle and Bezeq sign binding deal for MizdOr subsea cable linking Milan and Haifa.",
+        "energy": 3
+      },
+      {
+        "id": "ericsson-hyperscaler-ai-dc-contracts",
+        "title": "Ericsson wins commercial contracts with multiple hyperscalers for global AI data center infrastructure delivery",
+        "source": "Converge Digest",
+        "published": "2026-12-21",
+        "url": "https://convergedigest.com/ericsson-hyperscaler-ai-data-center-infrastructure-contracts/",
+        "tldr": "Ericsson announced commercial agreements with multiple unnamed global hyperscalers to manage demand planning, procurement, systems integration, testing, delivery, and on-site deployment of network and compute gear across global data centers and PoPs. Ericsson North America is leading sales and operations for the Cloud and AI Infrastructure Solutions push, reported inside its Cloud Software and Services segment. Contract values, customer identities, and deployment volumes were not disclosed.",
+        "riff": "Telecom vendors know carrier capex cycles are brutal, so watching Ericsson pitch its supply-chain and field-deployment muscle straight to hyperscalers makes total sense. No dollar figures yet, so keep it on the radar until earnings show whether it moves the needle.",
+        "hook": "Ericsson signs hyperscalers to integrate and deploy global AI data center infrastructure.",
+        "energy": 3,
+        "confirm": "Hyperscaler customer names, contract values, and deployment volumes were not disclosed."
+      },
+      {
+        "id": "trane-bac-6-75b-dc-cooling",
+        "title": "Trane Technologies agrees to acquire data center cooling tower maker Baltimore Aircoil Company for $6.75B",
+        "source": "DatacenterDynamics",
+        "published": "2026-12-22",
+        "url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+        "tldr": "Power and thermal giant Trane Technologies agreed to pay $6.75 billion to acquire Baltimore Aircoil Company (BAC) from Amsted Industries, targeting a Q2 2027 close. Founded in 1938, BAC manufactures cooling towers and chillers used across commercial, industrial, and mission-critical data center builds. The acquisition expands Trane's end-to-end thermal management portfolio as high-density AI racks push cooling loads higher.",
+        "riff": "You can tell AI infrastructure is eating the physical economy when a nearly 90-year-old cooling-tower maker sells for $6.75 billion. Networking gets the glam charts, but heat rejection and megawatts are where data centers actually get built or delayed.",
+        "hook": "AI rack heat pays off: Trane Technologies buys cooling vendor BAC for $6.75 billion.",
+        "energy": 3
+      }
+    ],
+    "tech": [
+      {
+        "id": "ivanti-itsm-ai-cyberattack-shutdown",
+        "title": "Ivanti suspends all ITSM cloud environments worldwide after AI-driven cyberattack spreads",
+        "source": "BleepingComputer",
+        "published": "2026-12-22",
+        "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+        "tldr": "Ivanti shut down all IT Service Management (ITSM) cloud environments on Dec 21 after an AI-powered attack initially spotted on Dec 17 in its Washington (WAZ) region spread to additional environments on Dec 20 with suspicious logins originating from Hong Kong, China, and Singapore. Ivanti says attackers used AI tools including the ARTEX pentesting framework to abuse legitimate ITSM functionality; it says only a handful of customers appear to have had data impacted so far and other Ivanti products use isolated codebases. There is no ETA for restoring service, and Ivanti advised suspending Anonymous User functionality and hunting shared IOCs.",
+        "riff": "Taking every single ITSM cloud tenant offline right before Christmas with no restoration ETA is an enterprise IT nightmare. Even more sobering: Ivanti specifically calls out AI-assisted pentesting tooling automating abuse of legitimate features instead of dropping a classic noisy exploit.",
+        "hook": "Ivanti pulls ALL ITSM cloud services offline after AI-driven attack spreads globally.",
+        "energy": 5
+      },
+      {
+        "id": "apple-mobilebackup-zero-day-ios27",
+        "title": "Apple patches actively exploited MobileBackup SQL injection zero-day (CVE-2026-145459) in iOS 27.3.1",
+        "source": "BleepingComputer",
+        "published": "2026-12-22",
+        "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+        "tldr": "Apple shipped iOS 27.3.1 and iPadOS 27.3.1 to patch CVE-2026-145459, an SQL injection flaw in the MobileBackup framework that Apple says may have been exploited in an 'extremely sophisticated' targeted attack against specific individuals. Discovered by Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab, the flaw allowed arbitrary code execution via a maliciously crafted SQLite database and affects iPhone 11 and later plus recent iPads. It is Apple's third zero-day exploited in the wild patched in 2026.",
+        "riff": "Any time Citizen Lab's name shows up on a backup-framework zero-day, go tap Software Update on your phone and your family's devices before you finish your coffee. SQL injection inside a local backup framework is also a reminder that boring bug classes never really die.",
+        "hook": "Update now: Apple patches exploited MobileBackup zero-day CVE-2026-145459 in iOS 27.3.1.",
+        "energy": 4
+      },
+      {
+        "id": "congress-chip-export-control-bills",
+        "title": "House passes AI chip export-control package 331–0, sending three bills to Trump's desk",
+        "source": "The Verge",
+        "published": "2026-12-21",
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "tldr": "Following unanimous Senate passage reported Sunday, the House voted 331–0 on Monday to send three AI chip export-control bills — the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act — to President Donald Trump's desk after a security scandal at Nvidia. Together the bills expand congressional oversight of chip exports, tighten restrictions on chipmaking equipment, and mandate location-check mechanisms on advanced chips before export. The White House did not immediately say whether Trump will sign, though margins suggest veto-proof support.",
+        "riff": "A 331–0 House vote after a unanimous Senate pass does not happen in Washington unless everyone is genuinely spooked. Requiring location-verification checks right inside advanced AI chips turns export compliance from paperwork into silicon telemetry.",
+        "hook": "House votes 331–0 to send three AI chip export-control & tracking bills to Trump's desk.",
+        "energy": 4
+      },
+      {
+        "id": "congress-fisa-702-extension",
+        "title": "Congress renews FISA Section 702 warrantless surveillance authority through mid-June after 73–25 Senate vote",
+        "source": "The Verge",
+        "published": "2026-12-21",
+        "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+        "tldr": "In a late-night weekend vote (73–25), the Senate joined the House in reauthorizing Section 702 of FISA, which permits warrantless collection of foreign communications that can sweep in Americans' messages. The short-term extension runs only until mid-June 2027 and omits the warrant requirement and 'backdoor search' bans privacy advocates sought, though backers pledged to negotiate reforms before it expires again. President Trump is expected to sign it.",
+        "riff": "Another midnight kick of the Section 702 can down to June — no warrant requirement, no backdoor-search fix, just promises that reform is next. Telecom carriers are the ones stuck fielding those compliance mandates while Congress debates it every six months.",
+        "hook": "Senate votes 73–25 to extend FISA Section 702 through mid-June 2027 with no warrant rule.",
+        "energy": 3
+      },
+      {
+        "id": "nadella-ai-labs-cyber-arsonists",
+        "title": "Microsoft CEO Satya Nadella compares frontier AI labs selling cyber defense to a 'protection racket'",
+        "source": "TechCrunch",
+        "published": "2026-12-21",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "tldr": "In a Sunday blog post, Microsoft CEO Satya Nadella echoed Jamie Dimon's line comparing buying cyber defense from frontier AI labs to 'buying a fire extinguisher from the arsonists,' criticizing labs for driving exploit discovery while selling defensive tools. Nadella warned that pulling defenders onto constant front-line triage leaves fewer engineers building 'verifiable by design,' self-healing software primitives. The comments arrive amid a wave of AI-assisted attacks targeting enterprise software and infrastructure.",
+        "riff": "It's pretty ironic hearing Microsoft — which has a multi-billion-dollar security business AND backs OpenAI — call out AI labs on cyber 'protection rackets,' but he's not wrong on the substance. Pairing this right after today's Ivanti AI-driven cloud shutdown makes the point land twice as hard.",
+        "hook": "Nadella blasts AI labs for fueling cyberattacks then selling defenders the fire extinguisher.",
+        "energy": 4
+      }
+    ],
+    "community": [
+      {
+        "id": "wifi-now-awards-gala-2026",
+        "title": "Today: 11th Annual WiFi NOW Awards Christmas Gala livestreams at noon CT (7 PM CET)",
+        "source": "Wi-Fi NOW",
+        "published": "2026-12-03",
+        "url": "https://wifinowglobal.com/webinar/wifi-now-awards-gala-2026-thursday-dec-18-700-pm-cet-1000-am-pt-2/",
+        "tldr": "Wi-Fi NOW hosts its virtual Christmas Gala today, Tuesday, Dec 22, 2026, at 7:00 PM CET / 12:00 PM CT / 10:00 AM PT, running roughly one hour to reveal the winners of the 11th Annual WiFi NOW Awards hosted by Claus Hetting. Registration unlocks the livestream viewer on the event page. (Note: separate from The Wi-Fi Awards, where Drew flagged SemFio Networks as a 2027 Company Leadership finalist on Dec 18.)",
+        "riff": "Always a fun holiday tradition for the Wi-Fi community — grab lunch, tune in at noon Central, and cheer on the folks who spent all year wrangling 6 GHz, Wi-Fi 7, and Wi-Fi 8. Big shoutout too to everyone in the separate 2027 Wi-Fi Awards voting.",
+        "hook": "Wi-Fi NOW's 11th Annual Awards Christmas Gala livestreams today at noon CT.",
+        "energy": 3
+      },
+      {
+        "id": "ai0013-latest-episode",
+        "title": "Latest episode: AI0013 — Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+        "source": "Waves / TelePost.ai (Buzzsprout)",
+        "published": "2026-12-01",
+        "url": "https://wirelessnerd.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail",
+        "tldr": "Still the newest episode on the Buzzsprout RSS feed (checked Dec 22, 2026, 456 seconds): Drew breaks down why Hidalgo County's COVID-funded free rural Wi-Fi network went dark roughly three years after its ribbon cutting — not a technical failure, but a long-tail maintenance and budget failure affecting families relying on it for homework and telemedicine.",
+        "riff": "No new feed drop since Dec 1 — still the evergreen reminder for every BEAD and municipal Wi-Fi pitch: CapEx gets the ribbon cutting, OpEx keeps the signal alive.",
+        "hook": "Still latest on the feed: AI0013 on why Hidalgo County's free Wi-Fi went dark.",
+        "energy": 2
+      }
+    ]
+  },
+  "rundown": [
+    {
+      "letter": "A",
+      "title": "Cold open",
+      "minutes": 1,
+      "notes": "Hook from the Big-3 carrier JV + AST SpaceMobile deal, then the Waves open."
+    },
+    {
+      "letter": "B",
+      "title": "Lead story",
+      "minutes": 6,
+      "section": "lead",
+      "notes": "AT&T/T-Mobile/Verizon JV picks AST SpaceMobile — pair immediately with Ookla's elevation-angle drop-rate data."
+    },
+    {
+      "letter": "C",
+      "title": "Wireless & Wi-Fi",
+      "minutes": 8,
+      "section": "wireless",
+      "notes": "TP-Link→Arqorem, Astrolight 2,000 km laser link, AT&T FCC $75M consent decree, Peerless KYUP fine, SFR €20.35B buyout, Flō Networks Axtel bid."
+    },
+    {
+      "letter": "D",
+      "title": "Networking tech",
+      "minutes": 5,
+      "section": "networking",
+      "notes": "AWS EFAv5 1.6 Tbps/GPU, NTT 75.6 Tbps on 30-yr fiber, Linux 7.4 networking, Sparkle/Bezeq MizdOr cable, Ericsson DC deals, Trane/BAC $6.75B."
+    },
+    {
+      "letter": "E",
+      "title": "Overall tech",
+      "minutes": 4,
+      "section": "tech",
+      "notes": "Ivanti AI cyberattack shutdown, Apple iOS 27.3.1 zero-day, House 331–0 chip export bills, FISA 702, Nadella's cyber 'protection racket' post."
+    },
+    {
+      "letter": "F",
+      "title": "Community & close",
+      "minutes": 1,
+      "section": "community",
+      "notes": "Wi-Fi NOW Awards Gala today at noon CT, AI0013 feed status, sign-off."
+    }
+  ],
+  "gaps": [
+    "Format gap: packet/waves.py does not support a custom 'analyst' section (SECTIONS only includes wireless, networking, tech, community), so Analyst Watch results are tracked here and in the Drive doc/email report.",
+    "Analyst Watch (Dec 19–22, 2026): NOTHING NEW across Dean Bubley (Disruptive Analysis — latest LinkedIn article Dec 13, latest Blogspot RSS 2023), Dell'Oro Group (latest WLAN release Dec 8, AI Systems Security Dec 18 already covered Dec 19), Gartner wired & wireless LAN (nothing new Dec 19–22), and Adlane Fellah / Maravedis (latest blog atom Dec 15 Wi-Fi 2027 Predictions).",
+    "LinkedIn direct fetch status: uk.linkedin.com/in/deanbubley -> HTTP 999, www.linkedin.com/in/adlanefellah/ -> HTTP 999, www.linkedin.com/company/delloro-group -> HTTP 200; Dell'Oro RSS feed -> HTTP 403.",
+    "Leads: Freddy's Dec 21 file (8 items) — used 7 (TP-Link/Arqorem via The Verge, NTT 5x DSF via XenoSpectrum, Peerless $1.38M via FCC, robocall blocking FNPRM via FCC, SFR binding deal via DCD, Flō Networks Axtel bid via Flō official newsroom, smartphone output -19.9% via TrendForce); skipped #7 (USF debarment Law360 paywalled; no matching Dec 19–22 FCC press release found, only Dec 8 Krandon Wenger notice). Older Dec 5–18 leads were already covered in earlier packets or paywalled.",
+    "FCC robocall blocking (FCC-26-92) marked CONFIRM BEFORE AIR because only the FCC summary page was read, not the full FNPRM PDF. Telecompaper returns 403 to WebFetch; alternate primary/open sources used for all Telecompaper leads.",
+    "Disclosures: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs WirelessNerd (@wirelessnerd), Wifistand, and SignalRoam. No eero or OpenWiFi items appeared in this cycle."
+  ]
+}
