@@ -12,11 +12,11 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story | Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business / Amazon (About Amazon) · CONFIRM BEFORE AIR |
-| 2 | C | Wireless & Wi-Fi | Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo… / Amazon (About Amazon) |
-| 3 | D | Networking tech | Attackers exploit Juniper Networks Session Smart Conductor command injection flaw / Five Nines |
-| 4 | E | Overall tech | NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs / Network World · CONFIRM BEFORE AIR |
-| 5 | F | Community & close | AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail / Waves with Wireless Nerd (latest episode) |
+| 1 | B | Lead story: Starship V3 deployment & Starbase double catch | Starship Flight 16 deploys 24 Starlink V3 satellites (76 Tbps orbital capacity) and catches both… / Converge Digest |
+| 2 | C | Wireless & Wi-Fi block | Fifteen WiFi NOW Awards 2026 winners announced, including gFiber & Qualcomm's Wi-Fi 8 gateway / Wi-Fi NOW |
+| 3 | D | Networking Tech block | GTA VI downloads triggered Comcast's two busiest internet days ever—31% above normal / Light Reading |
+| 4 | E | Overall Tech & Analyst Watch | Ivanti suspends all ITSM cloud environments worldwide after AI-driven cyberattack spreads / BleepingComputer |
+| 5 | F | Listener & Community + Sign-off | Listener & Community + Sign-off / AI0013 feed status (Hidalgo County Wi-Fi OpEx lesson), holiday wishes, sign-off. |
 
 PREV and NEXT wrap across the Waves blocks only. CLEAR blanks the four WAVES text sources.
 
