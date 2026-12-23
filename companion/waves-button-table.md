@@ -12,11 +12,11 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story | AT&T, T-Mobile, and Verizon D2D joint venture taps AST SpaceMobile as its first strategic… / Verizon (Official Newsroom) · CONFIRM BEFORE AIR |
-| 2 | C | Wireless & Wi-Fi | Japan approves standard power 6 GHz Wi-Fi with AFC and expands spectrum to 800 MHz / Wi-Fi NOW |
-| 3 | D | Networking tech | AWS details dual-chip Nitro v7 EFAv5 architecture delivering 1.6 Tbps scale-out networking per GPU / Converge Digest |
-| 4 | E | Overall tech | Ivanti suspends all ITSM cloud environments worldwide after AI-driven cyberattack spreads / BleepingComputer |
-| 5 | F | Community & close | Community & close / Wi-Fi NOW Awards Gala today at noon CT, AI0013 feed status, sign-off. |
+| 1 | B | Lead story | Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business / Amazon (About Amazon) · CONFIRM BEFORE AIR |
+| 2 | C | Wireless & Wi-Fi | Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo… / Amazon (About Amazon) |
+| 3 | D | Networking tech | Attackers exploit Juniper Networks Session Smart Conductor command injection flaw / Five Nines |
+| 4 | E | Overall tech | NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs / Network World · CONFIRM BEFORE AIR |
+| 5 | F | Community & close | AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail / Waves with Wireless Nerd (latest episode) |
 
 PREV and NEXT wrap across the Waves blocks only. CLEAR blanks the four WAVES text sources.
 
