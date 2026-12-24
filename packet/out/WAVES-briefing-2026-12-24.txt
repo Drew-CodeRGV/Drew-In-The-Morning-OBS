@@ -1,0 +1,171 @@
+Waves: Daily tech briefing, Thursday, December 24, 2026
+=======================================================
+Dashboard: https://ros.drewinthemorning.com/waves/
+
+LEAD WITH THIS
+* Dean Bubley: US 7 GHz spectrum auction needs a 'use it or share it' rule for Wi-Fi and private networks
+  Light Reading · 2026-12-23 · energy 5
+  https://www.lightreading.com/wifi/7ghz-spectrum-auction-needs-a-use-it-or-share-it-rule
+  Hook: Dean Bubley warns 7 GHz risks a mmWave repeat—and urges the FCC to open unused spectrum to Wi-Fi and private 5G.
+  TL;DR: Disruptive Analysis founder Dean Bubley argues that despite the US–China geopolitical clash over upper 6 GHz vs. lower 7 GHz (7.125–7.4 GHz, 275 MHz identified by NTIA Dec 10 and advanced in the FCC's Dec 17 NPRM), most mobile operators will carry very little 6G traffic in 6–8 GHz.
+  Take: This is the Christmas Eve gift every Wi-Fi engineer wanted to read. Bubley draws a straight line from the 5G mmWave hype cycle to 7 GHz: carriers already have C-band competing for the same capex, indoor propagation is tough, and physical AI mostly stays on Wi-Fi or local compute anyway. If the FCC auctions 7.125–7.4 GHz without a use-it-or-share-it backstop, rural and indoor spectrum gets warehoused for a decade.
+
+WIRELESS & WI-FI
+* Dean Bubley: US 7 GHz spectrum auction needs a 'use it or share it' rule for Wi-Fi and private networks
+  Light Reading · 2026-12-23 · energy 5
+  https://www.lightreading.com/wifi/7ghz-spectrum-auction-needs-a-use-it-or-share-it-rule
+  Hook: Dean Bubley warns 7 GHz risks a mmWave repeat—and urges the FCC to open unused spectrum to Wi-Fi and private 5G.
+  TL;DR: Disruptive Analysis founder Dean Bubley argues that despite the US–China geopolitical clash over upper 6 GHz vs. lower 7 GHz (7.125–7.4 GHz, 275 MHz identified by NTIA Dec 10 and advanced in the FCC's Dec 17 NPRM), most mobile operators will carry very little 6G traffic in 6–8 GHz.
+  Take: This is the Christmas Eve gift every Wi-Fi engineer wanted to read. Bubley draws a straight line from the 5G mmWave hype cycle to 7 GHz: carriers already have C-band competing for the same capex, indoor propagation is tough, and physical AI mostly stays on Wi-Fi or local compute anyway. If the FCC auctions 7.125–7.4 GHz without a use-it-or-share-it backstop, rural and indoor spectrum gets warehoused for a decade.
+* MediaTek remains the world's largest Wi-Fi chipset supplier in 2025–2026, TSR estimates
+  Wi-Fi NOW · 2026-12-24 · energy 4
+  https://wifinowglobal.com/news-blog/mediatek-remains-the-worlds-largest-wi-fi-chipset-supplier-tsr-estimates/
+  Hook: TSR pegs MediaTek at 22.1% global Wi-Fi silicon share for 2026 as it pushes its Filogic 8800 Wi-Fi 8 platform.
+  TL;DR: According to Techno Systems Research (TSR) figures cited by MediaTek in a December briefing, MediaTek led the global overall Wi-Fi chipset market with 24.8% share in 2025 and an estimated 22.1% share in 2026 across smartphones, broadband gateways, enterprise APs, and connected devices.
+  Take: MediaTek quietly holding nearly a quarter of all Wi-Fi silicon—while pushing Filogic 8800 into early Wi-Fi 8 reliability features like DSO+—shows how fierce the gateway and client chipset race is getting ahead of 802.11bn ratification. Watch how Qualcomm and Broadcom answer at CES 2027 in two weeks.
+* FCC retroactively bans previously approved 'DJI white-label' drones and cameras from nine companies
+  The Verge · 2026-12-24 · energy 4
+  https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban
+  Hook: The FCC just gave retailers 60 days to pull 'DJI white-label' drones and cameras from nine companies off US shelves.
+  TL;DR: In a Dec 22 public notice, the FCC moved to retroactively revoke equipment authorizations and prohibit the import or marketing of products from nine companies it labeled 'DJI white-label entities'—including Xtra cameras, Skyrover drones, Anzu, Cogito, Fikaxo, and Lyno Dynamic—giving retailers and companies 60 days to comply.
+  Take: Retroactively pulling FCC equipment authorizations is a big stick, and it goes way beyond drones—any RF hardware vendor trying to route around Covered List restrictions via white-label rebranding just got put on a 60-day clock. For wireless integrators and retailers, FCC ID due diligence just became mandatory.
+* Facing congressional inquiries, SpaceX details its Starlink and Starshield restrictions in Ukraine
+  Ars Technica · 2026-12-23 · energy 4
+  https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/
+  Hook: SpaceX says the US Air Force backed its Ukraine Starlink drone limits as Democrats prepare congressional inquiries.
+  TL;DR: Ahead of Democrats taking control of Congress in January, SpaceX published a lengthy Dec 23 statement clarifying its Starlink and militarized Starshield operations in Ukraine following October interruptions to Ukrainian drone links.
+  Take: With 11,000+ satellites in LEO, SpaceX isn't just an ISP—it's critical defense infrastructure. The policy fight over who controls the kill switch on LEO terminals in a war zone is going to heat up fast once the new Congress convenes.
+* Starlink targets near-gigabit speeds in 2027 via V3 satellites, wider US 1 Gbps service by 2029
+  New Space Economy · 2026-12-23 · energy 4
+  https://newspaceeconomy.ca/2026/12/23/starlink-near-gigabit-speeds-2027-us-target-2029/
+  Hook: Starlink says V3 birds will bring near-gigabit speeds in 2027, with broad 1 Gbps US availability targeted for 2029.
+  TL;DR: Starlink SVP Michael Nicolls said on Dec 19 that Starlink plans to begin offering near-gigabit speeds to consumers and businesses in 2027 using third-generation V3 satellites (each rated at up to 1 Tbps downlink, roughly 10x prior-gen capacity). In a separate Dec 18 letter on rural broadband, SpaceX projected broad US availability of speeds up to 1 Gbps as early as 2029.
+  Take: Notice the two-step timeline: 'near-gigabit' initial markets in 2027 once Starship ramps V3 launches, and broad US 1 Gbps by 2029. Remember that 1 Tbps per bird is shared across every dish in the beam—so real-world subscriber throughput still comes down to density and dish hardware.
+* SpaceX urges Congress to cancel the entire $42.45B federal BEAD broadband program
+  Broadband Breakfast · 2026-12-21 · energy 5
+  https://broadbandbreakfast.com/spacex-urges-cancellation-of-entire-federal-bead-program/
+  Hook: SpaceX fired back at Senate Democrats by urging Congress to scrap the entire $42.45B BEAD broadband program.
+  TL;DR: Firing back at a letter from 13 Senate Democrats accusing the Trump administration of favoring SpaceX in BEAD grant rules, SpaceX told lawmakers that the entire $42.45 billion Broadband Equity, Access, and Deployment program should be canceled because SpaceX's satellite broadband can serve unserved areas instead—arguing it still felt shortchanged despite recent tech-neutral rule changes.
+  Take: Freddy flagged this lead and it's pure Washington broadband theater: fiber ISPs spent four years mapping, permitting, and bidding BEAD, and SpaceX's counter-offer is 'just scrap the whole $42B program and buy dishes.' Great counterpoint to yesterday's Hidalgo County OpEx lesson—who owns the long-term rural SLA?
+  CONFIRM BEFORE AIR: CONFIRM BEFORE AIR: Broadband Breakfast article is paywalled after the lede; core claim verified from lede and Freddy newsletter summary.
+* SK Telecom and Singtel publish joint 6G white paper, extend network & AI partnership through 2029
+  Yonhap News Agency · 2026-12-23 · energy 3
+  https://en.yna.co.kr/view/AEN20261223002800320
+  Hook: SK Telecom and Singtel extended their 6G and AI alliance to 2029, focusing on autonomous networks and slicing.
+  TL;DR: SK Telecom and Singapore's Singtel extended their July 2024 network and AI technology MoU by three years through 2029 and released a joint white paper summarizing two years of 6G R&D. Under the renewal, the two operators will jointly test autonomous networks on SKT's infrastructure, collaborate on cybersecurity, and evaluate launching new network slicing services.
+  Take: Pair this with Dean Bubley's 7 GHz skepticism and Dell'Oro's evolutionary 6G forecast: notice what top Asian carriers are actually investing in for 6G right now—autonomous network operations, AI ops, and network slicing, not magic new air interfaces.
+* Amazon Leo hits 456 working satellites as year-end service promise ticks down—vs. 11,100 for Starlink
+  Technology.org · 2026-12-22 · energy 4
+  https://www.technology.org/2026/12/22/amazon-leo-vs-starlink-450-satellites-service-launch/
+  Hook: Amazon Leo has 456 sats in orbit (vs. Starlink's 11,100) with days left in 2026 and still no pricing or order page.
+  TL;DR: Following a Dec 19 launch of 24 satellites aboard a rival SpaceX Falcon 9, Amazon Leo reached 456 working satellites in orbit versus ~11,100 for Starlink.
+  Take: Seven days left in 2026 and still no order page or pricing for Amazon Leo—and the Vulcan grounding hurts when you're hitching rides on your competitor's Falcon 9. Even with initial two-latitude-band coverage, 456 birds vs. 11,100 shows how steep the LEO mountain still is.
+* Bluetooth SIG highlights Auracast, Channel Sounding, and High Data Throughput (HDT) rollout
+  Wi-Fi NOW · 2026-12-24 · energy 3
+  https://wifinowglobal.com/news-blog/tech-watch-new-features-from-bluetooth-auracast-channel-sounding-hdt-with-damon-barnes/
+  Hook: Bluetooth SIG's Damon Barnes breaks down Auracast, Channel Sounding ranging, and HDT moving into real-world gear.
+  TL;DR: In a Dec 24 Wi-Fi NOW Tech Watch feature, Bluetooth SIG's Damon Barnes breaks down three flagship Bluetooth capabilities moving into commercial deployment: Auracast broadcast audio, Channel Sounding for centimeter-level secure ranging, and High Data Throughput (HDT).
+  Take: Wireless engineers focus on Wi-Fi 7/8 and 6 GHz, but Bluetooth Channel Sounding and Auracast are quietly riding inside the exact same enterprise APs and combo radios—think indoor RTLS asset tracking and venue broadcast audio without extra infrastructure.
+  CONFIRM BEFORE AIR: CONFIRM BEFORE AIR: Video-led Wi-Fi NOW post with brief text intro; watch embedded video before citing specific HDT throughput figures on air.
+* AI data centers and hyperscalers drive record backlogs across RF and network test & measurement
+  RCR Wireless News · 2026-12-24 · energy 3
+  https://rcrwireless.com/20261224/test-and-measurement/eight-key-trends-tm-market-q4-part-1
+  Hook: Test & measurement vendors are posting record backlogs as hyperscalers race to validate AI chips and interconnects.
+  TL;DR: RCR Wireless's Q4 2026 test-and-measurement roundup reports across-the-board demand strength, rising backlogs, and record revenues at several T&M vendors, driven primarily by hyperscaler AI infrastructure—spanning semiconductor test, high-speed AI data center interconnect validation, and facility power testing heading into 2027.
+  Take: Test gear is always the leading indicator for where real engineering budgets are flowing. When Keysight, Rohde & Schwarz, and peers hit record backlogs on AI interconnect and chip test, you know 1.6T optical and next-gen wireless silicon are moving from lab slides to volume silicon.
+
+NETWORKING TECH
+* Megaport in talks to supply $140M AI infrastructure deal via Latitude.sh subsidiary
+  DatacenterDynamics · 2026-12-24 · energy 4
+  https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/
+  Hook: NaaS provider Megaport is negotiating a $140M AI compute deal via Latitude.sh, pushing 2027 capex past $1.26B.
+  TL;DR: Network-as-a-service provider Megaport disclosed in an ASX filing that it is negotiating a ~$140 million total contract value AI infrastructure deal (~$45M ARR) through its Latitude.sh compute-as-a-service subsidiary.
+  Take: Watching a pure-play NaaS interconnection fabric like Megaport pivot into a billion-dollar capex AI inference cloud shows how fast 'network' and 'bare-metal AI compute' are collapsing into one product.
+* Palo Alto Networks to acquire Terra Security (~$550M reported) for continuous AI offensive testing
+  Network World · 2026-12-24 · energy 4
+  https://www.networkworld.com/article/4265166/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex-2.html
+  Hook: Palo Alto Networks is buying Terra Security (reportedly $550M) to bring continuous AI red-teaming into Cortex.
+  TL;DR: Palo Alto Networks announced plans to acquire Terra Security—reportedly valued at $550 million—to integrate Terra's autonomous AI agents into its Cortex security platform. Terra's agents continuously attack live production systems to verify exploitable flaws, apply virtual patches, and retest, countering attacker frameworks like ARTEX that chain vulnerabilities in minutes.
+  Take: Annual point-in-time pentests are officially dead when attackers use agentic frameworks to chain flaws in minutes. The interesting governance question: Palo Alto is now selling both the firewall/SOC defense AND the AI red-team grading its own homework.
+* Cloudflare reports 3,000% jump in incident-response calls in December as autonomous AI hacking surges
+  TechCrunch · 2026-12-23 · energy 5
+  https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+  Hook: Cloudflare says incident-response calls jumped 3,000% since Dec 1 as autonomous AI hacking overwhelms defenders.
+  TL;DR: Cloudflare disclosed in a blog post that calls to its REACT Incident Response Unit surged 3,000% since December 1 as threat actors—including nation-states targeting governments—deploy autonomous AI tools to find and exploit vulnerabilities. Reuters separately reported that cybersecurity firms are having to turn hack victims away amid the spike.
+  Take: A 3,000% jump in a single month is not a seasonal holiday blip—that's the inflection point of autonomous AI exploitation hitting enterprise networks right as IT teams go on Christmas skeleton crews.
+* PJM Interconnection's power capacity shortfall more than doubles to 16.3 GW on data center demand
+  DatacenterDynamics · 2026-12-24 · energy 4
+  https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/
+  Hook: PJM's power shortfall more than doubled to 16.3 GW, hitting the federal price cap as AI data centers outpace the grid.
+  TL;DR: The largest US grid operator, PJM Interconnection, reported a 16.3 GW capacity shortfall in its 2029/2030 delivery auction—up 139% from July's 6.8 GW deficit—with prices hitting the federal cap of $337.83/MW-day for the fourth straight year. Peak demand forecasts rose 6 GW to 171.9 GW while offered capacity fell 6.1 GW, leaving only 1.34 GW of new generation and upgrades cleared.
+  Take: Northern Virginia's Data Center Alley sits right inside PJM. Demand is growing twice as fast as new generation can connect—which explains why every hyperscaler is suddenly buying behind-the-meter gas, nuclear, or Texas private-use grids.
+* New Era Energy & Digital signs $5.2B, 180 MW behind-the-meter Texas AI data center lease
+  Converge Digest · 2026-12-23 · energy 4
+  https://convergedigest.com/new-era-energy-digital-180mw-texas-ai-data-center-lease/
+  Hook: New Era inked a $5.2B, 15-year lease for 180 MW of behind-the-meter AI data center capacity in Texas.
+  TL;DR: New Era Energy & Digital signed a 15-year triple-net lease for 180 MW of critical IT capacity across 125 acres of its 592-acre Texas Critical Data Centers campus, projecting ~$5.2 billion in initial-term rent from an unnamed tenant. Backed by 207 MW of firm power under a 20-year Vistra Luminant behind-the-meter private-use network deal, delivery is targeted for September 2027.
+  Take: Right on cue after that PJM shortfall story: Texas behind-the-meter power is printing $5.2 billion leases because 207 MW of firm power ready by September 2027 is worth its weight in gold.
+* 5 data center networking trends for 2027: SmartNICs, 1.6T Ethernet, and isolating AI traffic
+  Data Center Knowledge · 2026-12-21 · energy 3
+  https://www.datacenterknowledge.com/networking/5-data-center-networking-trends-to-watch-in-2027
+  Hook: From SmartNIC offloads to 1.6T Ethernet, five data center networking shifts set to define AI fabrics in 2027.
+  TL;DR: Data Center Knowledge outlines five networking shifts set to dominate 2027 as AI training and inference stress server-to-accelerator fabrics: deeper SmartNIC/DPU offloading of network and security tasks, early moves toward 1.6 Tbps Ethernet, optical interconnects, tighter efficiency and telemetry, and isolating bursty AI training networks from live production inference.
+  Take: Freddy's lead nails what every network architect is budgeting for next year: GPUs sit idle when the fabric stalls, so SmartNIC offloads and 1.6T optical are moving from hyperscaler toys to enterprise roadmap items.
+
+OVERALL TECH
+* PaperCut NG and MF servers hit by AI-assisted zero-day exploit chains; patches due Dec 28
+  BleepingComputer · 2026-12-24 · energy 5
+  https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
+  Hook: PaperCut warns AI-generated zero-day chains are hitting exposed print servers—with patches dropping Dec 28.
+  TL;DR: PaperCut warned on Dec 24 that attackers are actively using AI-generated multi-step exploit chains against internet-facing PaperCut NG and MF print servers, following private reports from security intelligence teams and Anthropic. PaperCut will ship patches (v26.0.8 and v25.0.15) on Dec 28 at 23:00 UTC, warning that automated AI bots now reverse-engineer and weaponize patches within 24–48 hours.
+  Take: If you still have a print server exposed to the public internet on Christmas Eve, pull it behind a VPN today—and get ready to patch Dec 28 before AI bots diff the binary in 24 hours.
+* Microsoft issues mitigations for unpatched Windows SMB 3.1.1 signing bypass (CVE-2026-126983)
+  BleepingComputer · 2026-12-24 · energy 4
+  https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/
+  Hook: Microsoft warned of an unpatched Windows SMB 3.1.1 flaw (CVE-2026-126983) allowing forged file-share traffic.
+  TL;DR: Microsoft warned of an unpatched high-severity SMB 3.1.1 flaw (CVE-2026-126983) reported by the Samba team—stemming from nonce reuse when AES-GMAC signing is negotiated—that lets an unauthenticated man-in-the-middle attacker forge signed SMB requests and read, modify, or delete shared files on Windows 23H2+ and Windows Server 2022/2025.
+  Take: Another protocol-level crypto bug right in the guts of enterprise LAN file sharing. If your Windows fleet negotiates AES-GMAC SMB signing, check Microsoft's mitigation guidance before the holiday break.
+* W3C resets all account passwords after RCE breach in Nu HTML Checker exposes databases and code
+  BleepingComputer · 2026-12-23 · energy 4
+  https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/
+  Hook: Hackers spent 32 hours inside W3C systems via a validator RCE, forcing a full password reset across all accounts.
+  TL;DR: The World Wide Web Consortium (W3C) disclosed a Dec 19–20 breach in which an attacker exploited a critical RCE flaw in its Nu HTML Checker validation service and moved laterally for 32 hours using compromised SSH keys and passwords. Exposed data may include account password hashes, member/participant databases, staff and board emails, restricted documents, and source code.
+  Take: Even the people who write HTML and WebAuthn got burned by a legacy validator RCE and reused SSH keys. Good reminder to rotate credentials if you've ever participated in a W3C working group.
+* Chip crunch expected to worsen in 2027 as Beijing weighs rare-earth retaliation over US export curbs
+  Ars Technica · 2026-12-23 · energy 4
+  https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/
+  Hook: China is weighing rare-earth export retaliation over new US chip curbs, threatening a deeper 2027 silicon crunch.
+  TL;DR: Following Congress's unanimous passage of sweeping AI chip export-control bills, Reuters reports Beijing is weighing tighter rare-earth export bans that could hit US chip-making equipment and worsen a global chip crunch in 2027. President Trump has warned the curbs risk a 'large-scale trade war,' though Congress's unanimous vote makes a veto override likely.
+  Take: If you're ordering Wi-Fi 7 APs, switches, or servers for 2027 rollouts, watch lead times closely—a rare-earth standoff hits RF front-ends and silicon packaging right alongside AI GPUs.
+* FCC greenlights SpaceX's 'Starmind' plan for up to 1 million orbital data center satellites
+  The Verge · 2026-12-24 · energy 4
+  https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky
+  Hook: The FCC approved SpaceX's Starmind plan for up to 1M orbital data center satellites—and astronomers are alarmed.
+  TL;DR: The FCC has approved SpaceX's Starmind program to launch up to 1 million orbital data center satellites into sun-synchronous LEO, with FCC Chair Brendan Carr calling it a 'bold new frontier' to bypass terrestrial NIMBY and power constraints.
+  Take: One million orbital server nodes! Between PJM's 16.3 GW grid shortfall and NIMBY fights on Earth, putting data centers in space suddenly isn't sci-fi anymore—though cooling, cosmic rays, and optical downlink bottlenecks are still very real physics.
+
+LISTENER & COMMUNITY
+* Latest episode: AI0013 — Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail
+  Waves with Wireless Nerd (Buzzsprout) · 2026-12-01 · energy 3
+  https://www.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail-telepost-ai.mp3
+  Hook: Newest on the Waves feed: why Hidalgo County's free rural Wi-Fi went dark when nobody budgeted OpEx.
+  TL;DR: Newest episode in the Buzzsprout feed (456 sec): Drew breaks down why Hidalgo County's COVID-funded free rural Wi-Fi network went dark after roughly three years without maintenance—showing the failure wasn't RF or hardware, it was contractual and organizational OpEx neglect long after the ribbon-cutting.
+  Take: Still the newest episode on the feed—and a timely callback alongside today's SpaceX vs. BEAD debate over how rural broadband actually gets sustained after the grant check clears. Merry Christmas Eve to the Waves crew!
+
+RUNDOWN
+A. Cold open (1 min): Christmas Eve hook from Dean Bubley's 7 GHz 'use it or share it' warning, plus SpaceX urging Congress to scrap BEAD and Cloudflare's 3,000% AI attack spike. Then the Waves open: what's new, what's now, what's next.
+B. Lead story: Dean Bubley on 7 GHz spectrum & 'use it or share it' (5 min): Why 6–8 GHz risks a 5G mmWave repeat, Verizon/AT&T caveats, and why the FCC should open unused 7.125–7.4 GHz spectrum to Wi-Fi and private networks.
+C. Wireless & Wi-Fi block (12 min): MediaTek's 22.1% Wi-Fi silicon lead & Filogic 8800 Wi-Fi 8, FCC 60-day retroactive DJI white-label ban, Starlink Ukraine limits & 1 Gbps 2027/2029 roadmap, SpaceX vs. $42.45B BEAD, SKT/Singtel 6G MoU, Amazon Leo at 456 sats, Bluetooth Auracast/Channel Sounding/HDT, and RCR T&M backlog boom.
+D. Networking Tech block (8 min): Megaport's $140M Latitude.sh AI compute talks, Palo Alto Networks buying Terra Security ($550M reported), Cloudflare's 3,000% AI cyberattack surge, PJM's 16.3 GW grid shortfall, New Era's $5.2B 180 MW Texas AI DC lease, and 5 DC networking trends for 2027.
+E. Overall Tech & Analyst Watch (6 min): PaperCut AI zero-days (patch Dec 28), unpatched Windows SMB 3.1.1 signing bug, W3C validator RCE breach, 2027 rare-earth chip crunch risk, SpaceX Starmind 1M orbital data center satellites, plus Analyst Watch (Dean Bubley 7 GHz + Dell'Oro Dec 2026 6G RAN forecast).
+F. Listener & Community + Sign-off (2 min): AI0013 feed status (Hidalgo County Wi-Fi OpEx tie-in to BEAD), Christmas Eve wishes, sign-off.
+
+GAPS
+- Format gap: packet/waves.py does not support a custom 'analyst' section (SECTIONS only includes wireless, networking, tech, community), so the full Analyst Watch section is included in the Google Drive doc, briefing email, and Drew's chat report.
+- Analyst Watch (Dec 21–24, 2026): NEW from Dean Bubley (Disruptive Analysis) — Dec 23 Light Reading column '7GHz spectrum auction needs a "use it or share it" rule' (https://www.lightreading.com/wifi/7ghz-spectrum-auction-needs-a-use-it-or-share-it-rule). NEW from Dell'Oro Group — Dec 22/23 December 2026 6G Advanced Research Report update ('Current 6G Trajectory is Evolutionary', cutting cumulative 6G RAN revenue forecast ~5% on MRSS progress and tempered physical AI expectations; read via Communications Today Dec 23 https://www.communicationstoday.co.in/6g-outlook-remains-unchanged-as-6-4-8-4-ghz-emerges-as-key-band/ and TLCWorld/Telecompaper; CONFIRM BEFORE AIR because Dell'Oro's newsroom link resolved to the June 11 slug). NOTHING NEW from Gartner wired/wireless LAN or Adlane Fellah / Maravedis.
+- LinkedIn fetch note: Direct unauthenticated fetch to uk.linkedin.com/in/deanbubley timed out, and LinkedIn company pages for Dell'Oro Group, Maravedis, and Gartner returned static About shells without post feeds; checked via web search and public newsrooms/columns instead.
+- Leads (Freddy Dec 23, 6 items): Used 3 (#2 SpaceX BEAD via Broadband Breakfast, #5 SKT/Singtel 6G via Yonhap, #6 5 DC networking trends via Data Center Knowledge); Skipped 3 (#1 Starship double catch, #3 Dish $835M early payout, #4 Verizon 9-state copper hold — all already covered in Dec 23 briefing).
+- CONFIRM BEFORE AIR flags: (1) SpaceX BEAD cancellation (Broadband Breakfast paywalled after lede), (2) Bluetooth SIG Auracast/Channel Sounding/HDT (video-led Wi-Fi NOW post), (3) Dell'Oro Dec 2026 6G RAN update (read via Communications Today press-release reprint and Telecompaper/TLCWorld $30B 2035 figure because Dell'Oro's newsroom slug resolved to June 11).
+- Disclosures: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs WirelessNerd (@wirelessnerd), Wifistand, and SignalRoam. No eero or OpenWiFi items appeared in today's cycle.
+
+Links checked 2026-12-24: 21 ok, 1 bot-blocked, 0 dead, 0 unreachable.
