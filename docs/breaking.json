@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T16:56:47+00:00",
+ "generatedAt": "2026-12-24T03:03:38+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 3,
-  "watch": 21,
-  "stories": 157,
-  "new": 49
+  "alert": 8,
+  "watch": 28,
+  "stories": 178,
+  "new": 99
  },
  "feeds": {
   "ok": 15,
@@ -20,6 +20,122 @@
   "US": 10
  },
  "items": [
+  {
+   "id": "5c541c0d6ddf",
+   "title": "Willacy County drainage study targets flood risks for families",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGZIVkh6OTUzWmQ0V3VOcV9aN1RqSnNoVmg0QnpZMEhxeWRFMVNIMzN1WXB0X1hpTXpWS0V1V1ZXbGp1cDFrUlZZVy1pN1E0c3RTeTR4a25IQUlhaFZHd1V3WW5VVFk5X0g5QVdXZ3JqNlJCYVhxc25ldXd5czROQ0JDSjhQNWNMMGZSWkVHaktoc0dtRmc?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGZIVkh6OTUzWmQ0V3VOcV9aN1RqSnNoVmg0QnpZMEhxeWRFMVNIMzN1WXB0X1hpTXpWS0V1V1ZXbGp1cDFrUlZZVy1pN1E0c3RTeTR4a25IQUlhaFZHd1V3WW5VVFk5X0g5QVdXZ3JqNlJCYVhxc25ldXd5czROQ0JDSjhQNWNMMGZSWkVHaktoc0dtRmc?oc=5"
+    }
+   ],
+   "published": "2026-12-23T21:57:13+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 21,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "flood",
+    "Willacy"
+   ],
+   "why": "Score 21: 1 outlet 6 + recency 14.9 (5h old)"
+  },
+  {
+   "id": "49833614e195",
+   "title": "Suspect charged in Brownsville stabbing",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83dTBMam1ycGgwSEZueXhNWGxPN3I2cjJaTE1LUS1sMFZmY3dCeGNHc3c3RjZZZGo3TDVFbTVuaFEtQXBoWFZnakZXRV9YTjVsUzh3cUljSTNQbmdsRVZNQ2l2Q3RFaDRwQkZMbFNwSkR2eEtZ?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83dTBMam1ycGgwSEZueXhNWGxPN3I2cjJaTE1LUS1sMFZmY3dCeGNHc3c3RjZZZGo3TDVFbTVuaFEtQXBoWFZnakZXRV9YTjVsUzh3cUljSTNQbmdsRVZNQ2l2Q3RFaDRwQkZMbFNwSkR2eEtZ?oc=5"
+    }
+   ],
+   "published": "2026-12-23T21:42:18+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 21,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Brownsville",
+    "stabbing"
+   ],
+   "why": "Score 21: 1 outlet 6 + recency 14.7 (5h old)"
+  },
+  {
+   "id": "5d0b31bbdf58",
+   "title": "Man charged in connection with Brownsville stabbing",
+   "url": "https://www.valleycentral.com/news/local-news/man-charged-in-connection-with-brownsville-stabbing/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/man-charged-in-connection-with-brownsville-stabbing/"
+    }
+   ],
+   "published": "2026-12-23T18:51:17+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 18,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Brownsville",
+    "Harlingen",
+    "stabbing"
+   ],
+   "why": "Score 18: 1 outlet 6 + recency 12.5 (8h old)"
+  },
+  {
+   "id": "fc026b71ffb7",
+   "title": "Bond set for Mercedes man charged with manslaughter in deadly shooting",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXI2VWp4SkJoNS0yZlNKN3llQ0QxQnh1SV9nejd1SGp5R3ItQ0J0c0pQQUZxc1pvWDRMbDc2eVY2VDk5dDhrNnRiVlFjSWtBOHNQQ3l3bThxMURlLXRlMjQ0V2xwQTNUdFF4cmRNa05Kb1RLV0YxY0QxMV83YkdmM1VXYlQ4NUdLMU9nM2pRbDdIanlEeEFFSjh1Vy1CT3JubEVpSVF2ajlPeTBVN1U0WA?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXI2VWp4SkJoNS0yZlNKN3llQ0QxQnh1SV9nejd1SGp5R3ItQ0J0c0pQQUZxc1pvWDRMbDc2eVY2VDk5dDhrNnRiVlFjSWtBOHNQQ3l3bThxMURlLXRlMjQ0V2xwQTNUdFF4cmRNa05Kb1RLV0YxY0QxMV83YkdmM1VXYlQ4NUdLMU9nM2pRbDdIanlEeEFFSjh1Vy1CT3JubEVpSVF2ajlPeTBVN1U0WA?oc=5"
+    }
+   ],
+   "published": "2026-12-23T14:07:02+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Mercedes",
+    "shooting"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 9.5 (13h old)"
+  },
+  {
+   "id": "e6567ecaaf36",
+   "title": "'We have to start all over again': Fire destroys McAllen family auto shop",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmlfNjhNTVNYMW5KR25QaTJfMWVCZk0xTVU4bkpqMC1HTVM4cmFwZzZUbmp5RHNWYnQ3TkN2Y01mVElOTEMtSXRGM2FFSUZ1THFBUFJIWWRuLWVhRW5LSHRDVFNKQ1dGS1phNzduQnVtcTh3MnNhR3EydjctYjJIZi1pTWJZRndvZ0t5TjA2NEZCS2ZLODBqZVFWVV9tb2JZ?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmlfNjhNTVNYMW5KR25QaTJfMWVCZk0xTVU4bkpqMC1HTVM4cmFwZzZUbmp5RHNWYnQ3TkN2Y01mVElOTEMtSXRGM2FFSUZ1THFBUFJIWWRuLWVhRW5LSHRDVFNKQ1dGS1phNzduQnVtcTh3MnNhR3EydjctYjJIZi1pTWJZRndvZ0t5TjA2NEZCS2ZLODBqZVFWVV9tb2JZ?oc=5"
+    }
+   ],
+   "published": "2026-12-23T09:22:58+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "fire",
+    "McAllen"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 7.2 (18h old)"
+  },
   {
    "id": "01226a12922e",
    "title": "Brownsville double shooting suspect arrested for attempted murder",
@@ -90,30 +206,188 @@
    "why": "Score 12: 1 outlet 6 + recency 6.1 (21h old)"
   },
   {
-   "id": "243a32bc1dda",
-   "title": "Ruthie Rogers Obituary (1950 - 2026) - Brownsville, TN - WMC",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnpIQmEzbUhUMHkyeWFNaFdVLWR3MUFCYlZ2N29SZHFrTkZiN1ZTa3dvZ1lHYy1PX0ppdVJwZVhMalZSREJtb0pEY1FGYjhmd2g5NzJBdndTNW5nUnZqTi00WDNvV0c1WUliZlNzTTdEcktRWWFWYl80dHY0SEJPMEVvR3FBZFhPNlI5ZlNBbWtVOVZtYUNvblhHMF95Z28?oc=5",
-   "source": "Findlay News | The Courier",
+   "id": "b26d0d08d19c",
+   "title": "DHR Health rehab hospital ranks among best in the nation",
+   "url": "https://www.valleycentral.com/news/local-news/dhr-health-rehab-hospital-ranks-among-best-in-the-nation/",
+   "source": "ValleyCentral (KVEO)",
    "sources": [
     {
-     "name": "Findlay News | The Courier",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnpIQmEzbUhUMHkyeWFNaFdVLWR3MUFCYlZ2N29SZHFrTkZiN1ZTa3dvZ1lHYy1PX0ppdVJwZVhMalZSREJtb0pEY1FGYjhmd2g5NzJBdndTNW5nUnZqTi00WDNvV0c1WUliZlNzTTdEcktRWWFWYl80dHY0SEJPMEVvR3FBZFhPNlI5ZlNBbWtVOVZtYUNvblhHMF95Z28?oc=5"
-    },
-    {
-     "name": "Legacy | Obituary",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1pESVlCcmNab0xsTXhYLVBhZTQ0TV9vWC16VTVvcFYxM1M4VmtYTlB3OWtGTDl1dDhSSEFIS0pmZGZ3Z0dLTVFmVHpjbHRGNW5YLXBHYloyVi03T040R0xkVkhjOFdabXk0SlhjZ09XZnZGWXJPTDNJM0h2ejVEdzVTRnBtVVE4X21xXzBMM1dDdw?oc=5"
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/dhr-health-rehab-hospital-ranks-among-best-in-the-nation/"
     }
    ],
-   "published": "2026-12-23T11:33:11+00:00",
-   "firstSeen": "2026-12-23T16:56:47+00:00",
-   "score": 27,
-   "label": "Trending",
+   "published": "2026-12-23T23:09:24+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 22,
+   "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
-    "Brownsville"
+    "Harlingen",
+    "Rio Grande Valley"
    ],
-   "why": "Score 27: 2 outlets 12 + recency 14.6 (5h old)"
+   "why": "Score 22: 1 outlet 6 + recency 16 (4h old)"
+  },
+  {
+   "id": "80c108a8c15b",
+   "title": "Children's museum brings free snow sledding event to Brownsville",
+   "url": "https://www.valleycentral.com/news/local-news/childrens-museum-brings-free-snow-sledding-event-to-brownsville/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/childrens-museum-brings-free-snow-sledding-event-to-brownsville/"
+    }
+   ],
+   "published": "2026-12-23T23:04:54+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 22,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Brownsville",
+    "Harlingen",
+    "Rio Grande Valley",
+    "SpaceX"
+   ],
+   "why": "Score 22: 1 outlet 6 + recency 15.9 (4h old)"
+  },
+  {
+   "id": "08794a34e7e3",
+   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+   "source": "Reuters",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5"
+    }
+   ],
+   "published": "2026-12-23T22:40:26+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 22,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 22: 1 outlet 6 + recency 15.5 (4h old)"
+  },
+  {
+   "id": "275362623091",
+   "title": "TPWD to hold meeting on possible sale of Boca Chica State Park to SpaceX at Brownsville library",
+   "url": "https://www.valleycentral.com/news/local-news/tpwd-to-hold-meeting-on-sale-of-boca-chica-state-park-to-spacex-at-brownsville-library/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/tpwd-to-hold-meeting-on-sale-of-boca-chica-state-park-to-spacex-at-brownsville-library/"
+    }
+   ],
+   "published": "2026-12-23T21:18:18+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 20,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Boca Chica",
+    "Brownsville",
+    "Harlingen",
+    "SpaceX"
+   ],
+   "why": "Score 20: 1 outlet 6 + recency 14.3 (6h old)"
+  },
+  {
+   "id": "eb86c08fb842",
+   "title": "New York pushes to tax wealthy as SpaceX shares hit Trump Accounts: Expert weighs in",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMnpvVW9SenlYclc1U2N4NXJyay1JMlFXRlVPYnczdUJLZUdYdEFrSUxuYUpScHRoamc3ZWxFc3NOVnVYSEpZZ1BIYTM2Z0dTbnozSW9ycV80UmVlWmprSUR5Q3IwTFFBSEdHSU1wRjdyaUZuNnhNVDNmTFhZMFR1N3lZRGZrUzEwN1NESTZSTnJmS3o4aEhhN28tUFRhN3V1Vk9oX2tScDQyUmpTZ0dDSm1NUWZ3alJVZlpxZjZfZnc?oc=5",
+   "source": "KDBC",
+   "sources": [
+    {
+     "name": "KDBC",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMnpvVW9SenlYclc1U2N4NXJyay1JMlFXRlVPYnczdUJLZUdYdEFrSUxuYUpScHRoamc3ZWxFc3NOVnVYSEpZZ1BIYTM2Z0dTbnozSW9ycV80UmVlWmprSUR5Q3IwTFFBSEdHSU1wRjdyaUZuNnhNVDNmTFhZMFR1N3lZRGZrUzEwN1NESTZSTnJmS3o4aEhhN28tUFRhN3V1Vk9oX2tScDQyUmpTZ0dDSm1NUWZ3alJVZlpxZjZfZnc?oc=5"
+    }
+   ],
+   "published": "2026-12-23T19:47:15+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 19,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 19: 1 outlet 6 + recency 13.1 (7h old)"
+  },
+  {
+   "id": "dde28c516dcd",
+   "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
+   "source": "Reuters",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5"
+    }
+   ],
+   "published": "2026-12-23T18:02:20+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 18,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 18: 1 outlet 6 + recency 11.9 (9h old)"
+  },
+  {
+   "id": "44d964e5823e",
+   "title": "SpaceX sues Paxton again, this time over Starbase records - San Antonio Express-News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHlxVk1SblFIUHRlYmRWYklMWjhqOWVGcWhYb0haYzlhVGhCazB2MnI4MkotaEFtWmhwNTZQUF9XR0dCNGRiWUNDLWxnajlOQVE2V0VxRE44MWtHMmJwSi1TZ0FXeVhfVzVPQWhBV3lzT2FZdVhrWjJFS3h4OHcteEZUODF5b0w2TEtudWtNU2hYWDI2Q3hPTnQtSHNfSEVORlg1cWdLTkNPUQ?oc=5",
+   "source": "San Antonio Express-News",
+   "sources": [
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHlxVk1SblFIUHRlYmRWYklMWjhqOWVGcWhYb0haYzlhVGhCazB2MnI4MkotaEFtWmhwNTZQUF9XR0dCNGRiWUNDLWxnajlOQVE2V0VxRE44MWtHMmJwSi1TZ0FXeVhfVzVPQWhBV3lzT2FZdVhrWjJFS3h4OHcteEZUODF5b0w2TEtudWtNU2hYWDI2Q3hPTnQtSHNfSEVORlg1cWdLTkNPUQ?oc=5"
+    }
+   ],
+   "published": "2026-12-23T13:03:20+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 8.9 (14h old)"
+  },
+  {
+   "id": "b7270c8da0f2",
+   "title": "TCEQ Extends Power Permit Challenge Deadline to Dec. 28",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3NSQVFiTFprby14UXUxVmlIbzY2V0tTekRUMVdaS3EtTGF2MWtlWVkxZW9XdjhuUWVQN1JheTVoTXdtNlBad1E0WHNGNFlGU1dwbDQxUkNxYUxYTGdLTG9GNlhaS3U4THZsNGt0SXVEa25TZlNyZXZQREFxRThlVzgtYjRUaHc3VU9saTVqWE14ZzRfaFZyOTZucHVodXRtVkRV?oc=5",
+   "source": "The Texas Dispatch",
+   "sources": [
+    {
+     "name": "The Texas Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3NSQVFiTFprby14UXUxVmlIbzY2V0tTekRUMVdaS3EtTGF2MWtlWVkxZW9XdjhuUWVQN1JheTVoTXdtNlBad1E0WHNGNFlGU1dwbDQxUkNxYUxYTGdLTG9GNlhaS3U4THZsNGt0SXVEa25TZlNyZXZQREFxRThlVzgtYjRUaHc3VU9saTVqWE14ZzRfaFZyOTZucHVodXRtVkRV?oc=5"
+    }
+   ],
+   "published": "2026-12-23T13:10:23+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "TCEQ"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 9 (14h old)"
   },
   {
    "id": "760ece32a2f5",
@@ -128,7 +402,7 @@
    ],
    "published": "2026-12-23T15:18:35+00:00",
    "firstSeen": "2026-12-23T16:56:47+00:00",
-   "score": 24,
+   "score": 16,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -136,7 +410,7 @@
     "Harlingen",
     "Rio Grande Valley"
    ],
-   "why": "Score 24: 1 outlet 6 + recency 18.2 (2h old)"
+   "why": "Score 16: 1 outlet 6 + recency 10.1 (12h old)"
   },
   {
    "id": "6604dce41cf4",
@@ -172,16 +446,16 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmZtMU8ya1Z2VFJ2eVlMczlaYXl5V0pBVHBiZ0RKdlVEUVJ3QVNmN3JZX2FNbzJiYWtBYXFGOENldUc1WGVtazlEdDc3US00UzlaeFE2S3ZhZlEwOFhlRExwenFmdUxTcjVRUXpxc0tOOTVZTEZ1WXcxcnRlVWg4cjhUXzI2Wmc?oc=5"
     }
    ],
-   "published": "2026-12-23T11:07:28+00:00",
+   "published": "2026-12-23T22:58:39+00:00",
    "firstSeen": "2026-12-23T16:56:47+00:00",
-   "score": 20,
+   "score": 22,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "SpaceX"
    ],
-   "why": "Score 20: 1 outlet 6 + recency 14.3 (6h old)"
+   "why": "Score 22: 1 outlet 6 + recency 15.8 (4h old)"
   },
   {
    "id": "03ffdb19fa79",
@@ -194,13 +468,21 @@
      "url": "https://www.valleycentral.com/spacex/texas-parks-staff-backs-selling-boca-chica-to-spacex-despite-conservationists-hopes-for-a-reprieve/"
     },
     {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHBPeXBOaFROQXhlcm1md2RWQ0pxX2hqcUZSaWJBclh3Vi0xTzhoQmU5ZzVJR0t5Ynh3Wi1lRC1vdl9UMVdMeTFNN3RCTlgxYzJmY2h5TEJ5TTNfanZhOGRBUUR4N2dMbkp0ZmQzczFvakhOMHE0MEtRSU94ODlvcW5GVnRfdjVpZE1tRmdRZVRQYkJYNlBXQkRfZnVILWt4SVdYNXFFLUwyZTBZaDZHZ1hRVjJtLTBzZUEzSGoxcEZDR0E?oc=5"
+    },
+    {
+     "name": "BorderReport",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN3N3M2s5bG1RRk1qSTl1NzdsYTJ3YThXRnRSMFFXRDdyRlBzQ05ETWM4UkdvUXozTE1xM0lCdjJPRzhMZkZwSDN6TjlwTHJXUEdGak1nSGptM1VVenBuWFZaY2RVN2VJS05zeDVsU19UUHlxR3QwY3JHdGhDZmg1Q19lS1dLNkVUMDN6QlJOdnR0bVY0cjhvUHVRdFRuZFFaWTI3b2pEcGhjQjhQdmZGU3hMSnBpZGhMbjZCdFRvWnY1SXB6djd4SnhSd1YteFFOS0JZZ25DbTkzc21HaVBmeUVwcDEwbUds0gHuAUFVX3lxTFBTRE1aeU9CTkY0VmF1OVlrcWFHbkgwU25sMmt3MnZPa0ZGRFVXUXN5Y2M3aTRJdy03X0d2NXBKVFg0SnRDdVN0eGdERF9IWlVzNHJoNkZacUdaaTlSeVVYa1UxVnQ4VjE5cERNTkFZSzNhcXpyU0YwYngtaGpwZjRBczJabFh5Yko5NGptYzVpOGlQZUdZMTZKVmlwV2NOQzZQa0FsQXRPNHdLTmk1SVFQMDFkX0FlVTJ2UEZDTjd4X05fV04xeDdhLVRQaml4b0d1bjJKVHFIdDRNREw4YTVqdllpc0dxb3pZRzVHd2c?oc=5"
+    },
+    {
      "name": "Texas Tribune",
      "url": "https://feeds.texastribune.org/link/16799/17575463/texas-boca-chica-state-park-spacex-sale-debate"
     }
    ],
-   "published": "2026-12-23T16:13:22+00:00",
+   "published": "2026-12-23T18:57:34+00:00",
    "firstSeen": "2026-12-23T11:16:44+00:00",
-   "score": 31,
+   "score": 37,
    "label": "Trending",
    "uncovered": false,
    "level": "watch",
@@ -212,7 +494,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 31: 2 outlets 12 + recency 19.2 (1h old)"
+   "why": "Score 37: 4 outlets 24 + recency 12.5 (8h old)"
   },
   {
    "id": "201c025e71a7",
@@ -251,14 +533,14 @@
    ],
    "published": "2026-12-23T03:11:49+00:00",
    "firstSeen": "2026-12-23T11:16:44+00:00",
-   "score": 15,
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "SpaceX"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 9 (14h old)"
+   "why": "Score 11: 1 outlet 6 + recency 5 (24h old)"
   },
   {
    "id": "c84359135c3d",
@@ -297,19 +579,11 @@
     {
      "name": "ValleyCentral (KVEO)",
      "url": "https://www.valleycentral.com/news/national-news/ap-us-news/ap-spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/"
-    },
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUFCUjRTYTA4WEtaalFqekJOSVFGeHFkaXFCTHZnX2I1S0t3YmQwQmQxbl9KZ2QzZ0VDVGN4RFdUXzlfMVg5Rm41OFNtaURidWZqSHJHVk00bzlPcFJ3c0FBcjdKbUJUX3dJSGR3cXhWS0lqM19ka1dlc2NpVVcxZjJIbmFSdDFvdTZpQU9DRm13Ul9aM2FVSUhBOEdGODR1dURGamNmOUxleS1QRWZTRVZGVUQ4Z1RwWDlXQnF2TzlQdw?oc=5"
-    },
-    {
-     "name": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5"
     }
    ],
    "published": "2026-12-22T22:00:49+00:00",
    "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 25,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -317,7 +591,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 25: 3 outlets 18 + recency 6.7 (19h old)"
+   "why": "Score 10: 1 outlet 6 + recency 3.7 (29h old)"
   },
   {
    "id": "00a463931e1e",
@@ -356,7 +630,7 @@
    ],
    "published": "2026-12-22T22:54:46+00:00",
    "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 13,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -365,7 +639,7 @@
     "Rio Grande Valley",
     "the Valley"
    ],
-   "why": "Score 13: 1 outlet 6 + recency 7.1 (18h old)"
+   "why": "Score 10: 1 outlet 6 + recency 3.9 (28h old)"
   },
   {
    "id": "dc5036949fe8",
@@ -380,7 +654,7 @@
    ],
    "published": "2026-12-22T23:26:38+00:00",
    "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 13,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -388,7 +662,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 13: 1 outlet 6 + recency 7.3 (18h old)"
+   "why": "Score 10: 1 outlet 6 + recency 4.1 (28h old)"
   },
   {
    "id": "fb17d74b09dd",
@@ -522,7 +796,7 @@
    ],
    "published": "2026-12-22T19:47:31+00:00",
    "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 18,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -531,7 +805,7 @@
     "Harlingen",
     "Rio Grande Valley"
    ],
-   "why": "Score 18: 2 outlets 12 + recency 5.9 (21h old)"
+   "why": "Score 15: 2 outlets 12 + recency 3.3 (31h old)"
   },
   {
    "id": "37eafbef6dd7",
@@ -546,7 +820,7 @@
    ],
    "published": "2026-12-22T17:19:23+00:00",
    "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 11,
+   "score": 9,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -554,7 +828,7 @@
     "Brownsville",
     "Starship"
    ],
-   "why": "Score 11: 1 outlet 6 + recency 5.1 (24h old)"
+   "why": "Score 9: 1 outlet 6 + recency 2.8 (34h old)"
   },
   {
    "id": "2ebc5860e547",
