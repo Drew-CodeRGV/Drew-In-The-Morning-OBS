@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T11:16:44+00:00",
+ "generatedAt": "2026-12-24T11:15:58+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
   "alert": 6,
-  "watch": 35,
-  "stories": 157,
-  "new": 65
+  "watch": 18,
+  "stories": 158,
+  "new": 51
  },
  "feeds": {
   "ok": 15,
@@ -21,166 +21,500 @@
  },
  "items": [
   {
-   "id": "01226a12922e",
-   "title": "Brownsville double shooting suspect arrested for attempted murder",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONWo2MkR6NWJ5cS15OUc1UlJHMm1jcXlubE42Q0JGY1ZzRDZxZWY5VlA5dEkzQUVTVU9QX2s1ZVViVjNuZ3FXeDRBT2NYNDVBdzBkcEF5T05hRnRZZ2lFNFNkZEVZamg2RXZad1ZrQUdOdTdwVW84TlZOdU1uQ1BfVDJ2OHprOUJsaV9iT0tlNDhQb1A4MU1MX2c4U3cwdm9icDdyQVpQQmVsRFViTjEtcW00ZGlQOEJ3N0dPRjRXQmF3MXZRYUtQR0JqRml4UVhvS2VXR0pMVHFUZFljUE5KM21Ddw?oc=5",
-   "source": "Action News Now",
+   "id": "4212d995868f",
+   "title": "Mission swears in new mayor and council members, approves interim fire chief",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMFRlMDJzd0IyNDMwZDdNRTBZY2M5U0RIYXVYUGlFS3VxLS14YlNabTNfa1phUFBtQndlZTJCcHhQYldvTFF3d3JNTVhGTTZpNmNhSlViOE1LU1JtOTllYnRiT29SY08yOVFJdjh1ZVZLR2ZGeHhlX192S2F4WDZxY1ZYQUtma2JQMzlwbTJtSnFRZ01FUWM5UDJKNGlwV0FMaWFOYQ?oc=5",
+   "source": "KRGV",
    "sources": [
     {
-     "name": "Action News Now",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONWo2MkR6NWJ5cS15OUc1UlJHMm1jcXlubE42Q0JGY1ZzRDZxZWY5VlA5dEkzQUVTVU9QX2s1ZVViVjNuZ3FXeDRBT2NYNDVBdzBkcEF5T05hRnRZZ2lFNFNkZEVZamg2RXZad1ZrQUdOdTdwVW84TlZOdU1uQ1BfVDJ2OHprOUJsaV9iT0tlNDhQb1A4MU1MX2c4U3cwdm9icDdyQVpQQmVsRFViTjEtcW00ZGlQOEJ3N0dPRjRXQmF3MXZRYUtQR0JqRml4UVhvS2VXR0pMVHFUZFljUE5KM21Ddw?oc=5"
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMFRlMDJzd0IyNDMwZDdNRTBZY2M5U0RIYXVYUGlFS3VxLS14YlNabTNfa1phUFBtQndlZTJCcHhQYldvTFF3d3JNTVhGTTZpNmNhSlViOE1LU1JtOTllYnRiT29SY08yOVFJdjh1ZVZLR2ZGeHhlX192S2F4WDZxY1ZYQUtma2JQMzlwbTJtSnFRZ01FUWM5UDJKNGlwV0FMaWFOYQ?oc=5"
     }
    ],
-   "published": "2026-12-23T02:05:00+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 25,
+   "published": "2026-12-23T19:05:09+00:00",
+   "firstSeen": "2026-12-24T11:15:58+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "fire",
+    "Mission"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 7.9 (16h old)"
+  },
+  {
+   "id": "5c541c0d6ddf",
+   "title": "Willacy County drainage study targets flood risks for families",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGZIVkh6OTUzWmQ0V3VOcV9aN1RqSnNoVmg0QnpZMEhxeWRFMVNIMzN1WXB0X1hpTXpWS0V1V1ZXbGp1cDFrUlZZVy1pN1E0c3RTeTR4a25IQUlhaFZHd1V3WW5VVFk5X0g5QVdXZ3JqNlJCYVhxc25ldXd5czROQ0JDSjhQNWNMMGZSWkVHaktoc0dtRmc?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGZIVkh6OTUzWmQ0V3VOcV9aN1RqSnNoVmg0QnpZMEhxeWRFMVNIMzN1WXB0X1hpTXpWS0V1V1ZXbGp1cDFrUlZZVy1pN1E0c3RTeTR4a25IQUlhaFZHd1V3WW5VVFk5X0g5QVdXZ3JqNlJCYVhxc25ldXd5czROQ0JDSjhQNWNMMGZSWkVHaktoc0dtRmc?oc=5"
+    }
+   ],
+   "published": "2026-12-23T19:57:13+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "flood",
+    "Willacy"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 8.3 (15h old)"
+  },
+  {
+   "id": "49833614e195",
+   "title": "Suspect charged in Brownsville stabbing",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83dTBMam1ycGgwSEZueXhNWGxPN3I2cjJaTE1LUS1sMFZmY3dCeGNHc3c3RjZZZGo3TDVFbTVuaFEtQXBoWFZnakZXRV9YTjVsUzh3cUljSTNQbmdsRVZNQ2l2Q3RFaDRwQkZMbFNwSkR2eEtZ?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83dTBMam1ycGgwSEZueXhNWGxPN3I2cjJaTE1LUS1sMFZmY3dCeGNHc3c3RjZZZGo3TDVFbTVuaFEtQXBoWFZnakZXRV9YTjVsUzh3cUljSTNQbmdsRVZNQ2l2Q3RFaDRwQkZMbFNwSkR2eEtZ?oc=5"
+    }
+   ],
+   "published": "2026-12-23T21:42:18+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
    "matches": [
     "Brownsville",
-    "shooting"
+    "stabbing"
    ],
-   "why": "Score 25: 1 outlet 6 + recency 18.7 (1h old)"
+   "why": "Score 15: 1 outlet 6 + recency 9.1 (14h old)"
   },
   {
-   "id": "8034dc4efb00",
-   "title": "Harlingen police detain man following domestic disturbance standoff",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPalE0RTFQdkpKQ0RVTFBXOEhjV3I0dFJiMkxJWHVEMUJJSldWYVY2X0VJVmUyX0EtcmVYTjU3UjQwTHJPWEpTWk8zODNGV1lEZDJCMVZhSDZDOE52UHBoY0RzVHlzcC0zSUhLLUNYNnF6X2tqbjdkc0kwQV9ralppQWhfQ0lybTVELUstelFWX0pDU1hKZ1dPMllB?oc=5",
-   "source": "KRGV",
+   "id": "5d0b31bbdf58",
+   "title": "Man charged in connection with Brownsville stabbing",
+   "url": "https://www.valleycentral.com/news/local-news/man-charged-in-connection-with-brownsville-stabbing/",
+   "source": "ValleyCentral (KVEO)",
    "sources": [
     {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPalE0RTFQdkpKQ0RVTFBXOEhjV3I0dFJiMkxJWHVEMUJJSldWYVY2X0VJVmUyX0EtcmVYTjU3UjQwTHJPWEpTWk8zODNGV1lEZDJCMVZhSDZDOE52UHBoY0RzVHlzcC0zSUhLLUNYNnF6X2tqbjdkc0kwQV9ralppQWhfQ0lybTVELUstelFWX0pDU1hKZ1dPMllB?oc=5"
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/man-charged-in-connection-with-brownsville-stabbing/"
     }
    ],
-   "published": "2026-12-23T00:17:47+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 17,
-   "label": "Active",
-   "uncovered": false,
-   "level": "alert",
-   "matches": [
-    "Harlingen",
-    "standoff"
-   ],
-   "why": "Score 17: 1 outlet 6 + recency 10.6 (11h old)"
-  },
-  {
-   "id": "37ffbdf72eed",
-   "title": "Yuba County Sheriff’s Office arrests 20-year-old in Brownsville shooting",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQklCWWl1NXR2MXdSQ3ktNHNkdG9MU0RtTW9tU0YxX3dIa1NfeUFOb2xNTElieTduQ2FvNnVnY1M1QlZQdzdZWW45RUxUOFp6WERXNmNwelVyLU5PbUhQMVVlUHJYdkhfc3NKU2pfTGlpdzFBV0FSVkdZRGZ3bVN0ZlhzcmxLRVZPdFZ2ZzZxcU9mbmU2N1pUckpOazJPSU1WMnFmRnU1SFNjTWwxWkhjVUptam9Pc0ZzblJwNUIxZVVOeFZlUG01Y3dhM3pkdm1XR093OUdyWHFJa2lhOWppVmJYanBtMzhK?oc=5",
-   "source": "ABC10",
-   "sources": [
-    {
-     "name": "ABC10",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQklCWWl1NXR2MXdSQ3ktNHNkdG9MU0RtTW9tU0YxX3dIa1NfeUFOb2xNTElieTduQ2FvNnVnY1M1QlZQdzdZWW45RUxUOFp6WERXNmNwelVyLU5PbUhQMVVlUHJYdkhfc3NKU2pfTGlpdzFBV0FSVkdZRGZ3bVN0ZlhzcmxLRVZPdFZ2ZzZxcU9mbmU2N1pUckpOazJPSU1WMnFmRnU1SFNjTWwxWkhjVUptam9Pc0ZzblJwNUIxZVVOeFZlUG01Y3dhM3pkdm1XR093OUdyWHFJa2lhOWppVmJYanBtMzhK?oc=5"
-    }
-   ],
-   "published": "2026-12-22T20:16:00+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
+   "published": "2026-12-23T18:51:17+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
    "score": 14,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
    "matches": [
     "Brownsville",
-    "shooting"
+    "Harlingen",
+    "stabbing"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 8.4 (15h old)"
+   "why": "Score 14: 1 outlet 6 + recency 7.8 (16h old)"
   },
   {
-   "id": "a23e34570e4f",
-   "title": "Harlingen drainage upgrades could bring flood relief to Treasure Hills residents",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMUNrOUt4bHZnTjExaEJDQlBjSEJBVW9CdlRhMTREMmNLdVQwZEJCMTV4SXB5RWYxdmNQQW9YaUhycGJvaE9oRDZVMS1fWTM5YkhaQmNuVDNiZ2tsYUNBendQVTJYcnFHRlhaTnpPZ1FxY3NDNGFNcFAyNXZQM3pjN3FoSlZsam1ZSGRLUlBucWhJNV9DN1o3YjB5ZjZial82enZtdW5WT19kd3c?oc=5",
+   "id": "fc026b71ffb7",
+   "title": "Bond set for Mercedes man charged with manslaughter in deadly shooting",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTWMtSHZvalJvTkJScUFiYXliZUtXY2h6bVA2ZjdWd1ZMcnk3eGtKRlFYaFBNMWRiWVNyWXpJaklRT2tEcERlWE5jR2h4am9ZcW1HaFh5VS13eU05NGhaY1hKd1Zjb1RxVHFLQjZHZlNneVE2Z0Z3d1FVQURyWnpiaHpOZUpFMXcxbExxN3hpSTFaMzNaNVNOcm9BVjZsdw?oc=5",
    "source": "KRGV",
    "sources": [
     {
      "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMUNrOUt4bHZnTjExaEJDQlBjSEJBVW9CdlRhMTREMmNLdVQwZEJCMTV4SXB5RWYxdmNQQW9YaUhycGJvaE9oRDZVMS1fWTM5YkhaQmNuVDNiZ2tsYUNBendQVTJYcnFHRlhaTnpPZ1FxY3NDNGFNcFAyNXZQM3pjN3FoSlZsam1ZSGRLUlBucWhJNV9DN1o3YjB5ZjZial82enZtdW5WT19kd3c?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTWMtSHZvalJvTkJScUFiYXliZUtXY2h6bVA2ZjdWd1ZMcnk3eGtKRlFYaFBNMWRiWVNyWXpJaklRT2tEcERlWE5jR2h4am9ZcW1HaFh5VS13eU05NGhaY1hKd1Zjb1RxVHFLQjZHZlNneVE2Z0Z3d1FVQURyWnpiaHpOZUpFMXcxbExxN3hpSTFaMzNaNVNOcm9BVjZsdw?oc=5"
     }
    ],
-   "published": "2026-12-22T01:15:07+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
+   "published": "2026-12-23T21:26:13+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
    "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
    "matches": [
-    "flood",
-    "Harlingen"
+    "Mercedes",
+    "shooting"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 8.7 (14h old)"
+   "why": "Score 15: 1 outlet 6 + recency 9 (14h old)"
   },
   {
-   "id": "a7983ec6c72c",
-   "title": "Man who stashed fentanyl in fire extinguishers pleads guilty",
-   "url": "https://www.valleycentral.com/news/local-news/man-who-stashed-fentanyl-in-fire-extinguishers-pleads-guilty/",
-   "source": "ValleyCentral (KVEO)",
+   "id": "e6567ecaaf36",
+   "title": "'We have to start all over again': Fire destroys McAllen family auto shop",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmlfNjhNTVNYMW5KR25QaTJfMWVCZk0xTVU4bkpqMC1HTVM4cmFwZzZUbmp5RHNWYnQ3TkN2Y01mVElOTEMtSXRGM2FFSUZ1THFBUFJIWWRuLWVhRW5LSHRDVFNKQ1dGS1phNzduQnVtcTh3MnNhR3EydjctYjJIZi1pTWJZRndvZ0t5TjA2NEZCS2ZLODBqZVFWVV9tb2JZ?oc=5",
+   "source": "KRGV",
    "sources": [
     {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/man-who-stashed-fentanyl-in-fire-extinguishers-pleads-guilty/"
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmlfNjhNTVNYMW5KR25QaTJfMWVCZk0xTVU4bkpqMC1HTVM4cmFwZzZUbmp5RHNWYnQ3TkN2Y01mVElOTEMtSXRGM2FFSUZ1THFBUFJIWWRuLWVhRW5LSHRDVFNKQ1dGS1phNzduQnVtcTh3MnNhR3EydjctYjJIZi1pTWJZRndvZ0t5TjA2NEZCS2ZLODBqZVFWVV9tb2JZ?oc=5"
     }
    ],
-   "published": "2026-12-21T20:19:38+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "alert",
-   "matches": [
-    "fire",
-    "McAllen",
-    "San Juan"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 3.4 (31h old)"
-  },
-  {
-   "id": "24aa30714cc7",
-   "title": "Judge denies new trial for man serving 62 years for 2017 Brownsville mass shooting",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZlNJOEsyMjZiQzhkbHhXbVA2RDBPLWhsZWFweEZXOE5DSmhySU1IcWNXa0tVTi1IT0ZLeWM2UlV2azQ3SXpwUEVFYkNlQ0s1TWhEV21TVVNBdldldkt5aDJfcktUVFdOQmt5VDEzRVZYQXNhNUNzcGkyVDVMbXVFSE1weF9XbVJsOENLMGFQSmM5WVVfVnNfSnhZTjhvNlQzRlBlcFQ2N1pQb19FUkFVa2psNEZWeWJLX0tTeEZqcG5CYktyN29fTGo2VFo5YjRBSnZwaG5sZzE3Sk9IYWJFeVRCWmNpSDc2S0dLRjZqYkZPNWdmREFiVERB?oc=5",
-   "source": "FOX13 Memphis",
-   "sources": [
-    {
-     "name": "FOX13 Memphis",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZlNJOEsyMjZiQzhkbHhXbVA2RDBPLWhsZWFweEZXOE5DSmhySU1IcWNXa0tVTi1IT0ZLeWM2UlV2azQ3SXpwUEVFYkNlQ0s1TWhEV21TVVNBdldldkt5aDJfcktUVFdOQmt5VDEzRVZYQXNhNUNzcGkyVDVMbXVFSE1weF9XbVJsOENLMGFQSmM5WVVfVnNfSnhZTjhvNlQzRlBlcFQ2N1pQb19FUkFVa2psNEZWeWJLX0tTeEZqcG5CYktyN29fTGo2VFo5YjRBSnZwaG5sZzE3Sk9IYWJFeVRCWmNpSDc2S0dLRjZqYkZPNWdmREFiVERB?oc=5"
-    }
-   ],
-   "published": "2026-12-21T21:30:00+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
+   "published": "2026-12-23T09:22:58+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
    "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
    "matches": [
-    "Brownsville",
-    "shooting"
+    "fire",
+    "McAllen"
    ],
-   "why": "Score 13: 1 outlet 6 + recency 7 (18h old)"
+   "why": "Score 13: 1 outlet 6 + recency 7.2 (18h old)"
   },
   {
-   "id": "03ffdb19fa79",
-   "title": "Texas parks staff backs selling Boca Chica to SpaceX, despite conservationists’ hopes for a reprieve",
-   "url": "https://feeds.texastribune.org/link/16799/17575463/texas-boca-chica-state-park-spacex-sale-debate",
-   "source": "Texas Tribune",
+   "id": "a8eefd2cb782",
+   "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+   "source": "NPR News",
    "sources": [
     {
-     "name": "Texas Tribune",
-     "url": "https://feeds.texastribune.org/link/16799/17575463/texas-boca-chica-state-park-spacex-sale-debate"
+     "name": "NPR News",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers"
     }
    ],
-   "published": "2026-12-23T11:00:00+00:00",
-   "firstSeen": "2026-12-23T11:16:44+00:00",
-   "score": 26,
+   "published": "2026-12-24T10:01:00+00:00",
+   "firstSeen": "2026-12-24T11:15:58+00:00",
+   "score": 25,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 25: 1 outlet 6 + recency 18.6 (1h old)"
+  },
+  {
+   "id": "8762c7e73060",
+   "title": "Rio Grande Valley students prepare for upcoming Texas FCCLA regional conference",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV0syajB5c1RpY1EtNHR1aVQ5T0Jxb2s3Rkp4clNoQnBvYWh1WWwyV08yRWNkbGlrOTk3MWp5bUFBQmdvQlBWUGhWeFZyQUhvQ3J2R2NtSi1vZzdlM2NiZHhKbDQyenAwazJRLURMRmtDMndjTVB4VnJMbkJnX204aVZYaFN2RUZaOVpOX3J3eC1rcFBlS0NYbkpST1BqakxUaWJ6VFEybzltUQ?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV0syajB5c1RpY1EtNHR1aVQ5T0Jxb2s3Rkp4clNoQnBvYWh1WWwyV08yRWNkbGlrOTk3MWp5bUFBQmdvQlBWUGhWeFZyQUhvQ3J2R2NtSi1vZzdlM2NiZHhKbDQyenAwazJRLURMRmtDMndjTVB4VnJMbkJnX204aVZYaFN2RUZaOVpOX3J3eC1rcFBlS0NYbkpST1BqakxUaWJ6VFEybzltUQ?oc=5"
+    }
+   ],
+   "published": "2026-12-23T22:57:10+00:00",
+   "firstSeen": "2026-12-24T11:15:58+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Rio Grande Valley"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 9.8 (12h old)"
+  },
+  {
+   "id": "2f2f4f5a5322",
+   "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5",
+   "source": "AP News",
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5"
+    }
+   ],
+   "published": "2026-12-23T23:16:27+00:00",
+   "firstSeen": "2026-12-24T11:15:58+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 10 (12h old)"
+  },
+  {
+   "id": "b26d0d08d19c",
+   "title": "DHR Health rehab hospital ranks among best in the nation",
+   "url": "https://www.valleycentral.com/news/local-news/dhr-health-rehab-hospital-ranks-among-best-in-the-nation/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/dhr-health-rehab-hospital-ranks-among-best-in-the-nation/"
+    }
+   ],
+   "published": "2026-12-23T23:09:24+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 9.9 (12h old)"
+  },
+  {
+   "id": "80c108a8c15b",
+   "title": "Children's museum brings free snow sledding event to Brownsville",
+   "url": "https://www.valleycentral.com/news/local-news/childrens-museum-brings-free-snow-sledding-event-to-brownsville/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/childrens-museum-brings-free-snow-sledding-event-to-brownsville/"
+    }
+   ],
+   "published": "2026-12-23T23:04:54+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Brownsville",
+    "Harlingen",
+    "Rio Grande Valley",
+    "SpaceX"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 9.9 (12h old)"
+  },
+  {
+   "id": "08794a34e7e3",
+   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+   "source": "Reuters",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5"
+    }
+   ],
+   "published": "2026-12-23T22:40:26+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 22,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 22: 1 outlet 6 + recency 15.5 (4h old)"
+  },
+  {
+   "id": "275362623091",
+   "title": "TPWD to hold meeting on possible sale of Boca Chica State Park to SpaceX at Brownsville library",
+   "url": "https://www.valleycentral.com/news/local-news/tpwd-to-hold-meeting-on-sale-of-boca-chica-state-park-to-spacex-at-brownsville-library/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/tpwd-to-hold-meeting-on-sale-of-boca-chica-state-park-to-spacex-at-brownsville-library/"
+    }
+   ],
+   "published": "2026-12-23T21:18:18+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Boca Chica",
+    "Brownsville",
+    "Harlingen",
     "SpaceX"
    ],
-   "why": "Score 26: 1 outlet 6 + recency 19.7 (0h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.9 (14h old)"
+  },
+  {
+   "id": "eb86c08fb842",
+   "title": "New York pushes to tax wealthy as SpaceX shares hit Trump Accounts: Expert weighs in",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMnpvVW9SenlYclc1U2N4NXJyay1JMlFXRlVPYnczdUJLZUdYdEFrSUxuYUpScHRoamc3ZWxFc3NOVnVYSEpZZ1BIYTM2Z0dTbnozSW9ycV80UmVlWmprSUR5Q3IwTFFBSEdHSU1wRjdyaUZuNnhNVDNmTFhZMFR1N3lZRGZrUzEwN1NESTZSTnJmS3o4aEhhN28tUFRhN3V1Vk9oX2tScDQyUmpTZ0dDSm1NUWZ3alJVZlpxZjZfZnc?oc=5",
+   "source": "KDBC",
+   "sources": [
+    {
+     "name": "KDBC",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMnpvVW9SenlYclc1U2N4NXJyay1JMlFXRlVPYnczdUJLZUdYdEFrSUxuYUpScHRoamc3ZWxFc3NOVnVYSEpZZ1BIYTM2Z0dTbnozSW9ycV80UmVlWmprSUR5Q3IwTFFBSEdHSU1wRjdyaUZuNnhNVDNmTFhZMFR1N3lZRGZrUzEwN1NESTZSTnJmS3o4aEhhN28tUFRhN3V1Vk9oX2tScDQyUmpTZ0dDSm1NUWZ3alJVZlpxZjZfZnc?oc=5"
+    }
+   ],
+   "published": "2026-12-23T19:47:15+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 8.2 (15h old)"
+  },
+  {
+   "id": "dde28c516dcd",
+   "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
+   "source": "Reuters",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5"
+    }
+   ],
+   "published": "2026-12-23T18:02:20+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 18,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 18: 1 outlet 6 + recency 11.9 (9h old)"
+  },
+  {
+   "id": "44d964e5823e",
+   "title": "SpaceX sues Paxton again, this time over Starbase records - San Antonio Express-News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHlxVk1SblFIUHRlYmRWYklMWjhqOWVGcWhYb0haYzlhVGhCazB2MnI4MkotaEFtWmhwNTZQUF9XR0dCNGRiWUNDLWxnajlOQVE2V0VxRE44MWtHMmJwSi1TZ0FXeVhfVzVPQWhBV3lzT2FZdVhrWjJFS3h4OHcteEZUODF5b0w2TEtudWtNU2hYWDI2Q3hPTnQtSHNfSEVORlg1cWdLTkNPUQ?oc=5",
+   "source": "San Antonio Express-News",
+   "sources": [
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHlxVk1SblFIUHRlYmRWYklMWjhqOWVGcWhYb0haYzlhVGhCazB2MnI4MkotaEFtWmhwNTZQUF9XR0dCNGRiWUNDLWxnajlOQVE2V0VxRE44MWtHMmJwSi1TZ0FXeVhfVzVPQWhBV3lzT2FZdVhrWjJFS3h4OHcteEZUODF5b0w2TEtudWtNU2hYWDI2Q3hPTnQtSHNfSEVORlg1cWdLTkNPUQ?oc=5"
+    }
+   ],
+   "published": "2026-12-23T13:03:20+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 12,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 12: 1 outlet 6 + recency 5.5 (22h old)"
+  },
+  {
+   "id": "b7270c8da0f2",
+   "title": "TCEQ Extends Power Permit Challenge Deadline to Dec. 28",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3NSQVFiTFprby14UXUxVmlIbzY2V0tTekRUMVdaS3EtTGF2MWtlWVkxZW9XdjhuUWVQN1JheTVoTXdtNlBad1E0WHNGNFlGU1dwbDQxUkNxYUxYTGdLTG9GNlhaS3U4THZsNGt0SXVEa25TZlNyZXZQREFxRThlVzgtYjRUaHc3VU9saTVqWE14ZzRfaFZyOTZucHVodXRtVkRV?oc=5",
+   "source": "The Texas Dispatch",
+   "sources": [
+    {
+     "name": "The Texas Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3NSQVFiTFprby14UXUxVmlIbzY2V0tTekRUMVdaS3EtTGF2MWtlWVkxZW9XdjhuUWVQN1JheTVoTXdtNlBad1E0WHNGNFlGU1dwbDQxUkNxYUxYTGdLTG9GNlhaS3U4THZsNGt0SXVEa25TZlNyZXZQREFxRThlVzgtYjRUaHc3VU9saTVqWE14ZzRfaFZyOTZucHVodXRtVkRV?oc=5"
+    }
+   ],
+   "published": "2026-12-23T13:10:23+00:00",
+   "firstSeen": "2026-12-24T03:03:38+00:00",
+   "score": 12,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "TCEQ"
+   ],
+   "why": "Score 12: 1 outlet 6 + recency 5.6 (22h old)"
+  },
+  {
+   "id": "760ece32a2f5",
+   "title": "Catholic Charities makes surprise holiday visit to La Villa",
+   "url": "https://www.valleycentral.com/community/catholic-charities-makes-surprise-holiday-visit-to-la-villa/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/community/catholic-charities-makes-surprise-holiday-visit-to-la-villa/"
+    }
+   ],
+   "published": "2026-12-23T15:18:35+00:00",
+   "firstSeen": "2026-12-23T16:56:47+00:00",
+   "score": 12,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 12: 1 outlet 6 + recency 6.3 (20h old)"
+  },
+  {
+   "id": "6604dce41cf4",
+   "title": "SpaceX's latest Texas records lawsuit targets Starbase development information",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdkRsWXhyZV9zS0dQOXdWOV9fUzB2RlNZWEhtZERyeWlheTdmRGMzSV9haXhrYjZuekdPRHEwU1BRQjZLbTdmaG8xRTFSRDVYRDlLaFFjMGVsZFVQbnFreVAwQWZDRWRiZ29vTVpfZzZtODBvekd0cjVsdjRiVHFwcXl3MS1FRTRCczI5dVNqT0p0Mm80?oc=5",
+   "source": "Yahoo",
+   "sources": [
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdkRsWXhyZV9zS0dQOXdWOV9fUzB2RlNZWEhtZERyeWlheTdmRGMzSV9haXhrYjZuekdPRHEwU1BRQjZLbTdmaG8xRTFSRDVYRDlLaFFjMGVsZFVQbnFreVAwQWZDRWRiZ29vTVpfZzZtODBvekd0cjVsdjRiVHFwcXl3MS1FRTRCczI5dVNqT0p0Mm80?oc=5"
+    }
+   ],
+   "published": "2026-12-23T14:00:00+00:00",
+   "firstSeen": "2026-12-23T16:56:47+00:00",
+   "score": 23,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 23: 1 outlet 6 + recency 16.9 (3h old)"
+  },
+  {
+   "id": "4e481ee91fb9",
+   "title": "Fitness, clinic and restaurant amenities part of SpaceX's $60M Bastrop project - Austin American-Statesman",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmZtMU8ya1Z2VFJ2eVlMczlaYXl5V0pBVHBiZ0RKdlVEUVJ3QVNmN3JZX2FNbzJiYWtBYXFGOENldUc1WGVtazlEdDc3US00UzlaeFE2S3ZhZlEwOFhlRExwenFmdUxTcjVRUXpxc0tOOTVZTEZ1WXcxcnRlVWg4cjhUXzI2Wmc?oc=5",
+   "source": "Austin American-Statesman",
+   "sources": [
+    {
+     "name": "Austin American-Statesman",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmZtMU8ya1Z2VFJ2eVlMczlaYXl5V0pBVHBiZ0RKdlVEUVJ3QVNmN3JZX2FNbzJiYWtBYXFGOENldUc1WGVtazlEdDc3US00UzlaeFE2S3ZhZlEwOFhlRExwenFmdUxTcjVRUXpxc0tOOTVZTEZ1WXcxcnRlVWg4cjhUXzI2Wmc?oc=5"
+    }
+   ],
+   "published": "2026-12-23T22:58:39+00:00",
+   "firstSeen": "2026-12-23T16:56:47+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 9.8 (12h old)"
+  },
+  {
+   "id": "03ffdb19fa79",
+   "title": "Texas parks staff backs selling Boca Chica to SpaceX, despite conservationists’ hopes for a reprieve",
+   "url": "https://www.valleycentral.com/spacex/texas-parks-staff-backs-selling-boca-chica-to-spacex-despite-conservationists-hopes-for-a-reprieve/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/spacex/texas-parks-staff-backs-selling-boca-chica-to-spacex-despite-conservationists-hopes-for-a-reprieve/"
+    },
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHBPeXBOaFROQXhlcm1md2RWQ0pxX2hqcUZSaWJBclh3Vi0xTzhoQmU5ZzVJR0t5Ynh3Wi1lRC1vdl9UMVdMeTFNN3RCTlgxYzJmY2h5TEJ5TTNfanZhOGRBUUR4N2dMbkp0ZmQzczFvakhOMHE0MEtRSU94ODlvcW5GVnRfdjVpZE1tRmdRZVRQYkJYNlBXQkRfZnVILWt4SVdYNXFFLUwyZTBZaDZHZ1hRVjJtLTBzZUEzSGoxcEZDR0E?oc=5"
+    },
+    {
+     "name": "BorderReport",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN3N3M2s5bG1RRk1qSTl1NzdsYTJ3YThXRnRSMFFXRDdyRlBzQ05ETWM4UkdvUXozTE1xM0lCdjJPRzhMZkZwSDN6TjlwTHJXUEdGak1nSGptM1VVenBuWFZaY2RVN2VJS05zeDVsU19UUHlxR3QwY3JHdGhDZmg1Q19lS1dLNkVUMDN6QlJOdnR0bVY0cjhvUHVRdFRuZFFaWTI3b2pEcGhjQjhQdmZGU3hMSnBpZGhMbjZCdFRvWnY1SXB6djd4SnhSd1YteFFOS0JZZ25DbTkzc21HaVBmeUVwcDEwbUds0gHuAUFVX3lxTFBTRE1aeU9CTkY0VmF1OVlrcWFHbkgwU25sMmt3MnZPa0ZGRFVXUXN5Y2M3aTRJdy03X0d2NXBKVFg0SnRDdVN0eGdERF9IWlVzNHJoNkZacUdaaTlSeVVYa1UxVnQ4VjE5cERNTkFZSzNhcXpyU0YwYngtaGpwZjRBczJabFh5Yko5NGptYzVpOGlQZUdZMTZKVmlwV2NOQzZQa0FsQXRPNHdLTmk1SVFQMDFkX0FlVTJ2UEZDTjd4X05fV04xeDdhLVRQaml4b0d1bjJKVHFIdDRNREw4YTVqdllpc0dxb3pZRzVHd2c?oc=5"
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://feeds.texastribune.org/link/16799/17575463/texas-boca-chica-state-park-spacex-sale-debate"
+    }
+   ],
+   "published": "2026-12-23T18:57:34+00:00",
+   "firstSeen": "2026-12-23T11:16:44+00:00",
+   "score": 32,
+   "label": "Trending",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Boca Chica",
+    "Cameron",
+    "Cameron County",
+    "McAllen",
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 32: 4 outlets 24 + recency 7.8 (16h old)"
   },
   {
    "id": "201c025e71a7",
@@ -195,7 +529,7 @@
    ],
    "published": "2026-12-23T07:03:53+00:00",
    "firstSeen": "2026-12-23T11:16:44+00:00",
-   "score": 22,
+   "score": 17,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -204,7 +538,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 22: 1 outlet 6 + recency 15.7 (4h old)"
+   "why": "Score 17: 1 outlet 6 + recency 11.3 (10h old)"
   },
   {
    "id": "0613d678a305",
@@ -219,746 +553,42 @@
    ],
    "published": "2026-12-23T03:11:49+00:00",
    "firstSeen": "2026-12-23T11:16:44+00:00",
-   "score": 19,
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "SpaceX"
    ],
-   "why": "Score 19: 1 outlet 6 + recency 12.5 (8h old)"
+   "why": "Score 11: 1 outlet 6 + recency 5 (24h old)"
   },
   {
    "id": "c84359135c3d",
-   "title": "NBC 6. . SpaceX made history by catching its Starship spacecraft with giant mechanical arms in Texas on Dec. 22, completing the first-ever recovery of both stages of an orbital rocket in a single mission. #SpaceX #Starship",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEdOQlBldUN4ZTBtR09xNi1YYUY2WHlUNGxLUDFqQU42QUp2OWUyZjZDM3pQcUFJV1pfM1J5cEZVZ0lPaldkVGE5eGFhaVQzRDBJR1VOMU5JNlo2OU5fQjZzWWxDTjlKUlVmZkoxQ0t3WUZsZlFqSUY2ZnMwM01qalhBOU1VVnNWRDNzZ0ZDLTVXUGY3R0x2LXBsZUs5V3FIOGM4NVM3d3hvNHA0LUFZS0pFRjlGMUhXbUE?oc=5",
-   "source": "Facebook",
+   "title": "SpaceX catches both stages of Starship rocket in South Texas",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxORVVScHJWd1JfdUpNSlJFX1pWWmxJM1FrVWpObjJqSFkyQ29wbzhqOWlnZUZZcnlGSG5OR3BSYUFfTjNoWEhVT2VYb0ZldVcxVUlCT2o2VkxJV0NPMFgzRUttWWc1YmptZE9XcTdqcDFSUkNsSENVWVphR2N1anJzZTFDQ3ZJTUdBQl9DUmd4NktHalRUQkViZzE0UExPM05PUHJQS3diWmFYaHBDRlUxVEZEaF9qRkRicFlCVlBWeVRRSC1Ua0ltejVDcDBydDNUOHJnQUctNzJXZEx6MXlyRmZ0cnAwdHZjTlhIWnhvTVplRnFkNXk1R0NVUTNKSXc0cHZrbnlLeUp0dndYLXpBbG5YV3M2VE9Bbmo0WEJMU2pYby1WMTZQYzF5U2ZDajRKRHlzTdIBvAJBVV95cUxPX3R2d0RfRUtrSXZNNmh6M0xPd1AtaEtxNlhnTWliM25BUHloNVNHNTRIblFyNnZrMGFqLVB3clB3bHlGLUdkVmd6VEZNaXUwYlo4UDVuMmNXdzNXdm41QmpnMUlEVUJFTkdDVU1Qa09GRGFENjRsem16ekRrTVRqbk9nSmR1NDJKQjVmMmVNNUdacE82LU4ycEg3cDBXWHJGZHRtWkt3ekRYbjBWQkF5OVh5ZjNNOXBCYWgtTzdfVlF1cTg4Q3BhZVBVdDg5cDhfS1lQN0dZUnlqNWtHTzF5YjBkeFpSdGtvR0RXdGdwTEZ5RXUwWGZhQ2NMbUFPTGRETG1KejNSOEhFdUthSTBpUUVtc2MyXzVLc3BIX1lDOFkxNEZMRjhDdlZfV1RoMVdUN3N4Ukh5bmE5aXc2?oc=5",
+   "source": "Houston Public Media",
    "sources": [
+    {
+     "name": "Houston Public Media",
+     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxORVVScHJWd1JfdUpNSlJFX1pWWmxJM1FrVWpObjJqSFkyQ29wbzhqOWlnZUZZcnlGSG5OR3BSYUFfTjNoWEhVT2VYb0ZldVcxVUlCT2o2VkxJV0NPMFgzRUttWWc1YmptZE9XcTdqcDFSUkNsSENVWVphR2N1anJzZTFDQ3ZJTUdBQl9DUmd4NktHalRUQkViZzE0UExPM05PUHJQS3diWmFYaHBDRlUxVEZEaF9qRkRicFlCVlBWeVRRSC1Ua0ltejVDcDBydDNUOHJnQUctNzJXZEx6MXlyRmZ0cnAwdHZjTlhIWnhvTVplRnFkNXk1R0NVUTNKSXc0cHZrbnlLeUp0dndYLXpBbG5YV3M2VE9Bbmo0WEJMU2pYby1WMTZQYzF5U2ZDajRKRHlzTdIBvAJBVV95cUxPX3R2d0RfRUtrSXZNNmh6M0xPd1AtaEtxNlhnTWliM25BUHloNVNHNTRIblFyNnZrMGFqLVB3clB3bHlGLUdkVmd6VEZNaXUwYlo4UDVuMmNXdzNXdm41QmpnMUlEVUJFTkdDVU1Qa09GRGFENjRsem16ekRrTVRqbk9nSmR1NDJKQjVmMmVNNUdacE82LU4ycEg3cDBXWHJGZHRtWkt3ekRYbjBWQkF5OVh5ZjNNOXBCYWgtTzdfVlF1cTg4Q3BhZVBVdDg5cDhfS1lQN0dZUnlqNWtHTzF5YjBkeFpSdGtvR0RXdGdwTEZ5RXUwWGZhQ2NMbUFPTGRETG1KejNSOEhFdUthSTBpUUVtc2MyXzVLc3BIX1lDOFkxNEZMRjhDdlZfV1RoMVdUN3N4Ukh5bmE5aXc2?oc=5"
+    },
     {
      "name": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEdOQlBldUN4ZTBtR09xNi1YYUY2WHlUNGxLUDFqQU42QUp2OWUyZjZDM3pQcUFJV1pfM1J5cEZVZ0lPaldkVGE5eGFhaVQzRDBJR1VOMU5JNlo2OU5fQjZzWWxDTjlKUlVmZkoxQ0t3WUZsZlFqSUY2ZnMwM01qalhBOU1VVnNWRDNzZ0ZDLTVXUGY3R0x2LXBsZUs5V3FIOGM4NVM3d3hvNHA0LUFZS0pFRjlGMUhXbUE?oc=5"
     }
    ],
-   "published": "2026-12-23T01:41:30+00:00",
+   "published": "2026-12-23T16:15:45+00:00",
    "firstSeen": "2026-12-23T11:16:44+00:00",
-   "score": 17,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Mission",
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 17: 1 outlet 6 + recency 11.5 (10h old)"
-  },
-  {
-   "id": "7be1edce1591",
-   "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
-   "url": "https://www.valleycentral.com/news/national-news/ap-us-news/ap-spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/national-news/ap-us-news/ap-spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/"
-    },
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUFCUjRTYTA4WEtaalFqekJOSVFGeHFkaXFCTHZnX2I1S0t3YmQwQmQxbl9KZ2QzZ0VDVGN4RFdUXzlfMVg5Rm41OFNtaURidWZqSHJHVk00bzlPcFJ3c0FBcjdKbUJUX3dJSGR3cXhWS0lqM19ka1dlc2NpVVcxZjJIbmFSdDFvdTZpQU9DRm13Ul9aM2FVSUhBOEdGODR1dURGamNmOUxleS1QRWZTRVZGVUQ4Z1RwWDlXQnF2TzlQdw?oc=5"
-    },
-    {
-     "name": "Dallas News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFJSblE5WmM5UmlHRWRaNUZ2ZHF3Ty1XUFhBa1BFeFRVUG9lbU5CbE02enh5dEhQY3RsZ09Ka1RmVmJsTDRyNDZCb3RRZUc0RThwN01XWVZKX0RhZ1psMEhLTkVVZ21Land0cXVLU1g5MzRhQlpfUW1BNl92Mk9uSEJUOWJuMHRnZm84YWxybXpJYjhPZjFCcUlmQTJvQ2JEdXBfTE9n?oc=5"
-    },
-    {
-     "name": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5"
-    }
-   ],
-   "published": "2026-12-23T11:11:56+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 44,
+   "score": 31,
    "label": "Trending",
    "uncovered": false,
    "level": "watch",
    "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 44: 4 outlets 24 + recency 19.9 (0h old)"
-  },
-  {
-   "id": "00a463931e1e",
-   "title": "SpaceX Starship returns from orbit after 16th flight, in Starbase",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcE9rUXNLWGNqNmxvV1Y4OUlmYUJjVkVTWDhFU08xc1I3Vi1yM0R0elhlNG5xOUtOQlltSWFvdk54enBzMVNueWx5YmhiT01nQTJfWG9ZU1RUbDNNSV9XVmRQY3A0RndZN0tPc1J5NWdEbmg0MVVCaEdrSjdBQ3haX3l2QXpWWUVtaFJYZkFzTndyZ0lzXzdUaWFid1hteGU0UXVXVWRZbmVQZGZkNDlsVmY4dHMwenVCX3JiNmp6N3RMRXZfb3ZoY1BMeER5Zm1vUTZUQ0t3MGloUmNIWGxZWDIwWmxKZk45cmVkd3ZyQzc?oc=5",
-   "source": "The Daily News | Texas' Oldest Newspaper",
-   "sources": [
-    {
-     "name": "The Daily News | Texas' Oldest Newspaper",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcE9rUXNLWGNqNmxvV1Y4OUlmYUJjVkVTWDhFU08xc1I3Vi1yM0R0elhlNG5xOUtOQlltSWFvdk54enBzMVNueWx5YmhiT01nQTJfWG9ZU1RUbDNNSV9XVmRQY3A0RndZN0tPc1J5NWdEbmg0MVVCaEdrSjdBQ3haX3l2QXpWWUVtaFJYZkFzTndyZ0lzXzdUaWFid1hteGU0UXVXVWRZbmVQZGZkNDlsVmY4dHMwenVCX3JiNmp6N3RMRXZfb3ZoY1BMeER5Zm1vUTZUQ0t3MGloUmNIWGxZWDIwWmxKZk45cmVkd3ZyQzc?oc=5"
-    }
-   ],
-   "published": "2026-12-23T00:59:27+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 24,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starbase",
-    "Starship"
-   ],
-   "why": "Score 24: 1 outlet 6 + recency 17.6 (2h old)"
-  },
-  {
-   "id": "9b5b3980c093",
-   "title": "$15K donation aims to tackle homelessness in the Valley",
-   "url": "https://www.valleycentral.com/community/15k-donation-aims-to-tackle-homelessness-in-the-valley/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/community/15k-donation-aims-to-tackle-homelessness-in-the-valley/"
-    }
-   ],
-   "published": "2026-12-22T22:54:46+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 16,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Harlingen",
-    "Rio Grande Valley",
-    "the Valley"
-   ],
-   "why": "Score 16: 1 outlet 6 + recency 9.8 (12h old)"
-  },
-  {
-   "id": "dc5036949fe8",
-   "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-   "source": "Spaceflight Now (Starbase / SpaceX)",
-   "sources": [
-    {
-     "name": "Spaceflight Now (Starbase / SpaceX)",
-     "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
-    }
-   ],
-   "published": "2026-12-22T23:26:38+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 16,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 16: 1 outlet 6 + recency 10.1 (12h old)"
-  },
-  {
-   "id": "fb17d74b09dd",
-   "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZURub0w2a1hyQ0xwSGVYZHFxbUlaMENRd3J5c3JUZTdRLUJmNnlFdEdoQVY4akNQRFY4SkVXSDBla0I2VkpUVV95NHFfckh2Wk45Q3FpQTB1NWhWSHduWUU5SkJJV1U0aURpYjdsUHFZempVWHRUTllDSTg1Q0pvU3ZBaTZIVXhHeFpMRzFKcXN5Y2pyZV9lYndWMFRDZ0pad0gw0gGjAUFVX3lxTE5ydWltSHEtWmYwaGdqM3gxcnduREVhWUdDVFlEQ3pZWmpEcVhsZGtiTVJueFR6ZWxXQ2V4MF80aUx2Z0tBODBJLUxMcDFJdG9pN2dzT1dMTkRQeUxoUkduR3RMX0FkYWpmb09zMFJkeFVFazBKT25femFNbnBmZnRUZEhoUFNYMUkyNlhFMGhCNU1GdEg4QzZVUEJ4UjQ0ZmFfYW8?oc=5",
-   "source": "dw.com",
-   "sources": [
-    {
-     "name": "dw.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZURub0w2a1hyQ0xwSGVYZHFxbUlaMENRd3J5c3JUZTdRLUJmNnlFdEdoQVY4akNQRFY4SkVXSDBla0I2VkpUVV95NHFfckh2Wk45Q3FpQTB1NWhWSHduWUU5SkJJV1U0aURpYjdsUHFZempVWHRUTllDSTg1Q0pvU3ZBaTZIVXhHeFpMRzFKcXN5Y2pyZV9lYndWMFRDZ0pad0gw0gGjAUFVX3lxTE5ydWltSHEtWmYwaGdqM3gxcnduREVhWUdDVFlEQ3pZWmpEcVhsZGtiTVJueFR6ZWxXQ2V4MF80aUx2Z0tBODBJLUxMcDFJdG9pN2dzT1dMTkRQeUxoUkduR3RMX0FkYWpmb09zMFJkeFVFazBKT25femFNbnBmZnRUZEhoUFNYMUkyNlhFMGhCNU1GdEg4QzZVUEJ4UjQ0ZmFfYW8?oc=5"
-    }
-   ],
-   "published": "2026-12-22T22:36:25+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 21,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 21: 1 outlet 6 + recency 15.3 (5h old)"
-  },
-  {
-   "id": "18d79ad7aaaa",
-   "title": "SpaceX tries historic catch of Starship - Austin American-Statesman",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVNkdGpoVmVqNW5nWGlHemNPaGZidjktT1FwdElpUU9SZXhjSW1aZXh5NWRKdXBoSmc0Wm9JZU1RX3BaX1ViSHkzeFpLanNtUGhMRDR0V2hkMGw4QlRTdzZlZFhDRnEzeG5FNzhQX2FtdVhKUFlKTlIwbGRDYjdJblRoa0FsUjQ5aXQ0bjNSdDNHU0p6ZTR3?oc=5",
-   "source": "Austin American-Statesman",
-   "sources": [
-    {
-     "name": "Austin American-Statesman",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVNkdGpoVmVqNW5nWGlHemNPaGZidjktT1FwdElpUU9SZXhjSW1aZXh5NWRKdXBoSmc0Wm9JZU1RX3BaX1ViSHkzeFpLanNtUGhMRDR0V2hkMGw4QlRTdzZlZFhDRnEzeG5FNzhQX2FtdVhKUFlKTlIwbGRDYjdJblRoa0FsUjQ5aXQ0bjNSdDNHU0p6ZTR3?oc=5"
-    }
-   ],
-   "published": "2026-12-22T20:31:01+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 15,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 15: 1 outlet 6 + recency 8.5 (15h old)"
-  },
-  {
-   "id": "730defee9904",
-   "title": "SpaceX returns Starship to Starbase, achieves first-ever 'double catch' - San Antonio Express-News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObEczazFEb3dZZE15MmR6SHFCb2lsSXpseTFEZ05iTC1uRjl5NWNTYXV2OS1QdjVTZTJKSkI5cDZCekZVOHoySVV0eVhYbXl0NzEzbTJCZVVzMkdEckVNNG53UGROeVRHekNlaDhMSUVNSjBBdXZ0cU9MUlNFeHJFeVFpdVMyMjdId3I2YzQxY1NRVHhEU3A3ZzZjYVRsOFYw?oc=5",
-   "source": "San Antonio Express-News",
-   "sources": [
-    {
-     "name": "San Antonio Express-News",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObEczazFEb3dZZE15MmR6SHFCb2lsSXpseTFEZ05iTC1uRjl5NWNTYXV2OS1QdjVTZTJKSkI5cDZCekZVOHoySVV0eVhYbXl0NzEzbTJCZVVzMkdEckVNNG53UGROeVRHekNlaDhMSUVNSjBBdXZ0cU9MUlNFeHJFeVFpdVMyMjdId3I2YzQxY1NRVHhEU3A3ZzZjYVRsOFYw?oc=5"
-    }
-   ],
-   "published": "2026-12-23T02:17:19+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 18,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starbase",
-    "Starship"
-   ],
-   "why": "Score 18: 1 outlet 6 + recency 11.9 (9h old)"
-  },
-  {
-   "id": "e0e1b3071d5e",
-   "title": "SpaceX’s Starship lands in Texas, completing first full recovery of orbital rocket - The Spokesman-Review",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRHFXemxidUJlUHNGcE5xcVZNeTRuVERCaXV5dTBianM2VlBtUUQ4TFFiZDNEM0Fobjd5WFdEQnJBOVdIN2pKOGRETXd0ZzYxYW9vcnBOakZxa3ZHUjltOTdDNkh4RjdvemdCSU9VZjNkLWR4T1dFRWwxZ3E5OEFqTXEtWWpCeDJMVndVMEo1OTNJWm13bmJWbGNrdmZfQQ?oc=5",
-   "source": "The Spokesman-Review",
-   "sources": [
-    {
-     "name": "The Spokesman-Review",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRHFXemxidUJlUHNGcE5xcVZNeTRuVERCaXV5dTBianM2VlBtUUQ4TFFiZDNEM0Fobjd5WFdEQnJBOVdIN2pKOGRETXd0ZzYxYW9vcnBOakZxa3ZHUjltOTdDNkh4RjdvemdCSU9VZjNkLWR4T1dFRWwxZ3E5OEFqTXEtWWpCeDJMVndVMEo1OTNJWm13bmJWbGNrdmZfQQ?oc=5"
-    }
-   ],
-   "published": "2026-12-22T21:08:38+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 20,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 20: 1 outlet 6 + recency 14.1 (6h old)"
-  },
-  {
-   "id": "e13e1fddb278",
-   "title": "Loud sonic booms reported across South Texas as SpaceX Starship returns to Earth",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDliSmhXa3B2T2NZSUJFRXNiNmVXM0tkRS1CVTRNZzA4dTFlZW1rRmNycmpjbFJ2a0wzb2xGR3RhbTFvcUQtWnkwZEcyUS1fM2FhVVhJWTNBYUFXZW44QWI1Y3dmcVdjQTRUMFh4RG5qLXl4ZHBQWmZsMlppQTVLQnJfVTJ0M1lVRGdVeGdNOE52NkNSVjZudFpDU1dLdTJ5d09qWC1Kbml2MlFYNTdZRk5ZSmxVQUZQb1Yw?oc=5",
-   "source": "KRIS 6 News Corpus Christi",
-   "sources": [
-    {
-     "name": "KRIS 6 News Corpus Christi",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDliSmhXa3B2T2NZSUJFRXNiNmVXM0tkRS1CVTRNZzA4dTFlZW1rRmNycmpjbFJ2a0wzb2xGR3RhbTFvcUQtWnkwZEcyUS1fM2FhVVhJWTNBYUFXZW44QWI1Y3dmcVdjQTRUMFh4RG5qLXl4ZHBQWmZsMlppQTVLQnJfVTJ0M1lVRGdVeGdNOE52NkNSVjZudFpDU1dLdTJ5d09qWC1Kbml2MlFYNTdZRk5ZSmxVQUZQb1Yw?oc=5"
-    }
-   ],
-   "published": "2026-12-22T20:15:35+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 19,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 19: 1 outlet 6 + recency 13.4 (7h old)"
-  },
-  {
-   "id": "7811d4a93264",
-   "title": "DPS arrests Florida brothers accused of murder at Alamo Flea Market",
-   "url": "https://www.valleycentral.com/news/local-news/florida-murder-suspects-may-be-in-alamo-area-dps/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/florida-murder-suspects-may-be-in-alamo-area-dps/"
-    },
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaWlWcW9hc0R5di1JaVRQcWtoVm9EdnlyNExQSlpqSEQzM3ZCNUlGbEtUelQ0bzlEcDgzQnhwT0dRaFJmdzRJN0NJMURrbVVnaWNzVWNfS2pvYlY5bEV4WDQtY1k2N0lDbEc5ellsQjd5NnVGZGFWandsanQzNnZvNHdIWTBBV0xkUGRCUzdRUVV0ZUU?oc=5"
-    }
-   ],
-   "published": "2026-12-22T18:27:11+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 20,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Alamo",
-    "Harlingen",
-    "Rio Grande Valley"
-   ],
-   "why": "Score 20: 2 outlets 12 + recency 7.6 (17h old)"
-  },
-  {
-   "id": "37eafbef6dd7",
-   "title": "Brownsville warns residents about sonic booms as Starship returns to launch pad",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUTFEaUQySkNZbGY2czMybUxoODQ3RzNHbnROWmdPZHVKWEpHYXZOekd1eEJPTGFtY0U2ZnNEWk1YcjJfVzBmZTZLVk5QV0VzdFRtNUlmTXJwOXZSeF9RNWE4TWMwRXBUWWJlZ1NSaDJxWDl1Zmt5MjhMMWx5ZnhZbjJuU1NOQUIzM2tBZ2Rkb1U2ZTl5T0ZUTFd0SWFrN1lXVWVWek1zWlFTQQ?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUTFEaUQySkNZbGY2czMybUxoODQ3RzNHbnROWmdPZHVKWEpHYXZOekd1eEJPTGFtY0U2ZnNEWk1YcjJfVzBmZTZLVk5QV0VzdFRtNUlmTXJwOXZSeF9RNWE4TWMwRXBUWWJlZ1NSaDJxWDl1Zmt5MjhMMWx5ZnhZbjJuU1NOQUIzM2tBZ2Rkb1U2ZTl5T0ZUTFd0SWFrN1lXVWVWek1zWlFTQQ?oc=5"
-    }
-   ],
-   "published": "2026-12-22T17:19:23+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 13,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Brownsville",
-    "Starship"
-   ],
-   "why": "Score 13: 1 outlet 6 + recency 7.1 (18h old)"
-  },
-  {
-   "id": "2ebc5860e547",
-   "title": "UTRGV MBB falls to Lamar 72-70 for first conference loss",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaURWdEZSTmRDV0lfVVlMTC0wUEhwWk9iTXljYjlfNVJOdFZUWEx6SEFHRTFCVWx0RVhpWWdjM2ZROEMwZ3hCZVRYeF9hb1pwMDRpTEkydnEzaUV4UkhpOUUwcl9KLTA5NFl5ekdRbENaQTVFcGVkaFhWZnNXZ0NhcUxLN1FjOHpzSFJr?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaURWdEZSTmRDV0lfVVlMTC0wUEhwWk9iTXljYjlfNVJOdFZUWEx6SEFHRTFCVWx0RVhpWWdjM2ZROEMwZ3hCZVRYeF9hb1pwMDRpTEkydnEzaUV4UkhpOUUwcl9KLTA5NFl5ekdRbENaQTVFcGVkaFhWZnNXZ0NhcUxLN1FjOHpzSFJr?oc=5"
-    }
-   ],
-   "published": "2026-12-22T08:20:40+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 13,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "UTRGV"
-   ],
-   "why": "Score 13: 1 outlet 6 + recency 6.7 (19h old)"
-  },
-  {
-   "id": "e5ba065b4812",
-   "title": "UTRGV football announces hiring of new offensive coordinator",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZzllVWZBdXhUWmpTLTBBWWVtendJZDUwSGEycjFUcWRXVFVnWmtQdVFDYng5eFNnc2lfbnZ6c3BKZThKQ1pVLTlkMzFBY1BGeE84WXdnRzQ4QXZDbTF4U0pIQ1h2TUtsU1B5dG55VVB2WTFfNmJ5NE1uUFllMlR2UGcwZElIdjNkbGFvbEMwUzg?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZzllVWZBdXhUWmpTLTBBWWVtendJZDUwSGEycjFUcWRXVFVnWmtQdVFDYng5eFNnc2lfbnZ6c3BKZThKQ1pVLTlkMzFBY1BGeE84WXdnRzQ4QXZDbTF4U0pIQ1h2TUtsU1B5dG55VVB2WTFfNmJ5NE1uUFllMlR2UGcwZElIdjNkbGFvbEMwUzg?oc=5"
-    }
-   ],
-   "published": "2026-12-22T05:44:04+00:00",
-   "firstSeen": "2026-12-23T03:12:02+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "UTRGV"
-   ],
-   "why": "Score 12: 1 outlet 6 + recency 5.8 (21h old)"
-  },
-  {
-   "id": "f76202c4a447",
-   "title": "From SpaceX to Saronic: How Brownsville beat out rivals to land a 10,000-job autonomous shipyard",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmlSamdTXzZwWWd2SjFKNWZEYW5RRUtLU0tWWl9fcDZpNUN6a3ktNUYyOXhycUV4dk5kYnFNNDVIS3lDQ3pIRExuTTdHcjMxZ1BqQVZzV0xPdUR1RC1VamhfaC1LdU8wMVBXbFNZa3BVbnhtaW1xOGY3dFRpN0xMeGVSalByTlZxZEtPakhHV25KRnhOd3FRRGdwR0ZYbFhtOWZFcFkzRXhQWWE0SGQzSVlLSlJCa1Uyem90V21zcGtWb0RuY0NnZ0p2SEhkOFdOOFdCXw?oc=5",
-   "source": "Rio Grande Guardian",
-   "sources": [
-    {
-     "name": "Rio Grande Guardian",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmlSamdTXzZwWWd2SjFKNWZEYW5RRUtLU0tWWl9fcDZpNUN6a3ktNUYyOXhycUV4dk5kYnFNNDVIS3lDQ3pIRExuTTdHcjMxZ1BqQVZzV0xPdUR1RC1VamhfaC1LdU8wMVBXbFNZa3BVbnhtaW1xOGY3dFRpN0xMeGVSalByTlZxZEtPakhHV25KRnhOd3FRRGdwR0ZYbFhtOWZFcFkzRXhQWWE0SGQzSVlLSlJCa1Uyem90V21zcGtWb0RuY0NnZ0p2SEhkOFdOOFdCXw?oc=5"
-    }
-   ],
-   "published": "2026-12-22T13:23:24+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Brownsville",
-    "SpaceX"
-   ],
-   "why": "Score 12: 1 outlet 6 + recency 5.6 (22h old)"
-  },
-  {
-   "id": "271b6a292bd7",
-   "title": "‘1 down, 1 to go’: SpaceX looks to complete historic double catch on Starship mission today",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZnpaWkN3QlRVbjQxUXVBNmRITmhycVFOQnBhU0kwZkJYZTQ5VGVRVFVXM1BiRzdWOTFabHBjVUhuNk0wY3pRTTZqZGdvbUQ0NHdrOVFseFFqRjRFV0U5UTY2ZEJhOURXamdBUW9ocVk5N1NlSHo0ajZvZVV3WjFzOHpKZEkyRUoxVkl4WFVVeGpTQ29IMmplRnRTVTQ0Q3VKQjZuMUVDWWh6VVZj?oc=5",
-   "source": "Orlando Sentinel",
-   "sources": [
-    {
-     "name": "Orlando Sentinel",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZnpaWkN3QlRVbjQxUXVBNmRITmhycVFOQnBhU0kwZkJYZTQ5VGVRVFVXM1BiRzdWOTFabHBjVUhuNk0wY3pRTTZqZGdvbUQ0NHdrOVFseFFqRjRFV0U5UTY2ZEJhOURXamdBUW9ocVk5N1NlSHo0ajZvZVV3WjFzOHpKZEkyRUoxVkl4WFVVeGpTQ29IMmplRnRTVTQ0Q3VKQjZuMUVDWWh6VVZj?oc=5"
-    }
-   ],
-   "published": "2026-12-22T13:21:53+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 23,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
     "Mission",
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 23: 1 outlet 6 + recency 17.5 (2h old)"
-  },
-  {
-   "id": "b2075c51139b",
-   "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-   "url": "https://www.valleycentral.com/news/tech-news/ap-technology/ap-spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/tech-news/ap-technology/ap-spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/"
-    }
-   ],
-   "published": "2026-12-22T03:39:09+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 3.2 (32h old)"
-  },
-  {
-   "id": "e54ab29cc655",
-   "title": "Starship Flight 16: Starlink V3 satellites, booster catch, ship return to Starbase is a go, latest updates and videos",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOF9oZE5teVFzNDFYQXdfVFY2T1dOQXhuR0YxOTUwYkxKUE1KUUEwOE9JZ1N3RUFWOHVJRFVPa1BfVC16eEFVOW1wUGIyVF9jSEoteEtOQnV2dWNyeVZGSDVMMTliOE9uZ1VIa2ZheWZUVkRQWnRYbkROYUh5TlEwOHRiUXpNRDJISDA1MXJHQmh3b29mYWIxS0JCUzdGQUJCemtDT3dlQ292QTNFdU42MXFncWtoZjFHNmdvY2FoM21DUThJQTg4ejhKeFBlbXdhTTdhQ3YyZGY0OXdWRl9UNmNuVkZ4WHZE?oc=5",
-   "source": "Tesla Oracle",
-   "sources": [
-    {
-     "name": "Tesla Oracle",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOF9oZE5teVFzNDFYQXdfVFY2T1dOQXhuR0YxOTUwYkxKUE1KUUEwOE9JZ1N3RUFWOHVJRFVPa1BfVC16eEFVOW1wUGIyVF9jSEoteEtOQnV2dWNyeVZGSDVMMTliOE9uZ1VIa2ZheWZUVkRQWnRYbkROYUh5TlEwOHRiUXpNRDJISDA1MXJHQmh3b29mYWIxS0JCUzdGQUJCemtDT3dlQ292QTNFdU42MXFncWtoZjFHNmdvY2FoM21DUThJQTg4ejhKeFBlbXdhTTdhQ3YyZGY0OXdWRl9UNmNuVkZ4WHZE?oc=5"
-    }
-   ],
-   "published": "2026-12-22T10:19:03+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 21,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Starbase",
-    "Starship"
-   ],
-   "why": "Score 21: 1 outlet 6 + recency 14.7 (5h old)"
-  },
-  {
-   "id": "869f963d9af4",
-   "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMkhkenhKcTE1V2ludFVBUWZXbExtb2VDQWlEYUk0YVQzZUt1RzF3QzE5Q3dRVFZ5QkFPSVJwSUhIdW14X0VZX3o0dnFHcHVKajdmQWo0bnZjQ0stS25BOU03QkxGeVhvSmVwMzAtUVNGRkwtYTFsWGJmNk9mRGtBdHA0U2JFbXJUUFItbzVjN0NMVTBISG1GQTlOT2ZtNjRaQzZHaDEzbnBKaDRGVzA4RHAzc2pZdmZHTUJaWUt6ZS1KV1gtRHRB?oc=5",
-   "source": "Space",
-   "sources": [
-    {
-     "name": "Space",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMkhkenhKcTE1V2ludFVBUWZXbExtb2VDQWlEYUk0YVQzZUt1RzF3QzE5Q3dRVFZ5QkFPSVJwSUhIdW14X0VZX3o0dnFHcHVKajdmQWo0bnZjQ0stS25BOU03QkxGeVhvSmVwMzAtUVNGRkwtYTFsWGJmNk9mRGtBdHA0U2JFbXJUUFItbzVjN0NMVTBISG1GQTlOT2ZtNjRaQzZHaDEzbnBKaDRGVzA4RHAzc2pZdmZHTUJaWUt6ZS1KV1gtRHRB?oc=5"
-    }
-   ],
-   "published": "2026-12-22T11:00:00+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 21,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 21: 1 outlet 6 + recency 15.3 (5h old)"
-  },
-  {
-   "id": "c3d2f7193641",
-   "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5",
-   "source": "Reuters",
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5"
-    }
-   ],
-   "published": "2026-12-22T10:27:58+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 21,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 21: 1 outlet 6 + recency 14.8 (5h old)"
-  },
-  {
-   "id": "8f3e342cbcf9",
-   "title": "SpaceX launches Starship in bid for first full spacecraft recovery",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ?oc=5",
-   "source": "Reuters",
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ?oc=5"
-    }
-   ],
-   "published": "2026-12-22T07:54:50+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 19,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starship"
-   ],
-   "why": "Score 19: 1 outlet 6 + recency 12.8 (8h old)"
-  },
-  {
-   "id": "e52f527ca2b3",
-   "title": "SpaceX launches Starship Flight 16, catches V3 Super Heavy Booster for the first time at Starbase",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRXJ4c3hLUTZ1WnNTTUFNVUpjUWtOeTVMZ3NaUHFhbmZqWnJRdjk4ZWpmV0VVTm81QTlVU2o5eXYwd0JHbEFDUnhycDNKWThzdTRhSGg3c0wwTDNyZnhrZzNxel9PU3RpbXgzcWFhVzJPRjIxai0zZGlEM2R6OS1naVQ5Wmc2QjRJdVBja1JBRnBvZTVvYjhxV2M5ZjBsRGVf?oc=5",
-   "source": "Starlust.org",
-   "sources": [
-    {
-     "name": "Starlust.org",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRXJ4c3hLUTZ1WnNTTUFNVUpjUWtOeTVMZ3NaUHFhbmZqWnJRdjk4ZWpmV0VVTm81QTlVU2o5eXYwd0JHbEFDUnhycDNKWThzdTRhSGg3c0wwTDNyZnhrZzNxel9PU3RpbXgzcWFhVzJPRjIxai0zZGlEM2R6OS1naVQ5Wmc2QjRJdVBja1JBRnBvZTVvYjhxV2M5ZjBsRGVf?oc=5"
-    }
-   ],
-   "published": "2026-12-22T06:14:30+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 18,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX",
-    "Starbase",
-    "Starship"
-   ],
-   "why": "Score 18: 1 outlet 6 + recency 11.6 (9h old)"
-  },
-  {
-   "id": "f142738238e4",
-   "title": "Spectators at Isla Blanca celebrate Starship launch, Booster catch",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSXdZajFEWU1EVjVocmdpd05ra05janA2T2xvcUlJczlyQ1NsRWlvNzdTd3IybThUeWRORjhDbGZta2tLTDNyVE9aVnRWVnVFUEpWY2ZkQV9PUUgwSVpZM1ZEZmxUa2poNjRVU0xXZlFFaWlIYUNXSzdCaGZoaVNKbFJ4M2xibXJfYmJuN2lBak8xR3N5bG8w?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSXdZajFEWU1EVjVocmdpd05ra05janA2T2xvcUlJczlyQ1NsRWlvNzdTd3IybThUeWRORjhDbGZta2tLTDNyVE9aVnRWVnVFUEpWY2ZkQV9PUUgwSVpZM1ZEZmxUa2poNjRVU0xXZlFFaWlIYUNXSzdCaGZoaVNKbFJ4M2xibXJfYmJuN2lBak8xR3N5bG8w?oc=5"
-    }
-   ],
-   "published": "2026-12-22T01:06:47+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Starship"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 2.8 (34h old)"
-  },
-  {
-   "id": "3d181cda04e6",
-   "title": "A warm start to the week before a Christmas Day cooldown",
-   "url": "https://www.valleycentral.com/weather2/a-warm-start-to-the-week-before-a-christmas-day-cooldown/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/weather2/a-warm-start-to-the-week-before-a-christmas-day-cooldown/"
-    }
-   ],
-   "published": "2026-12-22T00:30:21+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Harlingen",
-    "Rio Grande Valley"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 2.7 (35h old)"
-  },
-  {
-   "id": "7f4eb5b96580",
-   "title": "Hidalgo County officials encourage winter weather preparedness",
-   "url": "https://www.valleycentral.com/news/local-news/hidalgo-county-officials-encourage-winter-weather-preparedness/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/hidalgo-county-officials-encourage-winter-weather-preparedness/"
-    }
-   ],
-   "published": "2026-12-21T22:55:08+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 10,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Hidalgo",
-    "Hidalgo County",
-    "Pharr",
-    "Rio Grande Valley"
-   ],
-   "why": "Score 10: 1 outlet 6 + recency 3.9 (28h old)"
-  },
-  {
-   "id": "ee3f6910585c",
-   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3hNZF91NEJFMWpoQm1PUG1vQU9iSEdlM1NyYy01ZVNNeTJtSUVubS0zcXlyNXRjZ282QjRfQ25nLTU0aldibDBjT1MzUUtqLTE5SjcyQnZaQ19JdTJ1YUJzMWpGaEstRkZNLThrMEtaN2pKbWZXZmxZX1plUmJWVVIzWGRIRm1ydmIwbU1aVlppZkpNU1p3?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3hNZF91NEJFMWpoQm1PUG1vQU9iSEdlM1NyYy01ZVNNeTJtSUVubS0zcXlyNXRjZ282QjRfQ25nLTU0aldibDBjT1MzUUtqLTE5SjcyQnZaQ19JdTJ1YUJzMWpGaEstRkZNLThrMEtaN2pKbWZXZmxZX1plUmJWVVIzWGRIRm1ydmIwbU1aVlppZkpNU1p3?oc=5"
-    }
-   ],
-   "published": "2026-12-21T23:39:10+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 14,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 14: 1 outlet 6 + recency 7.9 (16h old)"
-  },
-  {
-   "id": "8e09a27ec4b3",
-   "title": "Latest News and Headlines in the Rio Grande Valley",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE96MGt6MnBVS3NhazZ5UnMxelZDZVItR2ZIQnVtWEMxaWxLUDlzMmkzTjZfOS05eWF5NEVjZWdPYw?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE96MGt6MnBVS3NhazZ5UnMxelZDZVItR2ZIQnVtWEMxaWxLUDlzMmkzTjZfOS05eWF5NEVjZWdPYw?oc=5"
-    }
-   ],
-   "published": "2026-12-23T01:37:28+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 17,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Rio Grande Valley"
-   ],
-   "why": "Score 17: 1 outlet 6 + recency 11.5 (10h old)"
-  },
-  {
-   "id": "dffe253121e2",
-   "title": "UTRGV Posts 3.40 Fall GPA; Department Record 283 Student-Athletes Make AD Honor Roll",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUkwWGNocTZzWTJ0TEwyUms1UERQcVlmUThESmFqTG51TXYzc2pROVJYc2JlQmNVbUF6cVRRYVJwbC1YbXN2VXVQaDFwWGZQcTFGZnVKQjBmQ3dqZ1hCdm1CSUpOUVBqMnU5R2FtdWsyZVkxYWhvYzVKYjNJV0ZycGhyYXM5Z19FRzVKc3k0bXlqTERscWRzOUEtbHVjWHFLYnFFZUpmVlBUNnhydFlTVzhWT0FPMmdhVHZ3MFNyaTAyTEJFWlN3UGRhdDE?oc=5",
-   "source": "UTRGV Athletics",
-   "sources": [
-    {
-     "name": "UTRGV Athletics",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUkwWGNocTZzWTJ0TEwyUms1UERQcVlmUThESmFqTG51TXYzc2pROVJYc2JlQmNVbUF6cVRRYVJwbC1YbXN2VXVQaDFwWGZQcTFGZnVKQjBmQ3dqZ1hCdm1CSUpOUVBqMnU5R2FtdWsyZVkxYWhvYzVKYjNJV0ZycGhyYXM5Z19FRzVKc3k0bXlqTERscWRzOUEtbHVjWHFLYnFFZUpmVlBUNnhydFlTVzhWT0FPMmdhVHZ3MFNyaTAyTEJFWlN3UGRhdDE?oc=5"
-    }
-   ],
-   "published": "2026-12-21T23:55:28+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "UTRGV"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 2.6 (35h old)"
-  },
-  {
-   "id": "4824ef4e696e",
-   "title": "Trump hosts roundtable to tout Trump Accounts as SpaceX shares reach kids' accounts",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxObjJIM2tfMmtRTXpLMWs0dzVLczR5T1RzcW16RHZSdlRHRDhQNmJ5bkJtWG9VSTdMb1ZxTWN1eFB3VkNuZ3RLdlROTnBjN1VwNElxRVZPZHVrdVRfbExGQVpaSFlTYU94UVhyV3RXZk5QdzJkLXpQNFJaV1BFVVNtaGxlN05UdEpFQ2REd2hXYjdoSlpIbGJQRENfcXBCU3lQdDcxalN0ckEwODhPZXhTMnhEMnBLNURUdTlyOFVVTlZCdWFFSXdSRVYxY2JuZzhCeWFXVjIwajQ3VW5RSXFncnlpNjYzSXp4VzluVkszVWpwcEg2S25ic0xRdXItX0NZM1FGeGh6U0tQUU5rbkptcFBpMTlUTzJMVE9yN1Mzb1VEdkstLVNR?oc=5",
-   "source": "KDBC",
-   "sources": [
-    {
-     "name": "KDBC",
-     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxObjJIM2tfMmtRTXpLMWs0dzVLczR5T1RzcW16RHZSdlRHRDhQNmJ5bkJtWG9VSTdMb1ZxTWN1eFB3VkNuZ3RLdlROTnBjN1VwNElxRVZPZHVrdVRfbExGQVpaSFlTYU94UVhyV3RXZk5QdzJkLXpQNFJaV1BFVVNtaGxlN05UdEpFQ2REd2hXYjdoSlpIbGJQRENfcXBCU3lQdDcxalN0ckEwODhPZXhTMnhEMnBLNURUdTlyOFVVTlZCdWFFSXdSRVYxY2JuZzhCeWFXVjIwajQ3VW5RSXFncnlpNjYzSXp4VzluVkszVWpwcEg2S25ic0xRdXItX0NZM1FGeGh6U0tQUU5rbkptcFBpMTlUTzJMVE9yN1Mzb1VEdkstLVNR?oc=5"
-    }
-   ],
-   "published": "2026-12-22T09:22:42+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 13,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 13: 1 outlet 6 + recency 7.1 (18h old)"
-  },
-  {
-   "id": "5e5d863f1b3d",
-   "title": "City of Brownsville, TX - Municipal Government. . History continues to be made in South Texas. On Starship Flight 16, SpaceX returned and caught both Starship and the Super Heavy Booster at Starbase, TX. This marks the first full recovery o",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2VGLXRLcG1QMGRCa0VuNzM5cENMS2NBRGJQX3BWMmlTaDVpVjNxM3VVYlhpQzFPeXY0UnFEdnlhZHdRMWRwbjlETE9PSEZfQmI3bmZaWWY3eEs0alVHa29RdUh0WTl5MUZSN21rakZiT3I2azl6RDAxbGNRNkZEc0l5Wm9SX3Nab2xvMlZKbm9SWFlZcTdySXplUjh6T0lM?oc=5",
-   "source": "Facebook",
-   "sources": [
-    {
-     "name": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2VGLXRLcG1QMGRCa0VuNzM5cENMS2NBRGJQX3BWMmlTaDVpVjNxM3VVYlhpQzFPeXY0UnFEdnlhZHdRMWRwbjlETE9PSEZfQmI3bmZaWWY3eEs0alVHa29RdUh0WTl5MUZSN21rakZiT3I2azl6RDAxbGNRNkZEc0l5Wm9SX3Nab2xvMlZKbm9SWFlZcTdySXplUjh6T0lM?oc=5"
-    }
-   ],
-   "published": "2026-12-22T20:27:52+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 20,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Brownsville",
-    "SpaceX",
-    "Starbase",
-    "Starship"
-   ],
-   "why": "Score 20: 1 outlet 6 + recency 13.6 (7h old)"
-  },
-  {
-   "id": "189d9029149d",
-   "title": "Golden Apple Award: Lizbeth De La Garza, Longoria Middle School",
-   "url": "https://www.valleycentral.com/golden-apple/golden-apple-award-lizbeth-de-la-garza-longoria-middle-school/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/golden-apple/golden-apple-award-lizbeth-de-la-garza-longoria-middle-school/"
-    }
-   ],
-   "published": "2026-12-21T17:23:38+00:00",
-   "firstSeen": "2026-12-22T15:40:59+00:00",
-   "score": 9,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Edinburg",
-    "Rio Grande Valley"
-   ],
-   "why": "Score 9: 1 outlet 6 + recency 2.8 (34h old)"
+   "why": "Score 31: 2 outlets 12 + recency 19.2 (1h old)"
   }
  ]
 }
