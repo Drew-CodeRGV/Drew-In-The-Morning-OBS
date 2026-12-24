@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Wednesday, December 23rd, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Starbase pulls off first full Starship double catch, plus RGV Tech: Inside Starship's historic South Texas reentry. On the National Desk, Clint Eastwood dies at 96. In Trending, Cooper Flagg & Mavs beat Warriors 128–118. And in How We'd Talk to Our Kids, Jess and I take on Final day for Gladys Porter Zoo's baby zebra vote, the 'How Kids See Us' TikTok trend. It's 66 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Thursday, December 24th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Navy serviceman buys back first Jeep in Mission, plus TPWD sets Brownsville hearing on Boca Chica sale to SpaceX. On the National Desk, 2-day U.S.-brokered Christmas truce in Ukraine. In Trending, No steering wheel, no pedals, and a shaved head on the line!. And in How We'd Talk to Our Kids, Jess and I take on NORAD Santa Tracker 2026, '24/25/26' & 'Merry Chrysler' holiday memes, and Tesla's Austin Cybercab bet with. It's 45 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1573,7 +1573,7 @@
     "banner": "2 from the week",
     "script": "Here's our week at the Lentz house: hip hop class on Tuesday and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 17–23, 2026",
+    "window": "Dec 18–24, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
@@ -1593,10 +1593,10 @@
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "template": "daily",
     "confirm": [],
-    "builtFrom": "DITM-briefing-2026-12-23",
+    "builtFrom": "DITM-briefing-2026-12-24",
     "sample": false
   }
 }
