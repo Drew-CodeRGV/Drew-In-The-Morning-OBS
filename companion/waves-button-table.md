@@ -12,11 +12,11 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Lead story: Dean Bubley on 7 GHz spectrum & 'use it or share it' | Dean Bubley: US 7 GHz spectrum auction needs a 'use it or share it' rule for Wi-Fi and private… / Light Reading |
-| 2 | C | Wireless & Wi-Fi block | Fifteen WiFi NOW Awards 2026 winners announced, including gFiber & Qualcomm's Wi-Fi 8 gateway / Wi-Fi NOW |
-| 3 | D | Networking Tech block | Cloudflare reports 3,000% jump in incident-response calls in December as autonomous AI hacking… / TechCrunch |
-| 4 | E | Overall Tech & Analyst Watch | PaperCut NG and MF servers hit by AI-assisted zero-day exploit chains; patches due Dec 28 / BleepingComputer |
-| 5 | F | Listener & Community + Sign-off | Listener & Community + Sign-off / AI0013 feed status (Hidalgo County Wi-Fi OpEx tie-in to BEAD), Christmas Eve wishes, sign-off. |
+| 1 | B | Lead story: Japan opens 800 MHz for 4W AFC 6 GHz Wi-Fi | Japan introduces standard power 6 GHz Wi-Fi with AFC, expanding Wi-Fi spectrum to 800 MHz / Wi-Fi NOW |
+| 2 | C | Wireless & Wi-Fi block | Dean Bubley: US 7 GHz spectrum auction needs a 'use it or share it' rule for Wi-Fi and private… / Light Reading |
+| 3 | D | Networking Tech block | FCC seeks comment on 72-hour security incident reporting for submarine cable operators (DA 26-1377) / SubTel Forum |
+| 4 | E | Overall Tech block | Congress passes S. 6088 extending AI chip export controls to remote cloud access and network… / Converge Digest · CONFIRM BEFORE AIR |
+| 5 | F | Listener & Community + Sign-off | Listener & Community + Sign-off / AI0013 feed status (Hidalgo County Wi-Fi OpEx lesson), Merry Christmas sign-off. |
 
 PREV and NEXT wrap across the Waves blocks only. CLEAR blanks the four WAVES text sources.
 
