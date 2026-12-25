@@ -245,7 +245,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Lead story"
+                      "value": "Lead story: Japan opens 800 MHz for 4W AFC 6 GHz Wi-Fi"
                     },
                     "delay": 0
                   },
@@ -255,7 +255,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_headline",
-                      "value": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business"
+                      "value": "Japan introduces standard power 6 GHz Wi-Fi with AFC, expanding Wi-Fi spectrum to 800 MHz"
                     },
                     "delay": 0
                   },
@@ -265,7 +265,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_chyron",
-                      "value": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\nAmazon (About Amazon) \u00b7 CONFIRM BEFORE AIR"
+                      "value": "Japan introduces standard power 6 GHz Wi-Fi with AFC, expanding Wi-Fi spectrum to 800 MHz\nWi-Fi NOW"
                     },
                     "delay": 0
                   },
@@ -285,7 +285,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Chyron",
-                      "text": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\nAmazon (About Amazon) \u00b7 CONFIRM BEFORE AIR"
+                      "text": "Japan introduces standard power 6 GHz Wi-Fi with AFC, expanding Wi-Fi spectrum to 800 MHz\nWi-Fi NOW"
                     },
                     "delay": 10
                   },
@@ -295,7 +295,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Headline",
-                      "text": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business"
+                      "text": "Japan introduces standard power 6 GHz Wi-Fi with AFC, expanding Wi-Fi spectrum to 800 MHz"
                     },
                     "delay": 10
                   },
@@ -305,7 +305,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Lead story"
+                      "text": "Lead story: Japan opens 800 MHz for 4W AFC 6 GHz Wi-Fi"
                     },
                     "delay": 10
                   },
@@ -411,7 +411,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Wireless & Wi-Fi"
+                      "value": "Wireless & Wi-Fi block"
                     },
                     "delay": 0
                   },
@@ -421,7 +421,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_headline",
-                      "value": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026"
+                      "value": "Dean Bubley: US 7 GHz spectrum auction needs a 'use it or share it' rule for Wi-Fi and private\u2026"
                     },
                     "delay": 0
                   },
@@ -431,7 +431,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_chyron",
-                      "value": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\nAmazon (About Amazon)"
+                      "value": "Dean Bubley: US 7 GHz spectrum auction needs a 'use it or share it' rule for Wi-Fi and private\u2026\nLight Reading"
                     },
                     "delay": 0
                   },
@@ -451,7 +451,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Chyron",
-                      "text": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\nAmazon (About Amazon)"
+                      "text": "Dean Bubley: US 7 GHz spectrum auction needs a 'use it or share it' rule for Wi-Fi and private\u2026\nLight Reading"
                     },
                     "delay": 10
                   },
@@ -461,7 +461,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Headline",
-                      "text": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026"
+                      "text": "Dean Bubley: US 7 GHz spectrum auction needs a 'use it or share it' rule for Wi-Fi and private\u2026"
                     },
                     "delay": 10
                   },
@@ -471,7 +471,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Wireless & Wi-Fi"
+                      "text": "Wireless & Wi-Fi block"
                     },
                     "delay": 10
                   },
@@ -514,7 +514,7 @@
         "3": {
           "type": "button",
           "style": {
-            "text": "D\nNetworking tec",
+            "text": "D\nNetworking Tec",
             "size": "auto",
             "png64": null,
             "alignment": "center:center",
@@ -577,7 +577,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Networking tech"
+                      "value": "Networking Tech block"
                     },
                     "delay": 0
                   },
@@ -587,7 +587,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_headline",
-                      "value": "Attackers exploit Juniper Networks Session Smart Conductor command injection flaw"
+                      "value": "FCC seeks comment on 72-hour security incident reporting for submarine cable operators (DA 26-1377)"
                     },
                     "delay": 0
                   },
@@ -597,7 +597,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_chyron",
-                      "value": "Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\nFive Nines"
+                      "value": "FCC seeks comment on 72-hour security incident reporting for submarine cable operators (DA 26-1377)\nSubTel Forum"
                     },
                     "delay": 0
                   },
@@ -617,7 +617,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Chyron",
-                      "text": "Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\nFive Nines"
+                      "text": "FCC seeks comment on 72-hour security incident reporting for submarine cable operators (DA 26-1377)\nSubTel Forum"
                     },
                     "delay": 10
                   },
@@ -627,7 +627,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Headline",
-                      "text": "Attackers exploit Juniper Networks Session Smart Conductor command injection flaw"
+                      "text": "FCC seeks comment on 72-hour security incident reporting for submarine cable operators (DA 26-1377)"
                     },
                     "delay": 10
                   },
@@ -637,7 +637,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Networking tech"
+                      "text": "Networking Tech block"
                     },
                     "delay": 10
                   },
@@ -680,7 +680,7 @@
         "4": {
           "type": "button",
           "style": {
-            "text": "E\nOverall tech",
+            "text": "E\nOverall Tech b",
             "size": "auto",
             "png64": null,
             "alignment": "center:center",
@@ -743,7 +743,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Overall tech"
+                      "value": "Overall Tech block"
                     },
                     "delay": 0
                   },
@@ -753,7 +753,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_headline",
-                      "value": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs"
+                      "value": "Congress passes S. 6088 extending AI chip export controls to remote cloud access and network\u2026"
                     },
                     "delay": 0
                   },
@@ -763,7 +763,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_chyron",
-                      "value": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\nNetwork World \u00b7 CONFIRM BEFORE AIR"
+                      "value": "Congress passes S. 6088 extending AI chip export controls to remote cloud access and network\u2026\nConverge Digest \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 0
                   },
@@ -783,7 +783,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Chyron",
-                      "text": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\nNetwork World \u00b7 CONFIRM BEFORE AIR"
+                      "text": "Congress passes S. 6088 extending AI chip export controls to remote cloud access and network\u2026\nConverge Digest \u00b7 CONFIRM BEFORE AIR"
                     },
                     "delay": 10
                   },
@@ -793,7 +793,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Headline",
-                      "text": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs"
+                      "text": "Congress passes S. 6088 extending AI chip export controls to remote cloud access and network\u2026"
                     },
                     "delay": 10
                   },
@@ -803,7 +803,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Overall tech"
+                      "text": "Overall Tech block"
                     },
                     "delay": 10
                   },
@@ -977,7 +977,7 @@
         "0": {
           "type": "button",
           "style": {
-            "text": "F\nCommunity & cl",
+            "text": "F\nListener & Com",
             "size": "auto",
             "png64": null,
             "alignment": "center:center",
@@ -1040,7 +1040,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Community & close"
+                      "value": "Listener & Community + Sign-off"
                     },
                     "delay": 0
                   },
@@ -1050,7 +1050,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_headline",
-                      "value": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail"
+                      "value": "Listener & Community + Sign-off"
                     },
                     "delay": 0
                   },
@@ -1060,7 +1060,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_chyron",
-                      "value": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\nWaves with Wireless Nerd (latest episode)"
+                      "value": "Listener & Community + Sign-off\nAI0013 feed status (Hidalgo County Wi-Fi OpEx lesson), Merry Christmas sign-off."
                     },
                     "delay": 0
                   },
@@ -1080,7 +1080,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Chyron",
-                      "text": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\nWaves with Wireless Nerd (latest episode)"
+                      "text": "Listener & Community + Sign-off\nAI0013 feed status (Hidalgo County Wi-Fi OpEx lesson), Merry Christmas sign-off."
                     },
                     "delay": 10
                   },
@@ -1090,7 +1090,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Headline",
-                      "text": "AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail"
+                      "text": "Listener & Community + Sign-off"
                     },
                     "delay": 10
                   },
@@ -1100,7 +1100,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Community & close"
+                      "text": "Listener & Community + Sign-off"
                     },
                     "delay": 10
                   },
@@ -1190,7 +1190,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_title",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open\" : ($(internal:custom_waves_block_index) == 1 ? \"Lead story\" : ($(internal:custom_waves_block_index) == 2 ? \"Wireless & Wi-Fi\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking tech\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall tech\" : \"Community & close\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open\" : ($(internal:custom_waves_block_index) == 1 ? \"Lead story: Japan opens 800 MHz for 4W AFC 6 GHz Wi-Fi\" : ($(internal:custom_waves_block_index) == 2 ? \"Wireless & Wi-Fi block\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking Tech block\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall Tech block\" : \"Listener & Community + Sign-off\")))))"
                     },
                     "delay": 30
                   },
@@ -1200,7 +1200,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_headline",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\" : ($(internal:custom_waves_block_index) == 2 ? \"Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\" : ($(internal:custom_waves_block_index) == 3 ? \"Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\" : ($(internal:custom_waves_block_index) == 4 ? \"NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\" : \"AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Japan introduces standard power 6 GHz Wi-Fi with AFC, expanding Wi-Fi spectrum to 800 MHz\" : ($(internal:custom_waves_block_index) == 2 ? \"Dean Bubley: US 7 GHz spectrum auction needs a 'use it or share it' rule for Wi-Fi and private\u2026\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC seeks comment on 72-hour security incident reporting for submarine cable operators (DA 26-1377)\" : ($(internal:custom_waves_block_index) == 4 ? \"Congress passes S. 6088 extending AI chip export controls to remote cloud access and network\u2026\" : \"Listener & Community + Sign-off\")))))"
                     },
                     "delay": 30
                   },
@@ -1210,7 +1210,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_chyron",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\\nAmazon (About Amazon) \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\\nAmazon (About Amazon)\" : ($(internal:custom_waves_block_index) == 3 ? \"Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\\nFive Nines\" : ($(internal:custom_waves_block_index) == 4 ? \"NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\\nNetwork World \u00b7 CONFIRM BEFORE AIR\" : \"AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\\nWaves with Wireless Nerd (latest episode)\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Japan introduces standard power 6 GHz Wi-Fi with AFC, expanding Wi-Fi spectrum to 800 MHz\\nWi-Fi NOW\" : ($(internal:custom_waves_block_index) == 2 ? \"Dean Bubley: US 7 GHz spectrum auction needs a 'use it or share it' rule for Wi-Fi and private\u2026\\nLight Reading\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC seeks comment on 72-hour security incident reporting for submarine cable operators (DA 26-1377)\\nSubTel Forum\" : ($(internal:custom_waves_block_index) == 4 ? \"Congress passes S. 6088 extending AI chip export controls to remote cloud access and network\u2026\\nConverge Digest \u00b7 CONFIRM BEFORE AIR\" : \"Listener & Community + Sign-off\\nAI0013 feed status (Hidalgo County Wi-Fi OpEx lesson), Merry Christmas sign-off.\")))))"
                     },
                     "delay": 30
                   },
@@ -1340,7 +1340,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_title",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open\" : ($(internal:custom_waves_block_index) == 1 ? \"Lead story\" : ($(internal:custom_waves_block_index) == 2 ? \"Wireless & Wi-Fi\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking tech\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall tech\" : \"Community & close\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open\" : ($(internal:custom_waves_block_index) == 1 ? \"Lead story: Japan opens 800 MHz for 4W AFC 6 GHz Wi-Fi\" : ($(internal:custom_waves_block_index) == 2 ? \"Wireless & Wi-Fi block\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking Tech block\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall Tech block\" : \"Listener & Community + Sign-off\")))))"
                     },
                     "delay": 30
                   },
@@ -1350,7 +1350,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_headline",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\" : ($(internal:custom_waves_block_index) == 2 ? \"Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\" : ($(internal:custom_waves_block_index) == 3 ? \"Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\" : ($(internal:custom_waves_block_index) == 4 ? \"NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\" : \"AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\" : ($(internal:custom_waves_block_index) == 1 ? \"Japan introduces standard power 6 GHz Wi-Fi with AFC, expanding Wi-Fi spectrum to 800 MHz\" : ($(internal:custom_waves_block_index) == 2 ? \"Dean Bubley: US 7 GHz spectrum auction needs a 'use it or share it' rule for Wi-Fi and private\u2026\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC seeks comment on 72-hour security incident reporting for submarine cable operators (DA 26-1377)\" : ($(internal:custom_waves_block_index) == 4 ? \"Congress passes S. 6088 extending AI chip export controls to remote cloud access and network\u2026\" : \"Listener & Community + Sign-off\")))))"
                     },
                     "delay": 30
                   },
@@ -1360,7 +1360,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_chyron",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business\\nAmazon (About Amazon) \u00b7 CONFIRM BEFORE AIR\" : ($(internal:custom_waves_block_index) == 2 ? \"Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo\u2026\\nAmazon (About Amazon)\" : ($(internal:custom_waves_block_index) == 3 ? \"Attackers exploit Juniper Networks Session Smart Conductor command injection flaw\\nFive Nines\" : ($(internal:custom_waves_block_index) == 4 ? \"NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs\\nNetwork World \u00b7 CONFIRM BEFORE AIR\" : \"AI0013: Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail\\nWaves with Wireless Nerd (latest episode)\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"What's new? What's now? What's next?\\nThe Wireless Podcast\" : ($(internal:custom_waves_block_index) == 1 ? \"Japan introduces standard power 6 GHz Wi-Fi with AFC, expanding Wi-Fi spectrum to 800 MHz\\nWi-Fi NOW\" : ($(internal:custom_waves_block_index) == 2 ? \"Dean Bubley: US 7 GHz spectrum auction needs a 'use it or share it' rule for Wi-Fi and private\u2026\\nLight Reading\" : ($(internal:custom_waves_block_index) == 3 ? \"FCC seeks comment on 72-hour security incident reporting for submarine cable operators (DA 26-1377)\\nSubTel Forum\" : ($(internal:custom_waves_block_index) == 4 ? \"Congress passes S. 6088 extending AI chip export controls to remote cloud access and network\u2026\\nConverge Digest \u00b7 CONFIRM BEFORE AIR\" : \"Listener & Community + Sign-off\\nAI0013 feed status (Hidalgo County Wi-Fi OpEx lesson), Merry Christmas sign-off.\")))))"
                     },
                     "delay": 30
                   },
