@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Friday, December 25th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Border wall closes in on Salineño Wildlife Preserve, plus Pharr Connect opens downtown fiber showroom. On the National Desk, U.S. & China extend trade truce 6 months. In Trending, Don't lose the remote: 8 NFL and NBA games are serving up. It's 37 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Saturday, December 26th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with Rep. Casar questions SpaceX $24B Starbase data center permits, plus TPWD staff back selling ~1,300-acre Boca Chica park to SpaceX. On the National Desk, Holiday winter storms disrupt travel, knock out power to 150K+. In Trending, HBO's new Harry Potter series just dropped on Christmas and 'Snape' is. It's 52 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1573,7 +1573,7 @@
     "banner": "2 from the week",
     "script": "Here's our week at the Lentz house: hip hop class on Tuesday and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 19–25, 2026",
+    "window": "Dec 20–26, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
@@ -1593,10 +1593,10 @@
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "template": "daily",
     "confirm": [],
-    "builtFrom": "DITM-briefing-2026-12-25",
+    "builtFrom": "DITM-briefing-2026-12-26",
     "sample": false
   }
 }

@@ -102,3 +102,8 @@ Format: date · name or handle · channel · topic · status
 
 ## 2026-12-23
 - Checked read-only (last 2 days): drew@drewlentz.com (incl. to:ditm@drewlentz.com — only Restream payment issue email, Buzzsprout Weekly, and Instagram follow suggestions; skipped) and drew@politiquera.com. Fast Company Daily Dec. 23 issue found in drew@drewlentz.com. No new listener call-in requests or topic submissions. Nothing replied to.
+
+
+## 2026-12-26
+- Checked read-only (last 24–48h): drew@drewlentz.com (incl. to:ditm@drewlentz.com) and drew@politiquera.com. No new listener call-in requests or topic submissions (Dec 24 monguwashacked Instagram DM already logged; only Instagram post/story recaps skipped). Nothing replied to.
+
