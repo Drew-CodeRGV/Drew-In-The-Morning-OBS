@@ -1,164 +1,161 @@
-Waves: Daily tech briefing, Friday, December 25, 2026
-=====================================================
+Waves: Daily tech briefing, Saturday, December 26, 2026
+=======================================================
 Dashboard: https://ros.drewinthemorning.com/waves/
 
 LEAD WITH THIS
-* Japan introduces standard power 6 GHz Wi-Fi with AFC, expanding Wi-Fi spectrum to 800 MHz
-  Wi-Fi NOW · 2026-12-19 · energy 5
-  https://wifinowglobal.com/news-blog/big-win-for-wi-fi-as-japan-introduces-standard-power-6-ghz-wi-fi-with-afc-and-expands-available-spectrum-to-800-mhz/
-  Hook: Japan opens 800 MHz for 4-watt AFC standard power 6 GHz Wi-Fi by Q2 2027—a 20x power jump and 60% more spectrum.
-  TL;DR: Japan's regulator MIC published its final spectrum action plan on December 14 introducing 36 dBm (4W EIRP) standard power 6 GHz Wi-Fi controlled by Automated Frequency Coordination (AFC) across 5925–6425 MHz and a newly opened 300 MHz block at 6570–6870 MHz—bringing total 6 GHz Wi-Fi spectrum to 800 MHz by early Q2 2027.
-  Take: Merry Christmas to the 6 GHz Wi-Fi crowd. While the US debates 7 GHz cellular auctions and Europe drags its feet on upper 6 GHz, Japan just added 300 MHz and greenlit 4-watt AFC standard power indoors and out. Yes, 6570–6870 MHz is 20 MHz short of a 320 MHz channel, but for outdoor campuses, factories like Kirin Beer's Sendai trial, and enterprise Wi-Fi 7, 800 MHz with AFC is a massive global proof point.
+* Safety first: Wi-Fi HaLow warns road workers of stray vehicles on New York State toll roads
+  Wi-Fi NOW · 2026-12-26 · energy 5
+  https://wifinowglobal.com/news-blog/safety-first-wi-fi-halow-helps-warn-road-workers-of-stray-vehicles-on-new-york-state-toll-roads/
+  Hook: NY Thruway trucks run local Wi-Fi HaLow networks to warn road crews when stray vehicles breach work zones.
+  TL;DR: ClearObject and the New York State Thruway Authority (NYSTA) are piloting ClearWorkZone across ten highway maintenance trucks in the Albany Division, using sub-1 GHz Wi-Fi HaLow to link truck-mounted AI vision cameras directly to wearable vest clips on road crews.
+  Take: This is the exact textbook use case Wi-Fi HaLow was born for: sub-1 GHz range that regular 2.4/5 GHz Wi-Fi can't hold down a highway work zone, zero reliance on spotty rural cell towers, and low-power wearables crews actually clip to their vests. Bonus engineering lesson: they moved the wearable off the helmet onto a vest clip after listening to the road crews.
 
 WIRELESS & WI-FI
-* Japan introduces standard power 6 GHz Wi-Fi with AFC, expanding Wi-Fi spectrum to 800 MHz
-  Wi-Fi NOW · 2026-12-19 · energy 5
-  https://wifinowglobal.com/news-blog/big-win-for-wi-fi-as-japan-introduces-standard-power-6-ghz-wi-fi-with-afc-and-expands-available-spectrum-to-800-mhz/
-  Hook: Japan opens 800 MHz for 4-watt AFC standard power 6 GHz Wi-Fi by Q2 2027—a 20x power jump and 60% more spectrum.
-  TL;DR: Japan's regulator MIC published its final spectrum action plan on December 14 introducing 36 dBm (4W EIRP) standard power 6 GHz Wi-Fi controlled by Automated Frequency Coordination (AFC) across 5925–6425 MHz and a newly opened 300 MHz block at 6570–6870 MHz—bringing total 6 GHz Wi-Fi spectrum to 800 MHz by early Q2 2027.
-  Take: Merry Christmas to the 6 GHz Wi-Fi crowd. While the US debates 7 GHz cellular auctions and Europe drags its feet on upper 6 GHz, Japan just added 300 MHz and greenlit 4-watt AFC standard power indoors and out. Yes, 6570–6870 MHz is 20 MHz short of a 320 MHz channel, but for outdoor campuses, factories like Kirin Beer's Sendai trial, and enterprise Wi-Fi 7, 800 MHz with AFC is a massive global proof point.
-* How Wi-Fi CERTIFIED EasyMesh coordinates whole-home Wi-Fi across multi-vendor gear
-  Wi-Fi NOW · 2026-12-25 · energy 4
-  https://wifinowglobal.com/resources/the-intelligent-gateway-part-six-how-easymesh-coordinates-whole-home-wi-fi/
-  Hook: Why full Wi-Fi bars upstairs still freeze your video call—and how EasyMesh exposes weak mesh backhaul to ISPs.
-  TL;DR: Part Six of Wi-Fi NOW's Intelligent Gateway series breaks down how the Wi-Fi Alliance's EasyMesh (built on IEEE 1905.1) uses a single controller on the residential gateway and agents on extenders so ISPs can see both the client link and the mesh backhaul hop—eliminating the blind spot where a laptop shows full bars while its upstairs node is starving.
-  Take: Full disclosure: I spent years on the eero team until May 2026, so I have lived and breathed whole-home mesh telemetry. Every ISP support rep knows the 'full bars, frozen Zoom call' ticket caused by a weak backhaul hop. EasyMesh gives operators a multi-vendor controller plane to actually see and steer that backhaul instead of telling subscribers to open a third-party extender app.
-* Silicon for Embedded Wireless Part 2: Architecting radios for sensors, appliances, and cameras
-  Wi-Fi NOW · 2026-12-25 · energy 3
-  https://wifinowglobal.com/resources/silicon-for-embedded-wireless-part-2-embedded-wireless-architectures/
-  Hook: Sleeping sensors, connected appliances, and edge cameras: why embedded wireless silicon lives by different rules.
-  TL;DR: Wi-Fi NOW examines the three core hardware architectures for embedded wireless products—from sleeping occupancy sensors to always-on appliances and edge-analytics security cameras—focusing on where designers place the application, networking stack, and radio, and trading off chip-down vs. module designs around power, board space, and service life.
-  Take: Wireless engineers love debating 320 MHz Wi-Fi 7 throughput, but billions of real-world endpoints are tiny embedded MCUs that just need to wake up, send 200 bytes, and go back to sleep for two years. Deciding whether to isolate the radio on a companion chip or integrate it on a single SoC makes or breaks appliance reliability when the Wi-Fi drops.
-* FCC imposes $867,000 fine against Lumen Technologies over 911 outage notification failures
-  FCC · 2026-12-23 · energy 4
-  https://www.fcc.gov/document/fcc-imposes-over-800000-fine-against-lumen-technologies
-  Hook: FCC hits Lumen Technologies with an $867,000 forfeiture for failing to transmit 911 calls and notify PSAPs on time.
-  TL;DR: In Forfeiture Order FCC-26-96 (adopted Dec 22, released Dec 23), the FCC fined Lumen Technologies $867,000 for willful and repeated failure to transmit all 911 calls and provide timely notifications to Public Safety Answering Points (PSAPs) during two 911 outages.
-  Take: Carrier networks fail sometimes—hardware breaks, fibers get cut by backhoes—but failing to notify 911 call centers quickly is an operational sin the FCC has zero patience for. $867K won't break Lumen's balance sheet, yet it's a sharp reminder heading into 2027 that outage telemetry and automated PSAP alerting are compliance requirements, not nice-to-haves.
-  CONFIRM BEFORE AIR: CONFIRM BEFORE AIR: FCC summary page confirms the $867,000 forfeiture (FCC-26-96) for two 911 outages and PSAP notice failures; verify specific 2022 state details from the full PDF attachment before citing on air.
-* EU sanctions Russian LEO satellite operator Bureau 1440, developer of Starlink rival Rassvet
-  Mediasat · 2026-12-19 · energy 4
-  https://mediasat.info/en/2026/12/19/eu-sanctions-bureau-1440-developer-of-russias-starlink-rival/
-  Hook: EU's 22nd sanctions package targets Bureau 1440, the developer behind Russia's Rassvet LEO rival to Starlink.
-  TL;DR: As part of its 22nd sanctions package adopted December 17 (adding 163 listings and extending economic sanctions through December 2029), the European Union sanctioned Bureau 1440, the Russian company developing the Rassvet LEO broadband constellation meant to rival SpaceX's Starlink, citing its role in enabling military communications.
-  Take: LEO satellite broadband is now squarely treated as dual-use military infrastructure by every major bloc. Between SpaceX detailing its Starlink restrictions in Ukraine earlier this week and the EU sanctioning Bureau 1440's Rassvet constellation, the geopolitical race for sovereign non-terrestrial networks is only accelerating in 2027.
-* Maroc Telecom to merge Moov Africa and Celtiis in Benin, creating 11M-subscriber leader
-  DatacenterDynamics · 2026-12-24 · energy 3
-  https://www.datacenterdynamics.com/en/news/maroc-telecom-to-merge-moov-africa-and-celtiis-in-benin/
-  Hook: Maroc Telecom merges Moov Africa and state-owned Celtiis in Benin to form an 11M-subscriber 5G and fiber leader.
-  TL;DR: Maroc Telecom Group reached a deal with Benin's government (announced Dec 22) to acquire state-owned SBIN and merge its Celtiis brand (6M+ mobile subscribers) with Moov Africa Benin (5M+ subscribers, which launched 5G earlier in 2026). Maroc Telecom will hold a 61% stake in the combined 11M-subscriber operator, overtaking MTN as Benin's largest telco pending regulatory approval.
-  Take: Consolidation is alive and well across African mobile markets. Combining Moov's fresh 5G footprint with SBIN's fixed-line and fiber infrastructure gives Maroc Telecom instant scale—and shows how mobile carriers everywhere are chasing converged fixed-wireless and fiber footprints to compete.
-* Kioxia wins JAXA funding to test cosmic-radiation-tolerant SSD firmware in low Earth orbit
-  DatacenterDynamics · 2026-12-24 · energy 4
-  https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/
-  Hook: Before orbital data centers scale, NAND has to survive cosmic rays: Kioxia wins JAXA funding for LEO SSD firmware.
-  TL;DR: Japanese memory maker Kioxia received funding from the Japan Aerospace Exploration Agency (JAXA) to develop and test radiation-tolerant SSD firmware in low Earth orbit, mitigating cosmic-ray soft errors and temperature swings with 'self-recovery' routines that restore degraded flash cells.
-  Take: Yesterday we talked about SpaceX's 'Starmind' orbital data center ambitions—today Kioxia reminds us why putting commercial compute and storage in LEO is harder than slapping a server in a fairing. Cosmic radiation flips bits and cooks NAND flash; self-healing firmware is the unglamorous plumbing orbital networking actually needs.
-* Hyperscaler supply-chain bottlenecks and M&A reshape RF and network test & measurement for 2027
-  RCR Wireless News · 2026-12-24 · energy 3
-  https://rcrwireless.com/20261224/test-and-measurement/tm-markets-fourth-quarter-part-2
-  Hook: Keysight says 20 AI hyperscalers are co-planning test capacity as supply-chain lead times tighten for 2027.
-  TL;DR: In Part 2 of its Q4 test-and-measurement wrap-up, RCR Wireless notes that roughly 20 major AI hyperscaler customers are 'erring on the side of over-communication' with vendors like Keysight so test suppliers can capacity-plan around long data-center commissioning lead times, alongside active T&M M&A heading into 2027.
-  Take: You can't ship 1.6T optical links or next-gen RF silicon if you're stuck waiting on test benches. When Keysight's CFO says a concentrated pool of 20 hyperscalers is basically co-planning factory capacity with T&M vendors, you know the physical-layer bottleneck is real.
-* Holiday wireless history: How Marconi's three faint Morse clicks challenged transatlantic cables
-  Broadband Breakfast · 2026-12-25 · energy 3
-  https://broadbandbreakfast.com/marconi-claims-the-first-wireless-signal-across-the-atlantic/
-  Hook: 125 years ago, three faint Morse clicks from Cornwall to Newfoundland broke the transatlantic cable monopoly.
-  TL;DR: Broadband Breakfast's Christmas Day '12 Days of Broadband History' installment revisits December 12, 1901, when 27-year-old Guglielmo Marconi and assistant George Kemp listened on Signal Hill in Newfoundland for three faint Morse-code dots ('S') transmitted 2,100 miles from Poldhu, Cornwall—kicking off the wireless era against the subsea telegraph monopoly.
-  Take: As an amateur radio operator, I love a good Christmas Day RF throwback. 125 years later we're still juggling the exact same tension between undersea cables (see today's FCC 72-hour subsea reporting story) and wireless over the horizon—just at multi-gigabit speeds instead of three dots in Morse code.
+* Safety first: Wi-Fi HaLow warns road workers of stray vehicles on New York State toll roads
+  Wi-Fi NOW · 2026-12-26 · energy 5
+  https://wifinowglobal.com/news-blog/safety-first-wi-fi-halow-helps-warn-road-workers-of-stray-vehicles-on-new-york-state-toll-roads/
+  Hook: NY Thruway trucks run local Wi-Fi HaLow networks to warn road crews when stray vehicles breach work zones.
+  TL;DR: ClearObject and the New York State Thruway Authority (NYSTA) are piloting ClearWorkZone across ten highway maintenance trucks in the Albany Division, using sub-1 GHz Wi-Fi HaLow to link truck-mounted AI vision cameras directly to wearable vest clips on road crews.
+  Take: This is the exact textbook use case Wi-Fi HaLow was born for: sub-1 GHz range that regular 2.4/5 GHz Wi-Fi can't hold down a highway work zone, zero reliance on spotty rural cell towers, and low-power wearables crews actually clip to their vests. Bonus engineering lesson: they moved the wearable off the helmet onto a vest clip after listening to the road crews.
+* Wireless Connectivity for Physical AI Part One: What happens when a warehouse robot loses Wi-Fi?
+  Wi-Fi NOW · 2026-12-26 · energy 4
+  https://wifinowglobal.com/resources/wireless-connectivity-for-physical-ai-part-one-what-happens-when-a-warehouse-robot-loses-wi-fi/
+  Hook: Onboard AI steers warehouse robots, but losing Wi-Fi at an aisle turn still blinds the fleet manager.
+  TL;DR: Wi-Fi NOW kicks off a technical series examining why autonomous mobile robots and warehouse humanoids still need deterministic wireless even with onboard vision and navigation models.
+  Take: Every RF engineer who has ever surveyed a high-bay warehouse packed with metal racking and water-heavy pallets just nodded knowingly. Onboard AI keeps the robot from hitting a forklift, sure—but fleet orchestration still lives and dies on roaming handoffs, and Wi-Fi 8's Ultra High Reliability pitch is aimed squarely at this aisle-turn gap.
+* USI outlines Wi-Fi 8 system-in-package module roadmap ahead of Q1 2027 launch
+  US Tech Online · 2026-12-26 · energy 4
+  https://www.us-tech.com/RelId/2867362/pagenum/2/ISvars/default/USI_Outlines_Wi_Fi_8_Module_Roadmap.htm
+  Hook: USI targets Q1 2027 for compact Wi-Fi 8 SiP modules built for AI laptops, smart glasses, and robotics.
+  TL;DR: Module maker USI announced a Wi-Fi 8 system-in-package (SiP) roadmap targeting a Q1 2027 product launch for space- and battery-constrained devices including AI laptops, smart glasses, smart rings, earbuds, and robotics.
+  Take: When module and SiP houses start locking in Q1 2027 Wi-Fi 8 launch dates for smart glasses and rings, you know the silicon pipeline is moving from standards slides to actual board space. Notice the headline pitch isn't peak gigabits—it's coordinated multi-AP reliability and thermal budgets.
+* India's DoT notifies TEC 21151:2026 provisional standard for Wi-Fi-style gear in licensed 26 GHz mmWave
+  MobileTelco · 2026-12-25 · energy 4
+  https://mobiletelco.in/telecom/tec-mmwave-wifi-standard-26ghz/
+  Hook: India notifies a provisional standard for Wi-Fi-style APs in licensed 26 GHz mmWave, opening a cheaper FWA path.
+  TL;DR: India's Department of Telecommunications published gazette notification S.O. 6898(E) designating TEC 21151:2026, a provisional test guide for access points and client stations running Wi-Fi-style technology in licensed 26 GHz and 28 GHz (n257/n258) mmWave bands.
+  Take: Indian carriers spent roughly Rs 15,000 crore on 26 GHz 5G spectrum that mostly sat idle because citywide mmWave mobile is brutal economics. Opening a certification lane for Wi-Fi-style APs and CPE in licensed 26 GHz is a fascinating regulatory twist for fixed wireless economics.
+* SoftBank signs SpaceX deal to bring Starlink Mobile V2 direct-to-cell service to Japan
+  Starlink News Desk · 2026-12-25 · energy 4
+  https://starlink-news.com/2026/12/25/softbank-signs-spacex-deal-for-starlink-mobile-v2-in-japan/
+  Hook: SoftBank inks a SpaceX deal for Starlink Mobile V2 in Japan, touting 20x Gen-1 direct-to-cell throughput.
+  TL;DR: Japanese mobile operator SoftBank signed a December 24 agreement with SpaceX to commercially offer Starlink Mobile V2 satellite-to-smartphone service in Japan as soon as it becomes available, starting with high-speed data and adding voice calls sequentially.
+  Take: 20x throughput over Gen-1 direct-to-cell is the number every mobile core and RAN planner is circling for 2027. Japan's rugged terrain and disaster-resilience requirements make SoftBank a natural showcase for Starlink Mobile V2.
+* SpaceX wins U.S. patent 12,840,793 for laser inter-satellite handoff of Starlink Mobile phone traffic
+  TeslaNorth · 2026-12-25 · energy 4
+  https://teslanorth.com/2026/12/25/spacex-wins-starlink-mobile-patent/
+  Hook: SpaceX patents laser inter-satellite traffic offloading so busy Starlink Mobile birds can pass phone load to neighbors.
+  TL;DR: SpaceX was granted U.S. patent 12,840,793 on December 22 (filed May 2024) covering a method to offload direct-to-cell phone traffic from a congested Starlink satellite across an optical laser link to a neighboring satellite with spare downlink capacity to a ground gateway. The technique is designed to let Starlink Mobile serve more phones simultaneously in dense or disaster-hit coverage areas.
+  Take: Think of this as orbital load balancing over free-space optics. Direct-to-cell capacity isn't just about the handset-to-satellite RF link—it's also gateway bottlenecking, and laser-relaying overflow traffic to an adjacent bird is classic network engineering moved 550 km up.
+* Vodafone trials physical AI passive antennas in Athens to autonomously reshape 4G and 5G coverage
+  DatacenterDynamics · 2026-12-23 · energy 4
+  https://www.datacenterdynamics.com/en/news/vodafone-leverages-physical-ai-for-4g-and-5g-antenna-trials-in-athens-greece/
+  Hook: Vodafone's 4-month Athens trial used remotely reshaped passive antennas to steer 4G/5G coverage without tower climbs.
+  TL;DR: Vodafone completed a four-month trial on a mobile site along Vasilissis Sofias Avenue in Athens using next-generation passive antennas controlled by physical AI to both rotate and reshape 4G and 5G coverage footprints remotely.
+  Take: Anyone who has waited six weeks for a tower crew, landlord sign-off, and weather window just to tweak azimuth and downtilt gets why Vodafone is excited. Remote mechanical beam-shaping on passive antennas is way more practical than the 'physical AI' buzzword makes it sound.
+* 2026 in Review: How SpaceX pivoted from wireless carrier partner to direct competitor
+  Fierce Network · 2026-12-23 · energy 3
+  https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other
+  Hook: Fierce Network recaps how SpaceX started 2026 courting carriers at MWC and ended it eyeing their subscribers.
+  TL;DR: Fierce Network traces SpaceX's dramatic 2026 strategic arc in mobile wireless: courting MNOs on stage at MWC Barcelona to partner on Starlink Mobile V2 for dead-zone fill-in, then signaling far broader ambitions directly in its June SEC S-1 IPO filing. The recap underscores how satellite direct-to-cell went from a niche roaming add-on to the biggest competitive wildcard for terrestrial carriers.
+  Take: Read this right next to the SoftBank V2 deal and SpaceX's handoff patent. Carriers spent 2026 trying to decide if SpaceX is their favorite wholesale roaming partner or the biggest threat to their ARPU since Wi-Fi calling—and the answer might be 'both.'
+* Esther Dyson and Christopher Yoo argue Starlink—not Sputnik—belongs in 'The 12 Days of Broadband History'
+  Broadband Breakfast · 2026-12-23 · energy 3
+  https://broadbandbreakfast.com/starlink-modems-and-governance-esther-dyson-and-christopher-yoo-on-the-12-days-of-broadband-history/
+  Hook: Esther Dyson and Christopher Yoo say Starlink—not Sputnik—deserves a spot among broadband's 12 historic milestones.
+  TL;DR: On Broadband Breakfast Live Online, founding ICANN chair Esther Dyson and University of Pennsylvania professor Christopher Yoo debated the 12 milestones that shaped modern communications, both arguing that SpaceX's Starlink satellite broadband network should replace the 1957 Sputnik launch on the list.
+  Take: Great holiday-week listener debate fodder for Waves: if you had to pick one wireless milestone of the last decade that permanently changed the map of connectivity, is it LEO constellations like Starlink, 6 GHz unlicensed Wi-Fi, or smartphone-era cellular?
 
 NETWORKING TECH
-* FCC seeks comment on 72-hour security incident reporting for submarine cable operators (DA 26-1377)
-  SubTel Forum · 2026-12-24 · energy 5
-  https://subtelforum.com/fcc-submarine-cable-incident-reporting-consultation/
-  Hook: FCC DA 26-1377 opens comment on 72-hour incident reporting for subsea cable cuts and landing-station breaches.
-  TL;DR: In Public Notice DA 26-1377 (released Dec 22), the FCC's Public Safety and Homeland Security Bureau opened comment on implementing a 72-hour incident-reporting rule—plus a detailed 15-day follow-up—for submarine cable applicants and licensees seeking presumptive exemption from Executive Branch review.
-  Take: Undersea cables carry almost all intercontinental internet traffic, and landing stations have become prime geopolitical soft targets. A 72-hour reporting clock with a 15-day post-mortem forces subsea operators to treat physical and cyber intrusions with the same urgency as core carrier outages.
-* Eclypsium InfraTrust flags 141 vendor advisories and AI-agent attacks on Cisco, Fortinet, F5, and Palo Alto gear
-  BleepingComputer · 2026-12-23 · energy 5
-  https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/
-  Hook: 141 infra advisories in 25 days: AI agents exploit pre-auth flaws in Cisco, Fortinet, F5, and Palo Alto gear.
-  TL;DR: Eclypsium's December InfraTrust report tracked 141 security advisories across 18 infrastructure vendors (4,499 distinct flaws, 49 critical, 92 remotely exploitable without auth) between Nov 20 and Dec 15, warning of active attacks against Fortinet, F5, Cisco, and Palo Alto Networks appliances.
-  Take: Network edge boxes have been attackers' favorite front door all year, and now autonomous AI agents are scanning and chaining pre-auth CVEs faster than patch windows can close. Even worse, 16 advisories hit bundled third-party software like the Linux kernel—leaving admins waiting on appliance vendors to ship upstream fixes.
-* Amazon backs feasibility work for 960 MW of X-energy SMR nuclear power at Beaver Valley
-  Broadband Breakfast · 2026-12-23 · energy 4
-  https://broadbandbreakfast.com/amazon-backs-feasibility-work-for-960-megawatt-nuclear-expansion-at-beaver-valley/
-  Hook: Amazon funds feasibility for 12 X-energy SMRs (960 MW) at Pennsylvania's Beaver Valley plant to feed the PJM grid.
-  TL;DR: Amazon agreed to fund feasibility and early development work with Vistra and X-energy for a proposed 960-megawatt nuclear expansion at Vistra's Beaver Valley plant in Shippingport, Pennsylvania—placing 12 X-energy Xe-100 small modular reactors onto the PJM regional grid, separate from an existing 20-year nuclear agreement.
-  Take: Right after PJM's 16.3 GW capacity shortfall made headlines yesterday, Amazon is putting real development money behind 12 SMRs directly inside PJM territory. Hyperscalers have realized that fiber and GPUs are the easy part—firm baseload megawatts are the actual gating factor.
-* Blackstone closes $5B majority investment in 647 MW AWS data center portfolio across 13 buildings
-  Broadband Breakfast · 2026-12-23 · energy 3
-  https://broadbandbreakfast.com/blackstone-closes-majority-investment-in-5-billion-aws-data-center-portfolio/
-  Hook: Blackstone takes a 75.1% stake in a $5B, 647 MW AWS data center portfolio across 13 buildings in IN and MS.
-  TL;DR: Blackstone Digital Infrastructure Trust closed its acquisition of a 75.1% majority stake in two AWS data center campuses valued at $5 billion, spanning 13 buildings and 647 megawatts of IT capacity in Indiana and Mississippi, with Amazon affiliates retaining 24.9%.
-  Take: Even AWS—which prints cash—is recycling capital through private-equity joint ventures to fund AI-scale footprints in heartland power corridors like Indiana and Mississippi. 647 MW across 13 buildings shows just how capital-intensive modern cloud real estate has become.
-* Hyundai Motor Group expands South Korea's Saemangeum AI data center and solar buildout to $7.4B
-  Converge Digest · 2026-12-23 · energy 3
-  https://convergedigest.com/hyundai-saemangeum-ai-data-center-solar-investment/
-  Hook: Hyundai boosts its South Korea AI data center, GPU-as-a-service, and 200 MW solar buildout to $7.39 billion.
-  TL;DR: Hyundai Motor Group raised its investment in South Korea's Saemangeum development zone from KRW 5.8 trillion to KRW 10 trillion (~$7.39 billion), adding AI data centers, a dedicated GPU-as-a-service 'AI factory' entity, a 200 MW solar farm, and hydrogen/robotics infrastructure for industrial AI.
-  Take: Automakers aren't just buying cloud compute anymore—they're becoming sovereign-scale AI infrastructure operators with their own 200 MW solar plants and GPU-as-a-service spinouts.
-* Thales launches Google Cloud-powered sovereign cloud across three isolated Berlin data centers
+* Google uncovers year-old Anacron backdoor (CVE-2026-159651) in Debian, Ubuntu 26.10, and Kali Linux
+  BleepingComputer · 2026-12-25 · energy 5
+  https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
+  Hook: A year-old backdoor in Anacron (CVE-2026-159651) hit Ubuntu 26.10, Kali, and Debian testing; patch immediately.
+  TL;DR: Google security researchers discovered a backdoor planted a year ago in Debian's Anacron scheduler packages (versions 2.3-46 through 2.3-53), tracked as CVE-2026-159651, allowing local privilege escalation to root.
+  Take: If you run Ubuntu 26.10 jump boxes, monitoring collectors, or Kali lab VMs on your network, patch Anacron today. A year-old planted backdoor slipping into a core cron utility is the kind of quiet supply-chain nightmare that keeps Linux netops awake.
+* QuickFetch supply-chain attack compromises third-party scripts on DigiCert and Barnes & Noble sites
+  BleepingComputer · 2026-12-23 · energy 4
+  https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/
+  Hook: Third-party Clarip script compromise let QuickFetch skim payment cards on DigiCert and Barnes & Noble checkouts.
+  TL;DR: Threat actor QuickFetch compromised third-party scripts hosted by privacy software vendor Clarip on December 21, injecting payment-skimming code that hit checkout pages including certificate authority DigiCert as well as Barnes & Noble.
+  Take: Even a major TLS certificate authority isn't immune when a third-party JavaScript tag on its web checkout gets popped. If your team buys certs on DigiCert's web portal—or runs third-party scripts on your own billing pages—this is a loud reminder about Content Security Policy and SRI.
+* BEAD in 2026: How $42.5B broadband rules shifted and left a $21B leftover pool amid Starlink waivers
+  Fierce Network · 2026-12-23 · energy 4
+  https://www.fierce-network.com/broadband/bead-once-so-promising-close-digital-divide-gets-weird-2026
+  Hook: Fierce Network unpacks BEAD's wild 2026: lower-cost rules, Starlink waiver fights, and a $21B leftover pool.
+  TL;DR: Fierce Network reviews a turbulent year for the $42.5 billion BEAD broadband program under the Trump Administration's 'Benefit of the Bargain' overhaul, which shifted toward lower-cost awards and left an estimated $21 billion pool of unspent funds by March.
+  Take: Fiber builders, WISPs, and state broadband offices all have whiplash from BEAD 2026. Watching how NTIA and states actually deploy—or claw back—that $21 billion leftover pool is going to be one of the biggest U.S. broadband stories of 2027.
+* CoreWeave plans 140 MW AI data center in Ellisville, Mississippi with up to $6.1B spend
   DatacenterDynamics · 2026-12-23 · energy 3
-  https://www.datacenterdynamics.com/en/news/new-sovereign-cloud-launched-by-thales-in-germany/
-  Hook: Thales S3NS brings a Google Cloud-powered sovereign cloud across three isolated Berlin data centers for Q1 2027.
-  TL;DR: Defense giant Thales launched a German sovereign cloud operated by its local S3NS subsidiary using Google Cloud technology across three physically isolated Berlin-region data centers. Early-access testing is underway ahead of general availability in Q1 2027, targeting government and critical-infrastructure workloads shielded from extraterritorial laws.
-  Take: Sovereign cloud is turning into one of the biggest networking architecture patterns in Europe: hyperscaler software stacks running inside physically air-gapped, locally operated facilities so regulators can sign off on data residency.
+  https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/
+  Hook: CoreWeave plans a 140 MW AI data center in Ellisville, Mississippi, committing up to $6.1B along the I-59 corridor.
+  TL;DR: AI cloud provider CoreWeave is planning a 140 MW data center inside the South Industrial Site along I-59 in Ellisville, Mississippi, with projected investment of up to $6.1 billion. Governor Tate Reeves' office said the project is expected to generate 1,100 peak construction roles and 40 permanent full-time jobs, though construction timelines have not been disclosed.
+  Take: Up to $6.1 billion for 140 MW—roughly $43 million per megawatt once you factor in GPU clusters, liquid cooling, and high-speed optical fabric—shows just how capital-dense AI data centers have become, and how fast secondary markets along interstate fiber corridors are winning builds.
+* Humain signs Saudi grid deals for six mobile high-voltage substations ahead of Q1 2027 AI campus
+  DatacenterDynamics · 2026-12-23 · energy 3
+  https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/
+  Hook: Humain contracts six mobile high-voltage substations in Saudi Arabia to power its AI data center campus by Q1 2027.
+  TL;DR: Saudi AI firm Humain signed power-infrastructure contracts with two Saudi Energy subsidiaries—Solutions Valley Company and Saudi Electricity Project Development Company—to supply six high-voltage mobile substations, transmission grid ties, and distribution networks.
+  Take: Rolling in six mobile high-voltage substations so you don't have to wait on permanent utility switchgear is the ultimate 'power is the bottleneck' flex. Expect to see temporary bridge-power deals become standard playbook for hyperscale AI campuses worldwide.
+* Sovereign Green Compute plots up to 1.2 GW solar-and-wind AI data center campus in Western Australia
+  DatacenterDynamics · 2026-12-23 · energy 3
+  https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/
+  Hook: Sovereign Green Compute secures land in Western Australia for an up-to-1.2 GW renewables-backed data center campus.
+  TL;DR: Perth-based Sovereign Green Compute secured a land agreement near Geraldton, Western Australia, for a staged data center campus that could scale up to 1.2 GW. The first 135 MW phase is targeted for completion by 2029, colocated with solar generation and later wind power and battery storage.
+  Take: A 1.2 GW campus colocated with wind, solar, and batteries near Geraldton is another sign that AI compute is chasing stranded renewable megawatts first and pulling long-haul optical fiber to meet it second.
 
 OVERALL TECH
-* Congress passes S. 6088 extending AI chip export controls to remote cloud access and network switches
-  Converge Digest · 2026-12-24 · energy 5
-  https://convergedigest.com/congress-ai-chip-export-controls-cloud-access-network-switches/
-  Hook: S. 6088 passes 331–0: U.S. AI chip export controls extend to remote cloud access, with separate switch rules.
-  TL;DR: Congress passed the Export Controls Modernization Act of 2026 (S. 6088—unanimous consent in the Senate Dec 20, 331–0 in the House Dec 21), requiring U.S. licenses for certain overseas customers to remotely access advanced AI chips even inside U.S.
-  Take: This is a watershed shift for cloud networking: export controls are no longer just about physical boxes crossing borders—they now govern packets and remote API access to GPUs sitting in Virginia or Texas. Pay close attention to how BIS carves out high-speed network switches under the anti-diversion rules.
-  CONFIRM BEFORE AIR: CONFIRM BEFORE AIR: As of Converge Digest's Dec 24 report, President Trump told NBC News he would sign S. 6088, but formal presidential signature had not yet been confirmed.
-* Dutch court orders Meta to halt smart glasses sales over GDPR and bystander privacy risks
-  The Verge · 2026-12-24 · energy 4
-  https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands
-  Hook: Dutch court bans Meta smart glasses sales over GDPR bystander privacy, setting a Jan 18 deadline and €100K/day fines.
-  TL;DR: A Dutch court ordered Meta to stop selling its smart glasses in the Netherlands and stop processing recordings of Dutch residents or using them to train AI models, ruling the devices violate GDPR and lack bystander privacy safeguards. Meta has until January 18 to comply or face fines of €100,000 per day up to €10 million (partner Luxottica is excluded).
-  Take: Always-on wearable cameras are colliding head-first with European privacy law. If a January 18 compliance cliff forces Meta to geofence or redesign bystander indicators in the Netherlands, watch how fast other EU data regulators copy-paste this ruling.
-* MongoDB warns of critical Ops Manager auth bypass (CVE-2026-155101) allowing Global Owner password resets
+* Trump says he will sign China AI chip export-control bill while retaining presidential discretion
+  Broadband Breakfast / AP · 2026-12-25 · energy 4
+  https://broadbandbreakfast.com/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-u-s-computing-chips/
+  Hook: Trump says he'll sign the China AI chip export-control bill while using executive discretion on which chips can ship.
+  TL;DR: President Donald Trump said on December 24 that he will sign sweeping congressional legislation curbing China's access to advanced U.S. computing chips, while emphasizing that he plans to use the presidential discretion written into the bill to decide which chips can be sold. The move follows Congress's passage of S.
+  Take: Follow-up to yesterday's S. 6088 passage: Trump says he's signing it, but immediately signaled he'll lean on the bill's executive discretion. For silicon vendors and hyperscalers, that means compliance teams still have to watch White House licensing guidance week by week.
+* Sam Altman urges creation of a new federal AI safety agency, calling model gains a 'qualitative shift'
+  TechCrunch · 2026-12-23 · energy 4
+  https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+  Hook: Sam Altman calls for a new U.S. federal AI agency, arguing frontier models have crossed a 'qualitative shift.'
+  TL;DR: OpenAI CEO Sam Altman called on the U.S. government in an X post to establish a new federal agency focused on AI safety and public benefit, writing that models are now smarter than people in important ways and represent a 'qualitative shift' requiring federal oversight. The pitch revives the long-running debate over whether frontier AI labs want guardrails—or regulatory moats.
+  Take: Big Tech CEOs asking Washington for a brand-new federal regulator always gets two reactions in the same breath: 'yes, we need real safety standards' and 'wait, who writes the licensing rules so startups can't compete?'
+* Singapore's NHG Health discloses data breach impacting 1.1 million people, with AI tools suspected
   BleepingComputer · 2026-12-24 · energy 4
-  https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/
-  Hook: Critical MongoDB Ops Manager bug (CVE-2026-155101) lets attackers reset Global Owner passwords via case-fold twins.
-  TL;DR: MongoDB disclosed CVE-2026-155101, a critical authentication bypass in on-premises Ops Manager (versions 8.0.0–8.0.28 and 9.0.0–9.0.2) when default self-registration is enabled. Attackers can register a Unicode 'case-fold twin' username and use its reset token to overwrite the Global Owner admin password; fixes are out in 8.0.29 and 9.0.3.
-  Take: Classic holiday-week sysadmin nightmare: a Unicode case-folding bug lets an unauthenticated attacker hijack the Global Owner keys to every self-hosted MongoDB cluster in your org. If your team runs Ops Manager on-prem, patch to 8.0.29 or 9.0.3—or turn off self-registration—before the New Year.
-* Cloud firm Megaspeed to face criminal charges in Singapore linked to Nvidia GPU smuggling
-  DatacenterDynamics · 2026-12-24 · energy 4
-  https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/
-  Hook: Singapore prosecutors set to file Dec 28 criminal charges against cloud firm Megaspeed in Nvidia GPU smuggling probe.
-  TL;DR: According to court documents seen by Reuters, Singapore-based cloud firm Megaspeed—accused of helping supply banned Nvidia GPUs to Chinese companies—is set to face two criminal charges on Monday, December 28 under Singapore's proceeds-of-serious-crimes law, carrying fines up to S$1M (US$770K) or twice the criminal proceeds.
-  Take: Pair this with Congress passing S. 6088: Singapore has become the enforcement frontline for grey-market AI silicon, and prosecutors are moving from customs seizures to criminal indictments against cloud brokers.
-  CONFIRM BEFORE AIR: CONFIRM BEFORE AIR: Report cites court documents seen by Reuters for charges scheduled to be filed Monday, Dec 28; verify filing status before air.
-* KFC Japan warns of third-party analytics breach affecting up to 17.45 million app users
-  BleepingComputer · 2026-12-24 · energy 3
-  https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/
-  Hook: KFC Japan discloses a third-party cloud analytics breach potentially impacting up to 17.45 million mobile app users.
-  TL;DR: KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service on December 18, potentially exposing personal data belonging to users of its mobile app, which has roughly 17.45 million users.
-  Take: Ironically, KFC is a huge Christmas tradition in Japan—making a Dec 24 disclosure of a 17.45M-user app analytics breach especially brutal timing. Another reminder that your SaaS telemetry vendor is part of your attack surface.
+  https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
+  Hook: Singapore's NHG Health discloses a 1.1M-person data breach, with officials warning attackers may have used AI tools.
+  TL;DR: Singapore public healthcare group NHG Health and national health IT agency Synapxe disclosed a breach affecting roughly 1.1 million people, discovered December 22 during a cybersecurity check. Singapore's health minister indicated that the attackers may have used AI tools in the intrusion.
+  Take: Between Eclypsium flagging AI-assisted edge attacks yesterday and Singapore's health minister pointing to possible AI tooling in a 1.1M-patient healthcare breach, defensive teams can't treat AI-accelerated recon as a 2028 problem anymore.
+* Australian federal agencies pause online services over holidays after 70% surge in cyber incidents
+  BleepingComputer · 2026-12-23 · energy 3
+  https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/
+  Hook: Australian agencies take non-essential portals offline for the holidays after ASD reports a 70% surge in incidents.
+  TL;DR: Multiple Australian federal agencies took non-essential internet-facing services offline over the Christmas and New Year break following an Australian Signals Directorate (ASD) advisory urging an 'assume breach' posture. ASD reported 1,089 cyber incident reports between July 1 and December 21—up 70% from 639 in the same period of 2025.
+  Take: Honestly, unplugging non-essential exposed portals while the SOC is on holiday skeleton crew is brutally pragmatic network security. A 70% jump in incident reports tells you why ASD didn't sugarcoat the memo.
+* Tesla delivers its first steering-wheel-free Cybercab to a private customer in Austin
+  TechCrunch · 2026-12-23 · energy 3
+  https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
+  Hook: Tesla delivers its first pedal- and wheel-free Cybercab to a private buyer in Austin amid a federal safety probe.
+  TL;DR: Tesla delivered its first two-seater Cybercab—built without a steering wheel or pedals and relying on vision-only Full Self-Driving—to an external private customer, Austin Tesla Owners Club founder Matt Holm, who posted video of the car driving itself to his house. The milestone arrives while federal regulators continue investigating whether the vehicle meets safety standards.
+  Take: A pedal-less, steering-wheel-less car driving itself to a private owner's driveway in Texas is a genuine sci-fi milestone—and a huge test for federal autonomous-vehicle rulemaking heading into 2027.
 
 LISTENER & COMMUNITY
 * Latest episode: AI0013 — Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail
   Waves with Wireless Nerd (Buzzsprout) · 2026-12-01 · energy 3
   https://www.buzzsprout.com/2274478/episodes/20207968-ai0013-hidalgo-county-s-free-wi-fi-went-dark-and-nobody-budgeted-the-long-tail-telepost-ai.mp3
-  Hook: Newest on the Waves feed: why Hidalgo County's free rural Wi-Fi went dark when nobody budgeted OpEx.
-  TL;DR: Newest episode in the Buzzsprout feed (456 sec): Drew breaks down why Hidalgo County's COVID-funded free rural Wi-Fi network went dark after roughly three years without maintenance—showing the failure wasn't RF or hardware, it was contractual and organizational OpEx neglect long after the ribbon-cutting.
-  Take: Still the newest episode on the feed—and a great Christmas Day reminder while we celebrate Japan's 6 GHz AFC win: spectrum and hardware are only half the battle if nobody budgets the long-tail OpEx. Merry Christmas to the entire Waves crew!
+  Hook: Latest Waves episode: why Hidalgo County's free Wi-Fi went dark when nobody budgeted the operational long tail.
+  TL;DR: Newest episode in the Waves podcast feed (feeds.buzzsprout.com/2274478.rss): Drew unpacks why Hidalgo County's free municipal Wi-Fi network went dark and the recurring trap of funding grant-backed capital builds without budgeting multi-year operations and maintenance.
+  Take: Still the newest episode on the Buzzsprout feed—great companion piece to today's BEAD 2026 recap, because capex grants are only half the story when nobody budgets the long tail.
 
 RUNDOWN
-A. Cold open (1 min): Merry Christmas! Hook from Japan's 800 MHz standard-power 6 GHz AFC Wi-Fi win, plus FCC's 72-hour subsea cable reporting notice and Congress passing S. 6088 on cloud AI chip exports. Then the Waves open: what's new, what's now, what's next.
-B. Lead story: Japan opens 800 MHz for 4W AFC 6 GHz Wi-Fi (5 min): MIC's Dec 14 action plan adds 300 MHz (6570–6870 MHz) and 20x power boost with AFC by Q2 2027—what it means for enterprise/outdoor Wi-Fi 7 and the global 6 GHz fight.
-C. Wireless & Wi-Fi block (12 min): EasyMesh multi-vendor backhaul visibility (with eero disclosure), embedded wireless silicon architectures, FCC's $867K Lumen 911 fine, EU sanctions on Russia's Bureau 1440 LEO rival, Maroc Telecom's Benin 5G/fiber merger, Kioxia's JAXA LEO SSD firmware, RCR T&M hyperscaler lead times, and Marconi's 1901 transatlantic Morse clicks.
-D. Networking Tech block (8 min): FCC DA 26-1377 72-hour submarine cable security reporting, Eclypsium InfraTrust's 141 advisories and AI-agent attacks on Cisco/Fortinet/F5/Palo Alto gear, Amazon's 960 MW Beaver Valley SMR nuclear feasibility deal, Blackstone's $5B AWS DC stake, Hyundai's $7.4B Saemangeum AI DC, and Thales's Berlin sovereign cloud.
-E. Overall Tech block (6 min): Congress passes S. 6088 extending AI chip export controls to remote cloud access & network switches, Dutch court bans Meta smart glasses sales over GDPR, MongoDB Ops Manager CVE-2026-155101 admin reset, Megaspeed Singapore GPU smuggling charges, and KFC Japan's 17.45M app breach.
-F. Listener & Community + Sign-off (2 min): AI0013 feed status (Hidalgo County Wi-Fi OpEx lesson), Merry Christmas sign-off.
+A. Cold open + lead (4 min): Lead with NY Thruway Wi-Fi HaLow road-crew safety pilot—sub-1 GHz local truck networks saving lives without cellular.
+B. Wi-Fi & spectrum (7 min): Physical AI warehouse Wi-Fi gaps, USI Q1 2027 Wi-Fi 8 SiP modules, and India's 26 GHz licensed mmWave Wi-Fi standard.
+C. Satellite & cellular (6 min): SoftBank Starlink Mobile V2 deal, SpaceX laser handoff patent, Vodafone Athens physical AI antennas, and Starlink vs. Sputnik debate.
+D. Networking & infra (5 min): Year-old Anacron Linux backdoor, DigiCert checkout script compromise, BEAD $21B leftover pool, and hyperscale AI power deals.
+E. Overall tech & AI (3 min): Trump on China AI chip bill, Altman's federal AI agency pitch, Singapore 1.1M breach, Australia holiday shutdowns, and Tesla's first private Cybercab.
+F. Analyst watch + wrap (2 min): Dell'Oro / Stefan Pongratz 2026 RAN 10 Takeaways (in Drive doc & email) plus latest Waves episode plug.
 
 GAPS
-- Analyst Watch (72-hour window, Dec 22–25): NOTHING NEW from Dean Bubley (Dec 23 Light Reading 7 GHz column already covered Dec 24; LinkedIn profile loaded showing Dec 13 latest article), Dell'Oro Group (Dec 22 6G RAN release already covered Dec 24; featured SASE item is Aug 11), Gartner wired/wireless LAN, or Adlane Fellah / Maravedis (latest LinkedIn Pulse Nov 24). Analyst section omitted per instructions.
-- Leads (Freddy Dec 24, 8 items): Used 4 (#1 Japan 6 GHz AFC 800 MHz as lead, #5 FCC 72-hour submarine cable reporting via SubTel Forum/FCC DA 26-1377, #7 FCC $867K Lumen 911 fine via FCC-26-96, #8 EU sanctions on Bureau 1440 via Mediasat); Skipped 4 (#2 MediaTek TSR covered Dec 24, #3 FCC Covered List DA-26-1374 covered Dec 24 via The Verge DJI white-label story, #4 FirstNet Authority sunset extension dated Dec 14 outside 7-day window, #6 Law360 State Telecom Roundup paywalled without open source).
-- CONFIRM BEFORE AIR flags: (1) Congress S. 6088 AI chip cloud export bill (presidential signature not yet confirmed as of Dec 24), (2) Megaspeed Singapore criminal charges (scheduled to be filed Monday, Dec 28 per Reuters), (3) FCC $867K Lumen 911 fine (verify 2022 state details from full FCC-26-96 PDF before citing on air).
-- Disclosures: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs WirelessNerd (@wirelessnerd), Wifistand, and SignalRoam. eero tie is disclosed in the EasyMesh whole-home Wi-Fi riff.
+- Analyst Watch (72-hour window, Dec 23–26): NEW from Dell'Oro Group (Stefan Pongratz, Dec 24 LinkedIn post '2026 in Review – 10 Key RAN Takeaways' — waves.py has no custom Analyst section, so the 4 key points and link are included in the Google Drive doc, email, and chat report). NOTHING NEW from Dean Bubley (Disruptive Analysis), Gartner wired/wireless LAN, or Adlane Fellah (Maravedis).
+- LinkedIn direct fetch note: Dell'Oro Group and Gartner company pages loaded HTTP 200; Dean Bubley and Adlane Fellah personal LinkedIn profiles returned HTTP 999.
+- Freddy Dec 25 leads (3 total): used 1 (#2 Broadband Breakfast Starlink vs. Sputnik); skipped 2 (#1 BEAD 535,000 locations dated Dec 17 outside 7-day window and paywalled after lede; #3 Bell 1876 telephone patent holiday history feature).
+- CONFIRM BEFORE AIR flags: None — every included story was opened in full from a dated, non-paywalled source.
 
-Links checked 2026-12-25: 19 ok, 2 bot-blocked, 0 dead, 0 unreachable.
+Links checked 2026-12-26: 18 ok, 3 bot-blocked, 0 dead, 0 unreachable.

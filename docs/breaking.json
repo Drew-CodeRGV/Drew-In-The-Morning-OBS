@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T16:56:44+00:00",
+ "generatedAt": "2026-12-26T15:58:20+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 3,
-  "watch": 8,
-  "stories": 141,
-  "new": 46
+  "alert": 1,
+  "watch": 9,
+  "stories": 105,
+  "new": 93
  },
  "feeds": {
   "ok": 15,
@@ -44,50 +44,160 @@
    "why": "Score 11: 1 outlet 6 + recency 5.2 (23h old)"
   },
   {
-   "id": "7f682204cf8a",
-   "title": "Third suspect in deadly Harlingen shooting arrested in San Antonio",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVQ2d2I5RXpsSjVDdW9xa2NIUVFhZVgyXzU0X1pCTDRXTDVfNnpFYml2MlowQ0tmZDgwVnhpcno2S09XTkxtSmdJdVJWQlpKWm40aEJ6ZkRBRXhWM05uRVpkVEJYb3BfSjQyTFdMZGtxdzY2UWJ4QUJaNHVnUTVhdElwOG54ZXUyNkp1eFdPaUI1V0ViR0Y1Ng?oc=5",
+   "id": "2fd923a2dcef",
+   "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOX2x3a05lbG5uc3FUdnhnb1J1M0hmejhmTlc5UHhsZ0lNNEV2YzB4a2RGejR5VzF5STJpODl6OFV1d09DVEx6V0dTN2JzWmRhSFE2UFhtVGowSWxFQnl1ZFZxdTZWS042cVFkcnhzWHBCb0pmZl8zR2o4Zm1lVmphLUcwRzlGeWdDZFVibXk4Ujk2WVRqZGxhUFlVaXdEMkxhRllWY1BYVHpHbUl2WGNjUVNGUk8yMnp0MGtCRG0zNTVmSnh2R1dEWjQ2NDFtWTFCaDYyYUE5d1FWSGtIUVcyMmpWLW1qVXlIYW9pTlBNWlItLWU0MzVMOGF3aklNVHFzc2Z5ZlU2RlF1RXVCYVp2WnpjNUthVE1xSWxGd0J3?oc=5",
+   "source": "The Globe and Mail",
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOX2x3a05lbG5uc3FUdnhnb1J1M0hmejhmTlc5UHhsZ0lNNEV2YzB4a2RGejR5VzF5STJpODl6OFV1d09DVEx6V0dTN2JzWmRhSFE2UFhtVGowSWxFQnl1ZFZxdTZWS042cVFkcnhzWHBCb0pmZl8zR2o4Zm1lVmphLUcwRzlGeWdDZFVibXk4Ujk2WVRqZGxhUFlVaXdEMkxhRllWY1BYVHpHbUl2WGNjUVNGUk8yMnp0MGtCRG0zNTVmSnh2R1dEWjQ2NDFtWTFCaDYyYUE5d1FWSGtIUVcyMmpWLW1qVXlIYW9pTlBNWlItLWU0MzVMOGF3aklNVHFzc2Z5ZlU2RlF1RXVCYVp2WnpjNUthVE1xSWxGd0J3?oc=5"
+    }
+   ],
+   "published": "2026-12-26T07:49:30+00:00",
+   "firstSeen": "2026-12-26T15:58:20+00:00",
+   "score": 18,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 18: 1 outlet 6 + recency 12.5 (8h old)"
+  },
+  {
+   "id": "33d5ff3e19fc",
+   "title": "Edinburg vet urges pet owners to check for wounds after screwworm found in dog",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHlUZmJBVEFKeThxN3Bwc19SNUw2N2EybTh4Zm43WXdDTlNQZXdTYy0ydXZGZTMyNDdJY0IyNG5qakZZU216UVoxY2U0UkRYY2NSU2MtRUFfa1J3Y3lyN2JjRGlHb2I0aHhRY1BvSzhFLV90S1N6aWYwR2JGN2FVdXptVTA3RjZQSFhVTmQ4RzZRbWM1UF9zTzBBZXpVSmk3OEhqSnpSbXJ1eE0?oc=5",
    "source": "KRGV",
    "sources": [
     {
      "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVQ2d2I5RXpsSjVDdW9xa2NIUVFhZVgyXzU0X1pCTDRXTDVfNnpFYml2MlowQ0tmZDgwVnhpcno2S09XTkxtSmdJdVJWQlpKWm40aEJ6ZkRBRXhWM05uRVpkVEJYb3BfSjQyTFdMZGtxdzY2UWJ4QUJaNHVnUTVhdElwOG54ZXUyNkp1eFdPaUI1V0ViR0Y1Ng?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHlUZmJBVEFKeThxN3Bwc19SNUw2N2EybTh4Zm43WXdDTlNQZXdTYy0ydXZGZTMyNDdJY0IyNG5qakZZU216UVoxY2U0UkRYY2NSU2MtRUFfa1J3Y3lyN2JjRGlHb2I0aHhRY1BvSzhFLV90S1N6aWYwR2JGN2FVdXptVTA3RjZQSFhVTmQ4RzZRbWM1UF9zTzBBZXpVSmk3OEhqSnpSbXJ1eE0?oc=5"
     }
    ],
-   "published": "2026-12-24T21:03:58+00:00",
-   "firstSeen": "2026-12-25T10:09:13+00:00",
-   "score": 12,
+   "published": "2026-12-26T03:40:41+00:00",
+   "firstSeen": "2026-12-26T15:58:20+00:00",
+   "score": 16,
    "label": "Active",
    "uncovered": false,
-   "level": "alert",
+   "level": "watch",
    "matches": [
-    "Harlingen",
-    "shooting"
+    "Edinburg",
+    "screwworm"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 6.3 (20h old)"
+   "why": "Score 16: 1 outlet 6 + recency 9.8 (12h old)"
   },
   {
-   "id": "dadbc3b3ad28",
-   "title": "Fire damages home on Old Brownsville Road in Bartlett",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQREhXZmZ1QTUtaV91MmcwUmxlV2drWVhuNFdYRmh2WXltMk5CWkd3MFdEOFBMenlJTFJJNmItanpzN2dla2FyT21aSEN3dW53UEV3VWNZSVlqVEdyenJ2MHpGR0Y3QWd2T0J3cEFPN0pMMllyMEo3ckhueXYwR1pUSG0ySXRzZl96NUNVQndfU1nSAaQBQVVfeXFMT0JwWGhNTG9Pb0tOUzR1dzJrWFNSR2dUd3lQWDN0SHlzTkduYi1sODFhY0s4Q25tYy05UXFQd2Itam9iaWNRUHl0aVl6V3RzbGNOWERpZEZfelFIVW5wSzllNXpSQzUxekUxNHVydUc5MDh3UHA1MHRscTZuemhzWDJlMVZQZ3dHeDVFdmVZSGZKQUZUTmtkTkVxdjNNeDRoNWlXMzg?oc=5",
-   "source": "Action News 5",
+   "id": "2a523d55691c",
+   "title": "San Benito EDC removes mayor’s board position - NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVC1WVEYxYUU5V2drODA0ZjVoUWFGSThWbmhvb3k1dXJMV2dIVVl1YnE4TGNQNTI2cTNVT3ZkVEstU3Nad1JXNlBWU19uZ1VLOEwwMy02R2V1NXJ1SzBXNlhQRFJDbWowVTZ5YWV6dWhaNUxWUzZJYk5YeHB6U1NsSWQtX3A4al9UUnRRNU8xcWQzYzZieHJmell2ejZmeDNsWEJTa2hsQmU?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
    "sources": [
     {
-     "name": "Action News 5",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQREhXZmZ1QTUtaV91MmcwUmxlV2drWVhuNFdYRmh2WXltMk5CWkd3MFdEOFBMenlJTFJJNmItanpzN2dla2FyT21aSEN3dW53UEV3VWNZSVlqVEdyenJ2MHpGR0Y3QWd2T0J3cEFPN0pMMllyMEo3ckhueXYwR1pUSG0ySXRzZl96NUNVQndfU1nSAaQBQVVfeXFMT0JwWGhNTG9Pb0tOUzR1dzJrWFNSR2dUd3lQWDN0SHlzTkduYi1sODFhY0s4Q25tYy05UXFQd2Itam9iaWNRUHl0aVl6V3RzbGNOWERpZEZfelFIVW5wSzllNXpSQzUxekUxNHVydUc5MDh3UHA1MHRscTZuemhzWDJlMVZQZ3dHeDVFdmVZSGZKQUZUTmtkTkVxdjNNeDRoNWlXMzg?oc=5"
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVC1WVEYxYUU5V2drODA0ZjVoUWFGSThWbmhvb3k1dXJMV2dIVVl1YnE4TGNQNTI2cTNVT3ZkVEstU3Nad1JXNlBWU19uZ1VLOEwwMy02R2V1NXJ1SzBXNlhQRFJDbWowVTZ5YWV6dWhaNUxWUzZJYk5YeHB6U1NsSWQtX3A4al9UUnRRNU8xcWQzYzZieHJmell2ejZmeDNsWEJTa2hsQmU?oc=5"
     }
    ],
-   "published": "2026-12-24T20:17:00+00:00",
-   "firstSeen": "2026-12-25T10:09:13+00:00",
+   "published": "2026-12-25T21:37:53+00:00",
+   "firstSeen": "2026-12-26T15:58:20+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "EDC",
+    "San Benito"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 6.9 (18h old)"
+  },
+  {
+   "id": "6a63003d5dd9",
+   "title": "Volunteers needed to place holiday wreaths at Rio Grande Valley State Veterans Cemetery",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVNVS0tfUkVHT1luUnU4Z3JzeDh5WWlXd25kZmhyT2xHTHhtVGExdllwYmlGVjkzbTEyM1luWHpFNmhITEEybWlXSlFvdDBwSUZxeldhdWdmU1FYWGVrc2lFWnVhR3RTRTJRSnhxVWl0MTBlVGFOajNyWFBpQ0JPSVk0OHpJMkpFcnUyTVo4UlVOMUVBVTdTUmo1dkdjOWVGbkJ1RjJtYms1bFhPeDNuZEtRT3Fpb0E?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVNVS0tfUkVHT1luUnU4Z3JzeDh5WWlXd25kZmhyT2xHTHhtVGExdllwYmlGVjkzbTEyM1luWHpFNmhITEEybWlXSlFvdDBwSUZxeldhdWdmU1FYWGVrc2lFWnVhR3RTRTJRSnhxVWl0MTBlVGFOajNyWFBpQ0JPSVk0OHpJMkpFcnUyTVo4UlVOMUVBVTdTUmo1dkdjOWVGbkJ1RjJtYms1bFhPeDNuZEtRT3Fpb0E?oc=5"
+    }
+   ],
+   "published": "2026-12-25T18:23:37+00:00",
+   "firstSeen": "2026-12-26T15:58:20+00:00",
    "score": 12,
    "label": "Active",
    "uncovered": false,
-   "level": "alert",
+   "level": "watch",
    "matches": [
-    "Brownsville",
-    "fire"
+    "Rio Grande Valley"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 6.1 (21h old)"
+   "why": "Score 12: 1 outlet 6 + recency 5.8 (22h old)"
+  },
+  {
+   "id": "0404752d399e",
+   "title": "SpaceX's $74 Billion AI Bet Is Only Phase One. Musk's Next Phase Is Even Bigger.",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeFFRR1Fma1E2dk5UZC1lMnNEMUQ3dWZ5SHRHRm9XM3E2NDFlR0hGZDBoZXkwaXlSVUlDTFVxUkgtQ2JOeFBWUTBEVmZCWDB6T3JraWtfTUhvWTBNZnRwSVd5SV95TWMyNlFzZTZCbkpXMUhwSkk0ckdKTnlmLThyZlZIYTJ5M3VObXNvRmpQMmlHeE9QYzJIZ19xZlhCZUgzd1lRcEtVUzNJR3VZcTZsRFd4QU4tNG1tLXMxdGMyemtHUDNRMnBGVjZDdjlQcFdDTVF5N1ZXWVB6MEx6WGY1c2liY9IB6AFBVV95cUxPY0R3S3dyYmZnZ21xejMyZGVwY1BNb0pocDR0bkkxcTBWYkppN1VlTl9uQW5lT1BDSllZbVdKanBoVGxkcmdiZmk0azhmaDB5Rk0yYlNpUUNfNTRfWnZqck9fY2xKdHMwaUwxR21IOTd4a00yckM1NWR6bDVKVGRDSzdVeGJFQ3c2dk1XaUVSMlA5MFJLWkhFQkxabmxXMVdFSmFEZU51YzVVVGlJZ2xvUktiaDM2T1NRSzZOTjBWdGV6MzVYTEtVbWFza2RHRjNLanMxUzgyU0hPVDBtZ2JndHR2YlF5X1dq?oc=5",
+   "source": "The Manila Times",
+   "sources": [
+    {
+     "name": "The Manila Times",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeFFRR1Fma1E2dk5UZC1lMnNEMUQ3dWZ5SHRHRm9XM3E2NDFlR0hGZDBoZXkwaXlSVUlDTFVxUkgtQ2JOeFBWUTBEVmZCWDB6T3JraWtfTUhvWTBNZnRwSVd5SV95TWMyNlFzZTZCbkpXMUhwSkk0ckdKTnlmLThyZlZIYTJ5M3VObXNvRmpQMmlHeE9QYzJIZ19xZlhCZUgzd1lRcEtVUzNJR3VZcTZsRFd4QU4tNG1tLXMxdGMyemtHUDNRMnBGVjZDdjlQcFdDTVF5N1ZXWVB6MEx6WGY1c2liY9IB6AFBVV95cUxPY0R3S3dyYmZnZ21xejMyZGVwY1BNb0pocDR0bkkxcTBWYkppN1VlTl9uQW5lT1BDSllZbVdKanBoVGxkcmdiZmk0azhmaDB5Rk0yYlNpUUNfNTRfWnZqck9fY2xKdHMwaUwxR21IOTd4a00yckM1NWR6bDVKVGRDSzdVeGJFQ3c2dk1XaUVSMlA5MFJLWkhFQkxabmxXMVdFSmFEZU51YzVVVGlJZ2xvUktiaDM2T1NRSzZOTjBWdGV6MzVYTEtVbWFza2RHRjNLanMxUzgyU0hPVDBtZ2JndHR2YlF5X1dq?oc=5"
+    }
+   ],
+   "published": "2026-12-25T18:02:52+00:00",
+   "firstSeen": "2026-12-26T15:58:20+00:00",
+   "score": 12,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 12: 1 outlet 6 + recency 5.6 (22h old)"
+  },
+  {
+   "id": "345b43d80ebb",
+   "title": "'We feel concerned:' Community seeks answers after fires damage two Rio Grande Valley Islamic centers",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0VrR3NaNVdudGdmQzkwUXAxVFFFekRRVGtFNzR4V29NbmItVVYyMzk2andROG1kQWZ3MnRfVmx6Yy0zcno2MEVxRnVXSXdrekhROWFta3VTR2E5ZGhpd09jUU1DbWdLQzljeFhQRmtxM1htUDNxdmgzZFBSZXJTbVp5eVAtVlJ1QUZOWGVRekNaUzNEdFdTNTZUNDJ0UTVORHRoQ1Nld2hrM0hNUUJtamZieGdyTDZzNU92QjNuRDBxOXlGYVE?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0VrR3NaNVdudGdmQzkwUXAxVFFFekRRVGtFNzR4V29NbmItVVYyMzk2andROG1kQWZ3MnRfVmx6Yy0zcno2MEVxRnVXSXdrekhROWFta3VTR2E5ZGhpd09jUU1DbWdLQzljeFhQRmtxM1htUDNxdmgzZFBSZXJTbVp5eVAtVlJ1QUZOWGVRekNaUzNEdFdTNTZUNDJ0UTVORHRoQ1Nld2hrM0hNUUJtamZieGdyTDZzNU92QjNuRDBxOXlGYVE?oc=5"
+    }
+   ],
+   "published": "2026-12-25T16:38:54+00:00",
+   "firstSeen": "2026-12-26T15:58:20+00:00",
+   "score": 11,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Rio Grande Valley"
+   ],
+   "why": "Score 11: 1 outlet 6 + recency 5.2 (23h old)"
+  },
+  {
+   "id": "01c74259344e",
+   "title": "SpaceX Technician’s Death: Mother Sues Company",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nZ1lLZ3doVkwxbFoxMHhpbXhXS1JkTkpYYU84cWZYYndadW1aZjRCckRZOGtaMHpjcU5KYVM3S1FFYWFXYTVzOVdCU3VfVi1aNml4MFJvOGROLVVXRnB1TWNjTFd4SXUxNE54cjlhTTM4ejRNLTYzLVE0b09qUQ?oc=5",
+   "source": "RTV English",
+   "sources": [
+    {
+     "name": "RTV English",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nZ1lLZ3doVkwxbFoxMHhpbXhXS1JkTkpYYU84cWZYYndadW1aZjRCckRZOGtaMHpjcU5KYVM3S1FFYWFXYTVzOVdCU3VfVi1aNml4MFJvOGROLVVXRnB1TWNjTFd4SXUxNE54cjlhTTM4ejRNLTYzLVE0b09qUQ?oc=5"
+    }
+   ],
+   "published": "2026-12-25T16:43:46+00:00",
+   "firstSeen": "2026-12-26T15:58:20+00:00",
+   "score": 11,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 11: 1 outlet 6 + recency 5.2 (23h old)"
   },
   {
    "id": "1297d9a88284",
@@ -132,144 +242,6 @@
     "SpaceX"
    ],
    "why": "Score 11: 1 outlet 6 + recency 5.3 (23h old)"
-  },
-  {
-   "id": "d182edac5600",
-   "title": "SpaceX Technician Reported Working About 80 Hours a Week Despite a 48-Hour Medical Limit, His Mother’s Lawsuit Says",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORjRYa2FTYWtfQV9mcUlQeUZqRjlmLVdEN1k2TTFDaHFnTW1saFVXZFdRcEEtLWgzSlRMcUJObGp2NEpZY3A5X250XzhJMmVYS0htS1VMRktjNDdRRGYwX0FHVHlmN3pmNjNtb0t0eGUwOGZFZ3ZuNXJvV05TdVo2d0kwNEJfXzRjV09WTzZsOU5UQWljOTlMMVBkTERmNGp2d0xITnQ4T3g5enpLTmE1MU93U0hZcldfeHVXTFRKWkJfOF9kTFkxMm9wMkFQRDlHWS1GTjc1Y0NLTG9YQUl3VTB2MlZNQWNqanJBbGVNWkYzUTRvNHc?oc=5",
-   "source": "Thought Catalog",
-   "sources": [
-    {
-     "name": "Thought Catalog",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORjRYa2FTYWtfQV9mcUlQeUZqRjlmLVdEN1k2TTFDaHFnTW1saFVXZFdRcEEtLWgzSlRMcUJObGp2NEpZY3A5X250XzhJMmVYS0htS1VMRktjNDdRRGYwX0FHVHlmN3pmNjNtb0t0eGUwOGZFZ3ZuNXJvV05TdVo2d0kwNEJfXzRjV09WTzZsOU5UQWljOTlMMVBkTERmNGp2d0xITnQ4T3g5enpLTmE1MU93U0hZcldfeHVXTFRKWkJfOF9kTFkxMm9wMkFQRDlHWS1GTjc1Y0NLTG9YQUl3VTB2MlZNQWNqanJBbGVNWkYzUTRvNHc?oc=5"
-    }
-   ],
-   "published": "2026-12-25T01:05:07+00:00",
-   "firstSeen": "2026-12-25T10:09:13+00:00",
-   "score": 14,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 14: 1 outlet 6 + recency 8 (16h old)"
-  },
-  {
-   "id": "130c9b3ba0a9",
-   "title": "'We're already in the peak': Flu 'tripledemic' hits the Valley early ahead of Christmas",
-   "url": "https://www.valleycentral.com/news/local-news/were-already-in-the-peak-flu-tripledemic-hits-the-valley-early-ahead-of-christmas/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/were-already-in-the-peak-flu-tripledemic-hits-the-valley-early-ahead-of-christmas/"
-    }
-   ],
-   "published": "2026-12-25T01:16:05+00:00",
-   "firstSeen": "2026-12-25T10:09:13+00:00",
-   "score": 14,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Cameron",
-    "Cameron County",
-    "McAllen",
-    "Rio Grande Valley",
-    "the Valley"
-   ],
-   "why": "Score 14: 1 outlet 6 + recency 8.1 (16h old)"
-  },
-  {
-   "id": "4dc38787a666",
-   "title": "Arizona to host rapid-response sterile fly facility for fight flesh-eating screwworm",
-   "url": "https://www.borderreport.com/regions/arizona-and-new-mexico/arizona/arizona-to-host-rapid-response-sterile-fly-facility-for-fight-flesh-eating-screwworm/",
-   "source": "Border Report",
-   "sources": [
-    {
-     "name": "Border Report",
-     "url": "https://www.borderreport.com/regions/arizona-and-new-mexico/arizona/arizona-to-host-rapid-response-sterile-fly-facility-for-fight-flesh-eating-screwworm/"
-    }
-   ],
-   "published": "2026-12-24T21:42:11+00:00",
-   "firstSeen": "2026-12-25T10:09:13+00:00",
-   "score": 13,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "screwworm"
-   ],
-   "why": "Score 13: 1 outlet 6 + recency 6.6 (19h old)"
-  },
-  {
-   "id": "2223f04c440b",
-   "title": "SpaceX employee died after being denied work accommodations, lawsuit alleges",
-   "url": "https://www.valleycentral.com/spacex/spacex-employee-died-after-being-denied-work-accommodations-lawsuit-alleges/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/spacex/spacex-employee-died-after-being-denied-work-accommodations-lawsuit-alleges/"
-    }
-   ],
-   "published": "2026-12-24T20:12:59+00:00",
-   "firstSeen": "2026-12-25T10:09:13+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Harlingen",
-    "SpaceX"
-   ],
-   "why": "Score 12: 1 outlet 6 + recency 6 (21h old)"
-  },
-  {
-   "id": "f1e4bbcb99e6",
-   "title": "Did SpaceX dodge tougher pollution rules for its Texas data center? - San Antonio Express-News",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb2ZzdDR0R1k4R29wSGh0U0JmaVdZaWEtRktRYnFkYzBGUjFzWGg3MnE4bXBPYlZ3UDVZTXpJUHptX0o1S2JMajBnUG00b190R0RZbE84VWtzR0MtSjVwdWZibEhJaWdDOTdwYTQzUE16TDgxUzNVRG5Wb3J3MU5FYnplV0szUnk2a0tfWFZ1M3JLYlJ4eXVEMDFFbTJUY0N2R3c?oc=5",
-   "source": "San Antonio Express-News",
-   "sources": [
-    {
-     "name": "San Antonio Express-News",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb2ZzdDR0R1k4R29wSGh0U0JmaVdZaWEtRktRYnFkYzBGUjFzWGg3MnE4bXBPYlZ3UDVZTXpJUHptX0o1S2JMajBnUG00b190R0RZbE84VWtzR0MtSjVwdWZibEhJaWdDOTdwYTQzUE16TDgxUzNVRG5Wb3J3MU5FYnplV0szUnk2a0tfWFZ1M3JLYlJ4eXVEMDFFbTJUY0N2R3c?oc=5"
-    }
-   ],
-   "published": "2026-12-24T19:20:52+00:00",
-   "firstSeen": "2026-12-25T10:09:13+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center",
-    "SpaceX"
-   ],
-   "why": "Score 12: 1 outlet 6 + recency 5.7 (22h old)"
-  },
-  {
-   "id": "2204a3b2c1e5",
-   "title": "SpaceX Faces Lawsuit Alleging 80-Hour Weeks Before Technician’s Death",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGVnWElYVTl5WTlOVGRyR1ZRSkNMMFZvOHpKWXpiWlVqT3Q2ZXllMTZfVEt2alZBNFMwN3hUblJKdWp0TjhrQUtBUTRBSUFoamswdEZ4eDRrbWk1TVRmOXEwMEF3aEJKT2J5T1ZmenZGdVR4cjUxYmp3Y2lBcWp2d1N0aHZ4VHZfWUhaZ1N6NmNnVjk0V3FQZ0lwRDNpYmEtSDJ4OXB4UU1TbVBFTUU0VmtrMHlyczJMY3dZVjdtRThaUTM4YWc?oc=5",
-   "source": "ClashReport",
-   "sources": [
-    {
-     "name": "ClashReport",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGVnWElYVTl5WTlOVGRyR1ZRSkNMMFZvOHpKWXpiWlVqT3Q2ZXllMTZfVEt2alZBNFMwN3hUblJKdWp0TjhrQUtBUTRBSUFoamswdEZ4eDRrbWk1TVRmOXEwMEF3aEJKT2J5T1ZmenZGdVR4cjUxYmp3Y2lBcWp2d1N0aHZ4VHZfWUhaZ1N6NmNnVjk0V3FQZ0lwRDNpYmEtSDJ4OXB4UU1TbVBFTUU0VmtrMHlyczJMY3dZVjdtRThaUTM4YWc?oc=5"
-    }
-   ],
-   "published": "2026-12-24T14:18:00+00:00",
-   "firstSeen": "2026-12-25T10:09:13+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 12: 1 outlet 6 + recency 6.4 (20h old)"
   }
  ]
 }
