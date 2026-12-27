@@ -1,18 +1,18 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T16:44:18+00:00",
+ "generatedAt": "2026-12-27T21:03:00+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
   "alert": 0,
-  "watch": 9,
-  "stories": 115,
-  "new": 16
+  "watch": 11,
+  "stories": 112,
+  "new": 27
  },
  "feeds": {
-  "ok": 16,
-  "failed": 6,
+  "ok": 15,
+  "failed": 7,
   "total": 22
  },
  "trends": {
@@ -20,6 +20,50 @@
   "US": 10
  },
  "items": [
+  {
+   "id": "c91964fff3ba",
+   "title": "Texas Parks and Wildlife moves forward with public comment on possible sale of Boca Chica State Park",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVWN2enotc3ZqQmlnVzI3LVJuaGU5VHh3RTU0TVY2Tl9UQ2t1YVF4QlhDWE5MaC0tanBaNG1URHN4WFB0TmM3NzM2NVJrUVgxOFNSQ2p0N2h3elF5OC1xTVZtMzFxUmNrSTM3MDNLSFc5WGFyZ05RSk84Q1luLUJrZEtHei1NYkFwM0IxeGpla1A2S2NVYXhrYTBaa2d0RDVjNlpLcmV3bkdYcmNRazU5YS1MWnNJWENRYXRTdDk1Z01LWWdDRGJfOQ?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVWN2enotc3ZqQmlnVzI3LVJuaGU5VHh3RTU0TVY2Tl9UQ2t1YVF4QlhDWE5MaC0tanBaNG1URHN4WFB0TmM3NzM2NVJrUVgxOFNSQ2p0N2h3elF5OC1xTVZtMzFxUmNrSTM3MDNLSFc5WGFyZ05RSk84Q1luLUJrZEtHei1NYkFwM0IxeGpla1A2S2NVYXhrYTBaa2d0RDVjNlpLcmV3bkdYcmNRazU5YS1MWnNJWENRYXRTdDk1Z01LWWdDRGJfOQ?oc=5"
+    }
+   ],
+   "published": "2026-12-27T17:18:48+00:00",
+   "firstSeen": "2026-12-27T21:03:00+00:00",
+   "score": 22,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Boca Chica"
+   ],
+   "why": "Score 22: 1 outlet 6 + recency 16.1 (4h old)"
+  },
+  {
+   "id": "a0fd064ad874",
+   "title": "Watch Sioux Falls Skyforce at Rio Grande Valley Vipers",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ib0xVYmlIV19iaEJ2a0FGYm02c1RwU0U4cHJTN0duXzJYaGp6RlMxZXpoTTNJQlY0SndmWF9LS1RHVmdpbFB4V21oQ0RQSzFnTGpqWHlVMm1UOFo3YV93?oc=5",
+   "source": "Fubo",
+   "sources": [
+    {
+     "name": "Fubo",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ib0xVYmlIV19iaEJ2a0FGYm02c1RwU0U4cHJTN0duXzJYaGp6RlMxZXpoTTNJQlY0SndmWF9LS1RHVmdpbFB4V21oQ0RQSzFnTGpqWHlVMm1UOFo3YV93?oc=5"
+    }
+   ],
+   "published": "2026-12-27T15:43:49+00:00",
+   "firstSeen": "2026-12-27T21:03:00+00:00",
+   "score": 21,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Rio Grande Valley"
+   ],
+   "why": "Score 21: 1 outlet 6 + recency 14.7 (5h old)"
+  },
   {
    "id": "91d66f2e25b1",
    "title": "Cybertrucks Outside SpaceX: 1 File Photo, 0 Answers [2026]",
@@ -33,14 +77,14 @@
    ],
    "published": "2026-12-27T01:18:33+00:00",
    "firstSeen": "2026-12-27T16:44:18+00:00",
-   "score": 14,
+   "score": 12,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "SpaceX"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 8.2 (15h old)"
+   "why": "Score 12: 1 outlet 6 + recency 6.4 (20h old)"
   },
   {
    "id": "b80dca8af471",
@@ -59,14 +103,14 @@
    ],
    "published": "2026-12-27T13:09:09+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 28,
-   "label": "Trending",
+   "score": 25,
+   "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Starbase"
    ],
-   "why": "Score 28: 2 outlets 12 + recency 16.3 (4h old)"
+   "why": "Score 25: 2 outlets 12 + recency 12.7 (8h old)"
   },
   {
    "id": "60102f6a92b0",
@@ -85,14 +129,14 @@
    ],
    "published": "2026-12-27T02:29:10+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 21,
+   "score": 19,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "SpaceX"
    ],
-   "why": "Score 21: 2 outlets 12 + recency 8.8 (14h old)"
+   "why": "Score 19: 2 outlets 12 + recency 6.8 (19h old)"
   },
   {
    "id": "222c070c126a",
@@ -107,7 +151,7 @@
    ],
    "published": "2026-12-27T13:17:52+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 22,
+   "score": 19,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -115,7 +159,7 @@
     "data center",
     "SpaceX"
    ],
-   "why": "Score 22: 1 outlet 6 + recency 16.4 (3h old)"
+   "why": "Score 19: 1 outlet 6 + recency 12.8 (8h old)"
   },
   {
    "id": "7bcfee3ca31a",
@@ -130,7 +174,7 @@
    ],
    "published": "2026-12-27T04:56:12+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 16,
+   "score": 14,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -138,7 +182,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 10.1 (12h old)"
+   "why": "Score 14: 1 outlet 6 + recency 7.9 (16h old)"
   },
   {
    "id": "24fb54c0bd15",
@@ -153,7 +197,7 @@
    ],
    "published": "2026-12-27T02:54:09+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 15,
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -162,7 +206,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 9 (14h old)"
+   "why": "Score 13: 1 outlet 6 + recency 7 (18h old)"
   },
   {
    "id": "af8d68e1f320",
@@ -177,7 +221,7 @@
    ],
    "published": "2026-12-26T21:10:01+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 12,
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -185,7 +229,7 @@
     "Harlingen",
     "Rio Grande Valley"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 6.5 (20h old)"
+   "why": "Score 11: 1 outlet 6 + recency 5 (24h old)"
   },
   {
    "id": "9c34490c0236",
@@ -223,14 +267,14 @@
    ],
    "published": "2026-12-26T16:07:23+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 11,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "SpaceX"
    ],
-   "why": "Score 11: 1 outlet 6 + recency 4.8 (25h old)"
+   "why": "Score 10: 1 outlet 6 + recency 3.8 (29h old)"
   }
  ]
 }
