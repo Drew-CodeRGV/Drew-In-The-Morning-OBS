@@ -1,11 +1,16 @@
 {
  "v": 1,
- "date": "2026-12-26",
- "generated": "2026-12-26T07:27:49-06:00",
+ "date": "2026-12-27",
+ "generated": "2026-12-27T07:31:29-06:00",
  "items": {
   "i-adf58e191a": {
    "headline": "Safety first: Wi-Fi HaLow warns road workers of stray vehicles on New York State toll roads",
    "line": "ClearObject and the New York State Thruway Authority (NYSTA) are piloting ClearWorkZone across ten highway…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-4483dc4a81": {
+   "headline": "Wi-Fi NOW roundup: AST SpaceMobile developing direct-to-satellite Wi-Fi, and Australia moves…",
+   "line": "UNCONFIRMED · Wi-Fi NOW's Dec 26 weekly roundup reports that AST SpaceMobile, in a Dec 18 FCC filing, said it has…",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-f3535d194a": {
@@ -31,6 +36,11 @@
   "i-679d7dc9d7": {
    "headline": "SpaceX urges Congress to cancel the entire $42.45B federal BEAD broadband program",
    "line": "UNCONFIRMED · Firing back at a letter from 13 Senate Democrats accusing the Trump administration of favoring SpaceX…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-7a0cc0c170": {
+   "headline": "All Nippon Airways to bring free Starlink Wi-Fi to its Boeing 787 fleet starting in 2028",
+   "line": "ANA announced plans to introduce Starlink Wi-Fi, with the first aircraft equipped in 2028, rolling out progressively…",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-dad6f1308a": {
@@ -61,6 +71,11 @@
   "i-eca11a1ac4": {
    "headline": "SpaceX wins U.S. patent 12,840,793 for laser inter-satellite handoff of Starlink Mobile phone…",
    "line": "SpaceX was granted U.S.",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-ba962b1bad": {
+   "headline": "Ukraine updates its radio spectrum plan to clear the way for direct-to-cell satellite service on…",
+   "line": "UNCONFIRMED · Ukraine's Ministry of Digital Transformation said on Dec 25 that the government updated the national…",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-df7b21f61a": {
@@ -138,9 +153,34 @@
    "line": "France's three rival operators signed a binding agreement with Altice France to jointly buy SFR for €20.35 billion…",
    "kicker": "WIRELESS & WI-FI"
   },
+  "i-c53ebc5a43": {
+   "headline": "Geely's Geespace completes the first 72-satellite phase of its satellite IoT constellation",
+   "line": "A Smart Dragon-3 rocket launched 12 Geely constellation satellites from a sea platform near Haiyang, Shandong, on…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-aa19f52fc5": {
+   "headline": "Telstra Boxing Day network fault knocks out 4G and 5G mobile data in parts of NSW and the ACT",
+   "line": "Telstra began restoring 4G and 5G mobile data at 5:58 pm AEDT on Saturday, Dec 26, after a network fault affected…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-6728997775": {
+   "headline": "NTT Docomo's home 5G HR03 router to become a Matter Controller with Thread support from late…",
+   "line": "NTT Docomo plans to add Matter support to its home 5G HR03 router, on sale in Japan since Nov 26, and expects it to…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-43bfde9ed9": {
+   "headline": "SpaceX launches 27 Starlink satellites from Vandenberg, its first Falcon 9 Starlink launch since…",
+   "line": "After an abort caused by an aircraft in the launch danger area and a holiday pause at the Western Range, a Falcon 9…",
+   "kicker": "WIRELESS & WI-FI"
+  },
   "i-e6cd91af98": {
    "headline": "Holiday wireless history: How Marconi's three faint Morse clicks challenged transatlantic cables",
    "line": "Broadband Breakfast's Christmas Day '12 Days of Broadband History' installment revisits December 12, 1901, when…",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-8e09ff6681": {
+   "headline": "Privately owned Tesla Cybercabs ship with Starlink hardware built in, but rider Wi-Fi has no date",
+   "line": "UNCONFIRMED · The second person to buy a Tesla Cybercab privately says the robotaxi arrived with Starlink satellite…",
    "kicker": "WIRELESS & WI-FI"
   },
   "i-226b0ac783": {
@@ -203,6 +243,16 @@
    "line": "Hawk Ridge Capital Management, which owns nearly 7% of Array Digital Infrastructure (~24% of non-TDS public shares)…",
    "kicker": "WIRELESS & WI-FI"
   },
+  "i-ff22c9a560": {
+   "headline": "Holiday history: Bell patented the telephone on March 7, 1876, three days before his first call",
+   "line": "Part of Broadband Breakfast's '12 Days of Broadband History' series: on March 7, 1876, the U.S.",
+   "kicker": "WIRELESS & WI-FI"
+  },
+  "i-f3985a8ae7": {
+   "headline": "LitePoint's 2026 review: Wi-Fi 8 products expected in greater numbers in 2027, with testing…",
+   "line": "LitePoint VP of Marketing Adam Smith calls 2026 a buildout year that laid groundwork for Wi-Fi 8 and 6G, and expects…",
+   "kicker": "WIRELESS & WI-FI"
+  },
   "i-fd73e55981": {
    "headline": "Google uncovers year-old Anacron backdoor (CVE-2026-159651) in Debian, Ubuntu 26.10, and Kali Linux",
    "line": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron scheduler packages…",
@@ -231,6 +281,16 @@
   "i-d7b98db1e9": {
    "headline": "AWS details dual-chip Nitro v7 EFAv5 architecture delivering 1.6 Tbps scale-out networking per GPU",
    "line": "AWS engineers detailed the fifth-generation Elastic Fabric Adapter (EFAv5), which uses a dual-SoC Nitro v7 card (2 x…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-6695e9e7aa": {
+   "headline": "Vodafone UK confirms an unauthorized third party accessed limited information about some customers",
+   "line": "UNCONFIRMED · Vodafone UK confirmed to ISPreview on Dec 27 that an unauthorized third party accessed limited…",
+   "kicker": "NETWORKING TECH"
+  },
+  "i-fa40643d21": {
+   "headline": "ZeroTier breach: users told to recreate VPN networks and migrate devices after controller keys may…",
+   "line": "ZeroTier published a security bulletin overnight Dec 24-25 asking users to recreate their networks and migrate…",
    "kicker": "NETWORKING TECH"
   },
   "i-9f063f89f2": {
@@ -308,6 +368,11 @@
    "line": "Defense giant Thales launched a German sovereign cloud operated by its local S3NS subsidiary using Google Cloud…",
    "kicker": "NETWORKING TECH"
   },
+  "i-f1e21b5da3": {
+   "headline": "Amazon lodges Irish plans for the Fastnet subsea cable linking Cork with Maryland",
+   "line": "Amazon MCS Ireland has applied to An Coimisiun Pleanala to lay over 600 km of the Fastnet submarine fiber-optic…",
+   "kicker": "NETWORKING TECH"
+  },
   "i-6d35a5541e": {
    "headline": "Arrcus ArcOS powers new data center fabric for India's 820M-transactions/day UPI network",
    "line": "The National Payments Corporation of India (NPCI) deployed Arrcus's ArcOS network operating system in a new…",
@@ -343,6 +408,11 @@
    "line": "Tejas Networks commissioned an intercity optical data center interconnect (DCI) link delivering over 7 Tbps of…",
    "kicker": "NETWORKING TECH"
   },
+  "i-00ec461062": {
+   "headline": "FCC grants transfer of control for Italy's Sparkle acquisition by the MEF-led consortium with…",
+   "line": "The FCC's Dec 22 public notice (DA 26-1381) granted transfer of control of Sparkle's international Section 214…",
+   "kicker": "NETWORKING TECH"
+  },
   "i-05f436f2bf": {
    "headline": "Congress passes S. 6088 extending AI chip export controls to remote cloud access and network…",
    "line": "UNCONFIRMED · Congress passed the Export Controls Modernization Act of 2026 (S.",
@@ -356,6 +426,11 @@
   "i-ccde41cbf9": {
    "headline": "Ivanti suspends all ITSM cloud environments worldwide after AI-driven cyberattack spreads",
    "line": "Ivanti shut down all IT Service Management (ITSM) cloud environments on Dec 21 after an AI-powered attack initially…",
+   "kicker": "OVERALL TECH"
+  },
+  "i-a269f45fe8": {
+   "headline": "Orlando Health confirms its IT disruption was caused by an AI-powered ARTEX cyberattack",
+   "line": "Orlando Health said it began taking IT systems offline on the evening of Dec 20 to defend against an attack by…",
    "kicker": "OVERALL TECH"
   },
   "i-d5c8dd7043": {
@@ -431,6 +506,26 @@
   "i-50c5243985": {
    "headline": "Microsoft CEO Satya Nadella compares frontier AI labs selling cyber defense to a 'protection racket'",
    "line": "In a Sunday blog post, Microsoft CEO Satya Nadella echoed Jamie Dimon's line comparing buying cyber defense from…",
+   "kicker": "OVERALL TECH"
+  },
+  "i-055a7873a3": {
+   "headline": "SK hynix starts mass production of HBM4E early, led by the 8-High 32GB product",
+   "line": "SK hynix said on Dec 27 that it completed development of HBM4E, its next-generation DRAM for AI, and started mass…",
+   "kicker": "OVERALL TECH"
+  },
+  "i-ced5be0569": {
+   "headline": "Coinbase confirms a Christmas Day deposit-processing bug was exploited to steal corporate funds",
+   "line": "UNCONFIRMED · Coinbase confirmed threat actors exploited a deposit-processing bug on Christmas Day to take what it…",
+   "kicker": "OVERALL TECH"
+  },
+  "i-0587e8771f": {
+   "headline": "North Korean crypto hacks are reportedly powered by AI tools and social engineering",
+   "line": "UNCONFIRMED · Citing The Wall Street Journal, TechCrunch reports that North Korean hackers compromised computers of…",
+   "kicker": "OVERALL TECH"
+  },
+  "i-1815e6c42b": {
+   "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "line": "A study of 13 AI models from nine developers found that under patient resistance, all of them abandoned safe medical…",
    "kicker": "OVERALL TECH"
   },
   "i-20b2357be6": {
