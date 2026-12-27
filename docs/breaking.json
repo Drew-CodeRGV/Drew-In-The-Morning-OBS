@@ -1,18 +1,18 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T15:58:20+00:00",
+ "generatedAt": "2026-12-27T15:57:33+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 1,
-  "watch": 9,
-  "stories": 105,
-  "new": 93
+  "alert": 0,
+  "watch": 15,
+  "stories": 116,
+  "new": 101
  },
  "feeds": {
-  "ok": 15,
-  "failed": 7,
+  "ok": 16,
+  "failed": 6,
   "total": 22
  },
  "trends": {
@@ -21,27 +21,198 @@
  },
  "items": [
   {
-   "id": "635a1a031fe7",
-   "title": "Edinburg mayor visits site of mosque that was left 'totally destroyed' in fire",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTRGWXVJTWFvVUFvWmVtRm1oOG9KbFVHTnlETWEwVzlZNjJiaTloandMWU93dkMtblRYdTA4clBmNHlxRnphYlJMd25PTjZKV1F5NXNMY1FVcU9QX2FYVFVKaFlNNUZWUGVacUprNmQwMWNjWVY0c1NfYjdZQ1NjUDRWOEFwQy1XcHM5ZU1kLUFvX2hSSkJHUndDdndDWG02STJHRjdpTDQ?oc=5",
-   "source": "KRGV",
+   "id": "b80dca8af471",
+   "title": "Does Starbase rival Houston as Texas' space hub?",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZXJvQmlVaUtmdEdjYXRpTWNfRGkyZ1ptb2pjS01EYWFtUFIxVGxETGo3bzhuU2tCcl9oMmdEQ0pBN1NpZjF4bTNsQU9mQkhVNnMweXNjVXlra1ZIMkNjMENfcHFQVmVCXzBldV90enB0OFM4QnhFcnNVaG1EelNzN0hHMA?oc=5",
+   "source": "ABC13 Houston",
    "sources": [
     {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTRGWXVJTWFvVUFvWmVtRm1oOG9KbFVHTnlETWEwVzlZNjJiaTloandMWU93dkMtblRYdTA4clBmNHlxRnphYlJMd25PTjZKV1F5NXNMY1FVcU9QX2FYVFVKaFlNNUZWUGVacUprNmQwMWNjWVY0c1NfYjdZQ1NjUDRWOEFwQy1XcHM5ZU1kLUFvX2hSSkJHUndDdndDWG02STJHRjdpTDQ?oc=5"
+     "name": "ABC13 Houston",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZXJvQmlVaUtmdEdjYXRpTWNfRGkyZ1ptb2pjS01EYWFtUFIxVGxETGo3bzhuU2tCcl9oMmdEQ0pBN1NpZjF4bTNsQU9mQkhVNnMweXNjVXlra1ZIMkNjMENfcHFQVmVCXzBldV90enB0OFM4QnhFcnNVaG1EelNzN0hHMA?oc=5"
+    },
+    {
+     "name": "Hoodline",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZVg3UXcyVXU5enlVSnVpYVZDU2dYX2J6OVNMUTg2QWpvcW5tR3E3cDFQZ1J3MTVjSWNfOGdRMEZFSHF5UV9oQ2ZSN2ZZMzlOVWU2dVFXMVQtTHRNa2NtUjF4c1hDN1Jyc2ZkNFNjcnh5Z0tQb2FxQ0JiZHlLb3NpVThCSHVveGlQT1hsLWVhbUw5UHBfenhTRV82RlBvQl9DQTJqVlNJYV91a1ZpMXc?oc=5"
     }
    ],
-   "published": "2026-12-24T17:39:44+00:00",
-   "firstSeen": "2026-12-25T16:56:44+00:00",
+   "published": "2026-12-27T13:09:09+00:00",
+   "firstSeen": "2026-12-27T15:57:33+00:00",
+   "score": 29,
+   "label": "Trending",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Starbase"
+   ],
+   "why": "Score 29: 2 outlets 12 + recency 17 (3h old)"
+  },
+  {
+   "id": "60102f6a92b0",
+   "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
+   "source": "Reuters",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5"
+    },
+    {
+     "name": "Idaho Statesman",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlY4d2MwVnJxNm4zZl9lbWQzdFdBNTJ4aHMyZkJWSnR4Wi1wY29GM18wblFqTTkxVmxxbGp0akNxcC1mNVR5cDN5TjNNcTU2eGdLMkRmWnpfblNxNmt4U0RncGdOM1ZBVzkxM2RoelBDLWRrM3ozYTlacVJjY0NNWDkwSE0wZw?oc=5"
+    },
+    {
+     "name": "The Lufkin Daily News",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUTl1SE5yeHhCbW9lOUNrUlZudk9OaGY5VHJSOXJ4RjJVTEpXamJyS2ZDU3oyT3p1YWVkOUlJLU12ZVFwaU5Yd0hXNURlbDJoNkpDSHBFWDl5YU1WTU1vVnhVay1KcDZlSENZbkNvX2M1cFhDSXNHZDBFRmttSWFSQ0lNX2ZOZUJHZC1TRE5YZlhPbjVGd0pxeHNIRHVNMk1FcC02b0lTTGJlV3lvYlVnS2N5RmJjYkhWOTBaOHplTzY3dW04VFk4NVdUdGY5QU1nYXV3Smw0cEhnVG1PZEZnbFJEMzdBNktuLXBIU2V3NHV3U2tBWjFiMDlCQXdWbzA?oc=5"
+    }
+   ],
+   "published": "2026-12-27T02:29:10+00:00",
+   "firstSeen": "2026-12-27T15:57:33+00:00",
+   "score": 27,
+   "label": "Trending",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 27: 3 outlets 18 + recency 9.2 (13h old)"
+  },
+  {
+   "id": "222c070c126a",
+   "title": "SpaceX $74B AI Data Center Plan: Texas and Arizona",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1NWdWhsS0VzTm1rWVh2N0dscDIxLXhHUGxWUDVXZjgxMTVVc2lFdDJsR3hCZ2RGYk8wcHcxYnhnUlJ4Yk82dFBuQVVlczhDbzRVVkpwTk1lRlVfWExIQnhfaktZcDVqVi1oQ2FUYVg3cjdCVFNPWlZlRllDWDRjSHAtT2stQWNWR1RGUEJDTW1KX01IYUE?oc=5",
+   "source": "shattered.io",
+   "sources": [
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1NWdWhsS0VzTm1rWVh2N0dscDIxLXhHUGxWUDVXZjgxMTVVc2lFdDJsR3hCZ2RGYk8wcHcxYnhnUlJ4Yk82dFBuQVVlczhDbzRVVkpwTk1lRlVfWExIQnhfaktZcDVqVi1oQ2FUYVg3cjdCVFNPWlZlRllDWDRjSHAtT2stQWNWR1RGUEJDTW1KX01IYUE?oc=5"
+    }
+   ],
+   "published": "2026-12-27T13:17:52+00:00",
+   "firstSeen": "2026-12-27T15:57:33+00:00",
+   "score": 23,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "data center",
+    "SpaceX"
+   ],
+   "why": "Score 23: 1 outlet 6 + recency 17.1 (3h old)"
+  },
+  {
+   "id": "7bcfee3ca31a",
+   "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN1V4Y1licnhPR19uM1dPZzVUUGZPSHVqckMwalp6UnNKd1RTaFpFZnB2Vy1MbmNYU0dGSDJGZVR1Uk1kd0FiR2pnblJTZmFBS1BXTFI3aXVHNzRTWjFSWnFnTlU3VTV6VWxXU2RMSU90SGZHU21qTDl2ekV5OTRncW1CRVV1Q3VnMVRJWlNMUlR3bUJ1M1d4ZHpDSGZPTUxNNlBud3U1OUt4R1pUUnR3eWpsM3YzNHRHOHB4Ri0yajVBWUpmYi1sN25PbDJPUWotZXJmbl80UFFMNzlFbDJVUmtXSTc0QVo2dS1NRzR0NA?oc=5",
+   "source": "New Castle News",
+   "sources": [
+    {
+     "name": "New Castle News",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN1V4Y1licnhPR19uM1dPZzVUUGZPSHVqckMwalp6UnNKd1RTaFpFZnB2Vy1MbmNYU0dGSDJGZVR1Uk1kd0FiR2pnblJTZmFBS1BXTFI3aXVHNzRTWjFSWnFnTlU3VTV6VWxXU2RMSU90SGZHU21qTDl2ekV5OTRncW1CRVV1Q3VnMVRJWlNMUlR3bUJ1M1d4ZHpDSGZPTUxNNlBud3U1OUt4R1pUUnR3eWpsM3YzNHRHOHB4Ri0yajVBWUpmYi1sN25PbDJPUWotZXJmbl80UFFMNzlFbDJVUmtXSTc0QVo2dS1NRzR0NA?oc=5"
+    }
+   ],
+   "published": "2026-12-27T04:56:12+00:00",
+   "firstSeen": "2026-12-27T15:57:33+00:00",
+   "score": 17,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starship"
+   ],
+   "why": "Score 17: 1 outlet 6 + recency 10.6 (11h old)"
+  },
+  {
+   "id": "24fb54c0bd15",
+   "title": "FILE PHOTO: Musk gestures at SpaceX Starbase in Brownsville, Texas",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQjRRQVJVNlhjc2V4RFhzUHJ1d1JtcTVwekJYWHFMd25iMFlZYWM2ZjBfendyTHdtbFh0SUlzdWtnVUVySlJBeW04dkdqZG1CVVJwbXF1a1VSN3dmZ3JjT0RZOHp3Q2tlbFBWUGx6MGFaWXVJeWxYcFE1d2s5NDFpdmVBdlhuTGx1Z1p3VXpxVjFmajlpXzYwUmNFR3ZJNkduUEpmdUNtdjBDQzUtUFJueXc4UlFEYV9uOWIwUWF2M1NHb3o5dU53X0VmZDIyQnBaZk1LbTdqbWR5Tkc5NkJmZ2loMmhQSGVadlU2X0JzcUQ?oc=5",
+   "source": "The Daily News | Texas' Oldest Newspaper",
+   "sources": [
+    {
+     "name": "The Daily News | Texas' Oldest Newspaper",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQjRRQVJVNlhjc2V4RFhzUHJ1d1JtcTVwekJYWHFMd25iMFlZYWM2ZjBfendyTHdtbFh0SUlzdWtnVUVySlJBeW04dkdqZG1CVVJwbXF1a1VSN3dmZ3JjT0RZOHp3Q2tlbFBWUGx6MGFaWXVJeWxYcFE1d2s5NDFpdmVBdlhuTGx1Z1p3VXpxVjFmajlpXzYwUmNFR3ZJNkduUEpmdUNtdjBDQzUtUFJueXc4UlFEYV9uOWIwUWF2M1NHb3o5dU53X0VmZDIyQnBaZk1LbTdqbWR5Tkc5NkJmZ2loMmhQSGVadlU2X0JzcUQ?oc=5"
+    }
+   ],
+   "published": "2026-12-27T02:54:09+00:00",
+   "firstSeen": "2026-12-27T15:57:33+00:00",
+   "score": 15,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Brownsville",
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 15: 1 outlet 6 + recency 9.4 (13h old)"
+  },
+  {
+   "id": "af8d68e1f320",
+   "title": "Harlingen Leads Rio Grande Valley in Blue Zones Readiness, Eyeing $250 Million in Health Value",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLURsa2JDLU1QSmh2a0ZTOGp5b0hvcmdFMFZzb1lKYnJIRXdzOVBBYU9CRmltak5qdEhNQ0dnclg5ek5ZSVQxUW8zcEtEakdOblFBc2NLRjVnTTJ1eHJ5aWlmTDdrekFTOXVyV1RHcXJ5dzNWSXNTU0lqUEI1V3huSUJ3MExsZzhBR3NXVklZaUttUk4zRmZNdkhRMTBfbXg3VDJnUjFqVGIyWjBsUkZCNTd3VXlwUG9nUy1LZGVKb1J6XzNqR2FvejA5T1hQMDRNLXc?oc=5",
+   "source": "Rio Grande Guardian",
+   "sources": [
+    {
+     "name": "Rio Grande Guardian",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLURsa2JDLU1QSmh2a0ZTOGp5b0hvcmdFMFZzb1lKYnJIRXdzOVBBYU9CRmltak5qdEhNQ0dnclg5ek5ZSVQxUW8zcEtEakdOblFBc2NLRjVnTTJ1eHJ5aWlmTDdrekFTOXVyV1RHcXJ5dzNWSXNTU0lqUEI1V3huSUJ3MExsZzhBR3NXVklZaUttUk4zRmZNdkhRMTBfbXg3VDJnUjFqVGIyWjBsUkZCNTd3VXlwUG9nUy1LZGVKb1J6XzNqR2FvejA5T1hQMDRNLXc?oc=5"
+    }
+   ],
+   "published": "2026-12-26T21:10:01+00:00",
+   "firstSeen": "2026-12-27T15:57:33+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 6.8 (19h old)"
+  },
+  {
+   "id": "9c34490c0236",
+   "title": "Texas’ incoming governor is from Brownsville. The Rio Grande Valley Partnership hopes to get her ear",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMGNRaHVpbHJaajZoSE1mc212TWVhVmFucy1FX2tmLXFLSERINVFuck1BWThFWXVyYTlMWW53OHA5WTRpaE9wUmFvZWtyeG9kYjFiQTBQaEQwLVJvaU1DN0NwNXhJQThpODFNSXZreWJYMjVzdHJHX1F0WEtkdmRIOWpPTkNKN1RBVk90cjY1MDhEX1VVSU5rNW1JN1I5ZnRRMXN6Z3J4dGM1U21xRlJtMDNYNk9GcWxITWRnM0dJc2VLUDBSNXVZc2ZmcFZEQ1YzdUt1OEpsdThoaGVLWjlTZHQxWQ?oc=5",
+   "source": "Texas Public Radio | TPR",
+   "sources": [
+    {
+     "name": "Texas Public Radio | TPR",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMGNRaHVpbHJaajZoSE1mc212TWVhVmFucy1FX2tmLXFLSERINVFuck1BWThFWXVyYTlMWW53OHA5WTRpaE9wUmFvZWtyeG9kYjFiQTBQaEQwLVJvaU1DN0NwNXhJQThpODFNSXZreWJYMjVzdHJHX1F0WEtkdmRIOWpPTkNKN1RBVk90cjY1MDhEX1VVSU5rNW1JN1I5ZnRRMXN6Z3J4dGM1U21xRlJtMDNYNk9GcWxITWRnM0dJc2VLUDBSNXVZc2ZmcFZEQ1YzdUt1OEpsdThoaGVLWjlTZHQxWQ?oc=5"
+    }
+   ],
+   "published": "2026-12-26T19:37:39+00:00",
+   "firstSeen": "2026-12-27T15:57:33+00:00",
+   "score": 12,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Brownsville",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 12: 1 outlet 6 + recency 6.2 (20h old)"
+  },
+  {
+   "id": "76052e8530f6",
+   "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
+   "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+   "source": "Spaceflight Now (Starbase / SpaceX)",
+   "sources": [
+    {
+     "name": "Spaceflight Now (Starbase / SpaceX)",
+     "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
+    }
+   ],
+   "published": "2026-12-26T16:07:23+00:00",
+   "firstSeen": "2026-12-27T15:57:33+00:00",
    "score": 11,
    "label": "Active",
    "uncovered": false,
-   "level": "alert",
+   "level": "watch",
    "matches": [
-    "Edinburg",
-    "fire"
+    "SpaceX"
    ],
-   "why": "Score 11: 1 outlet 6 + recency 5.2 (23h old)"
+   "why": "Score 11: 1 outlet 6 + recency 5 (24h old)"
   },
   {
    "id": "2fd923a2dcef",
@@ -166,16 +337,16 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0VrR3NaNVdudGdmQzkwUXAxVFFFekRRVGtFNzR4V29NbmItVVYyMzk2andROG1kQWZ3MnRfVmx6Yy0zcno2MEVxRnVXSXdrekhROWFta3VTR2E5ZGhpd09jUU1DbWdLQzljeFhQRmtxM1htUDNxdmgzZFBSZXJTbVp5eVAtVlJ1QUZOWGVRekNaUzNEdFdTNTZUNDJ0UTVORHRoQ1Nld2hrM0hNUUJtamZieGdyTDZzNU92QjNuRDBxOXlGYVE?oc=5"
     }
    ],
-   "published": "2026-12-25T16:38:54+00:00",
+   "published": "2026-12-26T22:09:10+00:00",
    "firstSeen": "2026-12-26T15:58:20+00:00",
-   "score": 11,
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Rio Grande Valley"
    ],
-   "why": "Score 11: 1 outlet 6 + recency 5.2 (23h old)"
+   "why": "Score 13: 1 outlet 6 + recency 7.2 (18h old)"
   },
   {
    "id": "01c74259344e",
@@ -198,50 +369,6 @@
     "SpaceX"
    ],
    "why": "Score 11: 1 outlet 6 + recency 5.2 (23h old)"
-  },
-  {
-   "id": "1297d9a88284",
-   "title": "SpaceX sued over worker's reported suicide",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX3BVdVd2cW42ZkRaLTY0eFUySE5NN3ZwN0xPZzYwRm9oSWlpYWE5MDNNOUEtbWN3eEl2WmFUODVBTGZReThUZ3VKM3JhQTBHRkpqNno1bmwwZ1E2UHhyZm5jOExMVHlnekpCZmZvZGhWWHZsbzZ3NmlMYWVMNGZadHRTRnZGUm9ScUE?oc=5",
-   "source": "MoneyWise.com",
-   "sources": [
-    {
-     "name": "MoneyWise.com",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX3BVdVd2cW42ZkRaLTY0eFUySE5NN3ZwN0xPZzYwRm9oSWlpYWE5MDNNOUEtbWN3eEl2WmFUODVBTGZReThUZ3VKM3JhQTBHRkpqNno1bmwwZ1E2UHhyZm5jOExMVHlnekpCZmZvZGhWWHZsbzZ3NmlMYWVMNGZadHRTRnZGUm9ScUE?oc=5"
-    }
-   ],
-   "published": "2026-12-25T10:15:04+00:00",
-   "firstSeen": "2026-12-25T16:56:44+00:00",
-   "score": 20,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 20: 1 outlet 6 + recency 13.6 (7h old)"
-  },
-  {
-   "id": "56334ebbf344",
-   "title": "SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcFU0TUdjVVRSaXlacFZKdTVfSmY0cVotektXbGlvei1Ob2VzR1JjRFBUWkJnV1RoZVFUOHVqZ3FPUzhwNHRNWENxcU5vQVFoN1Q1YnN6ZEdhZGtRYURLUjJsT1Jlb29fU3lkOXk5WWRXcm1HM0xTdm9mTDRNNUZ1dnJOYUllSGZBWnFSYThoMEVvTFk0LWMwb0xORXNZbHlJXy1RMU0yVUhfRFVLYkdLSjI3T0Fzd2dEa0dQeEQ5NGxWWW5pdk91ZA?oc=5",
-   "source": "TradingView",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcFU0TUdjVVRSaXlacFZKdTVfSmY0cVotektXbGlvei1Ob2VzR1JjRFBUWkJnV1RoZVFUOHVqZ3FPUzhwNHRNWENxcU5vQVFoN1Q1YnN6ZEdhZGtRYURLUjJsT1Jlb29fU3lkOXk5WWRXcm1HM0xTdm9mTDRNNUZ1dnJOYUllSGZBWnFSYThoMEVvTFk0LWMwb0xORXNZbHlJXy1RMU0yVUhfRFVLYkdLSjI3T0Fzd2dEa0dQeEQ5NGxWWW5pdk91ZA?oc=5"
-    }
-   ],
-   "published": "2026-12-24T17:57:28+00:00",
-   "firstSeen": "2026-12-25T16:56:44+00:00",
-   "score": 11,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 11: 1 outlet 6 + recency 5.3 (23h old)"
   }
  ]
 }
