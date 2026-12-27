@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T15:57:33+00:00",
+ "generatedAt": "2026-12-27T16:44:18+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
   "alert": 0,
-  "watch": 15,
-  "stories": 116,
-  "new": 101
+  "watch": 9,
+  "stories": 115,
+  "new": 16
  },
  "feeds": {
   "ok": 16,
@@ -20,6 +20,28 @@
   "US": 10
  },
  "items": [
+  {
+   "id": "91d66f2e25b1",
+   "title": "Cybertrucks Outside SpaceX: 1 File Photo, 0 Answers [2026]",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOFV3NUl1THFCbndxQVk5eHZrNUxHT043bGxqM29lTWVFNGczdVJnWjZWaVR2OTRuTlVodGdhTXR4dVZxWGRtYkMwVDZwZkV0d0FIR3NUOWtUd2tTRHJsYl9LZDdDVm5lVHgzVHpOVS0xMzMzd3UzNnFMa01lYlZXaGN5V1l4M2t5d2c?oc=5",
+   "source": "shattered.io",
+   "sources": [
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOFV3NUl1THFCbndxQVk5eHZrNUxHT043bGxqM29lTWVFNGczdVJnWjZWaVR2OTRuTlVodGdhTXR4dVZxWGRtYkMwVDZwZkV0d0FIR3NUOWtUd2tTRHJsYl9LZDdDVm5lVHgzVHpOVS0xMzMzd3UzNnFMa01lYlZXaGN5V1l4M2t5d2c?oc=5"
+    }
+   ],
+   "published": "2026-12-27T01:18:33+00:00",
+   "firstSeen": "2026-12-27T16:44:18+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 8.2 (15h old)"
+  },
   {
    "id": "b80dca8af471",
    "title": "Does Starbase rival Houston as Texas' space hub?",
@@ -37,14 +59,14 @@
    ],
    "published": "2026-12-27T13:09:09+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 29,
+   "score": 28,
    "label": "Trending",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Starbase"
    ],
-   "why": "Score 29: 2 outlets 12 + recency 17 (3h old)"
+   "why": "Score 28: 2 outlets 12 + recency 16.3 (4h old)"
   },
   {
    "id": "60102f6a92b0",
@@ -57,24 +79,20 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5"
     },
     {
-     "name": "Idaho Statesman",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlY4d2MwVnJxNm4zZl9lbWQzdFdBNTJ4aHMyZkJWSnR4Wi1wY29GM18wblFqTTkxVmxxbGp0akNxcC1mNVR5cDN5TjNNcTU2eGdLMkRmWnpfblNxNmt4U0RncGdOM1ZBVzkxM2RoelBDLWRrM3ozYTlacVJjY0NNWDkwSE0wZw?oc=5"
-    },
-    {
      "name": "The Lufkin Daily News",
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUTl1SE5yeHhCbW9lOUNrUlZudk9OaGY5VHJSOXJ4RjJVTEpXamJyS2ZDU3oyT3p1YWVkOUlJLU12ZVFwaU5Yd0hXNURlbDJoNkpDSHBFWDl5YU1WTU1vVnhVay1KcDZlSENZbkNvX2M1cFhDSXNHZDBFRmttSWFSQ0lNX2ZOZUJHZC1TRE5YZlhPbjVGd0pxeHNIRHVNMk1FcC02b0lTTGJlV3lvYlVnS2N5RmJjYkhWOTBaOHplTzY3dW04VFk4NVdUdGY5QU1nYXV3Smw0cEhnVG1PZEZnbFJEMzdBNktuLXBIU2V3NHV3U2tBWjFiMDlCQXdWbzA?oc=5"
     }
    ],
    "published": "2026-12-27T02:29:10+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 27,
-   "label": "Trending",
+   "score": 21,
+   "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "SpaceX"
    ],
-   "why": "Score 27: 3 outlets 18 + recency 9.2 (13h old)"
+   "why": "Score 21: 2 outlets 12 + recency 8.8 (14h old)"
   },
   {
    "id": "222c070c126a",
@@ -89,7 +107,7 @@
    ],
    "published": "2026-12-27T13:17:52+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 23,
+   "score": 22,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -97,7 +115,7 @@
     "data center",
     "SpaceX"
    ],
-   "why": "Score 23: 1 outlet 6 + recency 17.1 (3h old)"
+   "why": "Score 22: 1 outlet 6 + recency 16.4 (3h old)"
   },
   {
    "id": "7bcfee3ca31a",
@@ -112,7 +130,7 @@
    ],
    "published": "2026-12-27T04:56:12+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 17,
+   "score": 16,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -120,7 +138,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 17: 1 outlet 6 + recency 10.6 (11h old)"
+   "why": "Score 16: 1 outlet 6 + recency 10.1 (12h old)"
   },
   {
    "id": "24fb54c0bd15",
@@ -144,7 +162,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 9.4 (13h old)"
+   "why": "Score 15: 1 outlet 6 + recency 9 (14h old)"
   },
   {
    "id": "af8d68e1f320",
@@ -159,7 +177,7 @@
    ],
    "published": "2026-12-26T21:10:01+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 13,
+   "score": 12,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -167,7 +185,7 @@
     "Harlingen",
     "Rio Grande Valley"
    ],
-   "why": "Score 13: 1 outlet 6 + recency 6.8 (19h old)"
+   "why": "Score 12: 1 outlet 6 + recency 6.5 (20h old)"
   },
   {
    "id": "9c34490c0236",
@@ -190,7 +208,7 @@
     "Brownsville",
     "Rio Grande Valley"
    ],
-   "why": "Score 12: 1 outlet 6 + recency 6.2 (20h old)"
+   "why": "Score 12: 1 outlet 6 + recency 5.9 (21h old)"
   },
   {
    "id": "76052e8530f6",
@@ -212,163 +230,7 @@
    "matches": [
     "SpaceX"
    ],
-   "why": "Score 11: 1 outlet 6 + recency 5 (24h old)"
-  },
-  {
-   "id": "2fd923a2dcef",
-   "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOX2x3a05lbG5uc3FUdnhnb1J1M0hmejhmTlc5UHhsZ0lNNEV2YzB4a2RGejR5VzF5STJpODl6OFV1d09DVEx6V0dTN2JzWmRhSFE2UFhtVGowSWxFQnl1ZFZxdTZWS042cVFkcnhzWHBCb0pmZl8zR2o4Zm1lVmphLUcwRzlGeWdDZFVibXk4Ujk2WVRqZGxhUFlVaXdEMkxhRllWY1BYVHpHbUl2WGNjUVNGUk8yMnp0MGtCRG0zNTVmSnh2R1dEWjQ2NDFtWTFCaDYyYUE5d1FWSGtIUVcyMmpWLW1qVXlIYW9pTlBNWlItLWU0MzVMOGF3aklNVHFzc2Z5ZlU2RlF1RXVCYVp2WnpjNUthVE1xSWxGd0J3?oc=5",
-   "source": "The Globe and Mail",
-   "sources": [
-    {
-     "name": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOX2x3a05lbG5uc3FUdnhnb1J1M0hmejhmTlc5UHhsZ0lNNEV2YzB4a2RGejR5VzF5STJpODl6OFV1d09DVEx6V0dTN2JzWmRhSFE2UFhtVGowSWxFQnl1ZFZxdTZWS042cVFkcnhzWHBCb0pmZl8zR2o4Zm1lVmphLUcwRzlGeWdDZFVibXk4Ujk2WVRqZGxhUFlVaXdEMkxhRllWY1BYVHpHbUl2WGNjUVNGUk8yMnp0MGtCRG0zNTVmSnh2R1dEWjQ2NDFtWTFCaDYyYUE5d1FWSGtIUVcyMmpWLW1qVXlIYW9pTlBNWlItLWU0MzVMOGF3aklNVHFzc2Z5ZlU2RlF1RXVCYVp2WnpjNUthVE1xSWxGd0J3?oc=5"
-    }
-   ],
-   "published": "2026-12-26T07:49:30+00:00",
-   "firstSeen": "2026-12-26T15:58:20+00:00",
-   "score": 18,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 18: 1 outlet 6 + recency 12.5 (8h old)"
-  },
-  {
-   "id": "33d5ff3e19fc",
-   "title": "Edinburg vet urges pet owners to check for wounds after screwworm found in dog",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHlUZmJBVEFKeThxN3Bwc19SNUw2N2EybTh4Zm43WXdDTlNQZXdTYy0ydXZGZTMyNDdJY0IyNG5qakZZU216UVoxY2U0UkRYY2NSU2MtRUFfa1J3Y3lyN2JjRGlHb2I0aHhRY1BvSzhFLV90S1N6aWYwR2JGN2FVdXptVTA3RjZQSFhVTmQ4RzZRbWM1UF9zTzBBZXpVSmk3OEhqSnpSbXJ1eE0?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHlUZmJBVEFKeThxN3Bwc19SNUw2N2EybTh4Zm43WXdDTlNQZXdTYy0ydXZGZTMyNDdJY0IyNG5qakZZU216UVoxY2U0UkRYY2NSU2MtRUFfa1J3Y3lyN2JjRGlHb2I0aHhRY1BvSzhFLV90S1N6aWYwR2JGN2FVdXptVTA3RjZQSFhVTmQ4RzZRbWM1UF9zTzBBZXpVSmk3OEhqSnpSbXJ1eE0?oc=5"
-    }
-   ],
-   "published": "2026-12-26T03:40:41+00:00",
-   "firstSeen": "2026-12-26T15:58:20+00:00",
-   "score": 16,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Edinburg",
-    "screwworm"
-   ],
-   "why": "Score 16: 1 outlet 6 + recency 9.8 (12h old)"
-  },
-  {
-   "id": "2a523d55691c",
-   "title": "San Benito EDC removes mayor’s board position - NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVC1WVEYxYUU5V2drODA0ZjVoUWFGSThWbmhvb3k1dXJMV2dIVVl1YnE4TGNQNTI2cTNVT3ZkVEstU3Nad1JXNlBWU19uZ1VLOEwwMy02R2V1NXJ1SzBXNlhQRFJDbWowVTZ5YWV6dWhaNUxWUzZJYk5YeHB6U1NsSWQtX3A4al9UUnRRNU8xcWQzYzZieHJmell2ejZmeDNsWEJTa2hsQmU?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "sources": [
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVC1WVEYxYUU5V2drODA0ZjVoUWFGSThWbmhvb3k1dXJMV2dIVVl1YnE4TGNQNTI2cTNVT3ZkVEstU3Nad1JXNlBWU19uZ1VLOEwwMy02R2V1NXJ1SzBXNlhQRFJDbWowVTZ5YWV6dWhaNUxWUzZJYk5YeHB6U1NsSWQtX3A4al9UUnRRNU8xcWQzYzZieHJmell2ejZmeDNsWEJTa2hsQmU?oc=5"
-    }
-   ],
-   "published": "2026-12-25T21:37:53+00:00",
-   "firstSeen": "2026-12-26T15:58:20+00:00",
-   "score": 13,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "EDC",
-    "San Benito"
-   ],
-   "why": "Score 13: 1 outlet 6 + recency 6.9 (18h old)"
-  },
-  {
-   "id": "6a63003d5dd9",
-   "title": "Volunteers needed to place holiday wreaths at Rio Grande Valley State Veterans Cemetery",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVNVS0tfUkVHT1luUnU4Z3JzeDh5WWlXd25kZmhyT2xHTHhtVGExdllwYmlGVjkzbTEyM1luWHpFNmhITEEybWlXSlFvdDBwSUZxeldhdWdmU1FYWGVrc2lFWnVhR3RTRTJRSnhxVWl0MTBlVGFOajNyWFBpQ0JPSVk0OHpJMkpFcnUyTVo4UlVOMUVBVTdTUmo1dkdjOWVGbkJ1RjJtYms1bFhPeDNuZEtRT3Fpb0E?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVNVS0tfUkVHT1luUnU4Z3JzeDh5WWlXd25kZmhyT2xHTHhtVGExdllwYmlGVjkzbTEyM1luWHpFNmhITEEybWlXSlFvdDBwSUZxeldhdWdmU1FYWGVrc2lFWnVhR3RTRTJRSnhxVWl0MTBlVGFOajNyWFBpQ0JPSVk0OHpJMkpFcnUyTVo4UlVOMUVBVTdTUmo1dkdjOWVGbkJ1RjJtYms1bFhPeDNuZEtRT3Fpb0E?oc=5"
-    }
-   ],
-   "published": "2026-12-25T18:23:37+00:00",
-   "firstSeen": "2026-12-26T15:58:20+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Rio Grande Valley"
-   ],
-   "why": "Score 12: 1 outlet 6 + recency 5.8 (22h old)"
-  },
-  {
-   "id": "0404752d399e",
-   "title": "SpaceX's $74 Billion AI Bet Is Only Phase One. Musk's Next Phase Is Even Bigger.",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeFFRR1Fma1E2dk5UZC1lMnNEMUQ3dWZ5SHRHRm9XM3E2NDFlR0hGZDBoZXkwaXlSVUlDTFVxUkgtQ2JOeFBWUTBEVmZCWDB6T3JraWtfTUhvWTBNZnRwSVd5SV95TWMyNlFzZTZCbkpXMUhwSkk0ckdKTnlmLThyZlZIYTJ5M3VObXNvRmpQMmlHeE9QYzJIZ19xZlhCZUgzd1lRcEtVUzNJR3VZcTZsRFd4QU4tNG1tLXMxdGMyemtHUDNRMnBGVjZDdjlQcFdDTVF5N1ZXWVB6MEx6WGY1c2liY9IB6AFBVV95cUxPY0R3S3dyYmZnZ21xejMyZGVwY1BNb0pocDR0bkkxcTBWYkppN1VlTl9uQW5lT1BDSllZbVdKanBoVGxkcmdiZmk0azhmaDB5Rk0yYlNpUUNfNTRfWnZqck9fY2xKdHMwaUwxR21IOTd4a00yckM1NWR6bDVKVGRDSzdVeGJFQ3c2dk1XaUVSMlA5MFJLWkhFQkxabmxXMVdFSmFEZU51YzVVVGlJZ2xvUktiaDM2T1NRSzZOTjBWdGV6MzVYTEtVbWFza2RHRjNLanMxUzgyU0hPVDBtZ2JndHR2YlF5X1dq?oc=5",
-   "source": "The Manila Times",
-   "sources": [
-    {
-     "name": "The Manila Times",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeFFRR1Fma1E2dk5UZC1lMnNEMUQ3dWZ5SHRHRm9XM3E2NDFlR0hGZDBoZXkwaXlSVUlDTFVxUkgtQ2JOeFBWUTBEVmZCWDB6T3JraWtfTUhvWTBNZnRwSVd5SV95TWMyNlFzZTZCbkpXMUhwSkk0ckdKTnlmLThyZlZIYTJ5M3VObXNvRmpQMmlHeE9QYzJIZ19xZlhCZUgzd1lRcEtVUzNJR3VZcTZsRFd4QU4tNG1tLXMxdGMyemtHUDNRMnBGVjZDdjlQcFdDTVF5N1ZXWVB6MEx6WGY1c2liY9IB6AFBVV95cUxPY0R3S3dyYmZnZ21xejMyZGVwY1BNb0pocDR0bkkxcTBWYkppN1VlTl9uQW5lT1BDSllZbVdKanBoVGxkcmdiZmk0azhmaDB5Rk0yYlNpUUNfNTRfWnZqck9fY2xKdHMwaUwxR21IOTd4a00yckM1NWR6bDVKVGRDSzdVeGJFQ3c2dk1XaUVSMlA5MFJLWkhFQkxabmxXMVdFSmFEZU51YzVVVGlJZ2xvUktiaDM2T1NRSzZOTjBWdGV6MzVYTEtVbWFza2RHRjNLanMxUzgyU0hPVDBtZ2JndHR2YlF5X1dq?oc=5"
-    }
-   ],
-   "published": "2026-12-25T18:02:52+00:00",
-   "firstSeen": "2026-12-26T15:58:20+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 12: 1 outlet 6 + recency 5.6 (22h old)"
-  },
-  {
-   "id": "345b43d80ebb",
-   "title": "'We feel concerned:' Community seeks answers after fires damage two Rio Grande Valley Islamic centers",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0VrR3NaNVdudGdmQzkwUXAxVFFFekRRVGtFNzR4V29NbmItVVYyMzk2andROG1kQWZ3MnRfVmx6Yy0zcno2MEVxRnVXSXdrekhROWFta3VTR2E5ZGhpd09jUU1DbWdLQzljeFhQRmtxM1htUDNxdmgzZFBSZXJTbVp5eVAtVlJ1QUZOWGVRekNaUzNEdFdTNTZUNDJ0UTVORHRoQ1Nld2hrM0hNUUJtamZieGdyTDZzNU92QjNuRDBxOXlGYVE?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0VrR3NaNVdudGdmQzkwUXAxVFFFekRRVGtFNzR4V29NbmItVVYyMzk2andROG1kQWZ3MnRfVmx6Yy0zcno2MEVxRnVXSXdrekhROWFta3VTR2E5ZGhpd09jUU1DbWdLQzljeFhQRmtxM1htUDNxdmgzZFBSZXJTbVp5eVAtVlJ1QUZOWGVRekNaUzNEdFdTNTZUNDJ0UTVORHRoQ1Nld2hrM0hNUUJtamZieGdyTDZzNU92QjNuRDBxOXlGYVE?oc=5"
-    }
-   ],
-   "published": "2026-12-26T22:09:10+00:00",
-   "firstSeen": "2026-12-26T15:58:20+00:00",
-   "score": 13,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Rio Grande Valley"
-   ],
-   "why": "Score 13: 1 outlet 6 + recency 7.2 (18h old)"
-  },
-  {
-   "id": "01c74259344e",
-   "title": "SpaceX Technician’s Death: Mother Sues Company",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nZ1lLZ3doVkwxbFoxMHhpbXhXS1JkTkpYYU84cWZYYndadW1aZjRCckRZOGtaMHpjcU5KYVM3S1FFYWFXYTVzOVdCU3VfVi1aNml4MFJvOGROLVVXRnB1TWNjTFd4SXUxNE54cjlhTTM4ejRNLTYzLVE0b09qUQ?oc=5",
-   "source": "RTV English",
-   "sources": [
-    {
-     "name": "RTV English",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nZ1lLZ3doVkwxbFoxMHhpbXhXS1JkTkpYYU84cWZYYndadW1aZjRCckRZOGtaMHpjcU5KYVM3S1FFYWFXYTVzOVdCU3VfVi1aNml4MFJvOGROLVVXRnB1TWNjTFd4SXUxNE54cjlhTTM4ejRNLTYzLVE0b09qUQ?oc=5"
-    }
-   ],
-   "published": "2026-12-25T16:43:46+00:00",
-   "firstSeen": "2026-12-26T15:58:20+00:00",
-   "score": 11,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "SpaceX"
-   ],
-   "why": "Score 11: 1 outlet 6 + recency 5.2 (23h old)"
+   "why": "Score 11: 1 outlet 6 + recency 4.8 (25h old)"
   }
  ]
 }
