@@ -1,0 +1,481 @@
+{
+  "meta": {
+    "date": "2026-12-28",
+    "sample": false,
+    "kicker": "Daily tech briefing",
+    "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-28)",
+    "note": "Stories are Dec 21 to Dec 28, 2026 (mostly Dec 25–28); every included article was opened and its date and facts verified. No stories repeated from prior packets (Dec 14–27). Leads (18 files in /workspace/waves-daily/leads/ checked): 0 used today; newest file (Freddy Dec 25, 3 items) was already handled (#1 BEAD 535,000 cleanup locations dated Dec 17, stale & paywalled; #2 Starlink vs. Sputnik covered Dec 26; #3 Bell patent history covered Dec 27), and older files (Dec 7–24) are stale or already covered. Analyst Watch (72-hour window, Dec 25–28): nothing new from Dean Bubley (Disruptive Analysis), Dell'Oro Group, Gartner wired/wireless LAN, or Adlane Fellah (Maravedis). LinkedIn fetch note: Dell'Oro Group, Gartner, and Maravedis Research company pages loaded HTTP 200; Dean Bubley and Adlane Fellah personal profiles returned HTTP 999. Disclosure: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs WirelessNerd (@wirelessnerd), Wifistand, and SignalRoam.",
+    "program": "waves",
+    "dateLabel": "Monday, December 28, 2026",
+    "emailSubject": "Waves: Daily tech briefing, Monday, December 28, 2026",
+    "emailTo": "drew@drewlentz.com",
+    "fileStem": "WAVES-briefing-2026-12-28"
+  },
+  "lead": "uae-etisalat-upper-6ghz-sharing-tool",
+  "sections": {
+    "wireless": [
+      {
+        "id": "uae-etisalat-upper-6ghz-sharing-tool",
+        "title": "Etisalat UAE and Khalifa University open-source an Upper 6 GHz spectrum-sharing tool — and find co-channel sharing sharply hurts Wi-Fi",
+        "source": "Gulf News",
+        "published": "2026-12-28",
+        "url": "https://gulfnews.com/business/uae-opens-6g-spectrum-tool-to-boost-future-mobile-links-1.500798156",
+        "tldr": "Etisalat UAE and Khalifa University released an open-source browser platform and simulation notebook on Dec 28 to model spectrum sharing in the Upper 6 GHz band for 5G-Advanced and 6G. In urban simulations with large antenna arrays, a 200 MHz Upper 6 GHz layer delivered 1.75x the near-site throughput of an 80 MHz 3.5 GHz layer, while satellite uplink interference stayed below protection limits and fixed microwave links required frequency separation and beam steering. For Wi-Fi, however, co-channel sharing sharply reduced performance, leading the researchers to conclude that networks must coordinate frequencies rather than rely only on sensing.",
+        "riff": "Even a mobile carrier that already got the full Upper 6 GHz band in the UAE just published open-source proof that naive co-channel sharing clobbers Wi-Fi. That matters heading into WRC-27: if regulators try to split Upper 6 GHz between cellular and Wi-Fi without real frequency coordination, Wi-Fi takes the hit. (Disclosure: Drew was on the eero team until May 2026 and worked on OpenWiFi at Meta Connectivity.)",
+        "hook": "Etisalat UAE open-sources an Upper 6 GHz sharing simulator — and its own model shows co-channel sharing clobbers Wi-Fi.",
+        "energy": 5
+      },
+      {
+        "id": "india-coai-wrc27-6g-spectrum",
+        "title": "India's COAI pushes for 7.125–8.4 GHz and 4.4–4.8 GHz bands for 6G ahead of WRC-27",
+        "source": "Developing Telecoms",
+        "published": "2026-12-28",
+        "url": "https://developingtelecoms.com/telecom-business/telecom-regulation/21342-coai-highlights-indias-spectrum-needs-ahead-of-wrc-27.html",
+        "tldr": "The Cellular Operators Association of India (COAI), representing Reliance Jio, Bharti Airtel, Vodafone Idea, Ericsson, and Nokia, called for the entire 7.125–8.4 GHz and 4.4–4.8 GHz bands to be identified for mobile (IMT) ahead of WRC-27 in Shanghai (Oct 18–Nov 12, 2027). Combined with Upper 6 GHz, COAI says 7.125–8.4 GHz could unlock 1,975 MHz of contiguous mid-band spectrum to support future 6G channel bandwidths up to 400 MHz, while also urging faster refarming of underused government-held spectrum.",
+        "riff": "Every mobile lobby on earth is staking out 7–8 GHz and Upper 6 GHz nearly a year before WRC-27 even gavels in. Notice the 400 MHz channel ambition: mobile operators want wide, Wi-Fi-like channels in mid-band, and that puts them on a collision course with incumbents and unlicensed advocates alike.",
+        "hook": "India's mobile lobby stakes an early WRC-27 claim on 7.125–8.4 GHz and 4.4–4.8 GHz for 400 MHz 6G channels.",
+        "energy": 4
+      },
+      {
+        "id": "google-pixel-tag-bluetooth-channel-sounding",
+        "title": "Google's $30 Pixel Tag brings Bluetooth 6.0 Channel Sounding and UWB to Android's Find Hub",
+        "source": "The Verge",
+        "published": "2026-12-28",
+        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+        "tldr": "The Verge's Dec 28 review of Google's $30 Pixel Tag highlights its combination of Ultra-Wideband (UWB) and Bluetooth 6.0 Channel Sounding for precision finding on Android's Find Hub network. Alongside Motorola's Moto Tag 2, it is one of only two Find Hub trackers currently shipping with Bluetooth Channel Sounding, offering a replaceable battery and slim gray design, though it lacks a built-in keyring hole and has a relatively quiet buzzer.",
+        "riff": "Bluetooth 6.0 Channel Sounding is finally showing up in real $30 consumer hardware instead of just SIG slide decks. Having both UWB and Channel Sounding in a cheap tag is a big deal for indoor ranging because Channel Sounding doesn't require a separate UWB radio in every phone.",
+        "hook": "Bluetooth 6.0 Channel Sounding hits real $30 consumer hardware in Google's new Pixel Tag alongside UWB.",
+        "energy": 4
+      },
+      {
+        "id": "samsung-galaxy-s27-plus-uwb-fcc",
+        "title": "FCC filings suggest Samsung's Galaxy S27 Plus could drop UWB while Pro and Ultra keep it",
+        "source": "Gizchina",
+        "published": "2026-12-27",
+        "url": "https://www.gizchina.com/samsung/galaxy-s27-plus-may-lose-uwb-and-that-is-a-strange-downgrade",
+        "tldr": "According to Dec 27 reporting on US FCC filings, Samsung's upcoming Galaxy S27 Plus model does not list an Ultra-Wideband (UWB) radio, whereas the Galaxy S27 Pro and S27 Ultra reportedly retain UWB. That would mark a step backward from the Galaxy S26 Plus, which included UWB for precision tracker finding and digital car keys.",
+        "riff": "If Samsung actually pulls UWB out of the Plus tier right as smart locks, Aliro, and trackers are finally making UWB useful, that's pure SKU segmentation at the expense of the wireless ecosystem. Wait for official specs, though — FCC filings can lag or split variants.",
+        "hook": "FCC filings hint Samsung's Galaxy S27 Plus may drop UWB right as digital keys and trackers finally need it.",
+        "energy": 3,
+        "confirm": "Based on third-party reporting of US FCC filings for an unannounced device; Samsung has not confirmed Galaxy S27 Plus specs."
+      },
+      {
+        "id": "switchbot-lock-vision-uwb-aliro-thread",
+        "title": "SwitchBot previews Lock Vision UWB, shifting from Wi-Fi to Matter over Thread and Aliro ahead of CES 2027",
+        "source": "Smart Home Today",
+        "published": "2026-12-25",
+        "url": "https://smarthometoday.net/switchbot-lock-vision-uwb-ces-2027/",
+        "tldr": "Ahead of CES 2027 (Jan 6–9), SwitchBot previewed the Lock Vision UWB deadbolt, moving away from the Matter-over-Wi-Fi architecture of its May 2026 Lock Vision models to Matter over Thread plus Ultra-Wideband (UWB) and Aliro cross-platform digital key support. Pricing and ship dates have not been announced yet, and SwitchBot says it is also shifting its sensor and curtain lines toward Matter over Thread.",
+        "riff": "Wi-Fi on a battery-powered door lock was always a power compromise. Moving to Thread for low-power mesh plus UWB and Aliro for hands-free cross-platform keys is the exact radio stack smart locks should have had from day one — provided your home router or hub is already a solid Thread Border Router. (Disclosure: Drew was on the eero team until May 2026.)",
+        "hook": "SwitchBot ditches Wi-Fi for Matter over Thread, UWB, and Aliro in its CES 2027 Lock Vision deadbolt.",
+        "energy": 4,
+        "confirm": "Pre-CES 2027 preview; pricing, release date, and final Aliro certification timing are not yet announced."
+      },
+      {
+        "id": "mexico-crt-5g-five-band-auction-consultation",
+        "title": "Mexico's CRT opens public consultation on a 483-block, five-band 5G spectrum auction",
+        "source": "Comisión Reguladora de Telecomunicaciones (gob.mx)",
+        "published": "2026-12-24",
+        "url": "https://www.gob.mx/crt/prensa/crt-aprueba-consulta-publica-para-licitacion-5g-que-busca-ampliar-la-cobertura-y-modernizar-las-redes-moviles",
+        "tldr": "Mexico's telecom regulator CRT approved a public consultation (running Jan 4–29, 2027) on auction rules for tender CRT-AI-01-2026, offering 483 wireless spectrum blocks for 20-year concessions across five bands: 600 MHz, 800 MHz, PCS, 2.5 GHz, and 3.5 GHz. The draft rules include reserved blocks to help smaller operators participate and expand mobile broadband coverage into underserved communities.",
+        "riff": "Right across the border from the Rio Grande Valley, Mexico is finally putting 600 MHz through 3.5 GHz back on the table with set-asides for smaller carriers. Cross-border spectrum coordination in 600 MHz and 3.5 GHz is always worth watching from McAllen.",
+        "hook": "Mexico's CRT opens consultation on 483 spectrum blocks across five 5G bands, from 600 MHz to 3.5 GHz.",
+        "energy": 4
+      },
+      {
+        "id": "fcc-scs-direct-to-device-eleven-bands-comment",
+        "title": "FCC sets Feb 19 comment deadline on expanding Direct-to-Device satellite spectrum from 5 to 11 bands",
+        "source": "Federal Register (FCC)",
+        "published": "2026-12-21",
+        "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from",
+        "tldr": "Published in the Federal Register on Dec 21 and newly highlighted in weekend trade coverage, the FCC's proposed rule in GN Docket Nos. 26-281 and 23-65 (FCC 26-71) opens public comment through Feb 19, 2027 (with replies due March 22) on expanding licensed Supplemental Coverage from Space (SCS) bands from five to eleven — and seeks comment on two additional bands — for direct-to-device satellite-to-smartphone service.",
+        "riff": "Going from five to eleven SCS bands turns direct-to-device from a niche carrier experiment into a broad terrestrial-spectrum overlay. Expect fierce filings before Feb 19 over out-of-band interference and cross-border protection.",
+        "hook": "FCC opens comments through Feb 19 on expanding Direct-to-Device satellite SCS rules from 5 to 11 bands.",
+        "energy": 4
+      },
+      {
+        "id": "samsung-exynos-modem-2700-satellite",
+        "title": "Samsung unveils Exynos Modem 2700 with 3GPP Release 19, 5G/LTE over satellite, and an AI NPU",
+        "source": "Android Authority",
+        "published": "2026-12-22",
+        "url": "https://www.androidauthority.com/samsung-exynos-modem-2700-3749078/",
+        "tldr": "Samsung Semiconductor announced the 4nm Exynos Modem 2700, upgrading from Release 17 to 3GPP Release 19 with NR-NTN (5G over satellite), LTE direct-to-cell (D2C), and NB-IoT NTN upgraded from 2Rx to 4Rx for tougher links. The modem is 16% smaller than its predecessor and adds a dedicated NPU for AI-assisted signal processing, though Samsung has not disclosed peak uplink or downlink speeds.",
+        "riff": "Release 19 NR-NTN plus LTE D2C on a smaller 4nm die shows satellite is moving from emergency-text gimmicks into baseline flagship modem silicon. Now we just need carriers and regulators to finish the spectrum rules to match the chips.",
+        "hook": "Samsung's 4nm Exynos Modem 2700 adds 3GPP Release 19, 5G/LTE satellite links, and an AI signal-processing NPU.",
+        "energy": 4
+      },
+      {
+        "id": "carterfone-texas-oil-field-radio-history",
+        "title": "Holiday history: How a Dallas radio dealer's Texas oil-field Carterfone broke AT&T's network monopoly in 1968",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-28",
+        "url": "https://broadbandbreakfast.com/how-a-texas-oil-field-invention-challenged-at-ts-control-of-the-telephone-network/",
+        "tldr": "Broadband Breakfast's Dec 28 holiday history piece revisits Thomas Carter, a Dallas radio dealer who built the Carterfone acoustic cradle to patch two-way Texas oil-field radios into telephone handsets without electrically tapping AT&T's lines. After Carter sold about 3,500 units between 1959 and 1966, the FCC's June 26, 1968 Carterfone ruling struck down AT&T's ban on non-harmful third-party attachments, opening the door to modems, routers, and modern bring-your-own-device networking.",
+        "riff": "Every Wi-Fi router, cable modem, and amateur-radio phone patch owes its legal existence to a Dallas radio dealer solving a Texas oil-field push-to-talk headache. Great reminder that open-attachment rules are what let wireless and networking innovation happen.",
+        "hook": "A Dallas radio dealer's Texas oil-field patch cradle broke AT&T's monopoly in 1968 and birthed BYOD networking.",
+        "energy": 3
+      }
+    ],
+    "networking": [
+      {
+        "id": "rogers-data-breach-internet-tv-customers",
+        "title": "Rogers Communications warns Ontario, New Brunswick, and Newfoundland internet and TV customers of a data breach",
+        "source": "BleepingComputer",
+        "published": "2026-12-27",
+        "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+        "tldr": "Canadian telecom giant Rogers Communications confirmed it discovered unauthorized third-party access on Dec 20 to an internal employee support system covering residential and business internet and TV customers in Ontario, New Brunswick, and Newfoundland. Exposed fields include names, addresses, email addresses, phone numbers, and Rogers account numbers; financial data, credit cards, birth dates, and passwords were not exposed. Rogers notified law enforcement and warned customers to watch for impersonation phishing.",
+        "riff": "Two major telco breaches over Christmas week — Rogers in Canada and Vodafone in the UK. Even without credit cards or passwords, account numbers plus phone numbers and emails are prime fuel for SIM-swap and ISP support social-engineering attacks.",
+        "hook": "Rogers warns Canadian internet and TV customers of a Dec 20 breach exposing names, emails, phones, and account numbers.",
+        "energy": 5,
+        "confirm": "Rogers has not disclosed how many customers were affected, how attackers got in, or whether data was exfiltrated."
+      },
+      {
+        "id": "vodafone-uk-breach-banking-details-update",
+        "title": "Update: Vodafone UK confirms Dec 22 breach hit fewer than 25,000 customers and exposed banking and partial card details",
+        "source": "BleepingComputer",
+        "published": "2026-12-27",
+        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "tldr": "Following yesterday's initial disclosure, Vodafone confirmed to BleepingComputer on Dec 27 that unauthorized access detected on Dec 22 affected fewer than 25,000 UK customers. According to a customer breach notice shared on Reddit and confirmed by Vodafone as varying by customer, exposed data may include contact details, bank account numbers and sort codes, partial payment card details, and account/device purchase info — though PINs, passwords, and online banking logins were not exposed.",
+        "riff": "Yesterday Vodafone only said 'limited information' — today we learn that includes bank account numbers, sort codes, and partial card details for up to 25,000 UK subscribers. Good follow-up to show why 'limited' in a first telco PR statement rarely tells the whole story.",
+        "hook": "Vodafone UK's breach update: under 25,000 customers hit, with bank account numbers and partial card details exposed.",
+        "energy": 4
+      },
+      {
+        "id": "google-deepmind-canos-grid-congestion-ml",
+        "title": "Google DeepMind unveils CANOS-PST and CANOS-Switch ML models to relieve power-grid congestion 1,000x faster",
+        "source": "DatacenterDynamics",
+        "published": "2026-12-28",
+        "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+        "tldr": "Google DeepMind unveiled two machine learning models, CANOS-PST and CANOS-Switch, designed to help grid operators solve transmission bottlenecks in milliseconds — up to 1,000 times faster than conventional optimization software. DeepMind noted that US grid congestion costs exceeded $17 billion in 2025 as operators routinely redispatch more expensive local power plants when transmission lines saturate.",
+        "riff": "AI data centers are straining the grid, and now DeepMind is pitching ML models to route around transmission bottlenecks in milliseconds. Software can't conjure copper and transformers out of thin air, but squeezing more headroom out of existing lines is the fastest lever operators have.",
+        "hook": "DeepMind's CANOS-PST and CANOS-Switch ML models aim to solve power-grid congestion up to 1,000x faster.",
+        "energy": 4
+      },
+      {
+        "id": "fcc-rural-broadband-reverse-auction-vetting",
+        "title": "NTCA and commenters urge the FCC to require upfront bidder qualification for rural broadband reverse auctions",
+        "source": "Trade Law Daily",
+        "published": "2026-12-28",
+        "url": "https://tradelawdaily.com/article/2026/12/28/most-commenters-urge-fcc-to-require-reverse-auction-bidders-to-qualify-2612240022?BC=bc_67444df4d3058",
+        "tldr": "In comments filed in FCC Docket 10-90 implementing the Rural Broadband Protection Act of 2025 (S-98), NTCA and other broadband stakeholders urged the FCC to vet reverse-auction applicants upfront so bidders must prove they can actually build and operate proposed networks before winning Universal Service Fund awards. Commenters pointed to RDOF defaults as proof of the cost of deferring meaningful technical and financial vetting until after bidding closes.",
+        "riff": "Anyone who watched RDOF defaults knows why rural ISPs are screaming for upfront vetting. Letting unqualified bidders win reverse auctions and default years later just strands rural towns without fiber or fixed wireless for another funding cycle.",
+        "hook": "Broadband groups urge the FCC to vet rural reverse-auction bidders upfront so RDOF-style defaults don't repeat.",
+        "energy": 3
+      },
+      {
+        "id": "hyperscale-gas-turbines-prime-power",
+        "title": "Hyperscale data centers turn to on-site gas turbines as prime power for years while grid queues drag on",
+        "source": "DatacenterDynamics",
+        "published": "2026-12-28",
+        "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+        "tldr": "A Dec 28 DatacenterDynamics analysis examines how long utility interconnection queues and multi-year transmission upgrades are pushing hyperscale AI campus developers to run on on-site gas turbines as prime power for their first several years. Running an on-site plant as the primary utility — rather than a backup generator — forces major engineering shifts in redundancy, fuel supply, maintenance windows, and transient AI training load management.",
+        "riff": "We've officially entered the era where AI data centers are building their own private power utilities just to get racks online. For network and infra teams, that means power engineering is now just as critical as optical fiber and switching fabric.",
+        "hook": "Long utility queues are forcing hyperscale AI campuses to run on-site gas turbines as prime power for years.",
+        "energy": 3
+      }
+    ],
+    "tech": [
+      {
+        "id": "trump-wont-sign-chip-export-bill-jan1",
+        "title": "Trump says he won't sign the bipartisan chip export-control bill — letting it become law Jan. 1 without his signature",
+        "source": "Broadband Breakfast / Associated Press",
+        "published": "2026-12-27",
+        "url": "https://broadbandbreakfast.com/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+        "tldr": "President Trump said Sunday (Dec 27) that he will neither sign nor veto Congress's unanimous bipartisan chip export-control package, allowing the tougher restrictions on advanced US computing chips going to foreign adversaries to become law on Jan. 1 without his signature. TechCrunch separately reported that Trump warned Republicans the bill could make an attack on Taiwan 'inevitable,' reversing earlier expectations that he would sign it.",
+        "riff": "Yesterday's storyline was that he'd sign it; today he's letting it become law Jan. 1 without his signature. Either way, tighter export controls on advanced AI and networking silicon take effect in four days — and chipmakers have zero time to adjust.",
+        "hook": "Trump declines to sign or veto Congress's chip export-control bill, letting tighter rules take effect Jan. 1.",
+        "energy": 5
+      },
+      {
+        "id": "google-gemini-cryptography-guardrails",
+        "title": "Google adds guardrails to stop Gemini AI models from weakening widely used cryptography",
+        "source": "TechCrunch",
+        "published": "2026-12-27",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "tldr": "Google announced Dec 27 that it is adding new safeguards to prevent its latest Gemini AI models from being used to break widely used cryptographic schemes. The move follows an NSA and interagency warning earlier this month and a joint pledge from nine major tech and AI companies — including Google, Apple, Amazon, Cloudflare, Microsoft, and OpenAI — to accelerate the transition to post-quantum cryptography.",
+        "riff": "Between post-quantum urgency and AI-assisted cryptanalysis, the encryption roadmap is getting compressed fast. For wireless and network engineers, this is another nudge to inventory where legacy TLS, VPN, and certificate stacks still live.",
+        "hook": "Google adds guardrails to keep Gemini from breaking widely used cryptography amid post-quantum urgency.",
+        "energy": 4
+      },
+      {
+        "id": "springer-nature-christmas-eve-cyberattack",
+        "title": "Academic publisher Springer Nature takes systems offline after Christmas Eve cyberattack",
+        "source": "BleepingComputer",
+        "published": "2026-12-28",
+        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+        "tldr": "Scientific publisher Springer Nature — publisher of Nature — proactively shut down multiple systems and digital platforms after detecting a cyberattack on Dec 24. In statements on LinkedIn and its website, the company said attackers did not access customer data and that scientific research records were not impacted while its investigation continues.",
+        "riff": "Christmas Eve continues to be attackers' favorite window because IT teams are running skeleton crews. Good on Springer Nature for isolating platforms fast, though recovery timelines are still TBD.",
+        "hook": "Springer Nature takes digital platforms offline after a Christmas Eve cyberattack; says research records are safe.",
+        "energy": 3
+      },
+      {
+        "id": "china-payment-firms-ai-cyberattacks",
+        "title": "More than 50 third-party payment firms in China reportedly hit by AI-assisted cyberattacks over Christmas week",
+        "source": "TechCrunch",
+        "published": "2026-12-27",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+        "tldr": "Citing a Caixin report, TechCrunch reports that more than 50 third-party payment firms in China were hit by AI-assisted cyberattacks during Christmas week, with at least one business suffering losses of hundreds of thousands of dollars. The incidents targeted enterprise resource planning (ERP) software used for accounting and payments, marking the first reported wave in China since AI-linked financial attacks surged globally in late September.",
+        "riff": "AI-automated attacks against ERP and payment backends aren't theoretical anymore — they're hitting dozens of firms in a single holiday week.",
+        "hook": "Over 50 payment firms in China were reportedly hit by AI-assisted ERP cyberattacks during Christmas week.",
+        "energy": 4,
+        "confirm": "Secondhand via Caixin and TechCrunch; affected payment firms and exact total losses are unnamed."
+      },
+      {
+        "id": "ars-2026-ai-changed-security",
+        "title": "Year in review: How AI changed cybersecurity forever in 2026",
+        "source": "Ars Technica",
+        "published": "2026-12-28",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "tldr": "Ars Technica's Dan Goodin recaps how AI dominated 2026 cybersecurity across three fronts: overly privileged agentic assistants (citing Meta's Muse) becoming high-impact attack surfaces, AI systems uncovering previously unreachable software vulnerabilities, and autonomous tooling accelerating real-world attacks — all alongside relentless industry hype.",
+        "riff": "A sharp Monday year-end anchor if you want one big-picture security segment tying together Rogers, Vodafone, Springer Nature, and Google's Gemini crypto guardrails.",
+        "hook": "Ars Technica's 2026 security wrap: privileged AI agents, automated attacks, and AI-found zero-days.",
+        "energy": 3
+      }
+    ],
+    "community": [
+      {
+        "id": "latest-episode-ai0013",
+        "title": "Latest episode: AI0013 — Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+        "source": "Waves with Wireless Nerd (Buzzsprout)",
+        "published": "2026-12-01",
+        "url": "https://thewirelesspodcast.com",
+        "tldr": "The newest episode in the Buzzsprout feed (feeds.buzzsprout.com/2274478.rss) remains AI0013 (published Dec 1, 2026): 'Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail' — TelePost.ai.",
+        "riff": "Still the top episode in the feed — great hook to remind listeners about sustainable municipal Wi-Fi budgeting and plug the next live stream.",
+        "hook": "Latest Waves episode: AI0013 on why Hidalgo County's free Wi-Fi went dark when the long-tail budget ran out.",
+        "energy": 3
+      }
+    ]
+  },
+  "rundown": [
+    {
+      "block": "A",
+      "title": "Cold open + lead",
+      "minutes": 4,
+      "stories": [
+        "uae-etisalat-upper-6ghz-sharing-tool"
+      ],
+      "notes": "Lead with Etisalat UAE & Khalifa University's open-source Upper 6 GHz sharing simulator showing co-channel sharing sharply hurts Wi-Fi (disclose eero / OpenWiFi ties).",
+      "letter": "A",
+      "color": "#15171A"
+    },
+    {
+      "block": "B",
+      "title": "Spectrum & 6G race",
+      "minutes": 6,
+      "stories": [
+        "india-coai-wrc27-6g-spectrum",
+        "mexico-crt-5g-five-band-auction-consultation",
+        "fcc-scs-direct-to-device-eleven-bands-comment"
+      ],
+      "notes": "COAI's WRC-27 6G spectrum bid, Mexico CRT's 483-block 5-band 5G auction consultation (right across the border), and FCC's Feb 19 SCS direct-to-device comment deadline.",
+      "letter": "B",
+      "color": "#B01010"
+    },
+    {
+      "block": "C",
+      "title": "Radios, UWB, Thread & history",
+      "minutes": 6,
+      "stories": [
+        "google-pixel-tag-bluetooth-channel-sounding",
+        "samsung-galaxy-s27-plus-uwb-fcc",
+        "switchbot-lock-vision-uwb-aliro-thread",
+        "samsung-exynos-modem-2700-satellite",
+        "carterfone-texas-oil-field-radio-history"
+      ],
+      "notes": "Pixel Tag Bluetooth 6.0 Channel Sounding, S27 Plus UWB rumor (confirm), SwitchBot Thread/UWB/Aliro lock (disclose eero), Exynos Modem 2700 satellite, and 1968 Texas Carterfone history.",
+      "letter": "C",
+      "color": "#8C0C0C"
+    },
+    {
+      "block": "D",
+      "title": "Networking, breaches & grid",
+      "minutes": 6,
+      "stories": [
+        "rogers-data-breach-internet-tv-customers",
+        "vodafone-uk-breach-banking-details-update",
+        "google-deepmind-canos-grid-congestion-ml",
+        "fcc-rural-broadband-reverse-auction-vetting",
+        "hyperscale-gas-turbines-prime-power"
+      ],
+      "notes": "Rogers breach, Vodafone UK breach banking-details update, DeepMind grid congestion ML, FCC reverse-auction vetting, and hyperscale gas turbines.",
+      "letter": "D",
+      "color": "#17544F"
+    },
+    {
+      "block": "E",
+      "title": "Overall tech & AI security",
+      "minutes": 5,
+      "stories": [
+        "trump-wont-sign-chip-export-bill-jan1",
+        "google-gemini-cryptography-guardrails",
+        "springer-nature-christmas-eve-cyberattack",
+        "china-payment-firms-ai-cyberattacks",
+        "ars-2026-ai-changed-security"
+      ],
+      "notes": "Chip export bill taking effect Jan. 1, Gemini crypto guardrails, Springer Nature attack, China payment-firm AI attacks (confirm), and Ars 2026 AI security recap.",
+      "letter": "E",
+      "color": "#4A4E8C"
+    },
+    {
+      "block": "F",
+      "title": "Analyst watch + wrap",
+      "minutes": 2,
+      "stories": [
+        "latest-episode-ai0013"
+      ],
+      "notes": "Analyst watch: nothing new in the 72-hour window. Latest Waves episode plug.",
+      "letter": "F",
+      "color": "#5c6b7a"
+    }
+  ],
+  "gaps": [
+    "Analyst Watch (72-hour window, Dec 25–28): NOTHING NEW from Dean Bubley (Disruptive Analysis: Substack latest Dec 21 DBTT Ep. 13 wrap-up; deanbubley.com latest Oct 29 / Dec 13; personal LinkedIn HTTP 999). NOTHING NEW from Dell'Oro Group (LinkedIn company page HTTP 200 latest is 4d-old repost of Stefan Pongratz's Dec 24 RAN takeaways covered Dec 26; newsroom latest Dec 22 6G press release). NOTHING NEW from Gartner wired/wireless LAN (LinkedIn company page HTTP 200 recent posts are general CISO/GenAI/CMO leadership content). NOTHING NEW from Adlane Fellah / Maravedis (Maravedis Research LinkedIn company page HTTP 200 latest post 1w old on HTNG hotel Wi-Fi SLAs; RCR author page no new items; personal LinkedIn HTTP 999).",
+    "LinkedIn direct fetch note: Dell'Oro Group, Gartner, and Maravedis Research company pages loaded HTTP 200; Dean Bubley and Adlane Fellah personal LinkedIn profiles returned HTTP 999.",
+    "Leads (/workspace/waves-daily/leads/, 18 files checked): 0 used today. Newest file (freddy-newsletters-2026-12-25.md, 3 items) was already handled (#1 BEAD 535,000 cleanup locations dated Dec 17, stale & paywalled; #2 Starlink vs. Sputnik covered Dec 26; #3 Bell patent history covered Dec 27); older lead files (Dec 7–24) are stale or already covered.",
+    "CONFIRM BEFORE AIR flags: Galaxy S27 Plus UWB removal (based on third-party reporting of FCC filings for an unannounced phone); SwitchBot Lock Vision UWB (pre-CES 2027 preview, pricing/release/Aliro certification TBD); Rogers breach (affected customer count and whether data was stolen remain undisclosed); China payment-firm AI cyberattacks (secondhand via Caixin/TechCrunch, affected firms unnamed)."
+  ],
+  "linkCheck": {
+    "date": "2026-12-28",
+    "ok": 19,
+    "blocked": 1,
+    "dead": 0,
+    "unreachable": 0
+  },
+  "generatedAt": "2026-12-28T07:36:59-06:00",
+  "sources": [
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Etisalat UAE and Khalifa University open-source an Upper 6 GHz spectrum-sharing tool — and find co-channel sharing sharply hurts Wi-Fi",
+      "url": "https://gulfnews.com/business/uae-opens-6g-spectrum-tool-to-boost-future-mobile-links-1.500798156"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "India's COAI pushes for 7.125–8.4 GHz and 4.4–4.8 GHz bands for 6G ahead of WRC-27",
+      "url": "https://developingtelecoms.com/telecom-business/telecom-regulation/21342-coai-highlights-indias-spectrum-needs-ahead-of-wrc-27.html"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Google's $30 Pixel Tag brings Bluetooth 6.0 Channel Sounding and UWB to Android's Find Hub",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FCC filings suggest Samsung's Galaxy S27 Plus could drop UWB while Pro and Ultra keep it",
+      "url": "https://www.gizchina.com/samsung/galaxy-s27-plus-may-lose-uwb-and-that-is-a-strange-downgrade"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "SwitchBot previews Lock Vision UWB, shifting from Wi-Fi to Matter over Thread and Aliro ahead of CES 2027",
+      "url": "https://smarthometoday.net/switchbot-lock-vision-uwb-ces-2027/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Mexico's CRT opens public consultation on a 483-block, five-band 5G spectrum auction",
+      "url": "https://www.gob.mx/crt/prensa/crt-aprueba-consulta-publica-para-licitacion-5g-que-busca-ampliar-la-cobertura-y-modernizar-las-redes-moviles"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FCC sets Feb 19 comment deadline on expanding Direct-to-Device satellite spectrum from 5 to 11 bands",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Samsung unveils Exynos Modem 2700 with 3GPP Release 19, 5G/LTE over satellite, and an AI NPU",
+      "url": "https://www.androidauthority.com/samsung-exynos-modem-2700-3749078/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Holiday history: How a Dallas radio dealer's Texas oil-field Carterfone broke AT&T's network monopoly in 1968",
+      "url": "https://broadbandbreakfast.com/how-a-texas-oil-field-invention-challenged-at-ts-control-of-the-telephone-network/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Rogers Communications warns Ontario, New Brunswick, and Newfoundland internet and TV customers of a data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Update: Vodafone UK confirms Dec 22 breach hit fewer than 25,000 customers and exposed banking and partial card details",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Google DeepMind unveils CANOS-PST and CANOS-Switch ML models to relieve power-grid congestion 1,000x faster",
+      "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "NTCA and commenters urge the FCC to require upfront bidder qualification for rural broadband reverse auctions",
+      "url": "https://tradelawdaily.com/article/2026/12/28/most-commenters-urge-fcc-to-require-reverse-auction-bidders-to-qualify-2612240022?BC=bc_67444df4d3058"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Hyperscale data centers turn to on-site gas turbines as prime power for years while grid queues drag on",
+      "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Trump says he won't sign the bipartisan chip export-control bill — letting it become law Jan. 1 without his signature",
+      "url": "https://broadbandbreakfast.com/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Google adds guardrails to stop Gemini AI models from weakening widely used cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Academic publisher Springer Nature takes systems offline after Christmas Eve cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "More than 50 third-party payment firms in China reportedly hit by AI-assisted cyberattacks over Christmas week",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Year in review: How AI changed cybersecurity forever in 2026",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+    },
+    {
+      "section": "Listener & Community",
+      "title": "Latest episode: AI0013 — Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+      "url": "https://thewirelesspodcast.com"
+    }
+  ],
+  "_leadItem": {
+    "id": "uae-etisalat-upper-6ghz-sharing-tool",
+    "title": "Etisalat UAE and Khalifa University open-source an Upper 6 GHz spectrum-sharing tool — and find co-channel sharing sharply hurts Wi-Fi",
+    "source": "Gulf News",
+    "published": "2026-12-28",
+    "url": "https://gulfnews.com/business/uae-opens-6g-spectrum-tool-to-boost-future-mobile-links-1.500798156",
+    "tldr": "Etisalat UAE and Khalifa University released an open-source browser platform and simulation notebook on Dec 28 to model spectrum sharing in the Upper 6 GHz band for 5G-Advanced and 6G. In urban simulations with large antenna arrays, a 200 MHz Upper 6 GHz layer delivered 1.75x the near-site throughput of an 80 MHz 3.5 GHz layer, while satellite uplink interference stayed below protection limits and fixed microwave links required frequency separation and beam steering. For Wi-Fi, however, co-channel sharing sharply reduced performance, leading the researchers to conclude that networks must coordinate frequencies rather than rely only on sensing.",
+    "riff": "Even a mobile carrier that already got the full Upper 6 GHz band in the UAE just published open-source proof that naive co-channel sharing clobbers Wi-Fi. That matters heading into WRC-27: if regulators try to split Upper 6 GHz between cellular and Wi-Fi without real frequency coordination, Wi-Fi takes the hit. (Disclosure: Drew was on the eero team until May 2026 and worked on OpenWiFi at Meta Connectivity.)",
+    "hook": "Etisalat UAE open-sources an Upper 6 GHz sharing simulator — and its own model shows co-channel sharing clobbers Wi-Fi.",
+    "energy": 5,
+    "_desk": "wireless",
+    "_packet_date": "2026-12-28",
+    "_when": 1798437600,
+    "_rmid": "r-310d7ab1cf4629e6",
+    "_date_tag": "Dec 28"
+  },
+  "_week": {
+    "found": [
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-24",
+      "2026-12-23",
+      "2026-12-22"
+    ],
+    "missing": [],
+    "counts": {
+      "wireless": 53,
+      "networking": 32,
+      "tech": 30,
+      "community": 0
+    }
+  }
+}
