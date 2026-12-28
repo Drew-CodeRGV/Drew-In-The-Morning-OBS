@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T21:03:00+00:00",
+ "generatedAt": "2026-12-28T02:02:12+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
   "alert": 0,
-  "watch": 11,
-  "stories": 112,
-  "new": 27
+  "watch": 13,
+  "stories": 120,
+  "new": 32
  },
  "feeds": {
   "ok": 15,
@@ -20,6 +20,52 @@
   "US": 10
  },
  "items": [
+  {
+   "id": "e16943701cc7",
+   "title": "Starbase approved SpaceX's tax deal. What does it require?",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXBSVWJYOE1oU2pqUUxscGpVLVJBRDJobGhoakxXcFo2UW9FTzZkNjh3R1pkUUk0TE93Rk1RUFJZVzBSXzNIcWd6eVVVYVlnVkdXajFrSHR3VkhZMGozZU0tWXFFR3hRZXdWNHJDZERCZmRsbFQyZU1DTV9ocnFzY1VDRVZCaEhtZ1lfNzdhd2poNGFGSW9tUw?oc=5",
+   "source": "Buttondown",
+   "sources": [
+    {
+     "name": "Buttondown",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXBSVWJYOE1oU2pqUUxscGpVLVJBRDJobGhoakxXcFo2UW9FTzZkNjh3R1pkUUk0TE93Rk1RUFJZVzBSXzNIcWd6eVVVYVlnVkdXajFrSHR3VkhZMGozZU0tWXFFR3hRZXdWNHJDZERCZmRsbFQyZU1DTV9ocnFzY1VDRVZCaEhtZ1lfNzdhd2poNGFGSW9tUw?oc=5"
+    }
+   ],
+   "published": "2026-12-28T00:04:30+00:00",
+   "firstSeen": "2026-12-28T02:02:12+00:00",
+   "score": 24,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 24: 1 outlet 6 + recency 17.9 (2h old)"
+  },
+  {
+   "id": "d6c65bd8a988",
+   "title": "SpaceX Rebuilds Starbase Pad 1 Flame Diverter and Launch Mount",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTDJNRkNBdk1QLTA3cENZVFNwU0RheVppa2lCSWVYY2dnaFdlWkFxY2l3TGJxSGRfUE5xN3lzWlIwS3BGTEpRUnMyUnQ4Sm5pM0R0b0d5NWFHdEF0ejQ5ZlBpMXliNWdNWHdRcmVYbzEyXzlRYld2NU5vUE1Wam5xMkFqQXVkMEZMUzRjaDZzMTB6Zmd3QXJZQi1UdUNmdw?oc=5",
+   "source": "BASENOR",
+   "sources": [
+    {
+     "name": "BASENOR",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTDJNRkNBdk1QLTA3cENZVFNwU0RheVppa2lCSWVYY2dnaFdlWkFxY2l3TGJxSGRfUE5xN3lzWlIwS3BGTEpRUnMyUnQ4Sm5pM0R0b0d5NWFHdEF0ejQ5ZlBpMXliNWdNWHdRcmVYbzEyXzlRYld2NU5vUE1Wam5xMkFqQXVkMEZMUzRjaDZzMTB6Zmd3QXJZQi1UdUNmdw?oc=5"
+    }
+   ],
+   "published": "2026-12-27T21:11:03+00:00",
+   "firstSeen": "2026-12-28T02:02:12+00:00",
+   "score": 21,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "SpaceX",
+    "Starbase"
+   ],
+   "why": "Score 21: 1 outlet 6 + recency 15.1 (5h old)"
+  },
   {
    "id": "c91964fff3ba",
    "title": "Texas Parks and Wildlife moves forward with public comment on possible sale of Boca Chica State Park",
@@ -33,14 +79,14 @@
    ],
    "published": "2026-12-27T17:18:48+00:00",
    "firstSeen": "2026-12-27T21:03:00+00:00",
-   "score": 22,
+   "score": 18,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Boca Chica"
    ],
-   "why": "Score 22: 1 outlet 6 + recency 16.1 (4h old)"
+   "why": "Score 18: 1 outlet 6 + recency 12.1 (9h old)"
   },
   {
    "id": "a0fd064ad874",
@@ -55,14 +101,14 @@
    ],
    "published": "2026-12-27T15:43:49+00:00",
    "firstSeen": "2026-12-27T21:03:00+00:00",
-   "score": 21,
+   "score": 17,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Rio Grande Valley"
    ],
-   "why": "Score 21: 1 outlet 6 + recency 14.7 (5h old)"
+   "why": "Score 17: 1 outlet 6 + recency 11 (10h old)"
   },
   {
    "id": "91d66f2e25b1",
@@ -88,14 +134,10 @@
   },
   {
    "id": "b80dca8af471",
-   "title": "Does Starbase rival Houston as Texas' space hub?",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZXJvQmlVaUtmdEdjYXRpTWNfRGkyZ1ptb2pjS01EYWFtUFIxVGxETGo3bzhuU2tCcl9oMmdEQ0pBN1NpZjF4bTNsQU9mQkhVNnMweXNjVXlra1ZIMkNjMENfcHFQVmVCXzBldV90enB0OFM4QnhFcnNVaG1EelNzN0hHMA?oc=5",
-   "source": "ABC13 Houston",
+   "title": "Starbase vs Houston: Texas' Space Hub Rivalry Grows",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZVg3UXcyVXU5enlVSnVpYVZDU2dYX2J6OVNMUTg2QWpvcW5tR3E3cDFQZ1J3MTVjSWNfOGdRMEZFSHF5UV9oQ2ZSN2ZZMzlOVWU2dVFXMVQtTHRNa2NtUjF4c1hDN1Jyc2ZkNFNjcnh5Z0tQb2FxQ0JiZHlLb3NpVThCSHVveGlQT1hsLWVhbUw5UHBfenhTRV82RlBvQl9DQTJqVlNJYV91a1ZpMXc?oc=5",
+   "source": "Hoodline",
    "sources": [
-    {
-     "name": "ABC13 Houston",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZXJvQmlVaUtmdEdjYXRpTWNfRGkyZ1ptb2pjS01EYWFtUFIxVGxETGo3bzhuU2tCcl9oMmdEQ0pBN1NpZjF4bTNsQU9mQkhVNnMweXNjVXlra1ZIMkNjMENfcHFQVmVCXzBldV90enB0OFM4QnhFcnNVaG1EelNzN0hHMA?oc=5"
-    },
     {
      "name": "Hoodline",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZVg3UXcyVXU5enlVSnVpYVZDU2dYX2J6OVNMUTg2QWpvcW5tR3E3cDFQZ1J3MTVjSWNfOGdRMEZFSHF5UV9oQ2ZSN2ZZMzlOVWU2dVFXMVQtTHRNa2NtUjF4c1hDN1Jyc2ZkNFNjcnh5Z0tQb2FxQ0JiZHlLb3NpVThCSHVveGlQT1hsLWVhbUw5UHBfenhTRV82RlBvQl9DQTJqVlNJYV91a1ZpMXc?oc=5"
@@ -103,14 +145,14 @@
    ],
    "published": "2026-12-27T13:09:09+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 25,
+   "score": 16,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Starbase"
    ],
-   "why": "Score 25: 2 outlets 12 + recency 12.7 (8h old)"
+   "why": "Score 16: 1 outlet 6 + recency 9.5 (13h old)"
   },
   {
    "id": "60102f6a92b0",
@@ -123,20 +165,24 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5"
     },
     {
+     "name": "Idaho Statesman",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlY4d2MwVnJxNm4zZl9lbWQzdFdBNTJ4aHMyZkJWSnR4Wi1wY29GM18wblFqTTkxVmxxbGp0akNxcC1mNVR5cDN5TjNNcTU2eGdLMkRmWnpfblNxNmt4U0RncGdOM1ZBVzkxM2RoelBDLWRrM3ozYTlacVJjY0NNWDkwSE0wZw?oc=5"
+    },
+    {
      "name": "The Lufkin Daily News",
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUTl1SE5yeHhCbW9lOUNrUlZudk9OaGY5VHJSOXJ4RjJVTEpXamJyS2ZDU3oyT3p1YWVkOUlJLU12ZVFwaU5Yd0hXNURlbDJoNkpDSHBFWDl5YU1WTU1vVnhVay1KcDZlSENZbkNvX2M1cFhDSXNHZDBFRmttSWFSQ0lNX2ZOZUJHZC1TRE5YZlhPbjVGd0pxeHNIRHVNMk1FcC02b0lTTGJlV3lvYlVnS2N5RmJjYkhWOTBaOHplTzY3dW04VFk4NVdUdGY5QU1nYXV3Smw0cEhnVG1PZEZnbFJEMzdBNktuLXBIU2V3NHV3U2tBWjFiMDlCQXdWbzA?oc=5"
     }
    ],
    "published": "2026-12-27T02:29:10+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 19,
+   "score": 23,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "SpaceX"
    ],
-   "why": "Score 19: 2 outlets 12 + recency 6.8 (19h old)"
+   "why": "Score 23: 3 outlets 18 + recency 5.1 (24h old)"
   },
   {
    "id": "222c070c126a",
@@ -151,7 +197,7 @@
    ],
    "published": "2026-12-27T13:17:52+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 19,
+   "score": 16,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -159,7 +205,7 @@
     "data center",
     "SpaceX"
    ],
-   "why": "Score 19: 1 outlet 6 + recency 12.8 (8h old)"
+   "why": "Score 16: 1 outlet 6 + recency 9.6 (13h old)"
   },
   {
    "id": "7bcfee3ca31a",
@@ -174,7 +220,7 @@
    ],
    "published": "2026-12-27T04:56:12+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 14,
+   "score": 12,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -182,7 +228,7 @@
     "SpaceX",
     "Starship"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 7.9 (16h old)"
+   "why": "Score 12: 1 outlet 6 + recency 5.9 (21h old)"
   },
   {
    "id": "24fb54c0bd15",
@@ -197,7 +243,7 @@
    ],
    "published": "2026-12-27T02:54:09+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 13,
+   "score": 11,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -206,7 +252,7 @@
     "SpaceX",
     "Starbase"
    ],
-   "why": "Score 13: 1 outlet 6 + recency 7 (18h old)"
+   "why": "Score 11: 1 outlet 6 + recency 5.3 (23h old)"
   },
   {
    "id": "af8d68e1f320",
@@ -267,14 +313,14 @@
    ],
    "published": "2026-12-26T16:07:23+00:00",
    "firstSeen": "2026-12-27T15:57:33+00:00",
-   "score": 10,
+   "score": 9,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "SpaceX"
    ],
-   "why": "Score 10: 1 outlet 6 + recency 3.8 (29h old)"
+   "why": "Score 9: 1 outlet 6 + recency 2.8 (34h old)"
   }
  ]
 }
