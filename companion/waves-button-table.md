@@ -12,10 +12,10 @@ Import steps are in OBS-setup.md, section "Waves (The Wireless Podcast)".
 | Key | Letter | Title | Chyron |
 |---|---|---|---|
 | 0 | A | Cold open + lead | What's new? What's now? What's next? / The Wireless Podcast |
-| 1 | B | Wi-Fi & spectrum | What's new? What's now? What's next? / The Wireless Podcast |
-| 2 | C | Satellite & cellular | What's new? What's now? What's next? / The Wireless Podcast |
-| 3 | D | Networking & infra | What's new? What's now? What's next? / The Wireless Podcast |
-| 4 | E | Overall tech & AI | What's new? What's now? What's next? / The Wireless Podcast |
+| 1 | B | Spectrum & 6G race | What's new? What's now? What's next? / The Wireless Podcast |
+| 2 | C | Radios, UWB, Thread & history | What's new? What's now? What's next? / The Wireless Podcast |
+| 3 | D | Networking, breaches & grid | What's new? What's now? What's next? / The Wireless Podcast |
+| 4 | E | Overall tech & AI security | What's new? What's now? What's next? / The Wireless Podcast |
 | 5 | F | Analyst watch + wrap | What's new? What's now? What's next? / The Wireless Podcast |
 
 PREV and NEXT wrap across the Waves blocks only. CLEAR blanks the four WAVES text sources.
