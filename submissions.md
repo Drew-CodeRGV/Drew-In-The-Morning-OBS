@@ -113,3 +113,7 @@ Format: date · name or handle · channel · topic · status
 
 ## 2026-12-28
 - Checked read-only (last 2-3 days): drew@drewlentz.com incl. to:ditm@drewlentz.com (Instagram post/story recaps and follow suggestions, Restream notice skipped) and social DM notification emails (Instagram, TikTok, Facebook). The Dec 26 monguwashacked Instagram DM notification was already logged Dec 27. No new listener call-in requests or topic submissions. Fast Company Daily Dec. 28 issue found in drew@drewlentz.com. Nothing replied to.
+
+## 2026-12-29
+- 2026-12-29 | monguwashacked | Instagram DM (notification email to drewinthemorning / ditm address, received Dec. 28, 3:56 PM CT) | Topic unknown; notification only, same sender as previously logged DMs; sender handle appears suspicious | new
+- Checked read-only: drew@drewlentz.com and drew@politiquera.com. No other new listener call-in requests or topic submissions. Nothing replied to.
