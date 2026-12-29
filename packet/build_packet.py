@@ -1002,6 +1002,8 @@ def _meme_moves_to_h(it):
 def classify_story(it):
     """Best-fit letter for a headline: C local news, D local politics, E school boards, F city hall, G economic development, H family & kids, I statewide.
     Returns 'LIFE' for newspaper-lifestyle honors. One story, one segment. Never invents a story. Family & Kids is family-friendly only and does not use stories that name kids in a crime or death."""
+    if it.get("block_locked") and it.get("block") in tuple("CDEFGHI"):
+        return it["block"]
     T = _story_title(it)
     if is_lifestyle_story(it):
         return "LIFE"
@@ -1150,7 +1152,9 @@ def prep_tech(data):
         if not it["verified"] and not it["confirm"]:
             it["confirm"] = "Not independently verified"
         it["isConfirm"] = bool(it["confirm"])
-    t["items"] = t["items"][:5]
+    _local = [it for it in t["items"] if it.get("local")]
+    _national = [it for it in t["items"] if not it.get("local")]
+    t["items"] = _local + _national[:5] if _local else t["items"][:5]
     data["tech"] = t
 
 # ---------------------------------------------------------------- Obituaries ("Remembering Our Neighbors", read near the close, block L)
@@ -3430,7 +3434,7 @@ def studio_html(data, archive_href=None):
         return tcard(t["title"], t.get("source_url", "") or _story_url(t), pills=("TECH",), meta=" · ".join(x for x in (t.get("source", ""), t.get("published", "")) if x), tldr=story_synopsis(t),
                      conf=t["confirm"] if t.get("confirm") else "",
                      sec_="Tech", ord_=k_, sc=0, **punch_card(t, badges=f'<span class="sb {"a" if tk["origin"] == "wires" else "t"}" title="{esc(tk["originLabel"])}">{esc(t.get("basis") or tk.get("badge") or "")}</span>'), **news_bits(t))
-    _tech_keep = sort_stories_by_energy([t for t in week["tech"] if _story_key(t) not in _moved])
+    _tech_keep = sorted(sort_stories_by_energy([t for t in week["tech"] if _story_key(t) not in _moved]), key=lambda t: (not bool(t.get("local")), -int(t.get("_when") or 0)))
     if _tech_keep:
         _tech_keep[0]["_topen"] = True
     _lead_pool = [i for _L in "CDEFGHI" for i in (seg.get(_L) or [])] + list(_nat_keep) + list(_tr_keep) + list(_tech_keep)
