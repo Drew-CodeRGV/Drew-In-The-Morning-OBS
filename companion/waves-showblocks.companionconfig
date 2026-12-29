@@ -182,7 +182,7 @@
         "1": {
           "type": "button",
           "style": {
-            "text": "B\nSpectrum & 6G ",
+            "text": "B\nStarlink and d",
             "size": "auto",
             "png64": null,
             "alignment": "center:center",
@@ -245,7 +245,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Spectrum & 6G race"
+                      "value": "Starlink and direct-to-cell"
                     },
                     "delay": 0
                   },
@@ -305,7 +305,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Spectrum & 6G race"
+                      "text": "Starlink and direct-to-cell"
                     },
                     "delay": 10
                   },
@@ -348,7 +348,7 @@
         "2": {
           "type": "button",
           "style": {
-            "text": "C\nRadios, UWB, T",
+            "text": "C\nEvents, deals,",
             "size": "auto",
             "png64": null,
             "alignment": "center:center",
@@ -411,7 +411,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Radios, UWB, Thread & history"
+                      "value": "Events, deals, flights and travel"
                     },
                     "delay": 0
                   },
@@ -471,7 +471,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Radios, UWB, Thread & history"
+                      "text": "Events, deals, flights and travel"
                     },
                     "delay": 10
                   },
@@ -514,7 +514,7 @@
         "3": {
           "type": "button",
           "style": {
-            "text": "D\nNetworking, br",
+            "text": "D\nNetworking and",
             "size": "auto",
             "png64": null,
             "alignment": "center:center",
@@ -577,7 +577,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Networking, breaches & grid"
+                      "value": "Networking and security"
                     },
                     "delay": 0
                   },
@@ -637,7 +637,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Networking, breaches & grid"
+                      "text": "Networking and security"
                     },
                     "delay": 10
                   },
@@ -680,7 +680,7 @@
         "4": {
           "type": "button",
           "style": {
-            "text": "E\nOverall tech &",
+            "text": "E\nOverall tech",
             "size": "auto",
             "png64": null,
             "alignment": "center:center",
@@ -743,7 +743,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Overall tech & AI security"
+                      "value": "Overall tech"
                     },
                     "delay": 0
                   },
@@ -803,7 +803,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Overall tech & AI security"
+                      "text": "Overall tech"
                     },
                     "delay": 10
                   },
@@ -977,7 +977,7 @@
         "0": {
           "type": "button",
           "style": {
-            "text": "F\nAnalyst watch ",
+            "text": "F\nWrap",
             "size": "auto",
             "png64": null,
             "alignment": "center:center",
@@ -1040,7 +1040,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Analyst watch + wrap"
+                      "value": "Wrap"
                     },
                     "delay": 0
                   },
@@ -1100,7 +1100,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Analyst watch + wrap"
+                      "text": "Wrap"
                     },
                     "delay": 10
                   },
@@ -1190,7 +1190,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_title",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open + lead\" : ($(internal:custom_waves_block_index) == 1 ? \"Spectrum & 6G race\" : ($(internal:custom_waves_block_index) == 2 ? \"Radios, UWB, Thread & history\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking, breaches & grid\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall tech & AI security\" : \"Analyst watch + wrap\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open + lead\" : ($(internal:custom_waves_block_index) == 1 ? \"Starlink and direct-to-cell\" : ($(internal:custom_waves_block_index) == 2 ? \"Events, deals, flights and travel\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking and security\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall tech\" : \"Wrap\")))))"
                     },
                     "delay": 30
                   },
@@ -1340,7 +1340,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_title",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open + lead\" : ($(internal:custom_waves_block_index) == 1 ? \"Spectrum & 6G race\" : ($(internal:custom_waves_block_index) == 2 ? \"Radios, UWB, Thread & history\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking, breaches & grid\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall tech & AI security\" : \"Analyst watch + wrap\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open + lead\" : ($(internal:custom_waves_block_index) == 1 ? \"Starlink and direct-to-cell\" : ($(internal:custom_waves_block_index) == 2 ? \"Events, deals, flights and travel\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking and security\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall tech\" : \"Wrap\")))))"
                     },
                     "delay": 30
                   },
