@@ -1462,7 +1462,7 @@ def print_html(data):
     if m["mode"] == "monday":
         clockhtml = f'<div class="clock"><div class="clockbar">{bar}</div><div class="clockleg"><span><b>8:00</b></span>{leg}<span><b>9:00</b></span></div></div>'
     else:
-        clockhtml = f'<div class="clock"><div class="ns"><b>NEXT SHOW</b> · {esc(ns["label"])} · 8:00-9:00 AM CT · 60 min · Monday 8 AM rundown (story bank below feeds it)</div><div class="clockleg">{leg}</div></div>'
+        clockhtml = f'<div class="clock"><div class="ns"><b>NEXT SHOW</b> · {esc(ns["label"])} · 8:00-9:00 AM CT · 60 min · Next Monday show (story bank below feeds it)</div><div class="clockleg">{leg}</div></div>'
     # headlines
     hl = data["headlines"]; img = hl.get("image")
     items = ""
@@ -1646,7 +1646,7 @@ def email_html(data, preview=False):
     if m["mode"] == "monday":
         clock_block = f'''<tr><td><table width="100%" cellpadding="0" cellspacing="0" style="border:1.5px solid #1b2430;border-radius:6px;border-collapse:separate"><tr>{clock}</tr></table><div style="{F}font-size:12px;color:#33404f;padding:3px 0">{clock_leg} (★ = signature segment; full 60-minute plan, blocks marked flex can be trimmed or stretched)</div></td></tr>'''
     else:
-        clock_block = f'''<tr><td><div style="background:#264653;color:#ffffff;{F}font-size:13px;font-weight:bold;padding:6px 10px;border-radius:6px"><span style="color:#ffd23f;letter-spacing:1px">NEXT SHOW</span> · {esc(ns["label"])} · 8:00-9:00 AM CT · 60 min · Monday 8 AM rundown</div><div style="{F}font-size:12px;color:#33404f;padding:3px 0">{clock_leg}</div></td></tr>'''
+        clock_block = f'''<tr><td><div style="background:#264653;color:#ffffff;{F}font-size:13px;font-weight:bold;padding:6px 10px;border-radius:6px"><span style="color:#ffd23f;letter-spacing:1px">NEXT SHOW</span> · {esc(ns["label"])} · 8:00-9:00 AM CT · 60 min · Next Monday show</div><div style="{F}font-size:12px;color:#33404f;padding:3px 0">{clock_leg}</div></td></tr>'''
     body = f"""<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>{esc(m["emailSubject"])}</title></head><body style="margin:0;padding:0;background:#fffdf6"><table width="100%" cellpadding="0" cellspacing="0" style="background:#fffdf6"><tr><td align="center"><table width="680" cellpadding="0" cellspacing="0" style="width:680px;max-width:100%">
 <tr><td style="padding:12px 0"><table width="100%" cellpadding="0" cellspacing="0"><tr><td width="190"><img src="{logo_src}" width="180" alt="Drew in the Morning" style="background:#fff;border:2px solid #1b2430;border-radius:10px;padding:4px"></td><td style="{F}padding-left:12px"><div style="font-size:12px;letter-spacing:2px;font-weight:bold;color:#b5651d">{esc(m["kicker"].upper())}</div><div style="font-size:26px;font-weight:bold;color:#1b2430">{esc(m["dateLabel"])}</div><div style="font-size:13px;color:#4a5a6b">{esc(m["recap"])}</div>{('<div style="margin-top:4px"><span style="background:#e4572e;color:#fff;font-size:12px;font-weight:bold;padding:3px 9px;border-radius:99px">'+esc(m["sampleLabel"])+'</span></div>') if m.get("sample") else ''}</td></tr></table></td></tr>
 {clock_block}
@@ -1664,7 +1664,7 @@ def email_html(data, preview=False):
 {sec("The National Desk", "#6d597a", nat)}
 {sec("What's Happening in Tech", "#3d5a80", tech_b)}
 {sec("Remembering Our Neighbors", "#5c6b7a", obit_b)}
-{sec("On the Show: Monday's 60-minute plan (times as planned from 8:00; Show Start on the studio page shifts them)" if m["mode"] == "monday" else "Next show: Monday 8 AM rundown (" + esc(ns["label"]) + ")", "#264653", rundown + '<div style="font-size:12px;color:#4a5a6b">Studio page and run of show have notes and links for every block.</div>')}
+{sec("On the Show: Monday's 60-minute plan (times as planned from 8:00; Show Start on the studio page shifts them)" if m["mode"] == "monday" else "Next show: Next Monday show (" + esc(ns["label"]) + ")", "#264653", rundown + '<div style="font-size:12px;color:#4a5a6b">Studio page and run of show have notes and links for every block.</div>')}
 <tr><td style="{F}font-size:11px;color:#66788c;padding:10px 0">Every fact is sourced and linked above. CONFIRM BEFORE AIR means verify before saying it on air. Weather: NWS. Scores: sources linked in each section. Not sent automatically unless the Monday routine is approved.</td></tr>
 </table></td></tr></table></body></html>"""
     return body
@@ -1680,7 +1680,7 @@ def txt(data):
     if m.get("sample"): W("*** " + m["sampleLabel"] + " ***")
     W(m["recap"]); W(m["tagline"]); W(bar); W()
     ns = m["nextShow"]
-    W("SHOW CLOCK (60 minutes; FLEX = can trim/stretch; * = signature segment)" if m["mode"] == "monday" else f"NEXT SHOW: {ns['label'].upper()}, 8:00-9:00 AM CT · Monday 8 AM rundown (this briefing is the story bank for it)")
+    W("SHOW CLOCK (60 minutes; FLEX = can trim/stretch; * = signature segment)" if m["mode"] == "monday" else f"NEXT SHOW: {ns['label'].upper()}, 8:00-9:00 AM CT · Next Monday show (this briefing is the story bank for it)")
     for c in data.get("showClock", []):
         W(f"  {c['timeRange']:<11} {c['letter']}  {c['title']} ({c['minutes']} min{', FLEX ' + str(c['trimTo']) + '-' + str(c['stretchTo']) if c['flex'] else ''}{', Jess' if c['jess'] else ''}){' *' if c['signature'] else ''}")
     W()
@@ -1795,7 +1795,7 @@ def txt(data):
             W(f"  - {it['title']}{tag}"); W(wrap("What: " + it["what"], "      ")); W(wrap("Means: " + it["means"], "      ")); W(wrap("How to bring it up: " + it["tip"], "      "))
             if it.get("confirm"): W(wrap("CONFIRM BEFORE AIR: " + conf_text(it), "      "))
             for l in it["links"]: W(f"      {l['label']}: {l['url']}")
-    W(); W("ON THE SHOW: see run-of-show-monday.md (12 blocks A-L, 60 minutes) and the studio page for notes, follow-up questions and links." if m["mode"] == "monday" else f"NEXT SHOW: {ns['label']}, 8 AM CT. The Monday 8 AM rundown (12 blocks A-L, 60 minutes) is in the studio page and run-of-show-monday.md.")
+    W(); W("ON THE SHOW: see run-of-show-monday.md (12 blocks A-L, 60 minutes) and the studio page for notes, follow-up questions and links." if m["mode"] == "monday" else f"NEXT SHOW: {ns['label']}, 8 AM CT. The Next Monday show (12 blocks A-L, 60 minutes) is in the studio page and run-of-show-monday.md.")
     W(); W(bar); W("Every fact above has a source URL. CONFIRM BEFORE AIR = verify before saying it on air. Generated " + datetime.datetime.now().strftime("%Y-%m-%d %H:%M CT") + ".")
     if data.get("linkCheck"): c = data["linkCheck"]; W(f"Links checked {c['date']}: {c['ok']} ok, {c['blocked']} blocked by the site's bot protection (verified in a browser/search), {c['dead']} dead, {c['unreachable']} unreachable.")
     return "\n".join(o) + "\n"
