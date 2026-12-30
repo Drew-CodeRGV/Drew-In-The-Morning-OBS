@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Tuesday, December 29th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with $164M water package for Valley irrigation districts, plus STC starts AI certificate and associate degree. On the National Desk, U.N. Security Council to hold emergency meeting on Trump's Cuba attack. In Trending, HBO's Harry Potter draws record 46.8M viewers. And in How We'd Talk to Our Kids, Jess and I take on Roblox's year-end Replay, HBO's record Harry Potter premiere and Spider-Man on Netflix. It's 45 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Wednesday, December 30th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with the new Lorena Ochoa golf course in McAllen, plus Tim Smith marks 45 years at KRGV. On the National Desk, President Trump says talks with Cuba are going well after the airstrikes. In Trending, Wendy's 1-cent Jr. Bacon Cheeseburger today. And in How We'd Talk to Our Kids, Jess and I take on Dr. Doom's banana split meme, Evil Gotham Chess and Light's new flip phone. It's 48 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1571,21 +1571,21 @@
   },
   "upTo": {
     "banner": "2 from the week",
-    "script": "Here's our week at the Lentz house: tap class on Wednesday and hip hop class on Tuesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
+    "script": "Here's our week at the Lentz house: hip hop class on Tuesday and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 23–29, 2026",
+    "window": "Dec 24–30, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
       {
-        "date": "2026-12-23",
-        "label": "tap class",
+        "date": "2026-12-29",
+        "label": "hip hop class",
         "category": "dance",
         "count": 1
       },
       {
-        "date": "2026-12-29",
-        "label": "hip hop class",
+        "date": "2026-12-30",
+        "label": "tap class",
         "category": "dance",
         "count": 1
       }
@@ -1593,12 +1593,10 @@
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "template": "daily",
-    "confirm": [
-      "RGV: $164M water package for Valley irrigation districts"
-    ],
-    "builtFrom": "DITM-briefing-2026-12-29",
+    "confirm": [],
+    "builtFrom": "DITM-briefing-2026-12-30",
     "sample": false
   }
 }

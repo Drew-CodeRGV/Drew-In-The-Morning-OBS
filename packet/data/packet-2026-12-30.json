@@ -1,0 +1,2328 @@
+{
+ "meta": {
+  "date": "2026-12-30",
+  "dateLabel": "Wednesday, December 30, 2026",
+  "mode": "daily",
+  "title": "Drew in the Morning · Daily Briefing",
+  "tagline": "Open-format Valley morning show · Drew & Jess",
+  "handles": "@drewinthemorning · ros.drewinthemorning.com",
+  "sample": false,
+  "sampleLabel": "",
+  "recap": "24-hour refresh (Dec. 29–30, 2026) · McAllen / Rio Grande Valley, TX",
+  "dailyRecap": "24-hour refresh (Dec. 29–30, 2026) · McAllen / Rio Grande Valley, TX",
+  "dataAsOf": "Dec 30, 2026, 6:15 AM CT",
+  "timezone": "America/Chicago",
+  "showEmail": "ditm@drewlentz.com",
+  "kidsTopic": "Dr. Doom's banana split meme, Evil Gotham Chess and Light's new flip phone"
+ },
+ "headlines": {
+  "rgv": [
+   {
+    "title": "McAllen lands $13M contract for Lorena Ochoa Golf Course",
+    "short": "McAllen: $13M contract for Lorena Ochoa course",
+    "url": "https://myrgv.com/local-news/2026/12/29/mcallen-lands-13m-contract-for-lorena-ochoa-golf-course/",
+    "source": "MyRGV",
+    "published": "2026-12-29",
+    "block": "F",
+    "block_locked": true,
+    "theme": "City hall / Economic development",
+    "energy": 5,
+    "hook": "Fore! McAllen plans to break ground on golf legend Lorena Ochoa's course at the start of the year.",
+    "tldr": "McAllen settled on a $13 million construction contract with Lexicon Inc., doing business as Heritage Links, for an 18-hole golf course designed by Lorena Ochoa. The city expects to break ground at the start of the year, and McAllen's golf director said the course could generate up to $1.5 million annually.",
+    "riff": "Jess, start practicing your swing. When this course opens, we're entering a Drew and Jess tournament, and the cart is going to need extra snacks.",
+    "valley": true,
+    "teaser": "the new Lorena Ochoa golf course in McAllen"
+   },
+   {
+    "title": "Beloved South Texas TV personality achieves major career milestone",
+    "short": "Tim Smith marks 45 years at KRGV",
+    "url": "https://www.mysanantonio.com/entertainment/article/krgv-tim-smith-22601068.php",
+    "source": "MySA",
+    "published": "2026-12-29",
+    "block": "C",
+    "block_locked": true,
+    "theme": "Community / Local win",
+    "energy": 5,
+    "hook": "A journalism grad with weather maps drawn on posterboard just celebrated 45 years at KRGV!",
+    "tldr": "KRGV meteorologist Tim Smith marked 45 years on Dec. 28 since accepting a weekend weather job at the station. The Indiana University journalism graduate told MySA he got hired after taping a forecast with hand-drawn maps. He has since become a familiar presence for Valley viewers during severe weather.",
+    "riff": "Forty-five years of telling us it's hot, and we still tune in to hear it. That's the Valley's own broadcasting legend.",
+    "valley": true
+   },
+   {
+    "title": "New sales tax permits jump nearly 16% across the Rio Grande Valley through November",
+    "short": "New RGV sales tax permits up 15.5%",
+    "url": "https://www.rgvbusinessjournal.com/news/29/12/2026/rio-grande-valley-new-sales-tax-permits-business-growth-2026/",
+    "source": "RGV Business Journal",
+    "published": "2026-12-29",
+    "block": "G",
+    "block_locked": true,
+    "theme": "Economic development / New businesses",
+    "energy": 5,
+    "hook": "More than 7,500 new sales tax permits: Valley entrepreneurs are starting businesses at a faster clip!",
+    "tldr": "Businesses in Hidalgo, Cameron, Starr and Willacy counties received more than 7,500 new sales tax permits from January through November 2026. That is a 15.5% increase over the same period in 2025, according to an analysis of Texas Comptroller data. Hidalgo County led the growth, with permits rising 18.6% to 4,756.",
+    "riff": "If your New Year's resolution is starting a business, you're in good company. The Valley is full of people deciding to be their own boss.",
+    "valley": true
+   },
+   {
+    "title": "Weslaco woman honored with proclamation on 102nd birthday",
+    "short": "Weslaco honors woman on her 102nd birthday",
+    "url": "https://www.valleycentral.com/news/local-news/weslaco-woman-honored-with-proclamation-on-102nd-birthday/",
+    "source": "ValleyCentral",
+    "published": "2026-12-29",
+    "block": "C",
+    "block_locked": true,
+    "theme": "Community / Feel good",
+    "energy": 5,
+    "hook": "Celebrating 102 trips around the sun, and Weslaco's mayor brought an official proclamation!",
+    "tldr": "Weslaco Mayor Adrian Gonzalez and Mayor Pro Tem Josh Pedraza honored Herminia Velásquez on Tuesday for her 102nd birthday. The city presented her with a gift and a proclamation recognizing her strength, perseverance and dedication to her family. Weslaco shared photos of Velásquez with loved ones holding the letter.",
+    "riff": "Happy birthday! Please call in and tell us your secret, because we'd like to still be doing this show in 2070.",
+    "valley": true
+   },
+   {
+    "title": "Weslaco secures federal tax incentives to attract investment in industrial parks, downtown and beyond",
+    "short": "Weslaco wins 15 federal Opportunity Zones",
+    "url": "https://www.rgvbusinessjournal.com/news/29/12/2026/weslaco-opportunity-zones-federal-tax-incentives-2027/",
+    "source": "RGV Business Journal",
+    "published": "2026-12-29",
+    "block": "G",
+    "block_locked": true,
+    "theme": "Economic development / EDCs",
+    "energy": 4,
+    "hook": "Starting Friday, investors can get federal tax breaks in 15 Weslaco areas, including downtown.",
+    "tldr": "The U.S. Treasury Department approved all 15 census tracts proposed by the Weslaco Economic Development Corporation for the federal Opportunity Zone program. The designations, effective Jan. 1, include both Mid Valley industrial parks and parts of downtown Weslaco. They account for nearly 30% of the tracts designated across Hidalgo County.",
+    "riff": "Fifteen out of fifteen. Weslaco's EDC should get a gold star, and maybe a new building downtown to celebrate.",
+    "valley": true
+   },
+   {
+    "title": "The deadline to challenge SpaceX’s permit for 43 gas turbines has passed. Three state commissioners have until Feb. 11, 2027 to act",
+    "short": "SpaceX turbine permit challenges now with TCEQ",
+    "url": "https://gatewaytomars.com/news.html",
+    "source": "Gateway to Mars",
+    "published": "2026-12-29",
+    "block": "G",
+    "block_locked": true,
+    "theme": "RGV Tech",
+    "energy": 4,
+    "hook": "Follow-up: challenges to SpaceX's turbine permit are now in the hands of three state environmental commissioners.",
+    "tldr": "Dec. 28 was the last day to ask Texas to overturn SpaceX's air permit for 43 natural gas turbines near Brownsville, Gateway to Mars reported Dec. 29. A Dec. 16 state letter listed challenges from the South Texas Environmental Justice Network and two individuals. TCEQ commissioners have until Feb. 11, 2027, to act on timely challenges.",
+    "riff": "Our follow-up on the Starbase-area data center buildout: the filing window closed, and now Texas regulators have the clock.",
+    "valley": true,
+    "id": "rgv-spacex-turbines",
+    "links": [
+     {
+      "label": "TCEQ letter",
+      "url": "https://www.tceq.texas.gov/downloads/response/letter-on-filing-motion-to-overturn.pdf"
+     }
+    ],
+    "confirm": "Source is an independent Starbase news tracker; the TCEQ letter predates the Dec. 28 deadline."
+   },
+   {
+    "title": "City of Mission appoints Mike Perez as new city manager",
+    "short": "Mission unanimously rehires Mike Perez",
+    "url": "https://www.krgv.com/news/city-of-mission-appoints-mike-perez-as-new-city-manager/",
+    "source": "KRGV",
+    "published": "2026-12-29",
+    "block": "F",
+    "block_locked": true,
+    "theme": "City hall / City managers",
+    "energy": 5,
+    "hook": "Mission has a permanent city manager again, and his first assignment includes phasing out city EMS.",
+    "tldr": "Mission's new City Council unanimously appointed Mike Perez as city manager at a special meeting Tuesday, after more than 15 months without a permanent manager. Perez previously held the job from 2024 to August 2025. Mayor Rick Salinas said one of Perez's first tasks will be phasing out the city's in-house EMS, which two of three public speakers opposed.",
+    "riff": "Straight into the hard questions on day one. Mission residents want to know what happens to ambulance service and how much the change will cost.",
+    "valley": true,
+    "links": [
+     {
+      "label": "MyRGV",
+      "url": "https://myrgv.com/local-news/2026/12/29/mission-appoints-perez-as-city-manager-fulfilling-mayors-campaign-promise/"
+     },
+     {
+      "label": "Daily McAllen",
+      "url": "https://dailymcallen.com/local-news/editions/12-30-2026"
+     }
+    ]
+   },
+   {
+    "title": "From old Christmas trees to storm barriers: How South Padre Island is rebuilding its dunes",
+    "short": "South Padre turns old Christmas trees into dunes",
+    "url": "https://www.krgv.com/news/from-old-christmas-trees-to-storm-barriers-how-south-padre-island-is-rebuilding-its-dunes/",
+    "source": "KRGV",
+    "published": "2026-12-29",
+    "block": "H",
+    "block_locked": true,
+    "theme": "Community / Environment",
+    "energy": 4,
+    "hook": "Don't throw away that Christmas tree: South Padre is collecting them to help rebuild its dunes!",
+    "tldr": "South Padre Island plans to build up sand dunes along the middle of the island as early as January 2027 to protect against flooding and erosion. More than 100 old Christmas trees have already been dropped off at Sea Turtle Inc. to help with restoration. Tree collection there continues through Jan. 2.",
+    "riff": "Parents, that's a perfect winter-break errand. Take the ornaments off and give the tree a retirement home at the beach.",
+    "valley": true
+   },
+   {
+    "title": "Pet of the week: Apple Jacks",
+    "short": "Apple Jacks seeks a home in Brownsville",
+    "url": "https://www.valleycentral.com/community/pet-of-the-week/pet-of-the-week-apple-jacks/",
+    "source": "ValleyCentral",
+    "published": "2026-12-29",
+    "block": "H",
+    "block_locked": true,
+    "theme": "Community / Feel good",
+    "energy": 4,
+    "hook": "Apple Jacks, a husky-lab mix, is waiting at the Brownsville shelter, which welcomes walk-in visitors.",
+    "tldr": "ValleyCentral featured Apple Jacks, a husky and Labrador mix, as its pet of the week. The dog is one of seven animals waiting for adoption at the Brownsville Animal Regulation & Care Center. The shelter accepts walk-in visitors and donations such as old towels, blankets and sheets.",
+    "riff": "Every family pet starts with somebody saying, 'We're just going to look.' Good luck with that one around Apple Jacks.",
+    "valley": true
+   },
+   {
+    "title": "Made in the 956: The Valley’s biggest breakout stories of 2026 — and what’s next",
+    "short": "KRGV rounds up top 956 breakout stories",
+    "url": "https://www.krgv.com/news/made-in-the-956-the-valley-s-biggest-breakout-stories-of-2026-and-what-s-next/",
+    "source": "KRGV",
+    "published": "2026-12-29",
+    "block": "C",
+    "block_locked": true,
+    "theme": "Community / Local win",
+    "energy": 4,
+    "hook": "An Edinburg coffee shop started by two brothers was among KRGV's most-clicked Valley stories of 2026.",
+    "tldr": "KRGV looked back at the five 'Made in the 956' stories that drew the most interaction in 2026. They featured an Edinburg coffee shop and actors, filmmakers, musicians and singers connected to the Valley. One of the most-clicked stories was about brothers Jaime and Carlos Montelongo, who own The Caffeine Library in Edinburg.",
+    "riff": "A coffee shop called The Caffeine Library? That's where morning radio people go to worship.",
+    "valley": true
+   },
+   {
+    "title": "Port of Brownsville turns 90 as it reaches milestones in 2026",
+    "short": "Port of Brownsville at 90; Saronic shipyard ahead",
+    "url": "https://myrgv.com/local-news/2026/12/29/port-of-brownsville-turns-90-as-it-reaches-milestones-in-2026/",
+    "source": "MyRGV",
+    "published": "2026-12-29",
+    "block": "G",
+    "block_locked": true,
+    "theme": "RGV Tech",
+    "energy": 4,
+    "hook": "Ninety years after opening, the Port of Brownsville is preparing for a shipyard that builds autonomous vessels.",
+    "tldr": "The Port of Brownsville marked 90 years in business in 2026, MyRGV reports. Saronic Technologies chose the port for Port Alpha, a planned shipyard for autonomous surface vessels expected to begin building in 2028 and create up to 10,000 direct jobs over a decade. Cameron County approved a 95%, 19-year tax abatement for the project in June.",
+    "riff": "From 1936 to robot ships: that's one heck of a glow-up for a 90th birthday. The tax break is still a fair topic for County listeners.",
+    "valley": true,
+    "id": "rgv-port-saronic"
+   },
+   {
+    "title": "Brownsville Community Improvement Corp issues last call for Startup Texas Main Street Accelerator",
+    "short": "Brownsville startup accelerator closes Jan. 1",
+    "url": "https://x.com/BrownsvilleCIC/status/2137985082350514535",
+    "source": "Brownsville Community Improvement Corp on X",
+    "published": "2026-12-29",
+    "block": "G",
+    "block_locked": true,
+    "theme": "Economic development / Startups",
+    "energy": 3,
+    "hook": "Brownsville founders in food, fashion and retail have until Friday to apply for a startup accelerator.",
+    "tldr": "The Brownsville Community Improvement Corporation posted on X Tuesday that applications for the Startup Texas Main Street Accelerator close Friday, Jan. 1. The program is for founders in food, fashion, retail and social impact ventures. Applicants can be located in Brownsville or planning to move to or expand into the city.",
+    "riff": "A New Year's Day deadline is a bold choice. File before the countdown so you're not typing applications at midnight.",
+    "valley": true,
+    "confirm": "Only the X post from the organization was read. CONFIRM BEFORE AIR."
+   },
+   {
+    "title": "Conservation groups ask Texas to open bidding on Boca Chica State Park as SpaceX seeks to buy it",
+    "short": "Boca Chica park: groups seek open bidding",
+    "url": "https://www.texastribune.org/2026/12/28/texas-boca-chica-state-park-spacex-conservation-groups-bid/",
+    "source": "The Texas Tribune",
+    "published": "2026-12-29",
+    "block": "D",
+    "block_locked": true,
+    "theme": "SpaceX / Politics",
+    "energy": 4,
+    "hook": "Follow-up: a coalition wants Texas to let anyone bid if it sells Boca Chica State Park.",
+    "tldr": "A coalition of conservation and environmental groups, including the South Texas Environmental Justice Network, wants an open bidding process if Texas Parks and Wildlife sells Boca Chica State Park. SpaceX is seeking to buy the park. Texas Parks and Wildlife commissioners are scheduled to meet on the issue Jan. 27–28, following a Jan. 23 public meeting in Brownsville.",
+    "riff": "This was the most-upvoted local-interest post in this morning's Reddit scan. Should public parkland go to the highest bidder or stay public?",
+    "valley": true,
+    "links": [
+     {
+      "label": "The Texas Tribune (republished by Gilmer Mirror)",
+      "url": "https://www.gilmermirror.com/2026/12/29/conservation-groups-ask-texas-to-open-bidding-on-boca-chica-state-park-as-spacex-seeks-to-buy-it/"
+     },
+     {
+      "label": "KRGV",
+      "url": "https://www.krgv.com/news/conservation-groups-ask-texas-to-open-bidding-on-boca-chica-state-park-as-spacex-seeks-to-buy-it/"
+     }
+    ]
+   },
+   {
+    "title": "Cameron County Judge Eddie Trevino Jr. reflects on 10 years in office",
+    "short": "Trevino looks back on 10 years as county judge",
+    "url": "https://www.valleycentral.com/news/local-news/cameron-county-judge-eddie-trevino-jr-reflects-on-10-years-in-office/",
+    "source": "ValleyCentral",
+    "published": "2026-12-29",
+    "block": "D",
+    "block_locked": true,
+    "theme": "Politics / County",
+    "energy": 3,
+    "hook": "Outgoing Cameron County judge welcomes SpaceX jobs but says Boca Chica State Park shouldn't be sold to the company.",
+    "tldr": "Cameron County Judge Eddie Trevino Jr. is finishing his final term after 10 years leading the commissioners court. He told ValleyCentral his biggest achievements were consolidating the Valley's metropolitan planning organizations and the county's international bridges. Trevino welcomed SpaceX-related growth but warned against selling Boca Chica State Park to the company.",
+    "riff": "Getting a bunch of Valley cities to agree on one planning organization is no small feat. That's like picking a restaurant for a family reunion.",
+    "valley": true
+   },
+   {
+    "title": "Brownsville Housing Plan outlines four growth scenarios as city prepares for surge in new jobs",
+    "short": "Brownsville may need up to 66,800 more homes",
+    "url": "https://riograndeguardian.com/stories/brownsville-housing-plan-outlines-four-growth-scenarios-as-city-prepares-for-surge-in-new-jobs,94954",
+    "source": "Rio Grande Guardian",
+    "published": "2026-12-29",
+    "block": "G",
+    "block_locked": true,
+    "theme": "Economic development / Housing",
+    "energy": 4,
+    "hook": "Between 10,000 and 66,800: Brownsville is trying to figure out how many homes its coming job boom needs.",
+    "tldr": "A draft housing study for Brownsville estimates the city could need 10,000 to 66,800 additional homes by 2036 to keep up with job growth and preserve affordability. The HR&A report outlines four growth scenarios. It says large projects, including Saronic and SpaceX investments, could drive an estimated 20,000 to 60,000 potential new jobs over the next decade.",
+    "riff": "That's a pretty wide range. Either way, if you're renting in Brownsville, this is the report that affects your future neighbors.",
+    "valley": true
+   },
+   {
+    "title": "Harlingen proposing ordinance zoning smoke shops",
+    "short": "Harlingen drafts smoke shop zoning rules",
+    "url": "https://myrgv.com/local-news/2026/12/29/harlingen-proposing-ordinance-zoning-smoke-shops/",
+    "source": "MyRGV",
+    "published": "2026-12-29",
+    "block": "F",
+    "block_locked": true,
+    "theme": "City hall / Parenting",
+    "energy": 3,
+    "hook": "500 feet or a full mile? Harlingen officials differ on how far smoke shops should be from schools.",
+    "tldr": "Harlingen officials are drafting an ordinance to zone smoke shops that sell hemp-derived THC products; about 15 smoke shops have opened in the city in recent years. Police Chief Alfredo Alvear cited community and youth safety, saying keeping the products from young people is a problem at schools. Planners proposed 500-foot buffers from schools, while the mayor called for a mile.",
+    "riff": "Parents, this is a good conversation starter with a 14-year-old: what do you see at those shops, and who makes the rules about where they go?",
+    "valley": true
+   },
+   {
+    "title": "La Jaiba closes after 31 years of serving Mexican seafood in the Rio Grande Valley",
+    "short": "La Jaiba closes after 31 years",
+    "url": "https://www.rgvbusinessjournal.com/news/29/12/2026/la-jaiba-mexican-seafood-grill-mcallen-closes-after-31-years/",
+    "source": "RGV Business Journal",
+    "published": "2026-12-29",
+    "block": "C",
+    "block_locked": true,
+    "theme": "Community / Local business",
+    "energy": 4,
+    "hook": "La Jaiba started with six tables in Edinburg and served Valley seafood lovers for 31 years.",
+    "tldr": "La Jaiba, a family-owned Mexican seafood restaurant, has closed after 31 years, RGV Business Journal reports. The Gutierrez family announced the closure Tuesday and did not give a reason. The family opened the restaurant in 1995 as a six-table spot in Edinburg.",
+    "riff": "A respectful farewell to a Valley family business. Callers, what was your go-to order at La Jaiba?",
+    "valley": true
+   },
+   {
+    "title": "Wind and dry conditions raise fire risks for New Year's Eve fireworks",
+    "short": "Dry, windy conditions raise NYE fire risk",
+    "url": "https://www.valleycentral.com/news/local-news/wind-and-dry-conditions-raise-fire-risks-for-new-years-eve-fireworks/",
+    "source": "ValleyCentral",
+    "published": "2026-12-29",
+    "block": "C",
+    "block_locked": true,
+    "theme": "Community / Public safety",
+    "energy": 4,
+    "hook": "Before you light fireworks Thursday night: fire officials warn that dry grass and wind can turn one spark dangerous.",
+    "tldr": "Fire officials are urging caution with New Year's Eve fireworks because conditions across the Rio Grande Valley are dry and windy. ValleyCentral reported that wind gusts could reach 15 miles per hour in some areas through Thursday. The Brownsville Fire Department reminded residents to follow city fireworks ordinances and be mindful of surrounding areas.",
+    "riff": "Big one for families planning to celebrate at home. Check your city's rules, and keep the hose nearby if you're lighting anything.",
+    "valley": true
+   },
+   {
+    "title": "'It ain't New Year's Day yet': Hidalgo County residents report hearing gunfire ahead of 2027 as officials warn against firing weapons",
+    "short": "Hidalgo County warns against celebratory gunfire",
+    "url": "https://www.krgv.com/news/it-ain-t-new-year-s-day-yet-hidalgo-county-residents-report-hearing-gunfire-ahead-of-2027-as-officials-warn-against-firing-weapons/",
+    "source": "KRGV",
+    "published": "2026-12-29",
+    "block": "C",
+    "block_locked": true,
+    "theme": "Community / Public safety",
+    "energy": 4,
+    "hook": "Some residents already report gunfire, and the sheriff says firing into the air can bring criminal charges.",
+    "tldr": "The Hidalgo County Sheriff's Office warned residents not to fire guns to celebrate the new year. KRGV reports that some Valley residents say they have already heard gunfire ahead of New Year's. Celebratory gunfire is illegal and can lead to disorderly conduct charges, or manslaughter charges if someone is killed.",
+    "riff": "Serious reminder: what goes up comes down, possibly on somebody's family. Leave the noise to legal fireworks.",
+    "valley": true
+   },
+   {
+    "title": "'We should treasure and value it': Granjeno looks to upgrade local park with state grant",
+    "short": "Granjeno park meeting tonight at 6",
+    "url": "https://www.krgv.com/news/we-should-treasure-and-value-it-granjeno-looks-to-upgrade-local-park-with-state-grant/",
+    "source": "KRGV",
+    "published": "2026-12-29",
+    "block": "F",
+    "block_locked": true,
+    "theme": "City hall / Parks",
+    "energy": 3,
+    "hook": "Granjeno residents can pitch park ideas tonight as the small city prepares a state grant application.",
+    "tldr": "Granjeno city leaders are asking for public ideas on improving a local park at a meeting today, Dec. 30, at 6 p.m. at city hall. Mayor Yvette Cabrera said the city of about 300 people is working on a Texas Parks and Wildlife Department grant application with help from state Rep. Sergio Muñoz. One resident said the park's exercise equipment needs more shade.",
+    "riff": "Shade over exercise equipment in the Valley is not a luxury. It's basic survival for anyone trying to keep a January resolution.",
+    "valley": true
+   },
+   {
+    "title": "La Joya ISD sets two FAFSA and TASFA help events for high school seniors and parents",
+    "short": "La Joya ISD college aid help Jan. 4–5",
+    "url": "https://dailymcallen.com/local-news/editions/12-30-2026",
+    "source": "Daily McAllen",
+    "published": "2026-12-29",
+    "block": "E",
+    "block_locked": true,
+    "theme": "School boards / Parenting",
+    "energy": 3,
+    "hook": "La Joya ISD families can get hands-on help with college financial aid forms on Jan. 4 and 5.",
+    "tldr": "La Joya ISD will host two FAFSA and TASFA assistance events for high school seniors and parents on Jan. 4 and 5, from 8 a.m. to 5 p.m., Daily McAllen reports, citing Fox Rio Grande Valley. The events are at Sam Fordyce Elementary in Sullivan City and Dr. Javier Saenz Middle School in Penitas.",
+    "riff": "Financial aid forms are the adult version of a final exam. Having someone sit beside you while you fill them out is a real gift.",
+    "valley": true,
+    "confirm": "Read through Daily McAllen's summary; original Fox RGV page returned 403."
+   },
+   {
+    "title": "FDA review of LED face masks raises questions for Rio Grande Valley users",
+    "short": "FDA reviewing reports on LED face masks",
+    "url": "https://www.krgv.com/news/fda-review-of-led-face-masks-raises-questions-for-rio-grande-valley-users/",
+    "source": "KRGV",
+    "published": "2026-12-29",
+    "block": "H",
+    "block_locked": true,
+    "theme": "Family & Kids / Consumer",
+    "energy": 3,
+    "hook": "Got an LED skin mask for Christmas? The FDA is looking into reports of eye injuries and burns.",
+    "tldr": "The Food and Drug Administration is investigating reports of possible injuries linked to LED face masks, including eye injuries, changes in vision and skin burns. The FDA review does not mean the devices have been recalled. KRGV spoke with Valley users and reported that local skin care businesses are also raising questions.",
+    "riff": "If your teen is into the whole skincare-routine thing, check the instructions together. Looking like a superhero shouldn't involve an eye injury.",
+    "valley": true
+   },
+   {
+    "title": "List: Valley cities set up Christmas tree disposal sites",
+    "short": "Where to drop off Valley Christmas trees",
+    "url": "https://www.valleycentral.com/news/local-news/list-valley-cities-set-up-christmas-tree-disposal-sites/",
+    "source": "ValleyCentral",
+    "published": "2026-12-29",
+    "block": "C",
+    "block_locked": true,
+    "theme": "Community / Service",
+    "energy": 3,
+    "hook": "Take off the tinsel: Valley cities have opened drop-off sites for real Christmas trees.",
+    "tldr": "Several Rio Grande Valley cities have set up sites for residents to dispose of Christmas trees, ValleyCentral reports. Some cities will recycle trees into mulch, and most officials ask people to remove ornaments and tinsel first. McAllen is accepting bare trees at the McAllen Recycling Center, and Edinburg's program runs Jan. 4 to 29.",
+    "riff": "I'm not saying your tree has to come down today. I'm saying the needles in your carpet have already voted.",
+    "valley": true
+   },
+   {
+    "title": "Pharr road closures begin Tuesday night ahead of NYE celebration",
+    "short": "Downtown Pharr closures stay through Jan. 1 noon",
+    "url": "https://pharr-tx.gov/road-closures-ahead-of-city-of-pharrs-ball-drop-2027-celebration-begin-tomorrow-12-29-7pm/",
+    "source": "City of Pharr",
+    "published": "2026-12-29",
+    "block": "F",
+    "block_locked": true,
+    "theme": "City hall / Events",
+    "energy": 3,
+    "hook": "Planning to drive through downtown Pharr before New Year's Day? Part of Cage Boulevard is closed.",
+    "tldr": "Pharr closed Cage Boulevard between Old Business 83 and Kelly Avenue beginning at 7 p.m. Tuesday ahead of its free New Year's Eve celebration downtown. ValleyCentral reports the road closures will be lifted Friday at noon. The city's celebration is Thursday, Dec. 31.",
+    "riff": "Pharr's ball drop is the Valley version of Times Square, except you can find tacos. Park early and enjoy the night.",
+    "valley": true,
+    "links": [
+     {
+      "label": "ValleyCentral",
+      "url": "https://www.valleycentral.com/news/local-news/pharr-road-closures-begin-tuesday-night-ahead-of-nye-celebration/"
+     }
+    ]
+   },
+   {
+    "title": "From 35 Percent Unemployment to Fiscal Stability: Eloy Vera Reflects on 28 Years as Starr County Judge",
+    "short": "Starr County judge retires after 28 years",
+    "url": "https://riograndeguardian.com/stories/from-35-percent-unemployment-to-fiscal-stability-eloy-vera-reflects-on-28-years-as-starr-county,94955",
+    "source": "Rio Grande Guardian",
+    "published": "2026-12-29",
+    "block": "D",
+    "block_locked": true,
+    "theme": "Politics / County",
+    "energy": 3,
+    "hook": "Starr County's outgoing judge first campaigned when local unemployment was 30% to 35%; today it's 8%.",
+    "tldr": "Eloy Vera is leaving office after 28 years as Starr County judge. Vera told the Rio Grande Guardian that jobs were the main issue when he first ran in 1998, when county unemployment was between 30% and 35%. The county's unemployment rate is now 8%.",
+    "riff": "Twenty-eight years and about 750 commissioners meetings. That's a lot of agendas and a lot of gavels.",
+    "valley": true
+   },
+   {
+    "title": "Border leaders offer mixed reaction to U.S. strikes on Cuba",
+    "short": "Border officials split on U.S. strikes in Cuba",
+    "url": "https://riograndeguardian.com/stories/mixed-reaction-from-border-leaders-to-us-strikes-on-cuba,94953",
+    "source": "Rio Grande Guardian",
+    "published": "2026-12-29",
+    "block": "D",
+    "block_locked": true,
+    "theme": "Politics / International",
+    "energy": 3,
+    "hook": "Developing: elected officials in South Texas are divided over Monday's U.S. military strikes on Cuba.",
+    "tldr": "South Texas and border elected officials offered mixed reactions to the U.S. military strikes on Cuba, the Rio Grande Guardian reports. The U.S. bombed a military manufacturing facility and a naval shipyard in Havana early Dec. 28. President Trump said the strikes targeted Cuba's drone and missile program, while Cuba denies having offensive weapons aimed at the United States.",
+    "riff": "Big one with a local tie. We'll keep this focused on what's been confirmed and on how Valley communities are responding.",
+    "valley": true
+   },
+   {
+    "title": "Annual wellness challenge brings free resources back to Brownsville",
+    "short": "Free Brownsville-area wellness challenge opens",
+    "url": "https://myrgv.com/local-news/2026/12/29/annual-wellness-challenge-brings-free-resources-back-to-brownsville/",
+    "source": "MyRGV",
+    "published": "2026-12-29",
+    "block": "H",
+    "block_locked": true,
+    "theme": "Family & Kids / Community",
+    "energy": 3,
+    "hook": "Free exercise classes and nutrition programs are coming back for families in three Cameron County cities.",
+    "tldr": "People can pre-register for the 2027 edition of The Challenge-RGV, an 18-year-old wellness initiative. The program offers free health resources, exercise classes and nutrition programming in Brownsville, Los Fresnos and San Benito. UTHealth Houston project manager Lisa Mitchell-Bennett encouraged small, healthy changes with neighbors and family.",
+    "riff": "New Year's resolution idea for the whole family: do something active together, and this one doesn't cost a thing.",
+    "valley": true
+   },
+   {
+    "title": "Fundraisers planned for funeral costs of 8-year-old La Villa ISD student",
+    "short": "La Villa community fundraisers for student's family",
+    "url": "https://www.valleycentral.com/news/local-news/fundraisers-planned-for-funeral-costs-of-8-year-old-la-villa-isd-student/",
+    "source": "ValleyCentral",
+    "published": "2026-12-29",
+    "block": "C",
+    "block_locked": true,
+    "theme": "Community / Serious",
+    "energy": 3,
+    "hook": "Developing: the La Villa community is organizing fundraisers for a family after the death of an elementary student.",
+    "tldr": "Two fundraisers are planned to help pay funeral expenses for a La Villa Independent School District student who died Sunday, ValleyCentral reports. The district's superintendent confirmed information about the student to the station. The fundraisers are intended to support the family with those costs.",
+    "riff": "Our thoughts are with this family, their classmates and the La Villa school community.",
+    "valley": true,
+    "noprint": true
+   },
+   {
+    "title": "Bond set at $500K for McAllen man accused of fatally striking tow-truck driver",
+    "short": "McAllen: $500K bond in deadly tow-truck crash",
+    "url": "https://www.valleycentral.com/news/local-news/bond-set-at-500k-for-mcallen-man-accused-of-fatally-striking-tow-truck-driver/",
+    "source": "ValleyCentral",
+    "published": "2026-12-29",
+    "block": "C",
+    "block_locked": true,
+    "theme": "Community / Public safety",
+    "energy": 3,
+    "hook": "Developing: a judge set bond in the case of a McAllen tow-truck driver killed while working at a crash scene.",
+    "tldr": "A judge set a $500,000 bond for a McAllen man charged with intoxication manslaughter in an early Sunday crash, ValleyCentral reports. Police allege he fatally struck a tow-truck driver who was working at the scene of another crash in McAllen. The criminal case against him is ongoing.",
+    "riff": "We continue to keep the driver's family and fellow tow-truck workers in our thoughts.",
+    "valley": true,
+    "noprint": true
+   }
+  ],
+  "texas": [
+   {
+    "title": "Texas DPS launching new virtual driver license renewal service",
+    "short": "Virtual Texas license renewals start Jan. 10",
+    "url": "https://www.krgv.com/news/texas-dps-launching-new-virtual-driver-license-renewal-service/",
+    "source": "KRGV",
+    "published": "2026-12-29",
+    "block": "I",
+    "block_locked": true,
+    "theme": "Texas",
+    "energy": 4,
+    "hook": "Skip the DPS waiting room: eligible Texans can renew their driver's licenses by video call starting Jan. 10.",
+    "tldr": "Texas DPS will launch a virtual driver's license renewal service on Jan. 10, KRGV reports. Eligible customers apply online, download the Texas DL Direct app and verify their identity. They then complete the renewal in a video call with a DPS specialist using a smartphone or tablet.",
+    "riff": "No more taking a number and packing a lunch for DPS. If you're eligible, this is the best government news of the year.",
+    "valley": false
+   },
+   {
+    "title": "James Talarico to serve on Senate committees addressing ICE, military and banking policy",
+    "short": "Talarico named to four Senate committees",
+    "url": "https://www.kera.org/2026/12/29/james-talarico-to-serve-on-senate-committees-addressing-ice-military-and-banking-policy/",
+    "source": "KERA / The Texas Tribune",
+    "published": "2026-12-29",
+    "block": "I",
+    "block_locked": true,
+    "theme": "Texas / Politics",
+    "energy": 4,
+    "hook": "Texas' newest senator gets seats on panels overseeing Homeland Security, defense, banking and aging.",
+    "tldr": "Incoming Senate Majority Leader Chuck Schumer announced Tuesday that Texas Sen.-elect James Talarico will serve on four Senate committees. They are Armed Services; Banking, Housing and Urban Affairs; Homeland Security and Governmental Affairs; and the Special Committee on Aging. None overlap with the committees on which Sen. Ted Cruz serves.",
+    "riff": "Homeland Security is the one for Valley listeners to watch, because that department includes border agencies.",
+    "valley": false
+   },
+   {
+    "title": "Texas Adds 19,500 Jobs in November as Annual Growth Rate Reaches 1.5 Percent",
+    "short": "Texas added 19,500 jobs in November",
+    "url": "https://riograndeguardian.com/stories/texas-adds-19500-jobs-in-november-as-annual-growth-rate-reaches-15-percent,94956",
+    "source": "Rio Grande Guardian",
+    "published": "2026-12-29",
+    "block": "I",
+    "block_locked": true,
+    "theme": "Texas / Economy",
+    "energy": 3,
+    "hook": "Texas is still adding jobs, but unemployment in both Valley metro areas is higher than the statewide rate.",
+    "tldr": "Texas added 19,500 nonfarm jobs in November, bringing annual job growth to 1.5%, the Rio Grande Guardian reports. The state's unemployment rate held at 4.3%. In the Valley, November unemployment was 6.3% in the McAllen-Edinburg-Mission area and 6.9% in Brownsville-Harlingen.",
+    "riff": "The state numbers are looking up, but we'd like to see the Valley close that gap in 2027.",
+    "valley": false
+   },
+   {
+    "title": "How a Texas private school network created its own accrediting agency",
+    "short": "Texas private school network made its own accreditor",
+    "url": "https://www.texastribune.org/2026/12/30/private-schools-accreditation-conflicts-acton-academies/",
+    "source": "The Texas Tribune",
+    "published": "2026-12-30",
+    "block": "I",
+    "block_locked": true,
+    "theme": "Texas / Education",
+    "energy": 3,
+    "hook": "Texas vouchers require private schools to be accredited, and one network set up an accreditor of its own.",
+    "tldr": "The Texas Tribune reports on how the Acton Academy private school network created its own accrediting agency as accreditation has become faster and more flexible. Acton was founded by Laura and Jeff Sandefer; Laura Sandefer later formed the International Association of Learner Driven Schools. Nearly all of that association's 264 listed schools are Acton campuses, and Texas lawmakers approved school vouchers requiring accreditation.",
+    "riff": "Parents considering a private school should ask who accredited it and whether that group is independent.",
+    "valley": false,
+    "confirm": "Texas Tribune page blocked direct access; details are from the Tribune's RSS summary and search excerpts. CONFIRM BEFORE AIR."
+   }
+  ],
+  "image": {
+   "file": "assets/starship_thumb.jpg",
+   "caption": "File photo: Steve Jurvetson, CC BY 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?search=Steve+Jurvetson+Starship",
+   "forItem": 5
+  }
+ },
+ "nationalDesk": [
+  {
+   "id": "nat-cuba-1230",
+   "title": "Cuba Live Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
+   "summary": "Trump says the U.S. is having \"extremely good talks\" with Cuba after Monday's airstrikes.",
+   "tldr": "President Trump said late Tuesday that Secretary of State Marco Rubio is in touch with Cuba's government on an \"hourly basis,\" describing the talks as extremely good. The contacts follow U.S. airstrikes on Cuba on Monday. Pope Leo XIV called Wednesday for dialogue and said the sovereignty of all nations should be respected.",
+   "angle": "Developing story. Diplomacy is now moving fast, two days after the strikes, so we'll give listeners only what's confirmed.",
+   "riff": "Developing story. Diplomacy is now moving fast, two days after the strikes, so we'll give listeners only what's confirmed.",
+   "valley": "South Texas elected officials are divided on the strikes, and Valley families with ties to Cuba are following the talks.",
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    }
+   ],
+   "source": "CBS News",
+   "published": "2026-12-30",
+   "hook": "Developing: Washington and Havana are in talks two days after the U.S. airstrikes.",
+   "energy": 5,
+   "print": true,
+   "pfact": "Trump says U.S.-Cuba talks after strikes are \"extremely good.\"",
+   "pangle": "Developing story; stick to confirmed facts.",
+   "pvalley": "Valley leaders and families are divided and watching.",
+   "teaser": "President Trump says talks with Cuba are going well after the airstrikes",
+   "ptitle": "Trump says U.S.-Cuba talks are \"extremely good\" after airstrikes"
+  },
+  {
+   "id": "nat-storm-1230",
+   "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+   "summary": "At least six people died in incidents linked to an East Coast storm as another storm hits California.",
+   "tldr": "At least six people died in road incidents in Virginia, West Virginia and New York linked to a powerful East Coast storm, BBC reports. The nor'easter left as many as 600,000 customers temporarily without power. A separate major storm reached California late Tuesday, bringing flooding and threats of heavy mountain snow.",
+   "angle": "Big one. Our thoughts go out to the families who lost someone, and to everyone in the path of the next storm.",
+   "riff": "Big one. Our thoughts go out to the families who lost someone, and to everyone in the path of the next storm.",
+   "valley": "Anyone flying to or through either coast for New Year's should check flights; the Valley itself is dry and warming up.",
+   "links": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"
+    }
+   ],
+   "source": "BBC",
+   "published": "2026-12-30",
+   "hook": "Developing: storms have hit both U.S. coasts ahead of the New Year's holiday.",
+   "energy": 5,
+   "print": true,
+   "pfact": "Six dead after East Coast storm; major storm hits California.",
+   "pangle": "Serious; thoughts with affected families.",
+   "pvalley": "Valley holiday travelers should check flights."
+  },
+  {
+   "id": "nat-google-1230",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "summary": "Google says a hacker stole code for two of its newest AI models over Christmas.",
+   "tldr": "Google said Tuesday that a hacker broke into a testing platform over Christmas and stole copies of code for two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it is working with the FBI to investigate and identify the attacker. The FBI declined to comment.",
+   "angle": "Even the biggest tech companies get hacked over the holidays. This is a good reminder that nobody's security team should be asleep on Christmas.",
+   "riff": "Even the biggest tech companies get hacked over the holidays. This is a good reminder that nobody's security team should be asleep on Christmas.",
+   "valley": "Valley tech students at STC and UTRGV are training for exactly these cybersecurity jobs, and local schools and cities face their own cyber risks.",
+   "links": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+    }
+   ],
+   "source": "BBC",
+   "published": "2026-12-30",
+   "hook": "Big one: hackers hit a Google testing platform and took code behind two advanced AI models.",
+   "energy": 4,
+   "print": true,
+   "pfact": "Google says a Christmas hack stole code for two AI models.",
+   "pangle": "Even tech giants get breached.",
+   "pvalley": "Cybersecurity careers are growing at STC and UTRGV."
+  },
+  {
+   "id": "nat-truth-1230",
+   "title": "Trump likely violates Constitution by letting Wall Street pay for early Truth Social posts, judge says",
+   "summary": "A federal judge said Trump's paid early access to Truth Social posts likely violates the Constitution.",
+   "tldr": "Federal Judge J. Paul Oetken said Tuesday that President Trump is likely violating the Constitution by allowing Wall Street firms to pay $100,000 a month for earlier access to his Truth Social posts. The Intercept Media and Freedom of the Press Foundation brought the lawsuit. Trump Media & Technology Group, which is not a defendant, has called the allegations wrong and frivolous.",
+   "angle": "A hundred thousand dollars a month to read a post a few milliseconds early? I won't even pay to skip ads on some apps.",
+   "riff": "A hundred thousand dollars a month to read a post a few milliseconds early? I won't even pay to skip ads on some apps.",
+   "valley": "Presidential posts about tariffs can quickly affect trade and prices at Valley businesses and border bridges.",
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
+    }
+   ],
+   "source": "CBS News",
+   "published": "2026-12-29",
+   "hook": "$100,000 a month bought some firms an early look at the president's posts, a judge noted.",
+   "energy": 4,
+   "print": false
+  }
+ ],
+ "trending": [
+  {
+   "id": "trend-wendys-1230",
+   "title": "Wendy’s is ending 2026 with a 1-cent bacon cheeseburger deal",
+   "short": "Wendy's 1-cent Jr. Bacon Cheeseburger today",
+   "category": "Food",
+   "one_line": "Wendy's Rewards members can get a Jr.",
+   "tldr": "Wendy's Rewards members can get a Jr. Bacon Cheeseburger for one cent today, Dec. 30, for National Bacon Day. The deal requires another qualifying purchase and is available only through the Wendy's app at participating locations. Rewards membership is free, and Wendy's was trending on Google in Texas overnight.",
+   "suggested_angle": "Buy a Frosty, save the day. This is the only financial decision I'm making before lunch.",
+   "angle": "Buy a Frosty, save the day. This is the only financial decision I'm making before lunch.",
+   "riff": "Buy a Frosty, save the day. This is the only financial decision I'm making before lunch.",
+   "source": "Dexerto",
+   "source_url": "https://www.dexerto.com/food/wendys-is-ending-2026-with-a-1-cent-bacon-cheeseburger-deal-3440040/",
+   "url": "https://www.dexerto.com/food/wendys-is-ending-2026-with-a-1-cent-bacon-cheeseburger-deal-3440040/",
+   "published": "2026-12-29",
+   "teaser": "Wendy's 1-cent Jr. Bacon Cheeseburger today",
+   "verified": true,
+   "confirm": "",
+   "print": true,
+   "links": [
+    {
+     "label": "Dexerto",
+     "url": "https://www.dexerto.com/food/wendys-is-ending-2026-with-a-1-cent-bacon-cheeseburger-deal-3440040/"
+    }
+   ],
+   "hook": "Today only: Wendy's app members can add a Jr. Bacon Cheeseburger for a penny with another purchase.",
+   "energy": 5
+  },
+  {
+   "id": "trend-journey-1230",
+   "title": "Journey’s Neal Schon and Jonathan Cain Say They’ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT",
+   "short": "Journey's Schon and Cain reconcile",
+   "category": "Music",
+   "one_line": "Journey guitarist Neal Schon and keyboardist Jonathan Cain say they have reconciled after a long personal estrangement.",
+   "tldr": "Journey guitarist Neal Schon and keyboardist Jonathan Cain say they have reconciled after a long personal estrangement. The pair credited their wives, the Lord and ChatGPT. Cain said ChatGPT has been helping the band make business decisions without a lawyer.",
+   "suggested_angle": "Couples counseling is so 2025. Now your rock band can settle its arguments with an AI chatbot.",
+   "angle": "Couples counseling is so 2025. Now your rock band can settle its arguments with an AI chatbot.",
+   "riff": "Couples counseling is so 2025. Now your rock band can settle its arguments with an AI chatbot.",
+   "source": "Variety",
+   "source_url": "https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/",
+   "url": "https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/",
+   "published": "2026-12-29",
+   "teaser": "Journey's Schon and Cain reconcile",
+   "verified": true,
+   "confirm": "",
+   "print": true,
+   "links": [
+    {
+     "label": "Variety",
+     "url": "https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/"
+    }
+   ],
+   "hook": "Journey's long-feuding guitarist and keyboardist credit an AI chatbot, among others, for their reconciliation.",
+   "energy": 5
+  },
+  {
+   "id": "trend-jaguar-1230",
+   "title": "Jaguar spotted in Arizona, 3rd endangered cat seen in area over last 18 months",
+   "short": "Third jaguar spotted in southern Arizona",
+   "category": "Animals",
+   "one_line": "A University of Arizona research camera photographed a jaguar in southern Arizona on Dec.",
+   "tldr": "A University of Arizona research camera photographed a jaguar in southern Arizona on Dec. 21. CBS News reports it is the third confirmed jaguar in the area in less than 18 months. Jaguars once ranged from California through Texas before hunting and habitat loss nearly eliminated them from the United States.",
+   "suggested_angle": "The Valley has its ocelots, and Arizona has jaguars wandering over from Mexico. Wildlife doesn't read border signs.",
+   "angle": "The Valley has its ocelots, and Arizona has jaguars wandering over from Mexico. Wildlife doesn't read border signs.",
+   "riff": "The Valley has its ocelots, and Arizona has jaguars wandering over from Mexico. Wildlife doesn't read border signs.",
+   "source": "CBS News",
+   "source_url": "https://www.cbsnews.com/news/jaguar-spotted-arizona-3rd-endangered-cat-last-18-months/",
+   "url": "https://www.cbsnews.com/news/jaguar-spotted-arizona-3rd-endangered-cat-last-18-months/",
+   "published": "2026-12-30",
+   "teaser": "Third jaguar spotted in southern Arizona",
+   "verified": true,
+   "confirm": "",
+   "print": true,
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/jaguar-spotted-arizona-3rd-endangered-cat-last-18-months/"
+    }
+   ],
+   "hook": "A backcountry camera captured an endangered big cat that crossed into Arizona from Mexico.",
+   "energy": 4
+  },
+  {
+   "id": "trend-rose-1230",
+   "title": "Rose Parade officials say powerful storm could force decision on whether to postpone parade",
+   "short": "Storm could postpone Rose Parade",
+   "category": "Culture / Sports",
+   "one_line": "A winter storm could force the New Year's Day Rose Parade in Pasadena to be postponed for the first time in its 138-year history.",
+   "tldr": "A winter storm could force the New Year's Day Rose Parade in Pasadena to be postponed for the first time in its 138-year history. Tournament of Roses officials cited heavy rain, powerful winds and possible lightning. A final decision was expected by Wednesday, with the parade scheduled for Friday morning.",
+   "suggested_angle": "The parade that supposedly happens rain or shine is looking at the forecast and reconsidering. Texas fans heading out for the Rose Bowl, pack a poncho.",
+   "angle": "The parade that supposedly happens rain or shine is looking at the forecast and reconsidering. Texas fans heading out for the Rose Bowl, pack a poncho.",
+   "riff": "The parade that supposedly happens rain or shine is looking at the forecast and reconsidering. Texas fans heading out for the Rose Bowl, pack a poncho.",
+   "source": "CBS News",
+   "source_url": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
+   "url": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
+   "published": "2026-12-29",
+   "teaser": "Storm could postpone Rose Parade",
+   "verified": true,
+   "confirm": "Decision was expected Wednesday; check for an update before air.",
+   "print": true,
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/"
+    }
+   ],
+   "hook": "Pasadena may delay its New Year's Day parade for the first time in 138 years.",
+   "energy": 4
+  },
+  {
+   "id": "trend-doom-1230",
+   "title": "Dr. Doom Demands A Banana Split In Clip-Turned-Meme From 'Ultimate Spider-Man'",
+   "short": "Dr. Doom demands a banana split",
+   "category": "Memes",
+   "one_line": "A clip from a 2012 episode of Ultimate Spider-Man, in which Dr.",
+   "tldr": "A clip from a 2012 episode of Ultimate Spider-Man, in which Dr. Doom interrupts a conversation to demand a banana split, became a meme in December 2026. Know Your Meme says the clip spread on TikTok and Instagram Reels. Some versions combine the audio with footage from Avengers: Doomsday.",
+   "suggested_angle": "Supervillain takes over the world, but first: ice cream. Honestly, a reasonable set of priorities.",
+   "angle": "Supervillain takes over the world, but first: ice cream. Honestly, a reasonable set of priorities.",
+   "riff": "Supervillain takes over the world, but first: ice cream. Honestly, a reasonable set of priorities.",
+   "source": "Know Your Meme",
+   "source_url": "https://knowyourmeme.com/memes/doom-demands-a-banana-split",
+   "url": "https://knowyourmeme.com/memes/doom-demands-a-banana-split",
+   "published": "2026-12-29",
+   "teaser": "Dr. Doom demands a banana split",
+   "verified": true,
+   "confirm": "",
+   "print": true,
+   "links": [
+    {
+     "label": "Know Your Meme",
+     "url": "https://knowyourmeme.com/memes/doom-demands-a-banana-split"
+    }
+   ],
+   "hook": "A 2012 cartoon clip of a supervillain asking for dessert is spreading across TikTok and Reels.",
+   "energy": 4
+  },
+  {
+   "id": "trend-zenda-1230",
+   "title": "Zendaya’s stylist Law Roach reveals how much ‘Dune’ actress really pays him: ‘She invested in me’",
+   "short": "Zendaya's stylist hasn't invoiced her in 10 years",
+   "category": "Entertainment",
+   "one_line": "Stylist Law Roach said on a Complex podcast that he stopped invoicing Zendaya about 10 years ago.",
+   "tldr": "Stylist Law Roach said on a Complex podcast that he stopped invoicing Zendaya about 10 years ago. He started working with her in 2011 and initially charged $350 per look. Roach said Zendaya invested in his career and included him in partnerships that earned him money.",
+   "suggested_angle": "Meanwhile, my barber raised his prices twice this year. Some friendships are just different.",
+   "angle": "Meanwhile, my barber raised his prices twice this year. Some friendships are just different.",
+   "riff": "Meanwhile, my barber raised his prices twice this year. Some friendships are just different.",
+   "source": "Page Six",
+   "source_url": "https://pagesix.com/2026/12/29/style/zendayas-stylist-law-roach-reveals-how-much-she-pays-him/",
+   "url": "https://pagesix.com/2026/12/29/style/zendayas-stylist-law-roach-reveals-how-much-she-pays-him/",
+   "published": "2026-12-29",
+   "teaser": "Zendaya's stylist hasn't invoiced her in 10 years",
+   "verified": true,
+   "confirm": "",
+   "print": false,
+   "links": [
+    {
+     "label": "Page Six",
+     "url": "https://pagesix.com/2026/12/29/style/zendayas-stylist-law-roach-reveals-how-much-she-pays-him/"
+    }
+   ],
+   "hook": "Zendaya's longtime stylist says their partnership replaced the invoices he used to send.",
+   "energy": 3
+  },
+  {
+   "id": "trend-marvel-1230",
+   "title": "Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
+   "short": "Marvel builds a database of its storylines",
+   "category": "Entertainment",
+   "one_line": "Marvel Studios is developing a \"Canon Map\" database to help screenwriters track its 39-film franchise.",
+   "tldr": "Marvel Studios is developing a database called a \"Canon Map\" to help screenwriters track its 39-film franchise, Variety reports. Marvel Studios president Kevin Feige discussed the project on Cleo Abram's \"HUGE Conversations\" podcast. Variety says the database is meant to let writers pull up and reference material from across the franchise.",
+   "suggested_angle": "Thirty-nine movies later, even Marvel needs a search engine to remember what happened. Same as our group chat.",
+   "angle": "Thirty-nine movies later, even Marvel needs a search engine to remember what happened. Same as our group chat.",
+   "riff": "Thirty-nine movies later, even Marvel needs a search engine to remember what happened. Same as our group chat.",
+   "source": "Variety",
+   "source_url": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/",
+   "url": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/",
+   "published": "2026-12-30",
+   "teaser": "Marvel builds a database of its storylines",
+   "verified": true,
+   "confirm": "",
+   "print": false,
+   "links": [
+    {
+     "label": "Variety",
+     "url": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/"
+    }
+   ],
+   "hook": "With 39 films to track, Marvel Studios is building writers a searchable record of its stories.",
+   "energy": 3
+  }
+ ],
+ "tech": {
+  "origin": "fast-company-daily",
+  "searchedAt": "2026-12-30T06:05:00-06:00",
+  "issue": {
+   "from": "Fast Company Daily <newsletters@mv-news.fastcompany.com>",
+   "subject": "An Ikea bag that doubles as a jacket that doubles as suitcase. Sure, why not?",
+   "date": "2026-12-30T11:33:52Z",
+   "account": "drew@drewlentz.com"
+  },
+  "note": "RGV Tech first, then stories from the Dec. 30 Fast Company Daily (newest issue, drew@drewlentz.com). Today's issue was a year-end reading list of earlier 2026 articles.",
+  "items": [
+   {
+    "id": "tech-rgv-spacex-turbines",
+    "title": "The deadline to challenge SpaceX’s permit for 43 gas turbines has passed. Three state commissioners have until Feb. 11, 2027 to act",
+    "short": "TCEQ has until Feb. 11 on SpaceX turbine challenges",
+    "source": "Gateway to Mars",
+    "source_url": "https://gatewaytomars.com/news.html",
+    "published": "2026-12-29",
+    "local": true,
+    "theme": "RGV Tech",
+    "hook": "Follow-up: challenges to SpaceX's turbine permit are now in the hands of three state environmental commissioners.",
+    "energy": 4,
+    "one_line": "Dec.",
+    "tldr": "Dec. 28 was the last day to ask Texas to overturn SpaceX's air permit for 43 natural gas turbines near Brownsville, Gateway to Mars reported Dec. 29. A Dec. 16 state letter listed challenges from the South Texas Environmental Justice Network and two individuals. TCEQ commissioners have until Feb. 11, 2027, to act on timely challenges.",
+    "angle": "Our follow-up on the Starbase-area data center buildout: the filing window closed, and now Texas regulators have the clock.",
+    "riff": "Our follow-up on the Starbase-area data center buildout: the filing window closed, and now Texas regulators have the clock.",
+    "verified": true,
+    "confirm": "Source is an independent Starbase news tracker; the TCEQ letter predates the Dec. 28 deadline.",
+    "links": [
+     {
+      "label": "Gateway to Mars",
+      "url": "https://gatewaytomars.com/news.html"
+     },
+     {
+      "label": "TCEQ letter",
+      "url": "https://www.tceq.texas.gov/downloads/response/letter-on-filing-motion-to-overturn.pdf"
+     }
+    ]
+   },
+   {
+    "id": "tech-rgv-port-saronic",
+    "title": "Port of Brownsville turns 90 as it reaches milestones in 2026",
+    "short": "Port of Brownsville at 90; Saronic shipyard ahead",
+    "source": "MyRGV",
+    "source_url": "https://myrgv.com/local-news/2026/12/29/port-of-brownsville-turns-90-as-it-reaches-milestones-in-2026/",
+    "published": "2026-12-29",
+    "local": true,
+    "theme": "RGV Tech",
+    "hook": "Ninety years after opening, the Port of Brownsville is preparing for a shipyard that builds autonomous vessels.",
+    "energy": 4,
+    "one_line": "The Port of Brownsville marked 90 years in business in 2026, MyRGV reports.",
+    "tldr": "The Port of Brownsville marked 90 years in business in 2026, MyRGV reports. Saronic Technologies chose the port for Port Alpha, a planned shipyard for autonomous surface vessels expected to begin building in 2028 and create up to 10,000 direct jobs over a decade. Cameron County approved a 95%, 19-year tax abatement for the project in June.",
+    "angle": "From 1936 to robot ships: that's one heck of a glow-up for a 90th birthday. The tax break is still a fair topic for County listeners.",
+    "riff": "From 1936 to robot ships: that's one heck of a glow-up for a 90th birthday. The tax break is still a fair topic for County listeners.",
+    "verified": true,
+    "confirm": "",
+    "links": [
+     {
+      "label": "MyRGV",
+      "url": "https://myrgv.com/local-news/2026/12/29/port-of-brownsville-turns-90-as-it-reaches-milestones-in-2026/"
+     }
+    ]
+   },
+   {
+    "id": "fc-google-glasses-1230",
+    "title": "I tried Google’s new AI glasses. Meta has some serious competition",
+    "short": "Google's AI glasses challenge Meta",
+    "source": "Fast Company",
+    "source_url": "https://www.fastcompany.com/91655874/i-tried-googles-new-ai-glasses-meta-has-some-serious-competition",
+    "published": "2026-12-30",
+    "one_line": "Fast Company revisits a review describing Google's AI glasses as impressive and privacy-conscious.",
+    "tldr": "Today's Fast Company Daily revisits a review of Google's new AI glasses, originally published Dec. 10. The reviewer described Google's Intelligent Eyewear as offering impressive AI assistance and a privacy-conscious approach. The writer said the biggest challenge facing smart glasses is not technological.",
+    "hook": "Google wants a turn on your face, and it's pitching privacy as part of the appeal.",
+    "angle": "If glasses can record, how do the rest of us know? Ask the family where they'd draw the line.",
+    "riff": "If glasses can record, how do the rest of us know? Ask the family where they'd draw the line.",
+    "energy": 4,
+    "verified": true,
+    "confirm": "",
+    "links": [],
+    "content_type": "newsletter"
+   },
+   {
+    "id": "fc-light-1230",
+    "title": "Light’s new flip phone is stylish, dumb, and perfect for our screen-addled brains",
+    "short": "Light's stylish flip phone limits screens",
+    "source": "Fast Company",
+    "source_url": "https://www.fastcompany.com/91576576/light-flip-phone-dumb-phone-design",
+    "published": "2026-12-30",
+    "one_line": "Fast Company Daily highlights Light's new flip phone as a stylish, simple alternative to smartphones.",
+    "tldr": "Today's Fast Company Daily is a retrospective list of product design and brand stories from 2026. One selection covers Light's new flip phone. The newsletter's headline describes it as a stylish, minimal phone for people overwhelmed by screens.",
+    "hook": "Flip phones are having a moment, which could interest parents choosing a first phone.",
+    "angle": "Would a basic phone be enough for a 10-year-old who mainly needs calls and texts?",
+    "riff": "Would a basic phone be enough for a 10-year-old who mainly needs calls and texts?",
+    "energy": 4,
+    "verified": true,
+    "confirm": "Only the headline was readable in the email. CONFIRM BEFORE AIR.",
+    "links": [],
+    "content_type": "newsletter"
+   },
+   {
+    "id": "fc-oreo-1230",
+    "title": "Why Oreo is using aerospace technology to redesign its cookies",
+    "short": "Oreo uses aerospace tech to redesign cookies",
+    "source": "Fast Company",
+    "source_url": "https://www.fastcompany.com/91652789/why-oreo-is-using-aerospace-technology-to-redesign-its-cookies",
+    "published": "2026-12-30",
+    "one_line": "Fast Company Daily highlights a story on Oreo using aerospace technology to redesign its cookies.",
+    "tldr": "Today's Fast Company Daily includes an article about Oreo using aerospace technology to redesign its cookies. The article appeared in the newsletter's collection of product design and brand stories from 2026. The email itself does not explain which technology Oreo used or how the cookies changed.",
+    "hook": "Aerospace engineers are coming for the humble sandwich cookie. Read the article before explaining this one on air.",
+    "angle": "Starbase sends rockets up, and apparently aerospace tech also has opinions about the cookie aisle.",
+    "riff": "Starbase sends rockets up, and apparently aerospace tech also has opinions about the cookie aisle.",
+    "energy": 3,
+    "verified": true,
+    "confirm": "Only the headline was readable in the email. CONFIRM BEFORE AIR.",
+    "links": [],
+    "content_type": "newsletter"
+   },
+   {
+    "id": "fc-apple-music-1230",
+    "title": "Apple Music Replay 2026 just outdid Spotify Wrapped with this new feature",
+    "short": "Apple Music Replay adds all-time stats",
+    "source": "Fast Company",
+    "source_url": "https://www.fastcompany.com/91649893/apple-music-replay-2026-just-outdid-spotify-wrapped-with-this-new-feature",
+    "published": "2026-12-30",
+    "one_line": "Fast Company says Apple Music Replay 2026 added a shareable summary of all-time listening statistics.",
+    "tldr": "Today's Fast Company Daily includes its story on Apple Music Replay 2026, originally published Nov. 30. Apple's listening recap added a shareable summary of a user's all-time listening statistics. Fast Company wrote that Spotify Wrapped had not offered that all-time feature.",
+    "hook": "A year-end playlist is one thing; an all-time recap exposes every song you've played for years.",
+    "angle": "Compare music recaps with your kids to find out what they've been listening to.",
+    "riff": "Compare music recaps with your kids to find out what they've been listening to.",
+    "energy": 4,
+    "verified": true,
+    "confirm": "",
+    "links": [],
+    "content_type": "newsletter"
+   }
+  ]
+ },
+ "weather": {
+  "mode": "nws",
+  "lat": 26.2034,
+  "lon": -98.23,
+  "note": "McAllen / Rio Grande Valley; NWS Brownsville (BRO) forecast"
+ },
+ "sports": {
+  "highSchool": {
+   "title": "RGV High School & UTRGV Sports",
+   "round": "Holiday week basketball and soccer",
+   "sourceNote": "No verified final scores for RGV high school games in the last 24 hours. A KRGV highlights video published Dec. 29 showed Dec. 19 games. Upcoming games listed by Daily McAllen.",
+   "results": [],
+   "next": [
+    {
+     "title": "PSJA North basketball vs. Weslaco High — Wed., Dec. 30, starting 11:30 a.m.",
+     "short": "PSJA North vs. Weslaco High, 11:30 a.m.",
+     "url": "https://dailymcallen.com/local-news/editions/12-30-2026",
+     "source": "Daily McAllen"
+    },
+    {
+     "title": "Sharyland boys varsity basketball vs. Roma — Wed., Dec. 30, starting 1:30 p.m.",
+     "short": "Sharyland boys hoops vs. Roma, 1:30 p.m.",
+     "url": "https://dailymcallen.com/local-news/editions/12-30-2026",
+     "source": "Daily McAllen"
+    },
+    {
+     "title": "Sharyland girls and boys basketball vs. Mission Veterans — Wed., Dec. 30, 10 a.m.",
+     "short": "Sharyland vs. Mission Veterans, 10 a.m.",
+     "url": "https://dailymcallen.com/local-news/editions/12-30-2026",
+     "source": "Daily McAllen"
+    }
+   ],
+   "note": "No verified RGV high school scores from the last 24 hours.",
+   "college": {
+    "title": "UTRGV men's basketball falls to Arkansas in power four matchup",
+    "short": "UTRGV men's hoops falls at Arkansas",
+    "url": "https://www.krgv.com/news/utrgv-men-s-basketball-falls-to-arkansas-in-power-four-matchup/",
+    "source": "KRGV"
+   },
+   "noResults": "No verified RGV high school scores from the last 24 hours."
+  },
+  "nfl": {
+   "title": "NFL Latest Score (Mon., Dec. 28)",
+   "scoreSource": {
+    "title": "ESPN NFL scoreboard",
+    "url": "https://www.espn.com/nfl/scoreboard?dates=20261228"
+   },
+   "scores": [
+    [
+     "Monday, Dec. 28",
+     "Lions 17, Giants 10"
+    ]
+   ],
+   "notable": [
+    {
+     "title": "Cowboys place TE Jake Ferguson on season-ending injured reserve",
+     "short": "Cowboys put Jake Ferguson on injured reserve",
+     "url": "https://www.krgv.com/news/cowboys-place-te-jake-ferguson-on-season-ending-injured-reserve/",
+     "confirm": "Only the KRGV headline was read. CONFIRM BEFORE AIR."
+    }
+   ],
+   "texas": [
+    [
+     "Cowboys",
+     "Lost at home to the Jaguars, 30-24, on Sunday, Dec. 27"
+    ]
+   ]
+  },
+  "nba": {
+   "title": "NBA Tuesday Scores (Dec. 29)",
+   "scoreSource": {
+    "title": "ESPN NBA scoreboard",
+    "url": "https://www.espn.com/nba/scoreboard?dates=20261229"
+   },
+   "scores": [
+    [
+     "Tuesday, Dec. 29",
+     "Spurs 123, Grizzlies 104"
+    ],
+    [
+     "Tuesday, Dec. 29",
+     "Mavericks 115, Heat 99"
+    ],
+    [
+     "Tuesday, Dec. 29",
+     "Lakers 131, Rockets 113"
+    ],
+    [
+     "Tuesday, Dec. 29",
+     "76ers 128, Kings 85"
+    ]
+   ],
+   "notable": [
+    {
+     "title": "Rockets at Warriors — Wed., Dec. 30, 9 p.m. CT",
+     "short": "Rockets at Warriors tonight, 9 p.m. CT",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910225/rockets-warriors"
+    }
+   ],
+   "texas": [
+    [
+     "Spurs",
+     "Won at Memphis, 123-104"
+    ],
+    [
+     "Mavericks",
+     "Beat Miami, 115-99"
+    ],
+    [
+     "Rockets",
+     "Lost at Lakers, 131-113"
+    ]
+   ]
+  },
+  "mlb": {
+   "title": "MLB Offseason Watch",
+   "notable": [
+    {
+     "title": "MLB Lockout Heads Into New Year With Salary Cap Unresolved",
+     "short": "MLB lockout continues into 2027",
+     "url": "https://www.herewashingtondc.com/2026/12/29/mlb-lockout-salary-cap-unresolved-2027/"
+    }
+   ],
+   "texas": [
+    [
+     "Rangers & Astros",
+     "Offseason; MLB lockout continues"
+    ]
+   ],
+   "note": "MLB is in the offseason and there are no games. The lockout that began Dec. 2 continues; MLB and the players' union last met Dec. 17 and had not scheduled another bargaining session as of Dec. 29."
+  }
+ },
+ "memes": {
+  "tagline": "Drew & Jess are watching the feeds so you don't have to",
+  "intro": "Winter-break parent check-in: a supervillain who wants dessert, an evil chess bot and simpler phones.",
+  "memeOfTheWeek": "doom-banana-es-1230",
+  "levels": [
+   {
+    "level": "Elementary",
+    "icon": "🎒",
+    "items": [
+     {
+      "id": "doom-banana-es-1230",
+      "title": "Doom demands a banana split",
+      "what": "A clip from the 2012 cartoon Ultimate Spider-Man shows Dr. Doom interrupting Spider-Man to say, \"Doom demands a banana split.\" Know Your Meme says it spread in December 2026 on TikTok and Instagram Reels.",
+      "means": "Kids use the dramatic line as a silly interruption or to announce that they want something.",
+      "tip": "If your 10-year-old suddenly demands dessert in a villain voice, that's the reference. Ask where they saw the clip.",
+      "talk": "If your 10-year-old suddenly demands dessert in a villain voice, that's the reference. Ask where they saw the clip.",
+      "parentNote": "If your 10-year-old suddenly demands dessert in a villain voice, that's the reference. Ask where they saw the clip.",
+      "links": [
+       {
+        "label": "Know Your Meme",
+        "url": "https://knowyourmeme.com/memes/doom-demands-a-banana-split"
+       }
+      ],
+      "url": "https://knowyourmeme.com/memes/doom-demands-a-banana-split",
+      "pwhat": "Dr. Doom's cartoon demand for dessert is a TikTok meme.",
+      "ptip": "Ask where they saw it; the original clip is harmless."
+     }
+    ]
+   },
+   {
+    "level": "Middle School",
+    "icon": "♟️",
+    "items": [
+     {
+      "id": "gotham-ms-1230",
+      "title": "Evil Gotham Chess",
+      "what": "Memes imagining an evil version of chess YouTuber Gotham Chess (Levy Rozman) went viral on TikTok and Instagram Reels in December 2026. Chess.com responded by releasing an evil version of its Gotham Chess bot.",
+      "means": "The joke turns a friendly online chess coach into a villain who taunts players and shoots lasers from his eyes.",
+      "tip": "Play a game of chess with your middle schooler and ask them to explain the meme. Check their game chat settings together.",
+      "talk": "Play a game of chess with your middle schooler and ask them to explain the meme. Check their game chat settings together.",
+      "parentNote": "Play a game of chess with your middle schooler and ask them to explain the meme. Check their game chat settings together.",
+      "links": [
+       {
+        "label": "Know Your Meme",
+        "url": "https://knowyourmeme.com/memes/evil-gotham-chess"
+       }
+      ],
+      "url": "https://knowyourmeme.com/memes/evil-gotham-chess",
+      "pwhat": "Chess.com made an evil bot after memes went viral.",
+      "ptip": "Play a game together and review chat settings."
+     }
+    ]
+   },
+   {
+    "level": "High School",
+    "icon": "📱",
+    "items": [
+     {
+      "id": "flip-hs-1230",
+      "title": "Flip phones as a break from screens",
+      "what": "Fast Company's Dec. 30 Daily included Light's new flip phone and the continuing popularity of the iPhone mini in a list of notable 2026 products.",
+      "means": "Simpler or smaller phones are being presented as alternatives for people overwhelmed by screens.",
+      "tip": "Ask your 14-year-old which phone features they actually need, and agree on screen rules before school starts again in January.",
+      "talk": "Ask your 14-year-old which phone features they actually need, and agree on screen rules before school starts again in January.",
+      "parentNote": "Ask your 14-year-old which phone features they actually need, and agree on screen rules before school starts again in January.",
+      "links": [
+       {
+        "label": "Fast Company",
+        "url": "https://www.fastcompany.com/91576576/light-flip-phone-dumb-phone-design"
+       }
+      ],
+      "url": "https://www.fastcompany.com/91576576/light-flip-phone-dumb-phone-design",
+      "pwhat": "Fast Company revisits 2026's simpler flip phones.",
+      "ptip": "Ask your teen which phone features they really need.",
+      "confirm": [
+       "Popularity specifically among Valley high school students is not confirmed."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "obituaries": {
+  "source": "Legacy.com · The Monitor (McAllen, TX)",
+  "sourceUrl": "https://www.legacy.com/us/obituaries/local/texas/mcallen?publisher=The+Monitor",
+  "window": {
+   "from": "2026-12-17",
+   "to": "2026-12-30",
+   "days": 14
+  },
+  "fetchedAt": "2026-12-30T06:04:25-06:00",
+  "pagesRead": 3,
+  "mergedDuplicates": 0,
+  "items": [
+   {
+    "id": "63214591",
+    "name": "Alan G. Palestina",
+    "age": null,
+    "city": "",
+    "died": "2026-12-25",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/alan-palestina-obituary?id=63325262"
+   },
+   {
+    "id": "63221688",
+    "name": "Amador P. Hinojosa",
+    "age": 93,
+    "city": "",
+    "died": "2026-12-21",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Darling-Mouser Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/amador-hinojosa-obituary?id=63325270"
+   },
+   {
+    "id": "63230335",
+    "name": "Apolonio Dimas Salinas",
+    "age": 72,
+    "city": "Edinburg",
+    "died": "2026-12-26",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Memorial Funeral Home of Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/apolonio-salinas-obituary?id=63325272"
+   },
+   {
+    "id": "63223523",
+    "name": "Baldemar Olivares",
+    "age": null,
+    "city": "Mission",
+    "died": "2026-12-25",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Flores Funeral Home - Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/baldemar-olivares-obituary?id=63325259"
+   },
+   {
+    "id": "63230336",
+    "name": "Caridad Estrada Murillo",
+    "age": 85,
+    "city": "San Juan",
+    "died": "2026-12-27",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Memorial Funeral Home of San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/caridad-murillo-obituary?id=63325273"
+   },
+   {
+    "id": "63206233",
+    "name": "Consuelo (Connie) Hillis",
+    "age": 68,
+    "city": "San Juan",
+    "died": "2026-12-25",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-28",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/consuelo-hillis-obituary?id=63325253"
+   },
+   {
+    "id": "63210868",
+    "name": "Dahlia Jimenez",
+    "age": 70,
+    "city": "Donna",
+    "died": "2026-12-27",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Hawkins Funeral Home - Donna",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/dahlia-jimenez-obituary?id=63325260"
+   },
+   {
+    "id": "63230297",
+    "name": "Ernestina Pizana",
+    "age": 75,
+    "city": "Brownsville",
+    "died": "2026-12-25",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Darling-Mouser Funeral Home of Brownsville",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/ernestina-pizana-obituary?id=63325267"
+   },
+   {
+    "id": "63230324",
+    "name": "Francisco Colunga Moran",
+    "age": 68,
+    "city": "Edinburg",
+    "died": "2026-12-26",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Memorial Funeral Home of Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/francisco-moran-obituary?id=63325261"
+   },
+   {
+    "id": "63230326",
+    "name": "Gilberto Cosme",
+    "age": 89,
+    "city": "",
+    "died": "2026-12-27",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Garcia & Trevino Funeral Home of Mercedes",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/gilberto-cosme-obituary?id=63325263"
+   },
+   {
+    "id": "63230315",
+    "name": "Jayne Rhinehart Freeland",
+    "age": 101,
+    "city": "McAllen",
+    "died": "2026-12-25",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Kreidler Funeral Home of McAllen",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jayne-freeland-obituary?id=63325252"
+   },
+   {
+    "id": "63214913",
+    "name": "Juan B. Castillo",
+    "age": null,
+    "city": "Edinburg",
+    "died": "2026-12-24",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/juan-castillo-obituary?id=63325257"
+   },
+   {
+    "id": "63202804",
+    "name": "Juan Villarreal Sr.",
+    "age": null,
+    "city": "",
+    "died": "2026-12-24",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Darling-Mouser Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/juan-villarreal-obituary?id=63325266"
+   },
+   {
+    "id": "63230298",
+    "name": "Magda Gonzalez de Arguelles",
+    "age": 89,
+    "city": "Rancho Viejo",
+    "died": "2026-12-28",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Darling-Mouser Funeral Home of Brownsville",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/magda-arguelles-obituary?id=63325268"
+   },
+   {
+    "id": "63230317",
+    "name": "Maria (Mary) Enedina Enriquez",
+    "age": 69,
+    "city": "Edinburg",
+    "died": "2026-12-26",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Memorial Funeral Home of San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/maria-enriquez-obituary?id=63325254"
+   },
+   {
+    "id": "63230332",
+    "name": "Maria Flores",
+    "age": 75,
+    "city": "Mission",
+    "died": "2026-12-19",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/maria-flores-obituary?id=63325269"
+   },
+   {
+    "id": "63230291",
+    "name": "Mario Enrique Charles Terrones",
+    "age": 67,
+    "city": "Brownsville",
+    "died": "2026-12-23",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Darling-Mouser Funeral Home of Brownsville",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/mario-terrones-obituary?id=63325265"
+   },
+   {
+    "id": "63230311",
+    "name": "Mary Holloway Wood (Holloway)",
+    "age": 99,
+    "city": "",
+    "died": "2026-12-17",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/mary-wood-obituary?id=63325248"
+   },
+   {
+    "id": "63206242",
+    "name": "Miguel Carrillo",
+    "age": 67,
+    "city": "",
+    "died": "2026-12-26",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/miguel-carrillo-obituary?id=63325255"
+   },
+   {
+    "id": "63230319",
+    "name": "Orcar Luis Rodriguez",
+    "age": 53,
+    "city": "Pharr",
+    "died": "2026-12-27",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Memorial Funeral Home of San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/orcar-rodriguez-obituary?id=63325256"
+   },
+   {
+    "id": "63230334",
+    "name": "Paul Henry Bergh",
+    "age": 80,
+    "city": "McAllen",
+    "died": "2026-12-28",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-30",
+    "funeralHome": "Kreidler Funeral Home of McAllen",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/paul-bergh-obituary?id=63325271"
+   },
+   {
+    "id": "63166394",
+    "name": "Pedro Hernandez",
+    "age": null,
+    "city": "",
+    "died": "2026-12-19",
+    "published": "2026-12-30",
+    "firstPublished": "2026-12-22",
+    "funeralHome": "Salinas Funeral Home - Brownsville",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/pedro-hernandez-obituary?id=63325264"
+   },
+   {
+    "id": "63218782",
+    "name": "Oralia Granados Mar (Granados)",
+    "age": 72,
+    "city": "McAllen",
+    "died": "2026-12-26",
+    "published": "2026-12-29",
+    "firstPublished": "2026-12-29",
+    "funeralHome": "Elizondo Mortuary & Cremation Service of Mission, TX",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/oralia-mar-obituary?id=63313720"
+   },
+   {
+    "id": "63206940",
+    "name": "Celina T. Leos",
+    "age": 87,
+    "city": "",
+    "died": "2026-12-25",
+    "published": "2026-12-28",
+    "firstPublished": "2026-12-28",
+    "funeralHome": "Ceballos-Diaz Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/celina-leos-obituary?id=63301875"
+   },
+   {
+    "id": "63206943",
+    "name": "Ismael Carrizales Herrera",
+    "age": 56,
+    "city": "Alamo",
+    "died": "2026-12-26",
+    "published": "2026-12-28",
+    "firstPublished": "2026-12-28",
+    "funeralHome": "Memorial Funeral Home of San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/ismael-herrera-obituary?id=63301878"
+   },
+   {
+    "id": "63183496",
+    "name": "JoAnne Nash",
+    "age": null,
+    "city": "McAllen",
+    "died": "2026-12-17",
+    "published": "2026-12-28",
+    "firstPublished": "2026-12-24",
+    "funeralHome": "Kreidler Funeral Home, Inc.",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/joanne-nash-obituary?id=63301871"
+   },
+   {
+    "id": "63206942",
+    "name": "Jovita Romelia Garza",
+    "age": 64,
+    "city": "",
+    "died": "2026-12-26",
+    "published": "2026-12-28",
+    "firstPublished": "2026-12-28",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jovita-garza-obituary?id=63301877"
+   },
+   {
+    "id": "63206853",
+    "name": "Julia Jackson",
+    "age": 76,
+    "city": "",
+    "died": "2026-12-24",
+    "published": "2026-12-28",
+    "firstPublished": "2026-12-28",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/julia-jackson-obituary?id=63301873"
+   },
+   {
+    "id": "63206939",
+    "name": "Teodora Garces",
+    "age": null,
+    "city": "",
+    "died": "2026-12-24",
+    "published": "2026-12-28",
+    "firstPublished": "2026-12-28",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/teodora-garces-obituary?id=63301874"
+   },
+   {
+    "id": "63198702",
+    "name": "Flor Gonzalez de Frias",
+    "age": 77,
+    "city": "Alamo",
+    "died": "2026-12-22",
+    "published": "2026-12-26",
+    "firstPublished": "2026-12-26",
+    "funeralHome": "Memorial Funeral Home of San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/flor-frias-obituary?id=63293639"
+   },
+   {
+    "id": "63198699",
+    "name": "Mario De La Fuente De Hoyos",
+    "age": 87,
+    "city": "Pharr",
+    "died": "2026-12-19",
+    "published": "2026-12-26",
+    "firstPublished": "2026-12-26",
+    "funeralHome": "Memorial Funeral Home of San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/mario-hoyos-obituary?id=63293636"
+   },
+   {
+    "id": "63196434",
+    "name": "Domingo L. Nunez",
+    "age": 92,
+    "city": "Alamo",
+    "died": "2026-12-23",
+    "published": "2026-12-25",
+    "firstPublished": "2026-12-25",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/domingo-nunez-obituary?id=63292031"
+   },
+   {
+    "id": "63193652",
+    "name": "Edmund G. Koliba Jr.",
+    "age": 89,
+    "city": "Alamo",
+    "died": "2026-12-23",
+    "published": "2026-12-25",
+    "firstPublished": "2026-12-25",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/edmund-koliba-obituary?id=63292028"
+   },
+   {
+    "id": "63185220",
+    "name": "Elisa Maldonado",
+    "age": 57,
+    "city": "",
+    "died": "2026-12-22",
+    "published": "2026-12-25",
+    "firstPublished": "2026-12-25",
+    "funeralHome": "Family Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/elisa-maldonado-obituary?id=63292027"
+   },
+   {
+    "id": "63190131",
+    "name": "Romana Ramos",
+    "age": 90,
+    "city": "Edinburg",
+    "died": "2026-12-22",
+    "published": "2026-12-25",
+    "firstPublished": "2026-12-25",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/romana-ramos-obituary?id=63292030"
+   },
+   {
+    "id": "63191607",
+    "name": "Beatriz Magali Govea",
+    "age": 89,
+    "city": "",
+    "died": "2026-12-22",
+    "published": "2026-12-24",
+    "firstPublished": "2026-12-24",
+    "funeralHome": "Salinas Funeral Home - Brownsville",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/beatriz-govea-obituary?id=63286544"
+   },
+   {
+    "id": "63162707",
+    "name": "Carlos Noe Gutierrez",
+    "age": 49,
+    "city": "Alamo",
+    "died": "2026-12-19",
+    "published": "2026-12-24",
+    "firstPublished": "2026-12-24",
+    "funeralHome": "Hawkins Funeral Home - Donna",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/carlos-gutierrez-obituary?id=63286536"
+   },
+   {
+    "id": "63191602",
+    "name": "Catarina Ramirez Garcia",
+    "age": 74,
+    "city": "Alamo",
+    "died": "2026-12-22",
+    "published": "2026-12-24",
+    "firstPublished": "2026-12-24",
+    "funeralHome": "Memorial Cremation Center of Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/catarina-garcia-obituary?id=63286539"
+   },
+   {
+    "id": "63191601",
+    "name": "Enrique Delgado",
+    "age": 72,
+    "city": "Donna",
+    "died": "2026-12-21",
+    "published": "2026-12-24",
+    "firstPublished": "2026-12-24",
+    "funeralHome": "Hawkins Funeral Home - Donna",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/enrique-delgado-obituary?id=63286538"
+   },
+   {
+    "id": "63191606",
+    "name": "Harold Jean Flaugher",
+    "age": 96,
+    "city": "Mission",
+    "died": "2026-12-22",
+    "published": "2026-12-24",
+    "firstPublished": "2026-12-24",
+    "funeralHome": "Elizondo Mortuary & Cremation Service of Mission, TX",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/harold-flaugher-obituary?id=63286543"
+   },
+   {
+    "id": "63190583",
+    "name": "Nicolas Gonzalez",
+    "age": 97,
+    "city": "Weslaco",
+    "died": "2026-12-19",
+    "published": "2026-12-24",
+    "firstPublished": "2026-12-24",
+    "funeralHome": "Hawkins Funeral Home - Donna",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/nicolas-gonzalez-obituary?id=63286537"
+   },
+   {
+    "id": "63181629",
+    "name": "Alicia Marin de Torteya",
+    "age": 87,
+    "city": "Brownsville",
+    "died": "2026-12-21",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Darling-Mouser Funeral Home of Brownsville",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/alicia-torteya-obituary?id=63276595"
+   },
+   {
+    "id": "63181633",
+    "name": "Amelia Campos",
+    "age": 93,
+    "city": "Pharr",
+    "died": "2026-12-16",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Memorial Funeral Home of San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/amelia-campos-obituary?id=63276570"
+   },
+   {
+    "id": "63177589",
+    "name": "Amelia Moreno",
+    "age": null,
+    "city": "",
+    "died": "2026-12-22",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/amelia-moreno-obituary?id=63276604"
+   },
+   {
+    "id": "63166476",
+    "name": "Carlos Domingo Martinez",
+    "age": null,
+    "city": "Weslaco",
+    "died": "2026-12-20",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/carlos-martinez-obituary?id=63276590"
+   },
+   {
+    "id": "63169208",
+    "name": "Carlos Gallegos Perez",
+    "age": 50,
+    "city": "Edinburg",
+    "died": "2026-12-18",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/carlos-perez-obituary?id=63276601"
+   },
+   {
+    "id": "63166422",
+    "name": "Frank Lutz Irons",
+    "age": 86,
+    "city": "Donna",
+    "died": "2026-12-21",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/frank-irons-obituary?id=63276591"
+   },
+   {
+    "id": "63159359",
+    "name": "Jose (Andy) Andres Zamora Jr.",
+    "age": 88,
+    "city": "",
+    "died": "2026-12-18",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jose-zamora-obituary?id=63276575"
+   },
+   {
+    "id": "63181660",
+    "name": "Keith Manning Sanders",
+    "age": 68,
+    "city": "McAllen",
+    "died": "2026-12-21",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Kreidler Funeral Home of McAllen",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/keith-sanders-obituary?id=63276597"
+   },
+   {
+    "id": "63123277",
+    "name": "Luciano Vasquez Cantu",
+    "age": 91,
+    "city": "Weslaco",
+    "died": "2026-12-14",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Hawkins Funeral Home - Weslaco",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/luciano-cantu-obituary?id=63276586"
+   },
+   {
+    "id": "63181662",
+    "name": "Martha M. Ocañas",
+    "age": 70,
+    "city": "Alamo",
+    "died": "2026-12-20",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Memorial Funeral Home of Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/martha-oca-as-obituary?id=63276599"
+   },
+   {
+    "id": "63174712",
+    "name": "Matilde Castro Perales",
+    "age": 76,
+    "city": "",
+    "died": "2026-12-20",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Flores Funeral Home - Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/matilde-perales-obituary?id=63276587"
+   },
+   {
+    "id": "63168696",
+    "name": "Naomi Zuley Hernandez",
+    "age": 15,
+    "city": "Weslaco",
+    "died": "2026-12-18",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/naomi-hernandez-obituary?id=63276573"
+   },
+   {
+    "id": "63167166",
+    "name": "Perla Judith Flores",
+    "age": null,
+    "city": "",
+    "died": "2026-12-18",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/perla-flores-obituary?id=63276602"
+   },
+   {
+    "id": "63181635",
+    "name": "Roberto P. Sanchez",
+    "age": 99,
+    "city": "McAllen",
+    "died": "2026-12-18",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/roberto-sanchez-obituary?id=63276572"
+   },
+   {
+    "id": "63166948",
+    "name": "Rogelio Guadalupe Leal Canales",
+    "age": 39,
+    "city": "",
+    "died": "2026-12-16",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Flores Funeral Home - Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/rogelio-canales-obituary?id=63276592"
+   },
+   {
+    "id": "63159704",
+    "name": "San Juanita Rodriguez",
+    "age": 78,
+    "city": "Alamo",
+    "died": "2026-12-19",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/san-rodriguez-obituary?id=63276578"
+   },
+   {
+    "id": "63179917",
+    "name": "Santiago Guevara",
+    "age": 81,
+    "city": "Edinburg",
+    "died": "2026-12-20",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/santiago-guevara-obituary?id=63276598"
+   },
+   {
+    "id": "63163425",
+    "name": "Santiago Vasquez Moody",
+    "age": 79,
+    "city": "",
+    "died": "2026-12-20",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Darling-Mouser Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/santiago-moody-obituary?id=63276594"
+   },
+   {
+    "id": "63180701",
+    "name": "Vicente Castillo",
+    "age": null,
+    "city": "",
+    "died": "2026-12-20",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/vicente-castillo-obituary?id=63276606"
+   },
+   {
+    "id": "63166410",
+    "name": "Willis (Johnny) John Taylor",
+    "age": null,
+    "city": "",
+    "died": "2026-12-16",
+    "published": "2026-12-23",
+    "firstPublished": "2026-12-23",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/willis-taylor-obituary?id=63276588"
+   },
+   {
+    "id": "63170541",
+    "name": "Artemio Marroquin Villlarreal",
+    "age": 85,
+    "city": "Sullivan City",
+    "died": "2026-12-19",
+    "published": "2026-12-22",
+    "firstPublished": "2026-12-22",
+    "funeralHome": "Elizondo Mortuary & Cremation Service of Mission, TX",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/artemio-villlarreal-obituary?id=63265479"
+   },
+   {
+    "id": "63165279",
+    "name": "Cedric Louis Mouton",
+    "age": 76,
+    "city": "Hidalgo",
+    "died": "2026-12-18",
+    "published": "2026-12-22",
+    "firstPublished": "2026-12-22",
+    "funeralHome": "Family Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/cedric-mouton-obituary?id=63265480"
+   },
+   {
+    "id": "63170540",
+    "name": "Esperanza Rios Rios",
+    "age": 94,
+    "city": "Donna",
+    "died": "2026-12-20",
+    "published": "2026-12-22",
+    "firstPublished": "2026-12-22",
+    "funeralHome": "Elizondo Mortuary & Cremation Service of Mission, TX",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/esperanza-rios-obituary?id=63265478"
+   },
+   {
+    "id": "63166926",
+    "name": "Maria Rita Salinas",
+    "age": 91,
+    "city": "",
+    "died": "2026-12-18",
+    "published": "2026-12-22",
+    "firstPublished": "2026-12-22",
+    "funeralHome": "Ceballos-Diaz Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/maria-salinas-obituary?id=63265481"
+   },
+   {
+    "id": "63170545",
+    "name": "Telford Snyder",
+    "age": 81,
+    "city": "Donna",
+    "died": "2026-12-20",
+    "published": "2026-12-22",
+    "firstPublished": "2026-12-22",
+    "funeralHome": "Family Funeral Home - Donna",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/telford-snyder-obituary?id=63265483"
+   },
+   {
+    "id": "63123140",
+    "name": "Daniel (Dan) Edward Crowe",
+    "age": 79,
+    "city": "",
+    "died": "2026-12-09",
+    "published": "2026-12-21",
+    "firstPublished": "2026-12-21",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/daniel-crowe-obituary?id=63255211"
+   },
+   {
+    "id": "63056646",
+    "name": "Evelyn H. Krenz",
+    "age": 90,
+    "city": "Mercedes",
+    "died": "2026-12-07",
+    "published": "2026-12-21",
+    "firstPublished": "2026-12-15",
+    "funeralHome": "McCaleb Funeral Home",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/evelyn-krenz-obituary?id=63255212"
+   },
+   {
+    "id": "63148766",
+    "name": "Deborah Jackson",
+    "age": 62,
+    "city": "Pharr",
+    "died": "2026-12-12",
+    "published": "2026-12-19",
+    "firstPublished": "2026-12-19",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/deborah-jackson-obituary?id=63249151"
+   },
+   {
+    "id": "63154207",
+    "name": "Genoveva (Beva) Cantu Tijerina",
+    "age": 80,
+    "city": "McAllen",
+    "died": "2026-12-16",
+    "published": "2026-12-19",
+    "firstPublished": "2026-12-19",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/genoveva-tijerina-obituary?id=63249159"
+   },
+   {
+    "id": "63143188",
+    "name": "Guadalupe Rodriguez",
+    "age": 94,
+    "city": "San Juan",
+    "died": "2026-12-16",
+    "published": "2026-12-19",
+    "firstPublished": "2026-12-19",
+    "funeralHome": "Memorial Funeral Home - San Juan",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/guadalupe-rodriguez-obituary?id=63249156"
+   },
+   {
+    "id": "63133006",
+    "name": "Jose Santos Salinas",
+    "age": 90,
+    "city": "",
+    "died": "2026-12-12",
+    "published": "2026-12-19",
+    "firstPublished": "2026-12-19",
+    "funeralHome": "Flores Funeral Home - Mission",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jose-salinas-obituary?id=63249152"
+   },
+   {
+    "id": "63154206",
+    "name": "Maria Teresa Saldaña",
+    "age": 84,
+    "city": "Edinburg",
+    "died": "2026-12-15",
+    "published": "2026-12-19",
+    "firstPublished": "2026-12-19",
+    "funeralHome": "Memorial Funeral Home of Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/maria-salda-a-obituary?id=63249158"
+   },
+   {
+    "id": "63142644",
+    "name": "Olga Rodriguez",
+    "age": null,
+    "city": "",
+    "died": "2026-12-16",
+    "published": "2026-12-19",
+    "firstPublished": "2026-12-19",
+    "funeralHome": "Memorial Funeral Home - Edinburg",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/olga-rodriguez-obituary?id=63249165"
+   },
+   {
+    "id": "63144681",
+    "name": "Roberto Raul Barrera",
+    "age": null,
+    "city": "",
+    "died": "2026-12-16",
+    "published": "2026-12-19",
+    "firstPublished": "2026-12-18",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/roberto-barrera-obituary?id=63249162"
+   },
+   {
+    "id": "63154203",
+    "name": "Sandra Lee Obst",
+    "age": 85,
+    "city": "Alamo",
+    "died": "2026-12-16",
+    "published": "2026-12-19",
+    "firstPublished": "2026-12-19",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/sandra-obst-obituary?id=63249155"
+   },
+   {
+    "id": "63143861",
+    "name": "Saul Hernandez",
+    "age": null,
+    "city": "",
+    "died": "2026-12-16",
+    "published": "2026-12-19",
+    "firstPublished": "2026-12-18",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/saul-hernandez-obituary?id=63249160"
+   },
+   {
+    "id": "63154212",
+    "name": "Susan Dean Schane",
+    "age": 81,
+    "city": "McAllen",
+    "died": "2026-12-18",
+    "published": "2026-12-19",
+    "firstPublished": "2026-12-19",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/susan-schane-obituary?id=63249164"
+   },
+   {
+    "id": "63144687",
+    "name": "Trudy Ann Cassity",
+    "age": 80,
+    "city": "",
+    "died": "2026-12-15",
+    "published": "2026-12-19",
+    "firstPublished": "2026-12-18",
+    "funeralHome": "Kreidler Funeral Home, Inc.",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/trudy-cassity-obituary?id=63249157"
+   },
+   {
+    "id": "63115952",
+    "name": "Domingo Reyes Lopez",
+    "age": null,
+    "city": "",
+    "died": "2026-12-11",
+    "published": "2026-12-18",
+    "firstPublished": "2026-12-16",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/domingo-lopez-obituary?id=63239632"
+   },
+   {
+    "id": "63032648",
+    "name": "Jose Angel Sierra Jr.",
+    "age": 71,
+    "city": "Brownsville",
+    "died": "2026-11-30",
+    "published": "2026-12-18",
+    "firstPublished": "2026-12-04",
+    "funeralHome": "",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/jose-sierra-obituary?id=63239638"
+   },
+   {
+    "id": "63143869",
+    "name": "Norma Gonzales Lopez",
+    "age": null,
+    "city": "",
+    "died": "2026-12-16",
+    "published": "2026-12-18",
+    "firstPublished": "2026-12-18",
+    "funeralHome": "Rivera at Hillcrest Funerals and Cremations",
+    "url": "https://www.legacy.com/us/obituaries/themonitor/name/norma-lopez-obituary?id=63239628"
+   }
+  ]
+ },
+ "up_to": [
+  {
+   "date": "2026-12-29",
+   "label": "hip hop class",
+   "category": "dance",
+   "count": 1
+  },
+  {
+   "date": "2026-12-30",
+   "label": "tap class",
+   "category": "dance",
+   "count": 1
+  }
+ ],
+ "up_to_coming": [],
+ "up_to_script": "Here's our week at the Lentz house: hip hop class on Tuesday and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
+ "up_to_meta": {
+  "calendar": "Family calendar (iCloud, published feed)",
+  "mode": "daily",
+  "window": "Dec 24–30, 2026",
+  "comingWindow": "",
+  "status": "found",
+  "nameKidsOnAir": false,
+  "internal": "0 calendar items left off the air (medical, personal, money, work, private or unsure); 2 qualifying occurrences used. Names never leave this note.",
+  "excludedCount": 0,
+  "usedCount": 2,
+  "builtAt": "2026-12-30T06:13:44-06:00"
+ },
+ "leads": [],
+ "chisme": {
+  "items": [
+   {
+    "id": "reddit-comments-1yx00xg-barber-recommendations",
+    "platform": "Reddit",
+    "source": "r/RioGrandeValley",
+    "title": "Barber recommendations",
+    "url": "https://www.reddit.com/r/RioGrandeValley/comments/1yx00xg/barber_recommendations/",
+    "published": "2026-12-30T03:44:00+00:00",
+    "engagement": 15,
+    "metrics": {
+     "upvotes": 6,
+     "comments": 9
+    },
+    "tldr": "A Reddit user who is getting married in a couple of months asked for barber recommendations. They said they haven't found an ideal barber since moving to the Valley and are looking for someone who does more than fades.",
+    "riff": "Wedding hair is serious business. Valley barbers, the groom's side needs you.",
+    "confirmedBy": null,
+    "badge": "RUMOR · CONFIRM BEFORE AIR",
+    "ageHours": 8.5,
+    "ord": 0
+   },
+   {
+    "id": "reddit-the-time-to-message-our-rgv-state-reps",
+    "platform": "Reddit",
+    "source": "r/RioGrandeValley",
+    "title": "Now is the time to message our RGV state reps let's make sure they hear what policies we want",
+    "url": "https://www.reddit.com/r/RioGrandeValley/comments/1yvsy8l/now_is_the_time_to_message_our_rgv_state_reps/",
+    "published": "2026-12-28T18:27:00+00:00",
+    "engagement": 12,
+    "metrics": {
+     "upvotes": 10,
+     "comments": 2
+    },
+    "tldr": "A Reddit user is urging Valley residents to contact their state representatives before the 90th Texas legislative session. The post says representatives are setting priorities and prefiling bills.",
+    "riff": "Everybody else is writing New Year's resolutions. This one wants us to send Austin a wish list.",
+    "confirmedBy": null,
+    "badge": "RUMOR · CONFIRM BEFORE AIR",
+    "ageHours": 41.8,
+    "ord": 1
+   },
+   {
+    "id": "reddit-lley-comments-1yuvmgu-windshield-repair",
+    "platform": "Reddit",
+    "source": "r/RioGrandeValley",
+    "title": "Windshield repair",
+    "url": "https://www.reddit.com/r/RioGrandeValley/comments/1yuvmgu/windshield_repair/",
+    "published": "2026-12-27T15:55:00+00:00",
+    "engagement": 12,
+    "metrics": {
+     "upvotes": 5,
+     "comments": 7
+    },
+    "tldr": "A Reddit user asked r/RioGrandeValley for a windshield repair recommendation. They wanted to know who commenters consider the most skilled windshield repair person in the Valley.",
+    "riff": "One gravel truck on Expressway 83 and suddenly everybody needs this list.",
+    "confirmedBy": null,
+    "badge": "RUMOR · CONFIRM BEFORE AIR",
+    "ageHours": 68.3,
+    "ord": 2
+   },
+   {
+    "id": "reddit-comments-1yvpt18-plastic-bag-recycling",
+    "platform": "Reddit",
+    "source": "r/RioGrandeValley",
+    "title": "Plastic Bag Recycling",
+    "url": "https://www.reddit.com/r/RioGrandeValley/comments/1yvpt18/plastic_bag_recycling/",
+    "published": "2026-12-28T16:24:00+00:00",
+    "engagement": 10,
+    "metrics": {
+     "upvotes": 6,
+     "comments": 4
+    },
+    "tldr": "A Harlingen Reddit user asked where nearby they could recycle a large number of plastic bags. The user says the city does not recycle plastic bags.",
+    "riff": "Every Valley kitchen has the bag inside the cabinet that's full of other bags. This person needs answers for all of us.",
+    "confirmedBy": null,
+    "badge": "RUMOR · CONFIRM BEFORE AIR",
+    "ageHours": 43.9,
+    "ord": 3
+   },
+   {
+    "id": "reddit-i-get-a-piece-of-molding-glued-back-on",
+    "platform": "Reddit",
+    "source": "r/RioGrandeValley",
+    "title": "Where can I get a piece of molding glued back on my truck?",
+    "url": "https://www.reddit.com/r/RioGrandeValley/comments/1ywl2m1/where_can_i_get_a_piece_of_molding_glued_back_on/",
+    "published": "2026-12-29T17:00:00+00:00",
+    "engagement": 7,
+    "metrics": {
+     "upvotes": 4,
+     "comments": 3
+    },
+    "tldr": "A Reddit user asked where they could get a piece of molding glued back onto their truck. They said they only had that day to get the repair done.",
+    "riff": "New Year's resolution for this truck: keep everything attached. Procrastination resolution: start sooner.",
+    "confirmedBy": null,
+    "badge": "RUMOR · CONFIRM BEFORE AIR",
+    "ageHours": 19.3,
+    "ord": 4
+   }
+  ],
+  "window": "last 72 hours",
+  "dropped": {
+   "stale": 0,
+   "unsafe": 0,
+   "dup-headline": 2,
+   "dup": 0,
+   "invalid": 0
+  },
+  "dropReasons": [],
+  "sources": {
+   "r/RGV": {
+    "items": 0,
+    "ok": false,
+    "note": "no data: old.reddit.com hot.json HTTP 302; www.reddit.com hot.json HTTP 403; rss HTTP 404"
+   },
+   "r/McAllen": {
+    "items": 0,
+    "ok": false,
+    "note": "no data: old.reddit.com hot.json HTTP 302; www.reddit.com hot.json HTTP 403; rss HTTP 429"
+   },
+   "r/Brownsville": {
+    "items": 0,
+    "ok": false,
+    "note": "no data: old.reddit.com hot.json HTTP 302; www.reddit.com hot.json HTTP 403; rss HTTP 429"
+   },
+   "r/Harlingen": {
+    "items": 0,
+    "ok": false,
+    "note": "no data: old.reddit.com hot.json HTTP 302; www.reddit.com hot.json HTTP 403; rss HTTP 429"
+   },
+   "r/Edinburg": {
+    "items": 0,
+    "ok": false,
+    "note": "no data: old.reddit.com hot.json HTTP 302; www.reddit.com hot.json HTTP 403; rss HTTP 429"
+   },
+   "r/riograndevalley": {
+    "items": 0,
+    "ok": false,
+    "note": "no data: old.reddit.com hot.json HTTP 302; www.reddit.com hot.json HTTP 403; rss HTTP 429"
+   },
+   "r/RioGrandeValley": {
+    "items": 0,
+    "ok": false,
+    "note": "no data: old.reddit.com hot.json HTTP 302; www.reddit.com hot.json HTTP 403; rss HTTP 429"
+   },
+   "facebook:The Monitor": {
+    "items": 0,
+    "ok": false,
+    "note": "HTTP 301; login wall, 0 post links in the public shell; use the capture file (browser, read only)"
+   },
+   "facebook:KRGV Channel 5": {
+    "items": 0,
+    "ok": false,
+    "note": "HTTP 301; login wall, 0 post links in the public shell; use the capture file (browser, read only)"
+   },
+   "facebook:Nomorecheezmeh": {
+    "items": 0,
+    "ok": false,
+    "note": "HTTP 301; login wall, 0 post links in the public shell; use the capture file (browser, read only)"
+   },
+   "facebook:RGV.ME": {
+    "items": 0,
+    "ok": false,
+    "note": "HTTP 301; login wall, 0 post links in the public shell; use the capture file (browser, read only)"
+   },
+   "facebook:Things To Do In The RGV (group)": {
+    "items": 0,
+    "ok": false,
+    "note": "HTTP 301; login wall, 0 post links in the public shell; use the capture file (browser, read only)"
+   },
+   "instagram": {
+    "items": 0,
+    "ok": false,
+    "note": "public endpoints are login-walled (HTTP 404 / login page); skipped, nothing faked"
+   },
+   "capture:chisme-capture-2026-12-30.json": {
+    "items": 7,
+    "ok": true,
+    "note": "reddit 7"
+   }
+  },
+  "generatedAt": "2026-12-30T12:15:45.747832+00:00",
+  "badge": "RUMOR · CONFIRM BEFORE AIR"
+ }
+}

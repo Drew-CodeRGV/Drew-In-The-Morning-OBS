@@ -1,0 +1,310 @@
+{
+  "meta": {
+    "date": "2026-12-29",
+    "sample": false,
+    "kicker": "Daily tech briefing",
+    "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-29)",
+    "note": "Stories are Dec 26 to Dec 29, 2026; every included article was opened and its date and facts verified. Leads (19 files checked): used the Dec 28 stc/Umniah lead after verifying Beyon's announcement; all others skipped as previously covered or stale. Analyst Watch (72-hour window): nothing new from the four tracked analysts. Disclosure: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs WirelessNerd (@wirelessnerd), Wifistand, and SignalRoam."
+  },
+  "lead": "ericsson-ceo-europe-consolidation-starlink",
+  "sections": {
+    "wireless": [
+      {
+        "id": "ericsson-ceo-europe-consolidation-starlink",
+        "title": "Ericsson CEO urges European mobile operators to consolidate to compete with Starlink",
+        "source": "SatNews",
+        "published": "2026-12-28",
+        "url": "https://satnews.com/2026/12/28/ericsson-ceo-calls-for-european-telecom-consolidation-to-counter-spacex-direct-to-device-push/",
+        "tldr": "Ericsson CEO Per Narvinger said on Dec. 28, in a Financial Times interview reported by SatNews, that European mobile operators need to consolidate to compete with SpaceX's Starlink. According to SatNews, Europe has 44 mobile operators with at least 500,000 customers, compared with eight in the US and four in China. Narvinger argued that without cross-border consolidation, European operators risk falling behind on 6G and AI-integrated networks.",
+        "riff": "An Ericsson CEO selling to mobile carriers has an obvious interest in those carriers being big spenders, but the shift he's describing is real: SpaceX is becoming a direct competitor to terrestrial operators. The counterargument for regulators is price and choice, because fewer carriers can also mean higher bills.",
+        "hook": "Ericsson's CEO says Europe's mobile carriers need to merge to keep up with Starlink.",
+        "energy": 5,
+        "confirm": "Secondhand account via SatNews of a Financial Times interview; confirm quotes and figures with the FT report before reading them as direct quotes."
+      },
+      {
+        "id": "starlink-terminal-patched-remote-flaw",
+        "title": "Researchers detail a Starlink terminal takeover flaw that SpaceX patched in March",
+        "source": "The Register",
+        "published": "2026-12-28",
+        "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+        "tldr": "At the Chaos Communication Congress in Hamburg, Vienna University of Technology researchers demonstrated a previously patched flaw that gave them full control of a Starlink user terminal over a direct network connection. The Register reports the flaw was found on first-generation dishes and later shown to work across the Starlink terminal lineup; SpaceX patched it in March after being notified privately. The researchers praised SpaceX's response, bug bounty, and subsequent cooperation.",
+        "riff": "This is what coordinated disclosure should look like: report privately, patch quickly, pay the researchers, and keep talking to them. It's a good reminder that every customer-premises box, whether a satellite dish or a mesh router, needs fast automatic updates. (Disclosure: Drew was on the eero team until May 2026, and eero is an Amazon company; Amazon operates the competing Amazon Leo satellite service.)",
+        "hook": "Researchers showed how they took over a Starlink dish — and praised SpaceX for patching it fast.",
+        "energy": 5
+      },
+      {
+        "id": "tmobile-las-vegas-f1-network-slicing",
+        "title": "T-Mobile used nine types of 5G network slices to carry over 61 TB at the Las Vegas Grand Prix",
+        "source": "TechRadar",
+        "published": "2026-12-28",
+        "url": "https://www.techradar.com/phones/network-providers/its-about-anticipating-where-when-and-how-inside-t-mobiles-5g-network-at-f1s-las-vegas-grand-prix",
+        "tldr": "TechRadar reports that more than 61 terabytes of data crossed T-Mobile's network over three nights of the Las Vegas Formula 1 Grand Prix, including more than 16 terabytes of uploads. T-Mobile used nine types of 5G network slices for broadcast cameras, drones, payment terminals, and event staff. It connected 175,000 unique users, including 46,000 international roamers, and T-Mobile reported 100% availability across its 4G and 5G networks.",
+        "riff": "Network slicing finally has an easy example: a credit-card terminal and a broadcast camera don't need the same thing from the network. For stadium and event Wi-Fi people, the uplink number is the interesting one — 16-plus terabytes of fans and cameras sending data out. (Disclosure: Drew worked on OpenWiFi at Meta Connectivity.)",
+        "hook": "T-Mobile's Las Vegas F1 network carried 61+ TB using nine types of 5G slices.",
+        "energy": 4
+      },
+      {
+        "id": "starlink-mobile-iphone-kazakhstan",
+        "title": "Starlink Mobile expands to iPhones in Kazakhstan through Beeline",
+        "source": "Qazinform",
+        "published": "2026-12-29",
+        "url": "https://qazinform.com/news/starlink-mobile-officially-launches-for-iphones-in-kazakhstan-c21bd1",
+        "tldr": "Kazakhstan's Qazinform news agency reports that Starlink Mobile's direct-to-cell service is now available to Beeline subscribers with iPhone 13 or newer models running iOS 27.3, after an earlier Android rollout. The service supports messaging apps, navigation maps, web browsers, and SMS without extra hardware. Kazakhstan's digital development ministry says the service has recorded 3.5 million satellite connections since launching in the country in September.",
+        "riff": "Direct-to-cell is moving from emergency texting toward ordinary apps on ordinary phones. Watch the software requirement: carriers still need the right OS and carrier settings on the handset before the satellite link works.",
+        "hook": "Starlink's direct-to-phone service reaches iPhones in Kazakhstan after starting on Android.",
+        "energy": 4
+      },
+      {
+        "id": "stc-acquires-umniah-jordan",
+        "title": "stc Group agrees to buy Beyon's 96% stake in Jordan's Umniah for $575 million",
+        "source": "Beyon",
+        "published": "2026-12-27",
+        "url": "https://beyon.com/2026/12/27/beyon-and-stc-group-announce-agreement-for-the-sale-of-umniah/",
+        "tldr": "Beyon and stc Group announced a binding agreement for stc to acquire Beyon's 96% interest in Jordanian telecom operator Umniah. The equity interest is valued at $575 million and includes Umniah's stake in FiberTech. Closing depends on required regulatory approvals and other customary conditions.",
+        "riff": "Regional consolidation isn't just a European conversation. The deal bundles a mobile operator with fiber interests, which is the combination carriers want as they sell converged services.",
+        "hook": "stc Group agrees to pay $575 million for Beyon's 96% stake in Jordan's Umniah.",
+        "energy": 3
+      },
+      {
+        "id": "ana-ses-embraer-inflight-wifi",
+        "title": "ANA selects SES multi-orbit Wi-Fi for its new Embraer fleet, starting in 2028",
+        "source": "SES",
+        "published": "2026-12-28",
+        "url": "https://www.ses.com/news/press-release/all-nippon-airways-selects-ses-to-deliver-multiorbit-inflight-connectivity",
+        "tldr": "SES announced that All Nippon Airways selected its multi-orbit in-flight connectivity for ANA's Embraer E190-E2 fleet, with installations starting progressively in 2028. The system combines SES geostationary satellites with Eutelsat OneWeb low Earth orbit satellites, and SES says ANA will offer free high-speed Wi-Fi on domestic flights. The antennas will be installed during aircraft production.",
+        "riff": "Two days ago we covered ANA bringing Starlink to its Boeing 787s; this separate deal puts SES and OneWeb on the regional jets. Airlines are mixing suppliers by fleet, so the airline Wi-Fi fight is far from winner-take-all.",
+        "hook": "ANA picks SES and OneWeb for free Wi-Fi on new Embraer jets, alongside its separate Starlink deal.",
+        "energy": 3
+      },
+      {
+        "id": "dlink-f509-dwr933w-mobile-hotspots",
+        "title": "D-Link adds eSIM-capable 5G hotspot and a 4G hotspot for travel Wi-Fi",
+        "source": "D-Link via PR Newswire",
+        "published": "2026-12-28",
+        "url": "https://www.prnewswire.com/news-releases/d-link-expands-5g-and-4g-mobile-hotspot-range-as-ai-fuels-cybersecurity-concerns-302975665.html",
+        "tldr": "D-Link announced two Wi-Fi 6 mobile hotspots, the 5G F509 and the 4G LTE+ DWR-933W, pitched as personal alternatives to public Wi-Fi. D-Link says the F509 supports a nano SIM or eSIM, stores up to three eSIM profiles, connects up to 16 devices with WPA3, and lasts up to 18 hours. The DWR-933W supports up to 64 devices, according to D-Link.",
+        "riff": "Holiday travel is exactly when people connect to whatever airport or hotel network looks familiar. A private hotspot helps with fake network names, though most traffic is already encrypted, and a phone tether does much of the same job. (Disclosure: Drew was on the eero team until May 2026 and runs Wifistand and SignalRoam.)",
+        "hook": "D-Link's new travel hotspots bring eSIM to 5G and share 4G with up to 64 devices.",
+        "energy": 3,
+        "confirm": "Manufacturer announcement; the extracted release did not give pricing or availability dates. Confirm before discussing cost or where to buy."
+      },
+      {
+        "id": "samsung-galaxy-a18-satellite-certifications",
+        "title": "Certifications suggest Samsung's unannounced Galaxy A18 5G will support satellite connectivity",
+        "source": "GSMArena",
+        "published": "2026-12-29",
+        "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_certifications_point_to_satellite_support_in_more_markets-news-76086.php",
+        "tldr": "GSMArena reports that the unannounced Samsung Galaxy A18 5G appeared in Canada's ISED database and at the Global Certification Forum, with listings indicating 5G, Bluetooth, NFC, and satellite connectivity. It says the international and US variants have FCC approval for Supplemental Coverage from Space, while Wi-Fi capability is unclear because listings mention both Wi-Fi 5 and Wi-Fi 6E. Actual satellite services will depend on local carriers.",
+        "riff": "Satellite connectivity keeps moving down from flagship phones into cheaper models. The messy Wi-Fi listing is worth a laugh: don't tell listeners which Wi-Fi version this phone has until Samsung says.",
+        "hook": "Certification listings point to satellite support on Samsung's upcoming Galaxy A18 5G.",
+        "energy": 3,
+        "confirm": "Unannounced phone; details come from certification listings, and GSMArena says the Wi-Fi generation is unclear."
+      },
+      {
+        "id": "spacex-starlink-launches-pentagon-network",
+        "title": "SpaceX diverted commercial Starlink launches to speed up a Pentagon space network",
+        "source": "SatNews",
+        "published": "2026-12-28",
+        "url": "https://satnews.com/2026/12/28/spacex-shifts-commercial-starlink-launches-to-accelerate-pentagons-space-data-network-backbone/",
+        "tldr": "SatNews reports that SpaceX disclosed in a briefing document that it displaced commercial Starlink missions to accelerate the US Space Force's Space Data Network Backbone. The network relates to a $2.29 billion contract awarded to SpaceX in May 2026, according to SatNews. SpaceX resumed Starlink launches from Vandenberg on Dec. 26 after a pause of nearly two months on West Coast commercial launches.",
+        "riff": "Starlink is consumer broadband, but its launch capacity is also a national-security resource. When the same rockets and factory lines serve both, military priorities can change the commercial rollout schedule.",
+        "hook": "SpaceX put some commercial Starlink launches on hold to speed up a Pentagon communications network.",
+        "energy": 4,
+        "confirm": "Based on SatNews reporting about a SpaceX briefing document; confirm details of the underlying document before air."
+      }
+    ],
+    "networking": [
+      {
+        "id": "cisa-sonicwall-sma1000-exploited",
+        "title": "CISA confirms SonicWall SMA1000 authentication bypass is being exploited; federal deadline Dec. 31",
+        "source": "BleepingComputer",
+        "published": "2026-12-29",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+        "tldr": "CISA has confirmed active exploitation of a SonicWall SMA1000 Series authentication bypass vulnerability, CVE-2026-152654, and added it to its Known Exploited Vulnerabilities catalog. BleepingComputer reports that federal agencies must secure their systems by Thursday, Dec. 31. Admins who cannot patch immediately are advised to restrict access to the management interface and block inbound SSH.",
+        "riff": "Remote-access gateways are sitting right on the internet, so New Year's Eve is still a patch day for anyone running one of these. Private companies aren't bound by the federal order, but CISA urged them to patch too.",
+        "hook": "CISA says attackers are exploiting a SonicWall remote-access flaw; federal agencies have until Dec. 31.",
+        "energy": 5,
+        "confirm": "Earlier, SonicWall said suspected exploitation attempts had occurred but exploitation affecting customer systems remained unconfirmed; CISA has since confirmed active exploitation."
+      },
+      {
+        "id": "citrix-endpoint-management-cloud-breach",
+        "title": "Citrix breach exposes device-management data; customers told to rotate credentials, including Wi-Fi passwords",
+        "source": "BleepingComputer",
+        "published": "2026-12-29",
+        "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+        "tldr": "Citrix said an attacker accessed its Endpoint Management cloud production environment on Dec. 24 and copied customer data, including directory and gateway settings, credentials, tokens, certificates, and device location history. Citrix told customers to rotate tokens, keys, and certificates and to change passwords set in device policies, including Wi-Fi and VPN passwords. Citrix has not disclosed how many customers were affected.",
+        "riff": "This one lands directly on the wireless team: if your corporate device profiles pushed Wi-Fi credentials through Citrix Endpoint Management, those credentials need to change. It's a strong argument for certificate-based 802.1X and being able to rotate things quickly.",
+        "hook": "Citrix tells breach-affected customers to change credentials, including Wi-Fi and VPN passwords.",
+        "energy": 5,
+        "confirm": "Citrix has not disclosed how many customers were affected."
+      },
+      {
+        "id": "redhat-ansible-galaxy-offline-breach",
+        "title": "Red Hat keeps Ansible Galaxy offline after a breach of its automation registry",
+        "source": "BleepingComputer",
+        "published": "2026-12-29",
+        "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "tldr": "Red Hat took the public Ansible Galaxy registry offline while investigating a security breach reported by cybersecurity firm Lava, according to BleepingComputer. Lava found that attackers exploited a previously unknown flaw on Dec. 7, uploaded six malicious collections, and stole administrator credentials. Lava recommends auditing collections downloaded since Dec. 7 and revoking Ansible Galaxy's GitHub OAuth access.",
+        "riff": "A lot of network and server teams automate their builds with Ansible collections pulled straight from Galaxy. Treat those collections like any other software supply chain and pin them to versions you've verified.",
+        "hook": "Red Hat's Ansible Galaxy is offline after attackers uploaded malicious automation collections.",
+        "energy": 4,
+        "confirm": "Red Hat is still investigating; the full scope and impact have not been disclosed."
+      },
+      {
+        "id": "japan-subsea-cable-protection-budget",
+        "title": "Japan proposes 34.3 billion yen to diversify and protect submarine cable routes",
+        "source": "Telecom Review Asia",
+        "published": "2026-12-29",
+        "url": "https://www.telecomreviewasia.com/news/industry-news/31107-japan-proposes-jpy-34-3-billion-for-submarine-cable-protection/",
+        "tldr": "Telecom Review Asia reports that Japan has proposed allocating 34.3 billion yen in its fiscal 2027 budget to strengthen submarine cable infrastructure. The Ministry of Internal Affairs and Communications would support additional cable routes, protect landing stations against natural disasters, and improve damage detection and maintenance. A separate draft growth strategy aims to add at least three submarine cable landing locations by fiscal 2031.",
+        "riff": "Subsea cables carry almost everything, and governments are starting to budget for redundancy the way enterprises budget for a second ISP. The landing stations and repair ships are the less glamorous parts, and often the bottleneck.",
+        "hook": "Japan proposes 34.3 billion yen for backup subsea cable routes and stronger landing stations.",
+        "energy": 3
+      },
+      {
+        "id": "internet-history-1977-three-networks",
+        "title": "Holiday history: The 1977 experiment that joined radio, wired, and satellite networks into one internet",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-29",
+        "url": "https://broadbandbreakfast.com/the-experiment-that-connected-3-networks-and-helped-create-the-internet/",
+        "tldr": "Broadband Breakfast recounts how Vint Cerf and Robert Kahn designed a common protocol for connecting different networks, including the ARPANET, packet radio, and satellite links. In November 1977, data from a radio-equipped van in the San Francisco Bay Area crossed a packet radio network and the ARPANET, then traveled by satellite to Europe and back. The design was later split into TCP and IP, and ARPANET's conversion deadline was Jan. 1, 1983.",
+        "riff": "The internet's founding demo was a wireless one: a moving van, packet radio, wired links, and a satellite hop. Next time someone argues about which access network is best, remind them the whole point of IP was that they all work together.",
+        "hook": "One of the internet's defining tests ran from a moving radio van to ARPANET and over a satellite.",
+        "energy": 3
+      }
+    ],
+    "tech": [
+      {
+        "id": "anthropic-removes-claude-device-scanner",
+        "title": "Anthropic removes undocumented Claude Desktop module that collected device information",
+        "source": "The Verge",
+        "published": "2026-12-29",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "tldr": "Anthropic removed an undocumented module called Umber Finch from Claude Desktop after a developer found it collecting hardware, security software, and user activity details. Anthropic said the fraud-prevention test ran from Dec. 15 to Dec. 27 on fewer than 10% of Free, Pro, Max, and Ultra accounts and did not read chats, documents, or typed content. The Verge reports Anthropic has ended the test, removed the code, and is deleting the collected data.",
+        "riff": "Fraud prevention is a legitimate problem, but an undocumented desktop scanner is a trust problem. If an app has deep access to your computer, users should know exactly what it collects before it starts.",
+        "hook": "Anthropic pulls an undocumented Claude Desktop feature that scanned users' devices.",
+        "energy": 4
+      },
+      {
+        "id": "mistral-vibe-sandbox-breach",
+        "title": "Mistral discloses breach of some Vibe coding sandboxes and urges customers to rotate secrets",
+        "source": "BleepingComputer",
+        "published": "2026-12-28",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "tldr": "Mistral notified customers that an unidentified third party accessed a limited number of Vibe sandboxes created on Nov. 3 and 4, 2026. BleepingComputer reports the affected environments could have contained source code, uploaded files, and session history. Mistral began emailing affected customers on Dec. 24, telling them to revoke or rotate secrets, and said the attack was contained within hours.",
+        "riff": "AI coding agents are getting access to repositories and API keys, which makes their temporary workspaces a juicy target. Give agents narrowly scoped credentials that expire, not your personal all-access token.",
+        "hook": "Mistral says attackers accessed some of its Vibe coding sandboxes; affected customers should rotate secrets.",
+        "energy": 3,
+        "confirm": "Mistral has not said how many customers were affected or confirmed exactly what data was copied."
+      },
+      {
+        "id": "ai-security-flaws-patching-2027",
+        "title": "Reported software flaws surged in 2026, pointing to more patching work in 2027",
+        "source": "TechCrunch",
+        "published": "2026-12-28",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "tldr": "TechCrunch, citing The Wall Street Journal and Epoch AI, reports that nearly 19,000 security flaws have been identified so far this month, up from about 5,400 a year earlier. The National Vulnerability Database published records of more than 107,000 software flaws from January through November, more than double its total for all of 2025. The Bureau of Labor Statistics forecast in August that information security analyst jobs will grow 21% over the next decade.",
+        "riff": "Finding bugs faster is good. Triaging and deploying all those fixes is the hard part, especially across routers, access points, and IoT devices that nobody remembers to update.",
+        "hook": "Security teams are heading into 2027 with a flood of newly discovered software flaws to patch.",
+        "energy": 3
+      },
+      {
+        "id": "congress-2027-tech-policy-preview",
+        "title": "New Congress prepares AI, data center, and Big Tech agenda for January",
+        "source": "The Verge",
+        "published": "2026-12-29",
+        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+        "tldr": "The Verge reports that Democrats, who won majorities in both chambers of Congress in the 2026 midterms, will begin the new session on Jan. 3 with plans to regulate AI and Big Tech. They are also preparing a range of investigations. Data centers and the electricity costs associated with them are among the issues, after lawmakers previously passed permitting reform that could also make data centers easier to build.",
+        "riff": "For anyone building networks or data centers, watch who pays for the power upgrades. That fight affects where data centers get built and how much households pay on their utility bills.",
+        "hook": "When the new Congress starts Jan. 3, AI, data centers, and Big Tech are high on its agenda.",
+        "energy": 3
+      }
+    ],
+    "community": [
+      {
+        "id": "latest-episode-ai0013",
+        "title": "Latest episode: AI0013 — Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail",
+        "source": "Waves with Wireless Nerd (Buzzsprout)",
+        "published": "2026-12-01",
+        "url": "https://thewirelesspodcast.com",
+        "tldr": "The newest episode in the Buzzsprout feed (feeds.buzzsprout.com/2274478.rss) remains AI0013 (published Dec 1, 2026): 'Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail' — TelePost.ai.",
+        "riff": "Still the top episode in the feed — great hook to remind listeners about sustainable municipal Wi-Fi budgeting and plug the next live stream.",
+        "hook": "Latest Waves episode: AI0013 on why Hidalgo County's free Wi-Fi went dark when the long-tail budget ran out.",
+        "energy": 3
+      }
+    ]
+  },
+  "rundown": [
+    {
+      "block": "A",
+      "title": "Cold open + lead",
+      "minutes": 4,
+      "stories": [
+        "ericsson-ceo-europe-consolidation-starlink"
+      ],
+      "notes": "Ericsson CEO calls for European telecom consolidation to compete with Starlink."
+    },
+    {
+      "block": "B",
+      "title": "Starlink and direct-to-cell",
+      "minutes": 5,
+      "stories": [
+        "starlink-terminal-patched-remote-flaw",
+        "starlink-mobile-iphone-kazakhstan",
+        "spacex-starlink-launches-pentagon-network",
+        "samsung-galaxy-a18-satellite-certifications"
+      ],
+      "notes": "Patched Starlink terminal flaw, Kazakhstan iPhone launch, Pentagon launch priorities, Galaxy A18 certifications."
+    },
+    {
+      "block": "C",
+      "title": "Events, deals, flights and travel",
+      "minutes": 5,
+      "stories": [
+        "tmobile-las-vegas-f1-network-slicing",
+        "stc-acquires-umniah-jordan",
+        "ana-ses-embraer-inflight-wifi",
+        "dlink-f509-dwr933w-mobile-hotspots"
+      ],
+      "notes": "T-Mobile network slicing, stc/Umniah, ANA and SES, D-Link hotspots."
+    },
+    {
+      "block": "D",
+      "title": "Networking and security",
+      "minutes": 5,
+      "stories": [
+        "cisa-sonicwall-sma1000-exploited",
+        "citrix-endpoint-management-cloud-breach",
+        "redhat-ansible-galaxy-offline-breach",
+        "japan-subsea-cable-protection-budget",
+        "internet-history-1977-three-networks"
+      ],
+      "notes": "SonicWall, Citrix, Ansible Galaxy, Japanese subsea cables, internet history."
+    },
+    {
+      "block": "E",
+      "title": "Overall tech",
+      "minutes": 4,
+      "stories": [
+        "anthropic-removes-claude-device-scanner",
+        "mistral-vibe-sandbox-breach",
+        "ai-security-flaws-patching-2027",
+        "congress-2027-tech-policy-preview"
+      ],
+      "notes": "Claude privacy, Mistral breach, vulnerability surge, Congress."
+    },
+    {
+      "block": "F",
+      "title": "Wrap",
+      "minutes": 2,
+      "stories": [
+        "latest-episode-ai0013"
+      ],
+      "notes": "No new analyst items. Latest Waves episode plug."
+    }
+  ],
+  "gaps": [
+    "Analyst Watch (Dec 26–29, 2026): nothing new from Dean Bubley (Disruptive Analysis), Dell'Oro Group, Gartner wired/wireless LAN, or Adlane Fellah (Maravedis). LinkedIn personal profiles for Dean Bubley and Adlane Fellah returned HTTP 999; Dell'Oro, Gartner, and Maravedis company pages loaded.",
+    "Leads (/workspace/waves-daily/leads/, 19 files checked): used 1 — stc Group's agreement to acquire Umniah (Freddy, Dec 28), verified at Beyon. Skipped: Mexico 5G auction (covered Dec 28); Meta AI glasses in the Netherlands (covered Dec 25); Freddy Dec 25 items (stale BEAD figures; Starlink/Sputnik covered Dec 26; Bell patent covered Dec 27); Drew's Dec 11 Wi-Co and Dec 18 SemFio requests (date-specific, past); remaining Dec 5–24 files (stale or previously covered)."
+  ]
+}
