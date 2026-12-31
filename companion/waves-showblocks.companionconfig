@@ -182,7 +182,7 @@
         "1": {
           "type": "button",
           "style": {
-            "text": "B\nStarlink and d",
+            "text": "B\nSatellites",
             "size": "auto",
             "png64": null,
             "alignment": "center:center",
@@ -245,7 +245,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Starlink and direct-to-cell"
+                      "value": "Satellites"
                     },
                     "delay": 0
                   },
@@ -305,7 +305,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Starlink and direct-to-cell"
+                      "text": "Satellites"
                     },
                     "delay": 10
                   },
@@ -348,7 +348,7 @@
         "2": {
           "type": "button",
           "style": {
-            "text": "C\nEvents, deals,",
+            "text": "C\nMobile and Wi-",
             "size": "auto",
             "png64": null,
             "alignment": "center:center",
@@ -411,7 +411,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Events, deals, flights and travel"
+                      "value": "Mobile and Wi-Fi"
                     },
                     "delay": 0
                   },
@@ -471,7 +471,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Events, deals, flights and travel"
+                      "text": "Mobile and Wi-Fi"
                     },
                     "delay": 10
                   },
@@ -514,7 +514,7 @@
         "3": {
           "type": "button",
           "style": {
-            "text": "D\nNetworking and",
+            "text": "D\nNetworking",
             "size": "auto",
             "png64": null,
             "alignment": "center:center",
@@ -577,7 +577,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Networking and security"
+                      "value": "Networking"
                     },
                     "delay": 0
                   },
@@ -637,7 +637,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Networking and security"
+                      "text": "Networking"
                     },
                     "delay": 10
                   },
@@ -977,7 +977,7 @@
         "0": {
           "type": "button",
           "style": {
-            "text": "F\nWrap",
+            "text": "F\nAnalyst watch ",
             "size": "auto",
             "png64": null,
             "alignment": "center:center",
@@ -1040,7 +1040,7 @@
                     "action": "custom_variable_set_value",
                     "options": {
                       "name": "waves_title",
-                      "value": "Wrap"
+                      "value": "Analyst watch + wrap"
                     },
                     "delay": 0
                   },
@@ -1100,7 +1100,7 @@
                     "action": "set_text",
                     "options": {
                       "source": "WAVES Segment Title",
-                      "text": "Wrap"
+                      "text": "Analyst watch + wrap"
                     },
                     "delay": 10
                   },
@@ -1190,7 +1190,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_title",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open + lead\" : ($(internal:custom_waves_block_index) == 1 ? \"Starlink and direct-to-cell\" : ($(internal:custom_waves_block_index) == 2 ? \"Events, deals, flights and travel\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking and security\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall tech\" : \"Wrap\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open + lead\" : ($(internal:custom_waves_block_index) == 1 ? \"Satellites\" : ($(internal:custom_waves_block_index) == 2 ? \"Mobile and Wi-Fi\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall tech\" : \"Analyst watch + wrap\")))))"
                     },
                     "delay": 30
                   },
@@ -1340,7 +1340,7 @@
                     "action": "custom_variable_set_expression",
                     "options": {
                       "name": "waves_title",
-                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open + lead\" : ($(internal:custom_waves_block_index) == 1 ? \"Starlink and direct-to-cell\" : ($(internal:custom_waves_block_index) == 2 ? \"Events, deals, flights and travel\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking and security\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall tech\" : \"Wrap\")))))"
+                      "expression": "($(internal:custom_waves_block_index) == 0 ? \"Cold open + lead\" : ($(internal:custom_waves_block_index) == 1 ? \"Satellites\" : ($(internal:custom_waves_block_index) == 2 ? \"Mobile and Wi-Fi\" : ($(internal:custom_waves_block_index) == 3 ? \"Networking\" : ($(internal:custom_waves_block_index) == 4 ? \"Overall tech\" : \"Analyst watch + wrap\")))))"
                     },
                     "delay": 30
                   },

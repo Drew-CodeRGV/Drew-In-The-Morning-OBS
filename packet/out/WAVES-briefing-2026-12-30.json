@@ -1,0 +1,479 @@
+{
+  "meta": {
+    "date": "2026-12-30",
+    "sample": false,
+    "kicker": "Daily tech briefing",
+    "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-30)",
+    "note": "Stories are Dec 28 to Dec 30, 2026; every included article was opened and its date and facts verified. Disclosure: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs WirelessNerd (@wirelessnerd), TelePost, Wifistand, and SignalRoam.",
+    "program": "waves",
+    "dateLabel": "Wednesday, December 30, 2026",
+    "emailSubject": "Waves: Daily tech briefing, Wednesday, December 30, 2026",
+    "emailTo": "drew@drewlentz.com",
+    "fileStem": "WAVES-briefing-2026-12-30"
+  },
+  "lead": "fcc-device-testing-fast-track-jan1",
+  "sections": {
+    "wireless": [
+      {
+        "id": "fcc-device-testing-fast-track-jan1",
+        "title": "FCC device-testing fast track starts Jan. 1, excluding devices partly tested in China",
+        "source": "Tech Times",
+        "published": "2026-12-29",
+        "url": "https://www.techtimes.com/articles/333107/20261229/fcc-device-testing-fast-track-opens-friday-without-china-labs-ahead-2028-ban.htm",
+        "tldr": "Starting Jan. 1, 2027, the FCC will speed up pre-approval review only for devices whose testing was done entirely in the US or in countries with qualifying agreements, Tech Times reports. For those applications, the number of categories needing FCC input drops from 22 to six, and some Wi-Fi 6E, Wi-Fi 7 and other 6 GHz devices could skip that FCC step. The FCC is set to stop recognizing mainland China labs altogether on Dec. 1, 2028.",
+        "riff": "This lands well before the 2028 deadline, so anyone bringing Wi-Fi or IoT gear to market next year needs to check where every part of the testing happened. Disclosure: Drew Lentz was on the eero team until May 2026; eero and other router makers sell devices that go through FCC equipment authorization.",
+        "hook": "On New Year's Day, the FCC opens a fast lane for device approvals, and lab location decides who gets in.",
+        "energy": 5
+      },
+      {
+        "id": "india-satellite-licences-starlink-jio-oneweb",
+        "title": "India confirms satellite licences for Starlink, Jio and OneWeb; spectrum still pending",
+        "source": "India Today",
+        "published": "2026-12-30",
+        "url": "https://www.indiatoday.in/technology/news/story/govt-clears-satcom-licences-for-starlink-jio-and-oneweb-spectrum-nod-still-pending-3071567-2026-12-30",
+        "tldr": "India's Department of Telecommunications has granted national satellite communication licences to Starlink, Jio Satellite and OneWeb, a minister told parliament, according to India Today. The companies still need spectrum assignments and must meet remaining security and technical conditions before launching commercial service. The government plans to allocate satellite spectrum administratively rather than by auction.",
+        "riff": "A licence gets you to the starting line, but spectrum is what lets you sell service. Worth watching whether three licensed operators actually launch around the same time.",
+        "hook": "Starlink, Jio and OneWeb now have Indian satellite licences, but they still need spectrum.",
+        "energy": 5
+      },
+      {
+        "id": "fcc-upper-cband-final-cost-catalog",
+        "title": "FCC sets final Upper C-Band cost catalog; lump-sum elections due Feb. 19",
+        "source": "National Law Review",
+        "published": "2026-12-29",
+        "url": "https://natlawreview.com/article/fcc-releases-final-upper-c-band-cost-catalog-lump-sum-elections-due-february-19",
+        "tldr": "The FCC's Wireless Telecommunications Bureau released its final cost catalog for moving incumbent fixed satellite services out of the 4.0–4.16 GHz band, according to a Dec. 29 National Law Review analysis of the Dec. 21 release. Eligible earth station operators can choose a voluntary lump sum instead of reimbursement for actual costs, with elections due Feb. 19, 2027. The FCC says the new base lump-sum amounts average more than 37% above the corresponding amounts from the lower C-Band transition.",
+        "riff": "Clearing spectrum is mostly an unglamorous logistics job: filters, antennas and who pays for them. The February deadline will show how many operators just take the check.",
+        "hook": "Satellite earth station operators have until Feb. 19 to choose lump-sum payments for leaving the Upper C-Band.",
+        "energy": 4
+      },
+      {
+        "id": "mtn-nigeria-mafab-spectrum",
+        "title": "Nigeria approves MTN's purchase of Mafab spectrum for about 754 billion naira",
+        "source": "ITWeb Africa",
+        "published": "2026-12-28",
+        "url": "https://itweb.africa/article/mtn-secures-mafabs-540m-spectrum-rights/KPNG878NWdWq4mwD",
+        "tldr": "Nigeria's communications regulator gave final approval for MTN Nigeria to acquire spectrum from Mafab Communications in a deal valued at about 754 billion naira, or $540 million, ITWeb Africa reports. The transfer covers 20 MHz in the 2.1 GHz band and 100 MHz in the 3.5 GHz band across all 36 states and the Federal Capital Territory. MTN says the spectrum will support 3G and 4G and expand 5G and fixed wireless broadband.",
+        "riff": "Mid-band spectrum is the capacity engine for 5G, and 100 MHz nationwide is a meaningful block. The question for Nigerian subscribers is whether extra capacity shows up as better service or better prices.",
+        "hook": "MTN adds 120 MHz of nationwide spectrum in Nigeria after final regulatory approval.",
+        "energy": 4
+      },
+      {
+        "id": "halowrouter-open-source-firmware",
+        "title": "Open-source Wi-Fi HaLow router firmware links long-range 802.11ah devices",
+        "source": "CNX Software",
+        "published": "2026-12-30",
+        "url": "https://www.cnx-software.com/2026/12/30/open-source-wi-fi-halow-router-firmware-targets-heltec-rc32-68-and-xiao-esp32s3-platforms/",
+        "tldr": "Developer Oshri Almig released HaLowRouter, open-source Wi-Fi HaLow firmware for Heltec RC32-68 boards and Seeed Studio XIAO ESP32S3 boards with a compatible module, CNX Software reports. A pair of units creates a long-range 802.11ah link and routes between HaLow, 2.4 GHz Wi-Fi, Ethernet and USB. It supports up to four uplinks with automatic failover, plus 802.11s mesh.",
+        "riff": "This is a great tinkering project for reaching a barn, a gate or a field camera, where a regular 2.4 GHz link gives up. Disclosure: Drew Lentz worked on OpenWiFi at Meta Connectivity and runs Wifistand, which sells Wi-Fi equipment.",
+        "hook": "A new open-source firmware turns cheap boards into long-range Wi-Fi HaLow routers.",
+        "energy": 4
+      },
+      {
+        "id": "spacex-withdraws-telesat-delay-request",
+        "title": "SpaceX withdraws request to delay Telesat Lightspeed approval after coordination pledge",
+        "source": "SpaceQ",
+        "published": "2026-12-29",
+        "url": "https://spaceq.ca/telesat-fcc-approval-spacex-lightspeed/",
+        "tldr": "SpaceX told the FCC on Dec. 21 that it was dropping its request to delay a Telesat application for the Lightspeed constellation, SpaceQ reported on Dec. 29. Telesat committed to coordinate its satellites' movements with SpaceX from launch through disposal. Telesat, which will compete with Starlink for government and business customers, also has 14 Falcon 9 launches under contract with SpaceX.",
+        "riff": "Competitors and customers at the same time: SpaceX launches the satellites that will compete with its own network. Orbital coordination is turning into as much of a policy issue as spectrum coordination.",
+        "hook": "SpaceX drops its objection to rival Telesat's satellite plans after Telesat agrees to coordinate orbits.",
+        "energy": 3
+      },
+      {
+        "id": "spacex-lunarlink-fcc-605-satellites",
+        "title": "SpaceX asks FCC to approve Lunarlink, a 605-satellite communications network for the Moon",
+        "source": "Converge Digest",
+        "published": "2026-12-30",
+        "url": "https://convergedigest.com/spacex-lunarlink-605-satellites-moon-fcc/",
+        "tldr": "SpaceX has asked the FCC for permission to operate 605 Lunarlink satellites connecting spacecraft traveling between Earth and the Moon and missions on the lunar surface, according to Reuters and Wall Street Journal reports cited by Converge Digest. The Dec. 28 application proposes 288 satellites in lunar orbit and 317 relays for spacecraft in transit. Reuters reported that the application gave no launch timetable.",
+        "riff": "The interesting networking questions are the same ones we deal with on Earth: backhaul, handoffs and whether different providers' systems interoperate. Far-side coverage needs relays because the Moon itself blocks the view of Earth.",
+        "hook": "SpaceX wants 605 satellites to build a communications network around and on the way to the Moon.",
+        "energy": 4,
+        "confirm": "Secondhand report: Converge Digest cites Reuters and The Wall Street Journal; the FCC application itself was not reviewed. Confirm details before air."
+      },
+      {
+        "id": "zain-syria-launch-january-2027",
+        "title": "Zain Syria to launch mobile service Jan. 1, three months early",
+        "source": "SANA",
+        "published": "2026-12-28",
+        "url": "https://sana.sy/en/uncategorized/2372184/",
+        "tldr": "Zain Syria will start mobile services on Jan. 1, 2027, three months ahead of schedule, Syria's communications ministry said, according to state news agency SANA. Zain Group owns 75% of the company and the Syrian Sovereign Fund holds 25%. The company received a 20-year licence and must pay a $747 million licence fee.",
+        "riff": "A brand-new national mobile network is rare these days, especially one being set up after the previous operator exits. I'll be watching which vendors build it and how quickly coverage expands beyond Damascus.",
+        "hook": "Zain is launching a new Syrian mobile network on New Year's Day.",
+        "energy": 3,
+        "confirm": "Source is Syria's state news agency SANA, citing the communications ministry. Consider confirming with Zain before air."
+      },
+      {
+        "id": "upper-6ghz-fixed-wireless",
+        "title": "Upper 6 GHz pitched as the next step for fixed wireless broadband",
+        "source": "Developing Telecoms",
+        "published": "2026-12-30",
+        "url": "https://developingtelecoms.com/telecom-business/vendor-news/21354-u6ghz-in-action-how-will-it-impact-fwa.html",
+        "tldr": "A Developing Telecoms partner-content article describes the upper 6 GHz band, 6425–7125 MHz, as the next phase for fixed wireless access. Citing the Ericsson Mobility Report, it puts fixed wireless connections at around 210 million in 2026, rising to 350 million by 2032. Huawei says its VitaAAU equipment uses 256 transceiver channels to extend coverage in the band.",
+        "riff": "In the US, the whole 6 GHz band is a big Wi-Fi story, so it's useful to see how other markets are assigning the upper part to cellular. Treat the performance claims as vendor marketing unless independent tests back them up.",
+        "hook": "Huawei is pushing upper 6 GHz spectrum as the next big step for fixed wireless home broadband.",
+        "energy": 3,
+        "confirm": "Partner content promoting Huawei; mobile performance figures are vendor claims and not independently verified."
+      }
+    ],
+    "networking": [
+      {
+        "id": "prysmian-acquires-tkh-optical-fiber",
+        "title": "Prysmian agrees to buy TKH Group's optical fiber business for €225 million",
+        "source": "Prysmian",
+        "published": "2026-12-28",
+        "url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth",
+        "tldr": "Prysmian agreed to acquire TKH Group's optical fiber activities for an enterprise value of €225 million in cash, the company announced. Prysmian says the deal will improve its ability to supply hyperscalers and other customers as demand for optical fiber grows. The business has 462 employees, and closing is expected in the first half of 2027, subject to approvals.",
+        "riff": "Every AI data center and fiber-to-the-home build eventually comes down to who can actually manufacture the cable. Suppliers are buying capacity because customers want longer-term agreements.",
+        "hook": "Prysmian is paying €225 million for more fiber-making capacity as AI and data centers drive demand.",
+        "energy": 4
+      },
+      {
+        "id": "bead-cleanup-555000-locations",
+        "title": "Nearly 555,000 locations eligible for BEAD cleanup round, with three states yet to report",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-28",
+        "url": "https://broadbandbreakfast.com/with-3-states-yet-to-report-nearly-555-000-locations-eligible-for-bead-cleanup-round/",
+        "tldr": "All but three states have published their newly eligible locations under the BEAD broadband program's cleanup round, Broadband Breakfast reports. With Rhode Island, Illinois and West Virginia still outstanding, the tentative total is nearly 555,000 locations. State challenge processes are expected to reduce the totals.",
+        "riff": "A cleanup round decides who was left off the original broadband maps, which matters a lot in rural areas. Expect the number to move before any money is awarded.",
+        "hook": "Nearly 555,000 more US locations are tentatively eligible for BEAD broadband funding.",
+        "energy": 4,
+        "confirm": "Broadband Breakfast article is truncated after the opening paragraphs; the 555,000 figure is tentative."
+      },
+      {
+        "id": "dlink-data-center-switches-800g",
+        "title": "D-Link launches data center switches and optical transceivers from 25G to 800G",
+        "source": "D-Link (PR Newswire)",
+        "published": "2026-12-30",
+        "url": "https://www.prnewswire.com/news-releases/d-link-launches-data-center-switches-and-optical-transceivers-for-ai-and-cloud-networks-302976319.html",
+        "tldr": "D-Link announced four data center switches and seven optical transceivers spanning 25G to 800G. The top switch, the DTS-5800-32S, offers 32 800G ports in a 1RU chassis and supports RDMA over converged Ethernet for AI clusters. D-Link is targeting cloud providers, AI research teams, enterprises and factory edge deployments.",
+        "riff": "D-Link is better known to many of our listeners for home and small-business gear, so 800G data center switches are a notable move upmarket. Pricing and independent benchmarks will tell us how competitive it is.",
+        "hook": "D-Link moves into 800G data center switching for AI and cloud networks.",
+        "energy": 3
+      },
+      {
+        "id": "google-alisios-subsea-panama",
+        "title": "Google begins deploying Alisios subsea cable with new Panama landing station",
+        "source": "Subsea Cables",
+        "published": "2026-12-30",
+        "url": "https://www.subseacables.net/industry-news/google-begins-alisios-subsea-cable-deployment-in-panama/",
+        "tldr": "Google has started deploying its Alisios submarine cable system with Panamanian infrastructure provider TransOcean Network, Subsea Cables reports. A new landing station in María Chiquita will support up to four international cables and allow operators and enterprises to interconnect directly. Google said its network traffic in Panama has grown 165% over five years.",
+        "riff": "A neutral landing station can matter as much as the cable itself, because it gives local networks more than one way out. Adding local content caches should also cut latency for users in Panama.",
+        "hook": "Google starts work on a Panama subsea cable hub built to handle up to four international cables.",
+        "energy": 3
+      },
+      {
+        "id": "fcc-submarine-cable-terminal-data",
+        "title": "FCC seeks comments on collecting data about submarine cable terminal equipment",
+        "source": "SubTel Forum",
+        "published": "2026-12-29",
+        "url": "https://subtelforum.com/fcc-submarine-cable-license-data-comments/",
+        "tldr": "The FCC is taking public comments through Jan. 27, 2027, on a one-time data collection for all submarine cable landing licensees, SubTel Forum reports. The agency wants to know who owns or operates submarine line terminal equipment and whether licensees use equipment or services on its Covered List. Licensees would also disclose certain ties between their providers and foreign adversaries.",
+        "riff": "The cable gets the attention, but the terminal equipment on shore is where the traffic is actually converted and managed. This fits the broader US push to map supply-chain dependencies in communications infrastructure.",
+        "hook": "The FCC wants a full inventory of who owns and runs the equipment at US submarine cable landings.",
+        "energy": 3
+      },
+      {
+        "id": "lambda-nvidia-copackaged-optics",
+        "title": "Lambda describes power and deployment gains from Nvidia co-packaged optical switches",
+        "source": "The Register",
+        "published": "2026-12-30",
+        "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+        "tldr": "Lambda began deploying Nvidia's Quantum-X co-packaged optical switches in its data centers earlier this year, The Register reports. The design integrates optical components with the switch chip instead of using pluggable transceivers; Nvidia claims up to 3.5 times better power efficiency than a similarly specified pluggable switch. Lambda says the switches also simplified deployment, though The Register notes that a failed optical engine can affect many ports at once.",
+        "riff": "Pluggable optics are easy to swap, and that convenience is what co-packaged optics asks operators to give up. In a power-constrained AI data center, every watt saved in the network can go to compute.",
+        "hook": "Lambda says integrating optics into switches saves power and simplifies building AI networks.",
+        "energy": 3
+      }
+    ],
+    "tech": [
+      {
+        "id": "google-gemini-test-environment-breach",
+        "title": "Google says attacker stole code from two Gemini models in cloud test environment",
+        "source": "BleepingComputer",
+        "published": "2026-12-29",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "tldr": "Google disclosed that an attacker breached a standalone cloud testing environment on Dec. 24 and 25 and stole code from two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon, BleepingComputer reports. Alphabet's SEC filing says the attacker exploited a vulnerability involving an employee credential. Google says there are no signs of model tampering or unauthorized access to customer, user or training data.",
+        "riff": "Test environments need the same credential hygiene as production, especially over holidays when fewer people are watching. Google hasn't said how much code was taken.",
+        "hook": "An attacker used an employee-credential flaw to steal code from two of Google's Gemini models.",
+        "energy": 4
+      },
+      {
+        "id": "google-pixel-camera-coach-removal",
+        "title": "Google to remove AI Camera Coach from Pixel 10 and Pixel 11 on Jan. 31",
+        "source": "The Verge",
+        "published": "2026-12-30",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "tldr": "Google will remove the AI-powered Camera Coach feature from the camera app on Pixel 10 and Pixel 11 devices on Jan. 31, 2027, The Verge reports. Google told Android Authority that the feature, which debuted with the Pixel 10, saw limited use. It is the second AI feature from the Pixel 10 launch to be withdrawn, after Daily Hub.",
+        "riff": "Buyers increasingly pay for software features that the vendor can remove later. It's a fair question to ask at any launch: which of these features will still be here in two years?",
+        "hook": "Google is pulling another AI feature it promoted at the Pixel 10 launch.",
+        "energy": 3
+      },
+      {
+        "id": "hpe-neri-ai-demand-capital",
+        "title": "HPE CEO says there is no AI bubble but financing could limit the buildout",
+        "source": "The Register",
+        "published": "2026-12-29",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+        "tldr": "HPE CEO Antonio Neri told The Register there is no bubble in AI demand and predicted strong demand through 2030, while questioning whether enough capital will be available. HPE reported revenue of $46.7 billion for its year ended Oct. 31, 2026, up 36%, with networking revenue up 74% to $11.3 billion. Neri called financing an area of concern because of high US interest rates.",
+        "riff": "A company selling AI and networking equipment is always going to be bullish, but the 74% growth in HPE networking revenue is the number our listeners should note. Ask how much of that growth came from integrating Juniper before comparing it with the rest of the market.",
+        "hook": "HPE's CEO sees AI demand through 2030, if the money to build keeps flowing.",
+        "energy": 3
+      },
+      {
+        "id": "samsung-galaxy-buds-hearing-aid",
+        "title": "Samsung adds FDA-cleared hearing aid features to Galaxy Buds in the US",
+        "source": "Samsung",
+        "published": "2026-12-29",
+        "url": "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "tldr": "Samsung Electronics America announced Hearing Aid, Hearing Test and Hearing Protection features for Galaxy Buds4 Pro and Galaxy Buds3 Pro users in the US. The features are built into the Galaxy Buds settings and don't require a separate app. Samsung describes the hearing aid as FDA-cleared.",
+        "riff": "Wireless earbuds keep turning into general-purpose health devices through software updates. For people who wouldn't otherwise buy a hearing aid, having the option in earbuds they already own lowers the barrier.",
+        "hook": "Samsung turns two existing Galaxy Buds models into FDA-cleared hearing aids.",
+        "energy": 3
+      }
+    ],
+    "community": [
+      {
+        "id": "latest-episode-20340737",
+        "title": "Latest episode: AI-Driven Tools For Busy Builders, eero Enterprise and OpenWiFi Gets a New Home!",
+        "source": "Waves with Wireless Nerd (Buzzsprout)",
+        "published": "2026-12-29",
+        "url": "https://www.buzzsprout.com/2274478/episodes/20340737",
+        "tldr": "The newest Waves episode, published Dec. 29, 2026, covers TelePost and other AI tools, eero Enterprise, satellite and airline Wi-Fi, and 6 GHz Wi-Fi. It also discusses CBRS, private 5G, OpenLAN's move from TIP to the Wireless Broadband Alliance, and wireless security.",
+        "riff": "New episode to plug today. On-air disclosure: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs TelePost, WirelessNerd, Wifistand and SignalRoam.",
+        "hook": "New Waves episode: AI tools for busy builders, eero Enterprise, and OpenWiFi's new home.",
+        "energy": 3
+      }
+    ]
+  },
+  "rundown": [
+    {
+      "block": "A",
+      "title": "Cold open + lead",
+      "minutes": 4,
+      "stories": [
+        "fcc-device-testing-fast-track-jan1",
+        "fcc-upper-cband-final-cost-catalog"
+      ],
+      "notes": "FCC device testing and Upper C-Band.",
+      "letter": "A",
+      "color": "#15171A"
+    },
+    {
+      "block": "B",
+      "title": "Satellites",
+      "minutes": 5,
+      "stories": [
+        "india-satellite-licences-starlink-jio-oneweb",
+        "spacex-withdraws-telesat-delay-request",
+        "spacex-lunarlink-fcc-605-satellites"
+      ],
+      "notes": "India, Telesat, Lunarlink.",
+      "letter": "B",
+      "color": "#B01010"
+    },
+    {
+      "block": "C",
+      "title": "Mobile and Wi-Fi",
+      "minutes": 5,
+      "stories": [
+        "mtn-nigeria-mafab-spectrum",
+        "halowrouter-open-source-firmware",
+        "zain-syria-launch-january-2027",
+        "upper-6ghz-fixed-wireless"
+      ],
+      "notes": "MTN, Wi-Fi HaLow, Zain Syria, upper 6 GHz.",
+      "letter": "C",
+      "color": "#8C0C0C"
+    },
+    {
+      "block": "D",
+      "title": "Networking",
+      "minutes": 5,
+      "stories": [
+        "prysmian-acquires-tkh-optical-fiber",
+        "bead-cleanup-555000-locations",
+        "dlink-data-center-switches-800g",
+        "google-alisios-subsea-panama",
+        "fcc-submarine-cable-terminal-data",
+        "lambda-nvidia-copackaged-optics"
+      ],
+      "notes": "Fiber, BEAD, data center switching, subsea cables.",
+      "letter": "D",
+      "color": "#17544F"
+    },
+    {
+      "block": "E",
+      "title": "Overall tech",
+      "minutes": 4,
+      "stories": [
+        "google-gemini-test-environment-breach",
+        "google-pixel-camera-coach-removal",
+        "hpe-neri-ai-demand-capital",
+        "samsung-galaxy-buds-hearing-aid"
+      ],
+      "notes": "Google, HPE, Samsung.",
+      "letter": "E",
+      "color": "#4A4E8C"
+    },
+    {
+      "block": "F",
+      "title": "Analyst watch + wrap",
+      "minutes": 3,
+      "stories": [
+        "latest-episode-20340737"
+      ],
+      "notes": "Dean Bubley's recent LinkedIn posts; new Waves episode.",
+      "letter": "F",
+      "color": "#5c6b7a"
+    }
+  ],
+  "gaps": [
+    "Format gap: packet/waves.py does not support a custom Analyst section (sections are limited to wireless, networking, tech and community). The Analyst section with three Dean Bubley LinkedIn posts is included in the Google Drive doc and briefing email.",
+    "Analyst Watch (72-hour window): new from Dean Bubley; nothing new on the tracked topics from Gartner wired/wireless LAN or Adlane Fellah (Maravedis). Dell'Oro Group's Dec 29 LinkedIn post shared an optical data center interconnect analysis originally published Dec 22. Adlane Fellah's personal LinkedIn profile returned HTTP 999."
+  ],
+  "linkCheck": {
+    "date": "2026-12-30",
+    "ok": 19,
+    "blocked": 1,
+    "dead": 0,
+    "unreachable": 0
+  },
+  "generatedAt": "2026-12-30T07:32:30-06:00",
+  "sources": [
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FCC device-testing fast track starts Jan. 1, excluding devices partly tested in China",
+      "url": "https://www.techtimes.com/articles/333107/20261229/fcc-device-testing-fast-track-opens-friday-without-china-labs-ahead-2028-ban.htm"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "India confirms satellite licences for Starlink, Jio and OneWeb; spectrum still pending",
+      "url": "https://www.indiatoday.in/technology/news/story/govt-clears-satcom-licences-for-starlink-jio-and-oneweb-spectrum-nod-still-pending-3071567-2026-12-30"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FCC sets final Upper C-Band cost catalog; lump-sum elections due Feb. 19",
+      "url": "https://natlawreview.com/article/fcc-releases-final-upper-c-band-cost-catalog-lump-sum-elections-due-february-19"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Nigeria approves MTN's purchase of Mafab spectrum for about 754 billion naira",
+      "url": "https://itweb.africa/article/mtn-secures-mafabs-540m-spectrum-rights/KPNG878NWdWq4mwD"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Open-source Wi-Fi HaLow router firmware links long-range 802.11ah devices",
+      "url": "https://www.cnx-software.com/2026/12/30/open-source-wi-fi-halow-router-firmware-targets-heltec-rc32-68-and-xiao-esp32s3-platforms/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "SpaceX withdraws request to delay Telesat Lightspeed approval after coordination pledge",
+      "url": "https://spaceq.ca/telesat-fcc-approval-spacex-lightspeed/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "SpaceX asks FCC to approve Lunarlink, a 605-satellite communications network for the Moon",
+      "url": "https://convergedigest.com/spacex-lunarlink-605-satellites-moon-fcc/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Zain Syria to launch mobile service Jan. 1, three months early",
+      "url": "https://sana.sy/en/uncategorized/2372184/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Upper 6 GHz pitched as the next step for fixed wireless broadband",
+      "url": "https://developingtelecoms.com/telecom-business/vendor-news/21354-u6ghz-in-action-how-will-it-impact-fwa.html"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Prysmian agrees to buy TKH Group's optical fiber business for €225 million",
+      "url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Nearly 555,000 locations eligible for BEAD cleanup round, with three states yet to report",
+      "url": "https://broadbandbreakfast.com/with-3-states-yet-to-report-nearly-555-000-locations-eligible-for-bead-cleanup-round/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "D-Link launches data center switches and optical transceivers from 25G to 800G",
+      "url": "https://www.prnewswire.com/news-releases/d-link-launches-data-center-switches-and-optical-transceivers-for-ai-and-cloud-networks-302976319.html"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Google begins deploying Alisios subsea cable with new Panama landing station",
+      "url": "https://www.subseacables.net/industry-news/google-begins-alisios-subsea-cable-deployment-in-panama/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "FCC seeks comments on collecting data about submarine cable terminal equipment",
+      "url": "https://subtelforum.com/fcc-submarine-cable-license-data-comments/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Lambda describes power and deployment gains from Nvidia co-packaged optical switches",
+      "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Google says attacker stole code from two Gemini models in cloud test environment",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Google to remove AI Camera Coach from Pixel 10 and Pixel 11 on Jan. 31",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "HPE CEO says there is no AI bubble but financing could limit the buildout",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Samsung adds FDA-cleared hearing aid features to Galaxy Buds in the US",
+      "url": "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/"
+    },
+    {
+      "section": "Listener & Community",
+      "title": "Latest episode: AI-Driven Tools For Busy Builders, eero Enterprise and OpenWiFi Gets a New Home!",
+      "url": "https://www.buzzsprout.com/2274478/episodes/20340737"
+    }
+  ],
+  "_leadItem": {
+    "id": "fcc-device-testing-fast-track-jan1",
+    "title": "FCC device-testing fast track starts Jan. 1, excluding devices partly tested in China",
+    "source": "Tech Times",
+    "published": "2026-12-29",
+    "url": "https://www.techtimes.com/articles/333107/20261229/fcc-device-testing-fast-track-opens-friday-without-china-labs-ahead-2028-ban.htm",
+    "tldr": "Starting Jan. 1, 2027, the FCC will speed up pre-approval review only for devices whose testing was done entirely in the US or in countries with qualifying agreements, Tech Times reports. For those applications, the number of categories needing FCC input drops from 22 to six, and some Wi-Fi 6E, Wi-Fi 7 and other 6 GHz devices could skip that FCC step. The FCC is set to stop recognizing mainland China labs altogether on Dec. 1, 2028.",
+    "riff": "This lands well before the 2028 deadline, so anyone bringing Wi-Fi or IoT gear to market next year needs to check where every part of the testing happened. Disclosure: Drew Lentz was on the eero team until May 2026; eero and other router makers sell devices that go through FCC equipment authorization.",
+    "hook": "On New Year's Day, the FCC opens a fast lane for device approvals, and lab location decides who gets in.",
+    "energy": 5,
+    "_desk": "wireless",
+    "_packet_date": "2026-12-30",
+    "_when": 1798524000,
+    "_rmid": "r-17d5804ed1cb492a",
+    "_date_tag": "Dec 29"
+  },
+  "_week": {
+    "found": [
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-24"
+    ],
+    "missing": [],
+    "counts": {
+      "wireless": 50,
+      "networking": 24,
+      "tech": 28,
+      "community": 1
+    }
+  }
+}
