@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Wednesday, December 30th, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with the new Lorena Ochoa golf course in McAllen, plus Tim Smith marks 45 years at KRGV. On the National Desk, President Trump says talks with Cuba are going well after the airstrikes. In Trending, Wendy's 1-cent Jr. Bacon Cheeseburger today. And in How We'd Talk to Our Kids, Jess and I take on Dr. Doom's banana split meme, Evil Gotham Chess and Light's new flip phone. It's 48 and clear outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Thursday, December 31st, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with the shelter dogs that found homes through Brownsville city meetings, plus a new home under construction for Harlingen veterans. On the National Desk, AI CEOs to testify before Congress Feb. 9. In Trending, flights that take off in 2027 and land in 2026. And in How We'd Talk to Our Kids, Jess and I take on a baby hippo naming contest, the \"huss\" chant and Snapchat safety changes. It's 59 and fog outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1573,7 +1573,7 @@
     "banner": "2 from the week",
     "script": "Here's our week at the Lentz house: hip hop class on Tuesday and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 24–30, 2026",
+    "window": "Dec 25–31, 2026",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
@@ -1593,10 +1593,10 @@
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "template": "daily",
     "confirm": [],
-    "builtFrom": "DITM-briefing-2026-12-30",
+    "builtFrom": "DITM-briefing-2026-12-31",
     "sample": false
   }
 }
