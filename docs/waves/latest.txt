@@ -1,156 +1,157 @@
-Waves: Daily tech briefing, Tuesday, December 29, 2026
-======================================================
+Waves: Daily tech briefing, Wednesday, December 30, 2026
+========================================================
 Dashboard: https://ros.drewinthemorning.com/waves/
 
 LEAD WITH THIS
-* Ericsson CEO urges European mobile operators to consolidate to compete with Starlink
-  SatNews · 2026-12-28 · energy 5
-  https://satnews.com/2026/12/28/ericsson-ceo-calls-for-european-telecom-consolidation-to-counter-spacex-direct-to-device-push/
-  Hook: Ericsson's CEO says Europe's mobile carriers need to merge to keep up with Starlink.
-  TL;DR: Ericsson CEO Per Narvinger said on Dec. 28, in a Financial Times interview reported by SatNews, that European mobile operators need to consolidate to compete with SpaceX's Starlink. According to SatNews, Europe has 44 mobile operators with at least 500,000 customers, compared with eight in the US and four in China.
-  Take: An Ericsson CEO selling to mobile carriers has an obvious interest in those carriers being big spenders, but the shift he's describing is real: SpaceX is becoming a direct competitor to terrestrial operators. The counterargument for regulators is price and choice, because fewer carriers can also mean higher bills.
-  CONFIRM BEFORE AIR: Secondhand account via SatNews of a Financial Times interview; confirm quotes and figures with the FT report before reading them as direct quotes.
+* FCC device-testing fast track starts Jan. 1, excluding devices partly tested in China
+  Tech Times · 2026-12-29 · energy 5
+  https://www.techtimes.com/articles/333107/20261229/fcc-device-testing-fast-track-opens-friday-without-china-labs-ahead-2028-ban.htm
+  Hook: On New Year's Day, the FCC opens a fast lane for device approvals, and lab location decides who gets in.
+  TL;DR: Starting Jan. 1, 2027, the FCC will speed up pre-approval review only for devices whose testing was done entirely in the US or in countries with qualifying agreements, Tech Times reports. For those applications, the number of categories needing FCC input drops from 22 to six, and some Wi-Fi 6E, Wi-Fi 7 and other 6 GHz devices could skip that FCC step.
+  Take: This lands well before the 2028 deadline, so anyone bringing Wi-Fi or IoT gear to market next year needs to check where every part of the testing happened. Disclosure: Drew Lentz was on the eero team until May 2026; eero and other router makers sell devices that go through FCC equipment authorization.
 
 WIRELESS & WI-FI
-* Ericsson CEO urges European mobile operators to consolidate to compete with Starlink
-  SatNews · 2026-12-28 · energy 5
-  https://satnews.com/2026/12/28/ericsson-ceo-calls-for-european-telecom-consolidation-to-counter-spacex-direct-to-device-push/
-  Hook: Ericsson's CEO says Europe's mobile carriers need to merge to keep up with Starlink.
-  TL;DR: Ericsson CEO Per Narvinger said on Dec. 28, in a Financial Times interview reported by SatNews, that European mobile operators need to consolidate to compete with SpaceX's Starlink. According to SatNews, Europe has 44 mobile operators with at least 500,000 customers, compared with eight in the US and four in China.
-  Take: An Ericsson CEO selling to mobile carriers has an obvious interest in those carriers being big spenders, but the shift he's describing is real: SpaceX is becoming a direct competitor to terrestrial operators. The counterargument for regulators is price and choice, because fewer carriers can also mean higher bills.
-  CONFIRM BEFORE AIR: Secondhand account via SatNews of a Financial Times interview; confirm quotes and figures with the FT report before reading them as direct quotes.
-* Researchers detail a Starlink terminal takeover flaw that SpaceX patched in March
-  The Register · 2026-12-28 · energy 5
-  https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495
-  Hook: Researchers showed how they took over a Starlink dish — and praised SpaceX for patching it fast.
-  TL;DR: At the Chaos Communication Congress in Hamburg, Vienna University of Technology researchers demonstrated a previously patched flaw that gave them full control of a Starlink user terminal over a direct network connection.
-  Take: This is what coordinated disclosure should look like: report privately, patch quickly, pay the researchers, and keep talking to them. It's a good reminder that every customer-premises box, whether a satellite dish or a mesh router, needs fast automatic updates. (Disclosure: Drew was on the eero team until May 2026, and eero is an Amazon company; Amazon operates the competing Amazon Leo satellite service.)
-* T-Mobile used nine types of 5G network slices to carry over 61 TB at the Las Vegas Grand Prix
-  TechRadar · 2026-12-28 · energy 4
-  https://www.techradar.com/phones/network-providers/its-about-anticipating-where-when-and-how-inside-t-mobiles-5g-network-at-f1s-las-vegas-grand-prix
-  Hook: T-Mobile's Las Vegas F1 network carried 61+ TB using nine types of 5G slices.
-  TL;DR: TechRadar reports that more than 61 terabytes of data crossed T-Mobile's network over three nights of the Las Vegas Formula 1 Grand Prix, including more than 16 terabytes of uploads. T-Mobile used nine types of 5G network slices for broadcast cameras, drones, payment terminals, and event staff.
-  Take: Network slicing finally has an easy example: a credit-card terminal and a broadcast camera don't need the same thing from the network. For stadium and event Wi-Fi people, the uplink number is the interesting one — 16-plus terabytes of fans and cameras sending data out. (Disclosure: Drew worked on OpenWiFi at Meta Connectivity.)
-* Starlink Mobile expands to iPhones in Kazakhstan through Beeline
-  Qazinform · 2026-12-29 · energy 4
-  https://qazinform.com/news/starlink-mobile-officially-launches-for-iphones-in-kazakhstan-c21bd1
-  Hook: Starlink's direct-to-phone service reaches iPhones in Kazakhstan after starting on Android.
-  TL;DR: Kazakhstan's Qazinform news agency reports that Starlink Mobile's direct-to-cell service is now available to Beeline subscribers with iPhone 13 or newer models running iOS 27.3, after an earlier Android rollout. The service supports messaging apps, navigation maps, web browsers, and SMS without extra hardware.
-  Take: Direct-to-cell is moving from emergency texting toward ordinary apps on ordinary phones. Watch the software requirement: carriers still need the right OS and carrier settings on the handset before the satellite link works.
-* stc Group agrees to buy Beyon's 96% stake in Jordan's Umniah for $575 million
-  Beyon · 2026-12-27 · energy 3
-  https://beyon.com/2026/12/27/beyon-and-stc-group-announce-agreement-for-the-sale-of-umniah/
-  Hook: stc Group agrees to pay $575 million for Beyon's 96% stake in Jordan's Umniah.
-  TL;DR: Beyon and stc Group announced a binding agreement for stc to acquire Beyon's 96% interest in Jordanian telecom operator Umniah. The equity interest is valued at $575 million and includes Umniah's stake in FiberTech. Closing depends on required regulatory approvals and other customary conditions.
-  Take: Regional consolidation isn't just a European conversation. The deal bundles a mobile operator with fiber interests, which is the combination carriers want as they sell converged services.
-* ANA selects SES multi-orbit Wi-Fi for its new Embraer fleet, starting in 2028
-  SES · 2026-12-28 · energy 3
-  https://www.ses.com/news/press-release/all-nippon-airways-selects-ses-to-deliver-multiorbit-inflight-connectivity
-  Hook: ANA picks SES and OneWeb for free Wi-Fi on new Embraer jets, alongside its separate Starlink deal.
-  TL;DR: SES announced that All Nippon Airways selected its multi-orbit in-flight connectivity for ANA's Embraer E190-E2 fleet, with installations starting progressively in 2028. The system combines SES geostationary satellites with Eutelsat OneWeb low Earth orbit satellites, and SES says ANA will offer free high-speed Wi-Fi on domestic flights. The antennas will be installed during aircraft production.
-  Take: Two days ago we covered ANA bringing Starlink to its Boeing 787s; this separate deal puts SES and OneWeb on the regional jets. Airlines are mixing suppliers by fleet, so the airline Wi-Fi fight is far from winner-take-all.
-* D-Link adds eSIM-capable 5G hotspot and a 4G hotspot for travel Wi-Fi
-  D-Link via PR Newswire · 2026-12-28 · energy 3
-  https://www.prnewswire.com/news-releases/d-link-expands-5g-and-4g-mobile-hotspot-range-as-ai-fuels-cybersecurity-concerns-302975665.html
-  Hook: D-Link's new travel hotspots bring eSIM to 5G and share 4G with up to 64 devices.
-  TL;DR: D-Link announced two Wi-Fi 6 mobile hotspots, the 5G F509 and the 4G LTE+ DWR-933W, pitched as personal alternatives to public Wi-Fi. D-Link says the F509 supports a nano SIM or eSIM, stores up to three eSIM profiles, connects up to 16 devices with WPA3, and lasts up to 18 hours. The DWR-933W supports up to 64 devices, according to D-Link.
-  Take: Holiday travel is exactly when people connect to whatever airport or hotel network looks familiar. A private hotspot helps with fake network names, though most traffic is already encrypted, and a phone tether does much of the same job. (Disclosure: Drew was on the eero team until May 2026 and runs Wifistand and SignalRoam.)
-  CONFIRM BEFORE AIR: Manufacturer announcement; the extracted release did not give pricing or availability dates. Confirm before discussing cost or where to buy.
-* Certifications suggest Samsung's unannounced Galaxy A18 5G will support satellite connectivity
-  GSMArena · 2026-12-29 · energy 3
-  https://www.gsmarena.com/samsung_galaxy_a18_5g_certifications_point_to_satellite_support_in_more_markets-news-76086.php
-  Hook: Certification listings point to satellite support on Samsung's upcoming Galaxy A18 5G.
-  TL;DR: GSMArena reports that the unannounced Samsung Galaxy A18 5G appeared in Canada's ISED database and at the Global Certification Forum, with listings indicating 5G, Bluetooth, NFC, and satellite connectivity. It says the international and US variants have FCC approval for Supplemental Coverage from Space, while Wi-Fi capability is unclear because listings mention both Wi-Fi 5 and Wi-Fi 6E.
-  Take: Satellite connectivity keeps moving down from flagship phones into cheaper models. The messy Wi-Fi listing is worth a laugh: don't tell listeners which Wi-Fi version this phone has until Samsung says.
-  CONFIRM BEFORE AIR: Unannounced phone; details come from certification listings, and GSMArena says the Wi-Fi generation is unclear.
-* SpaceX diverted commercial Starlink launches to speed up a Pentagon space network
-  SatNews · 2026-12-28 · energy 4
-  https://satnews.com/2026/12/28/spacex-shifts-commercial-starlink-launches-to-accelerate-pentagons-space-data-network-backbone/
-  Hook: SpaceX put some commercial Starlink launches on hold to speed up a Pentagon communications network.
-  TL;DR: SatNews reports that SpaceX disclosed in a briefing document that it displaced commercial Starlink missions to accelerate the US Space Force's Space Data Network Backbone. The network relates to a $2.29 billion contract awarded to SpaceX in May 2026, according to SatNews. SpaceX resumed Starlink launches from Vandenberg on Dec.
-  Take: Starlink is consumer broadband, but its launch capacity is also a national-security resource. When the same rockets and factory lines serve both, military priorities can change the commercial rollout schedule.
-  CONFIRM BEFORE AIR: Based on SatNews reporting about a SpaceX briefing document; confirm details of the underlying document before air.
+* FCC device-testing fast track starts Jan. 1, excluding devices partly tested in China
+  Tech Times · 2026-12-29 · energy 5
+  https://www.techtimes.com/articles/333107/20261229/fcc-device-testing-fast-track-opens-friday-without-china-labs-ahead-2028-ban.htm
+  Hook: On New Year's Day, the FCC opens a fast lane for device approvals, and lab location decides who gets in.
+  TL;DR: Starting Jan. 1, 2027, the FCC will speed up pre-approval review only for devices whose testing was done entirely in the US or in countries with qualifying agreements, Tech Times reports. For those applications, the number of categories needing FCC input drops from 22 to six, and some Wi-Fi 6E, Wi-Fi 7 and other 6 GHz devices could skip that FCC step.
+  Take: This lands well before the 2028 deadline, so anyone bringing Wi-Fi or IoT gear to market next year needs to check where every part of the testing happened. Disclosure: Drew Lentz was on the eero team until May 2026; eero and other router makers sell devices that go through FCC equipment authorization.
+* India confirms satellite licences for Starlink, Jio and OneWeb; spectrum still pending
+  India Today · 2026-12-30 · energy 5
+  https://www.indiatoday.in/technology/news/story/govt-clears-satcom-licences-for-starlink-jio-and-oneweb-spectrum-nod-still-pending-3071567-2026-12-30
+  Hook: Starlink, Jio and OneWeb now have Indian satellite licences, but they still need spectrum.
+  TL;DR: India's Department of Telecommunications has granted national satellite communication licences to Starlink, Jio Satellite and OneWeb, a minister told parliament, according to India Today. The companies still need spectrum assignments and must meet remaining security and technical conditions before launching commercial service.
+  Take: A licence gets you to the starting line, but spectrum is what lets you sell service. Worth watching whether three licensed operators actually launch around the same time.
+* FCC sets final Upper C-Band cost catalog; lump-sum elections due Feb. 19
+  National Law Review · 2026-12-29 · energy 4
+  https://natlawreview.com/article/fcc-releases-final-upper-c-band-cost-catalog-lump-sum-elections-due-february-19
+  Hook: Satellite earth station operators have until Feb. 19 to choose lump-sum payments for leaving the Upper C-Band.
+  TL;DR: The FCC's Wireless Telecommunications Bureau released its final cost catalog for moving incumbent fixed satellite services out of the 4.0–4.16 GHz band, according to a Dec. 29 National Law Review analysis of the Dec. 21 release.
+  Take: Clearing spectrum is mostly an unglamorous logistics job: filters, antennas and who pays for them. The February deadline will show how many operators just take the check.
+* Nigeria approves MTN's purchase of Mafab spectrum for about 754 billion naira
+  ITWeb Africa · 2026-12-28 · energy 4
+  https://itweb.africa/article/mtn-secures-mafabs-540m-spectrum-rights/KPNG878NWdWq4mwD
+  Hook: MTN adds 120 MHz of nationwide spectrum in Nigeria after final regulatory approval.
+  TL;DR: Nigeria's communications regulator gave final approval for MTN Nigeria to acquire spectrum from Mafab Communications in a deal valued at about 754 billion naira, or $540 million, ITWeb Africa reports. The transfer covers 20 MHz in the 2.1 GHz band and 100 MHz in the 3.5 GHz band across all 36 states and the Federal Capital Territory.
+  Take: Mid-band spectrum is the capacity engine for 5G, and 100 MHz nationwide is a meaningful block. The question for Nigerian subscribers is whether extra capacity shows up as better service or better prices.
+* Open-source Wi-Fi HaLow router firmware links long-range 802.11ah devices
+  CNX Software · 2026-12-30 · energy 4
+  https://www.cnx-software.com/2026/12/30/open-source-wi-fi-halow-router-firmware-targets-heltec-rc32-68-and-xiao-esp32s3-platforms/
+  Hook: A new open-source firmware turns cheap boards into long-range Wi-Fi HaLow routers.
+  TL;DR: Developer Oshri Almig released HaLowRouter, open-source Wi-Fi HaLow firmware for Heltec RC32-68 boards and Seeed Studio XIAO ESP32S3 boards with a compatible module, CNX Software reports. A pair of units creates a long-range 802.11ah link and routes between HaLow, 2.4 GHz Wi-Fi, Ethernet and USB. It supports up to four uplinks with automatic failover, plus 802.11s mesh.
+  Take: This is a great tinkering project for reaching a barn, a gate or a field camera, where a regular 2.4 GHz link gives up. Disclosure: Drew Lentz worked on OpenWiFi at Meta Connectivity and runs Wifistand, which sells Wi-Fi equipment.
+* SpaceX withdraws request to delay Telesat Lightspeed approval after coordination pledge
+  SpaceQ · 2026-12-29 · energy 3
+  https://spaceq.ca/telesat-fcc-approval-spacex-lightspeed/
+  Hook: SpaceX drops its objection to rival Telesat's satellite plans after Telesat agrees to coordinate orbits.
+  TL;DR: SpaceX told the FCC on Dec. 21 that it was dropping its request to delay a Telesat application for the Lightspeed constellation, SpaceQ reported on Dec. 29. Telesat committed to coordinate its satellites' movements with SpaceX from launch through disposal. Telesat, which will compete with Starlink for government and business customers, also has 14 Falcon 9 launches under contract with SpaceX.
+  Take: Competitors and customers at the same time: SpaceX launches the satellites that will compete with its own network. Orbital coordination is turning into as much of a policy issue as spectrum coordination.
+* SpaceX asks FCC to approve Lunarlink, a 605-satellite communications network for the Moon
+  Converge Digest · 2026-12-30 · energy 4
+  https://convergedigest.com/spacex-lunarlink-605-satellites-moon-fcc/
+  Hook: SpaceX wants 605 satellites to build a communications network around and on the way to the Moon.
+  TL;DR: SpaceX has asked the FCC for permission to operate 605 Lunarlink satellites connecting spacecraft traveling between Earth and the Moon and missions on the lunar surface, according to Reuters and Wall Street Journal reports cited by Converge Digest. The Dec. 28 application proposes 288 satellites in lunar orbit and 317 relays for spacecraft in transit.
+  Take: The interesting networking questions are the same ones we deal with on Earth: backhaul, handoffs and whether different providers' systems interoperate. Far-side coverage needs relays because the Moon itself blocks the view of Earth.
+  CONFIRM BEFORE AIR: Secondhand report: Converge Digest cites Reuters and The Wall Street Journal; the FCC application itself was not reviewed. Confirm details before air.
+* Zain Syria to launch mobile service Jan. 1, three months early
+  SANA · 2026-12-28 · energy 3
+  https://sana.sy/en/uncategorized/2372184/
+  Hook: Zain is launching a new Syrian mobile network on New Year's Day.
+  TL;DR: Zain Syria will start mobile services on Jan. 1, 2027, three months ahead of schedule, Syria's communications ministry said, according to state news agency SANA. Zain Group owns 75% of the company and the Syrian Sovereign Fund holds 25%. The company received a 20-year licence and must pay a $747 million licence fee.
+  Take: A brand-new national mobile network is rare these days, especially one being set up after the previous operator exits. I'll be watching which vendors build it and how quickly coverage expands beyond Damascus.
+  CONFIRM BEFORE AIR: Source is Syria's state news agency SANA, citing the communications ministry. Consider confirming with Zain before air.
+* Upper 6 GHz pitched as the next step for fixed wireless broadband
+  Developing Telecoms · 2026-12-30 · energy 3
+  https://developingtelecoms.com/telecom-business/vendor-news/21354-u6ghz-in-action-how-will-it-impact-fwa.html
+  Hook: Huawei is pushing upper 6 GHz spectrum as the next big step for fixed wireless home broadband.
+  TL;DR: A Developing Telecoms partner-content article describes the upper 6 GHz band, 6425–7125 MHz, as the next phase for fixed wireless access. Citing the Ericsson Mobility Report, it puts fixed wireless connections at around 210 million in 2026, rising to 350 million by 2032. Huawei says its VitaAAU equipment uses 256 transceiver channels to extend coverage in the band.
+  Take: In the US, the whole 6 GHz band is a big Wi-Fi story, so it's useful to see how other markets are assigning the upper part to cellular. Treat the performance claims as vendor marketing unless independent tests back them up.
+  CONFIRM BEFORE AIR: Partner content promoting Huawei; mobile performance figures are vendor claims and not independently verified.
 
 NETWORKING TECH
-* CISA confirms SonicWall SMA1000 authentication bypass is being exploited; federal deadline Dec. 31
-  BleepingComputer · 2026-12-29 · energy 5
-  https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/
-  Hook: CISA says attackers are exploiting a SonicWall remote-access flaw; federal agencies have until Dec. 31.
-  TL;DR: CISA has confirmed active exploitation of a SonicWall SMA1000 Series authentication bypass vulnerability, CVE-2026-152654, and added it to its Known Exploited Vulnerabilities catalog. BleepingComputer reports that federal agencies must secure their systems by Thursday, Dec. 31. Admins who cannot patch immediately are advised to restrict access to the management interface and block inbound SSH.
-  Take: Remote-access gateways are sitting right on the internet, so New Year's Eve is still a patch day for anyone running one of these. Private companies aren't bound by the federal order, but CISA urged them to patch too.
-  CONFIRM BEFORE AIR: Earlier, SonicWall said suspected exploitation attempts had occurred but exploitation affecting customer systems remained unconfirmed; CISA has since confirmed active exploitation.
-* Citrix breach exposes device-management data; customers told to rotate credentials, including Wi-Fi passwords
-  BleepingComputer · 2026-12-29 · energy 5
-  https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/
-  Hook: Citrix tells breach-affected customers to change credentials, including Wi-Fi and VPN passwords.
-  TL;DR: Citrix said an attacker accessed its Endpoint Management cloud production environment on Dec. 24 and copied customer data, including directory and gateway settings, credentials, tokens, certificates, and device location history. Citrix told customers to rotate tokens, keys, and certificates and to change passwords set in device policies, including Wi-Fi and VPN passwords.
-  Take: This one lands directly on the wireless team: if your corporate device profiles pushed Wi-Fi credentials through Citrix Endpoint Management, those credentials need to change. It's a strong argument for certificate-based 802.1X and being able to rotate things quickly.
-  CONFIRM BEFORE AIR: Citrix has not disclosed how many customers were affected.
-* Red Hat keeps Ansible Galaxy offline after a breach of its automation registry
-  BleepingComputer · 2026-12-29 · energy 4
-  https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/
-  Hook: Red Hat's Ansible Galaxy is offline after attackers uploaded malicious automation collections.
-  TL;DR: Red Hat took the public Ansible Galaxy registry offline while investigating a security breach reported by cybersecurity firm Lava, according to BleepingComputer. Lava found that attackers exploited a previously unknown flaw on Dec. 7, uploaded six malicious collections, and stole administrator credentials.
-  Take: A lot of network and server teams automate their builds with Ansible collections pulled straight from Galaxy. Treat those collections like any other software supply chain and pin them to versions you've verified.
-  CONFIRM BEFORE AIR: Red Hat is still investigating; the full scope and impact have not been disclosed.
-* Japan proposes 34.3 billion yen to diversify and protect submarine cable routes
-  Telecom Review Asia · 2026-12-29 · energy 3
-  https://www.telecomreviewasia.com/news/industry-news/31107-japan-proposes-jpy-34-3-billion-for-submarine-cable-protection/
-  Hook: Japan proposes 34.3 billion yen for backup subsea cable routes and stronger landing stations.
-  TL;DR: Telecom Review Asia reports that Japan has proposed allocating 34.3 billion yen in its fiscal 2027 budget to strengthen submarine cable infrastructure. The Ministry of Internal Affairs and Communications would support additional cable routes, protect landing stations against natural disasters, and improve damage detection and maintenance.
-  Take: Subsea cables carry almost everything, and governments are starting to budget for redundancy the way enterprises budget for a second ISP. The landing stations and repair ships are the less glamorous parts, and often the bottleneck.
-* Holiday history: The 1977 experiment that joined radio, wired, and satellite networks into one internet
-  Broadband Breakfast · 2026-12-29 · energy 3
-  https://broadbandbreakfast.com/the-experiment-that-connected-3-networks-and-helped-create-the-internet/
-  Hook: One of the internet's defining tests ran from a moving radio van to ARPANET and over a satellite.
-  TL;DR: Broadband Breakfast recounts how Vint Cerf and Robert Kahn designed a common protocol for connecting different networks, including the ARPANET, packet radio, and satellite links. In November 1977, data from a radio-equipped van in the San Francisco Bay Area crossed a packet radio network and the ARPANET, then traveled by satellite to Europe and back.
-  Take: The internet's founding demo was a wireless one: a moving van, packet radio, wired links, and a satellite hop. Next time someone argues about which access network is best, remind them the whole point of IP was that they all work together.
+* Prysmian agrees to buy TKH Group's optical fiber business for €225 million
+  Prysmian · 2026-12-28 · energy 4
+  https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth
+  Hook: Prysmian is paying €225 million for more fiber-making capacity as AI and data centers drive demand.
+  TL;DR: Prysmian agreed to acquire TKH Group's optical fiber activities for an enterprise value of €225 million in cash, the company announced. Prysmian says the deal will improve its ability to supply hyperscalers and other customers as demand for optical fiber grows. The business has 462 employees, and closing is expected in the first half of 2027, subject to approvals.
+  Take: Every AI data center and fiber-to-the-home build eventually comes down to who can actually manufacture the cable. Suppliers are buying capacity because customers want longer-term agreements.
+* Nearly 555,000 locations eligible for BEAD cleanup round, with three states yet to report
+  Broadband Breakfast · 2026-12-28 · energy 4
+  https://broadbandbreakfast.com/with-3-states-yet-to-report-nearly-555-000-locations-eligible-for-bead-cleanup-round/
+  Hook: Nearly 555,000 more US locations are tentatively eligible for BEAD broadband funding.
+  TL;DR: All but three states have published their newly eligible locations under the BEAD broadband program's cleanup round, Broadband Breakfast reports. With Rhode Island, Illinois and West Virginia still outstanding, the tentative total is nearly 555,000 locations. State challenge processes are expected to reduce the totals.
+  Take: A cleanup round decides who was left off the original broadband maps, which matters a lot in rural areas. Expect the number to move before any money is awarded.
+  CONFIRM BEFORE AIR: Broadband Breakfast article is truncated after the opening paragraphs; the 555,000 figure is tentative.
+* D-Link launches data center switches and optical transceivers from 25G to 800G
+  D-Link (PR Newswire) · 2026-12-30 · energy 3
+  https://www.prnewswire.com/news-releases/d-link-launches-data-center-switches-and-optical-transceivers-for-ai-and-cloud-networks-302976319.html
+  Hook: D-Link moves into 800G data center switching for AI and cloud networks.
+  TL;DR: D-Link announced four data center switches and seven optical transceivers spanning 25G to 800G. The top switch, the DTS-5800-32S, offers 32 800G ports in a 1RU chassis and supports RDMA over converged Ethernet for AI clusters. D-Link is targeting cloud providers, AI research teams, enterprises and factory edge deployments.
+  Take: D-Link is better known to many of our listeners for home and small-business gear, so 800G data center switches are a notable move upmarket. Pricing and independent benchmarks will tell us how competitive it is.
+* Google begins deploying Alisios subsea cable with new Panama landing station
+  Subsea Cables · 2026-12-30 · energy 3
+  https://www.subseacables.net/industry-news/google-begins-alisios-subsea-cable-deployment-in-panama/
+  Hook: Google starts work on a Panama subsea cable hub built to handle up to four international cables.
+  TL;DR: Google has started deploying its Alisios submarine cable system with Panamanian infrastructure provider TransOcean Network, Subsea Cables reports. A new landing station in María Chiquita will support up to four international cables and allow operators and enterprises to interconnect directly. Google said its network traffic in Panama has grown 165% over five years.
+  Take: A neutral landing station can matter as much as the cable itself, because it gives local networks more than one way out. Adding local content caches should also cut latency for users in Panama.
+* FCC seeks comments on collecting data about submarine cable terminal equipment
+  SubTel Forum · 2026-12-29 · energy 3
+  https://subtelforum.com/fcc-submarine-cable-license-data-comments/
+  Hook: The FCC wants a full inventory of who owns and runs the equipment at US submarine cable landings.
+  TL;DR: The FCC is taking public comments through Jan. 27, 2027, on a one-time data collection for all submarine cable landing licensees, SubTel Forum reports. The agency wants to know who owns or operates submarine line terminal equipment and whether licensees use equipment or services on its Covered List. Licensees would also disclose certain ties between their providers and foreign adversaries.
+  Take: The cable gets the attention, but the terminal equipment on shore is where the traffic is actually converted and managed. This fits the broader US push to map supply-chain dependencies in communications infrastructure.
+* Lambda describes power and deployment gains from Nvidia co-packaged optical switches
+  The Register · 2026-12-30 · energy 3
+  https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365
+  Hook: Lambda says integrating optics into switches saves power and simplifies building AI networks.
+  TL;DR: Lambda began deploying Nvidia's Quantum-X co-packaged optical switches in its data centers earlier this year, The Register reports. The design integrates optical components with the switch chip instead of using pluggable transceivers; Nvidia claims up to 3.5 times better power efficiency than a similarly specified pluggable switch.
+  Take: Pluggable optics are easy to swap, and that convenience is what co-packaged optics asks operators to give up. In a power-constrained AI data center, every watt saved in the network can go to compute.
 
 OVERALL TECH
-* Anthropic removes undocumented Claude Desktop module that collected device information
-  The Verge · 2026-12-29 · energy 4
-  https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
-  Hook: Anthropic pulls an undocumented Claude Desktop feature that scanned users' devices.
-  TL;DR: Anthropic removed an undocumented module called Umber Finch from Claude Desktop after a developer found it collecting hardware, security software, and user activity details. Anthropic said the fraud-prevention test ran from Dec. 15 to Dec.
-  Take: Fraud prevention is a legitimate problem, but an undocumented desktop scanner is a trust problem. If an app has deep access to your computer, users should know exactly what it collects before it starts.
-* Mistral discloses breach of some Vibe coding sandboxes and urges customers to rotate secrets
-  BleepingComputer · 2026-12-28 · energy 3
-  https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
-  Hook: Mistral says attackers accessed some of its Vibe coding sandboxes; affected customers should rotate secrets.
-  TL;DR: Mistral notified customers that an unidentified third party accessed a limited number of Vibe sandboxes created on Nov. 3 and 4, 2026. BleepingComputer reports the affected environments could have contained source code, uploaded files, and session history. Mistral began emailing affected customers on Dec. 24, telling them to revoke or rotate secrets, and said the attack was contained within hours.
-  Take: AI coding agents are getting access to repositories and API keys, which makes their temporary workspaces a juicy target. Give agents narrowly scoped credentials that expire, not your personal all-access token.
-  CONFIRM BEFORE AIR: Mistral has not said how many customers were affected or confirmed exactly what data was copied.
-* Reported software flaws surged in 2026, pointing to more patching work in 2027
-  TechCrunch · 2026-12-28 · energy 3
-  https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
-  Hook: Security teams are heading into 2027 with a flood of newly discovered software flaws to patch.
-  TL;DR: TechCrunch, citing The Wall Street Journal and Epoch AI, reports that nearly 19,000 security flaws have been identified so far this month, up from about 5,400 a year earlier. The National Vulnerability Database published records of more than 107,000 software flaws from January through November, more than double its total for all of 2025.
-  Take: Finding bugs faster is good. Triaging and deploying all those fixes is the hard part, especially across routers, access points, and IoT devices that nobody remembers to update.
-* New Congress prepares AI, data center, and Big Tech agenda for January
-  The Verge · 2026-12-29 · energy 3
-  https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers
-  Hook: When the new Congress starts Jan. 3, AI, data centers, and Big Tech are high on its agenda.
-  TL;DR: The Verge reports that Democrats, who won majorities in both chambers of Congress in the 2026 midterms, will begin the new session on Jan. 3 with plans to regulate AI and Big Tech. They are also preparing a range of investigations.
-  Take: For anyone building networks or data centers, watch who pays for the power upgrades. That fight affects where data centers get built and how much households pay on their utility bills.
+* Google says attacker stole code from two Gemini models in cloud test environment
+  BleepingComputer · 2026-12-29 · energy 4
+  https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+  Hook: An attacker used an employee-credential flaw to steal code from two of Google's Gemini models.
+  TL;DR: Google disclosed that an attacker breached a standalone cloud testing environment on Dec. 24 and 25 and stole code from two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon, BleepingComputer reports. Alphabet's SEC filing says the attacker exploited a vulnerability involving an employee credential.
+  Take: Test environments need the same credential hygiene as production, especially over holidays when fewer people are watching. Google hasn't said how much code was taken.
+* Google to remove AI Camera Coach from Pixel 10 and Pixel 11 on Jan. 31
+  The Verge · 2026-12-30 · energy 3
+  https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
+  Hook: Google is pulling another AI feature it promoted at the Pixel 10 launch.
+  TL;DR: Google will remove the AI-powered Camera Coach feature from the camera app on Pixel 10 and Pixel 11 devices on Jan. 31, 2027, The Verge reports. Google told Android Authority that the feature, which debuted with the Pixel 10, saw limited use. It is the second AI feature from the Pixel 10 launch to be withdrawn, after Daily Hub.
+  Take: Buyers increasingly pay for software features that the vendor can remove later. It's a fair question to ask at any launch: which of these features will still be here in two years?
+* HPE CEO says there is no AI bubble but financing could limit the buildout
+  The Register · 2026-12-29 · energy 3
+  https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461
+  Hook: HPE's CEO sees AI demand through 2030, if the money to build keeps flowing.
+  TL;DR: HPE CEO Antonio Neri told The Register there is no bubble in AI demand and predicted strong demand through 2030, while questioning whether enough capital will be available. HPE reported revenue of $46.7 billion for its year ended Oct. 31, 2026, up 36%, with networking revenue up 74% to $11.3 billion. Neri called financing an area of concern because of high US interest rates.
+  Take: A company selling AI and networking equipment is always going to be bullish, but the 74% growth in HPE networking revenue is the number our listeners should note. Ask how much of that growth came from integrating Juniper before comparing it with the rest of the market.
+* Samsung adds FDA-cleared hearing aid features to Galaxy Buds in the US
+  Samsung · 2026-12-29 · energy 3
+  https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/
+  Hook: Samsung turns two existing Galaxy Buds models into FDA-cleared hearing aids.
+  TL;DR: Samsung Electronics America announced Hearing Aid, Hearing Test and Hearing Protection features for Galaxy Buds4 Pro and Galaxy Buds3 Pro users in the US. The features are built into the Galaxy Buds settings and don't require a separate app. Samsung describes the hearing aid as FDA-cleared.
+  Take: Wireless earbuds keep turning into general-purpose health devices through software updates. For people who wouldn't otherwise buy a hearing aid, having the option in earbuds they already own lowers the barrier.
 
 LISTENER & COMMUNITY
-* Latest episode: AI0013 — Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail
-  Waves with Wireless Nerd (Buzzsprout) · 2026-12-01 · energy 3
-  https://thewirelesspodcast.com
-  Hook: Latest Waves episode: AI0013 on why Hidalgo County's free Wi-Fi went dark when the long-tail budget ran out.
-  TL;DR: The newest episode in the Buzzsprout feed (feeds.buzzsprout.com/2274478.rss) remains AI0013 (published Dec 1, 2026): 'Hidalgo County's Free Wi-Fi Went Dark, and Nobody Budgeted the Long Tail' — TelePost.ai.
-  Take: Still the top episode in the feed — great hook to remind listeners about sustainable municipal Wi-Fi budgeting and plug the next live stream.
+* Latest episode: AI-Driven Tools For Busy Builders, eero Enterprise and OpenWiFi Gets a New Home!
+  Waves with Wireless Nerd (Buzzsprout) · 2026-12-29 · energy 3
+  https://www.buzzsprout.com/2274478/episodes/20340737
+  Hook: New Waves episode: AI tools for busy builders, eero Enterprise, and OpenWiFi's new home.
+  TL;DR: The newest Waves episode, published Dec. 29, 2026, covers TelePost and other AI tools, eero Enterprise, satellite and airline Wi-Fi, and 6 GHz Wi-Fi. It also discusses CBRS, private 5G, OpenLAN's move from TIP to the Wireless Broadband Alliance, and wireless security.
+  Take: New episode to plug today. On-air disclosure: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs TelePost, WirelessNerd, Wifistand and SignalRoam.
 
 RUNDOWN
-A. Cold open + lead (4 min): Ericsson CEO calls for European telecom consolidation to compete with Starlink.
-B. Starlink and direct-to-cell (5 min): Patched Starlink terminal flaw, Kazakhstan iPhone launch, Pentagon launch priorities, Galaxy A18 certifications.
-C. Events, deals, flights and travel (5 min): T-Mobile network slicing, stc/Umniah, ANA and SES, D-Link hotspots.
-D. Networking and security (5 min): SonicWall, Citrix, Ansible Galaxy, Japanese subsea cables, internet history.
-E. Overall tech (4 min): Claude privacy, Mistral breach, vulnerability surge, Congress.
-F. Wrap (2 min): No new analyst items. Latest Waves episode plug.
+A. Cold open + lead (4 min): FCC device testing and Upper C-Band.
+B. Satellites (5 min): India, Telesat, Lunarlink.
+C. Mobile and Wi-Fi (5 min): MTN, Wi-Fi HaLow, Zain Syria, upper 6 GHz.
+D. Networking (5 min): Fiber, BEAD, data center switching, subsea cables.
+E. Overall tech (4 min): Google, HPE, Samsung.
+F. Analyst watch + wrap (3 min): Dean Bubley's recent LinkedIn posts; new Waves episode.
 
 GAPS
-- Analyst Watch (Dec 26–29, 2026): nothing new from Dean Bubley (Disruptive Analysis), Dell'Oro Group, Gartner wired/wireless LAN, or Adlane Fellah (Maravedis). LinkedIn personal profiles for Dean Bubley and Adlane Fellah returned HTTP 999; Dell'Oro, Gartner, and Maravedis company pages loaded.
-- Leads (/workspace/waves-daily/leads/, 19 files checked): used 1 — stc Group's agreement to acquire Umniah (Freddy, Dec 28), verified at Beyon. Skipped: Mexico 5G auction (covered Dec 28); Meta AI glasses in the Netherlands (covered Dec 25); Freddy Dec 25 items (stale BEAD figures; Starlink/Sputnik covered Dec 26; Bell patent covered Dec 27); Drew's Dec 11 Wi-Co and Dec 18 SemFio requests (date-specific, past); remaining Dec 5–24 files (stale or previously covered).
+- Format gap: packet/waves.py does not support a custom Analyst section (sections are limited to wireless, networking, tech and community). The Analyst section with three Dean Bubley LinkedIn posts is included in the Google Drive doc and briefing email.
+- Analyst Watch (72-hour window): new from Dean Bubley; nothing new on the tracked topics from Gartner wired/wireless LAN or Adlane Fellah (Maravedis). Dell'Oro Group's Dec 29 LinkedIn post shared an optical data center interconnect analysis originally published Dec 22. Adlane Fellah's personal LinkedIn profile returned HTTP 999.
 
-Links checked 2026-12-29: 19 ok, 0 bot-blocked, 0 dead, 0 unreachable.
+Links checked 2026-12-30: 19 ok, 1 bot-blocked, 0 dead, 0 unreachable.
