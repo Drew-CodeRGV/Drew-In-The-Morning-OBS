@@ -1,0 +1,499 @@
+{
+  "meta": {
+    "date": "2027-01-01",
+    "sample": false,
+    "kicker": "Daily tech briefing",
+    "researchedBy": "Waves daily refresh (Grok Bot, 2027-01-01)",
+    "note": "Stories are from Dec 29, 2026 to Jan 1, 2027; every included article was opened and its date and facts verified. No stories repeat earlier briefings. Disclosure: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs WirelessNerd (@wirelessnerd), TelePost, Wifistand, and SignalRoam.",
+    "program": "waves",
+    "dateLabel": "Friday, January 1, 2027",
+    "emailSubject": "Waves: Daily tech briefing, Friday, January 1, 2027",
+    "emailTo": "drew@drewlentz.com",
+    "fileStem": "WAVES-briefing-2027-01-01"
+  },
+  "lead": "wifi-now-2027-predictions",
+  "sections": {
+    "wireless": [
+      {
+        "id": "wifi-now-2027-predictions",
+        "title": "WiFi NOW predicts Wi-Fi 8 client devices, more shared 6 GHz spectrum and self-running networks in 2027",
+        "source": "WiFi NOW Global",
+        "published": "2026-12-31",
+        "url": "https://wifinowglobal.com/news-blog/ten-predictions-for-2027-wi-fi-8-arrives-uwb-brings-gps-indoors-and-networks-start-to-run-themselves/",
+        "tldr": "WiFi NOW predicts more Wi-Fi 8 phones and other client devices in 2027, and cites Dell'Oro as expecting the first enterprise access points late in the year. WiFi NOW says certification isn't due until early 2028; its tracker counts 108 internet providers offering Wi-Fi 7, at least 56 with 6 GHz.",
+        "riff": "The useful point for listeners is that Wi-Fi 8 is about reliability, and early boxes will arrive before certification. Ask what's actually supported before buying. On-air disclosure: Drew was on the eero team until May 2026 and runs Wifistand and SignalRoam, which relate to Wi-Fi and wireless service coverage.",
+        "hook": "Wi-Fi 8 products are already shipping, but certification isn't due until early 2028.",
+        "energy": 5
+      },
+      {
+        "id": "fcc-approves-starcloud-88000",
+        "title": "FCC approves Starcloud constellation of up to 88,000 orbital data center satellites",
+        "source": "GeekWire",
+        "published": "2026-12-31",
+        "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+        "tldr": "The FCC authorized Washington-based Starcloud to deploy up to 88,000 satellites for computing in orbit, a month after approving SpaceX's proposed Starmind constellation. GeekWire reports deployment and operation must begin by December 30, 2033 and finish by December 30, 2040; Starcloud-2 is due to launch this month.",
+        "riff": "This is an authorization, not a launch schedule. I'd ask how tens of thousands of computing satellites get their data back to Earth and what that means for spectrum and ground stations.",
+        "hook": "The FCC just cleared a second orbital data center constellation, this one up to 88,000 satellites.",
+        "energy": 5
+      },
+      {
+        "id": "verizon-older-plans-price-increase",
+        "title": "Verizon raises prices on 11 older wireless plans starting Jan. 7",
+        "source": "New York Post",
+        "published": "2026-12-31",
+        "url": "https://nypost.com/2026/12/31/business/verizon-hiking-prices-on-11-cellphone-plans-starting-next-week-some-families-could-pay-240-more-a-year/",
+        "tldr": "Verizon will raise monthly prices on 11 older wireless plans by $1 or $5 per phone line, plus taxes and fees, beginning Jan. 7, according to the New York Post. Verizon told the Post that entertainment perks bundled with those plans have become more expensive; affected customers will get more high-speed hotspot data. The Post says current Unlimited and Simplicity plans are not affected.",
+        "riff": "A practical one for listeners: check which plan you're on before switching, because the streaming perks may not come with you. On-air disclosure: Drew runs SignalRoam, which covers wireless service.",
+        "hook": "Verizon customers on 11 older plans will pay $1 or $5 more per line starting Jan. 7.",
+        "energy": 4
+      },
+      {
+        "id": "fcc-spectrum-auctions-2026-review",
+        "title": "FCC returned to spectrum auctions in 2026 and plans four more",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-31",
+        "url": "https://broadbandbreakfast.com/fcc-got-back-into-its-spectrum-auction-groove-in-2026/",
+        "tldr": "Broadband Breakfast reports that the FCC held its first spectrum auction in four years during 2026 and outlined four more before the end of the Trump administration. It says demand for direct-to-device spectrum grew, and NTIA is helping identify government airwaves that could be cleared and sold.",
+        "riff": "Every new block assigned to mobile or satellite reopens the question of what's left for unlicensed use. Worth pairing with the Wi-Fi 2027 outlook.",
+        "hook": "The FCC held its first spectrum auction in four years in 2026.",
+        "energy": 3,
+        "confirm": "The rest of this Broadband Breakfast article is behind a paywall; only the freely readable opening was reviewed."
+      },
+      {
+        "id": "eu-iris2-quantum-communicator",
+        "title": "European Commission awards €25 million contract for IRIS² quantum communications satellite",
+        "source": "SatNews",
+        "published": "2026-12-31",
+        "url": "https://satnews.com/2026/12/31/european-commission-awards-e25-million-contract-for-iris%c2%b2-quantum-communications-demonstrator/",
+        "tldr": "The European Commission awarded a €25 million contract to develop, launch and operate a quantum communications demonstrator microsatellite for its IRIS² secure connectivity program, SatNews reports. A consortium led by Thales Alenia Space España will run the 42-month pilot, which is meant to validate quantum key distribution in orbit. Initial IRIS² launches are targeted for 2029.",
+        "riff": "Another sign that satellite programs are being designed around security from the start. This is a pilot, so don't read it as quantum-secured service arriving tomorrow.",
+        "hook": "Europe is funding a satellite to test quantum key distribution in orbit.",
+        "energy": 3
+      },
+      {
+        "id": "coreweave-bastille-wireless-detection",
+        "title": "CoreWeave deploys Bastille wireless intrusion detection at select AI data centers",
+        "source": "Data Center Knowledge",
+        "published": "2026-12-29",
+        "url": "https://www.datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers",
+        "tldr": "CoreWeave is working with Bastille to deploy wireless intrusion detection at select data centers, monitoring cellular, Wi-Fi, Bluetooth and IoT signals to locate unauthorized devices. CoreWeave security head Matt Bellingeri told Data Center Knowledge the effort, first announced December 22, is proactive and began after a customer asked about it.",
+        "riff": "Your firewall can't see a radio that never associates. Anyone running a sensitive site should think about what devices are transmitting in the building, not just what's on the LAN. On-air disclosure: Drew was on the eero team until May 2026 and worked on OpenWiFi at Meta Connectivity.",
+        "hook": "An unauthorized wireless device doesn't have to join your network to be a threat.",
+        "energy": 3
+      },
+      {
+        "id": "peru-osiptel-el-nino",
+        "title": "Peru's telecom regulator orders special measures in 279 districts for El Niño",
+        "source": "Developing Telecoms",
+        "published": "2026-12-31",
+        "url": "https://developingtelecoms.com/telecom-business/telecom-regulation/21356-perus-comms-regulator-prepares-for-el-nino.html",
+        "tldr": "Peru's telecommunications regulator, Osiptel, announced temporary measures for 279 districts ahead of El Niño, which can damage towers and fiber. Operators may install temporary infrastructure such as portable antennas and mobile stations and coordinate network sharing to maintain coverage. They must also report incidents promptly and prioritize restoring damaged infrastructure.",
+        "riff": "Setting up temporary sites and sharing rules before the storm is the lesson here. Carriers competing every other day still need to share a cell on wheels when the fiber gets cut.",
+        "hook": "Peru is letting carriers share networks and deploy temporary cell sites ahead of El Niño.",
+        "energy": 3
+      },
+      {
+        "id": "huawei-record-2026-sales-forecast",
+        "title": "Huawei expects record 2026 revenue above CNY 1 trillion",
+        "source": "Telecompaper",
+        "published": "2026-12-30",
+        "url": "https://www.telecompaper.com/news/huawei-expects-record-sales-of-over-cny-1-trillion-in-2026--1593145",
+        "tldr": "Huawei expects record 2026 revenue of more than CNY 1 trillion, according to a New Year's address by its executive chairman Eric Xu reported by Telecompaper. Telecompaper says that would be growth of at least 12% over CNY 880.9 billion in 2025. It attributes the growth to 5G network equipment and expansion into servers and power systems.",
+        "riff": "This is management's expectation, not audited results. The interesting shift is how much of the growth story now includes servers and power alongside 5G.",
+        "hook": "Huawei's chairman says the company expects its first year above CNY 1 trillion in revenue.",
+        "energy": 3,
+        "confirm": "Only the free opening of this Telecompaper article was readable. The figure is Huawei's own forecast."
+      },
+      {
+        "id": "nyc-transit-teltronic-tetra",
+        "title": "New York City Transit renews $30.5 million contract for its TETRA communications network",
+        "source": "Telecompaper",
+        "published": "2026-12-31",
+        "url": "https://www.telecompaper.com/news/teltronic-renews-contract-to-maintain-new-york-city-transit-communications-network--1593203",
+        "tldr": "Grupo Amper said its Teltronic subsidiary and Teltronic's US arm PowerTrunk won a five-year, $30.5 million renewal to maintain New York City Transit's critical communications network. The network uses TETRA technology and interoperates with US P25 public safety systems. Telecompaper reports it serves more than 6,500 buses and 1,500 staff.",
+        "riff": "Everyone talks about 5G replacing land mobile radio, but transit agencies are still signing five-year contracts on TETRA. Reliability and interoperability are hard to displace.",
+        "hook": "New York City's buses still depend on a dedicated TETRA radio network.",
+        "energy": 2,
+        "confirm": "Only the free opening of this Telecompaper article was readable."
+      },
+      {
+        "id": "telia-sweden-scam-calls",
+        "title": "Telia Sweden says blocked suspected fraudulent calls fell nearly 63% in 2026",
+        "source": "Telecompaper",
+        "published": "2026-12-31",
+        "url": "https://www.telecompaper.com/news/telia-sweden-blocks-63-fewer-scam-calls-in-2026--1593199",
+        "tldr": "Telia says its Swedish operation blocked 34.3 million suspected fraudulent calls in 2026, down almost 63% from 2025. Of those, 13.1 million were spoofed calls and 21.2 million involved other methods such as wangiri and automated scam calls, Telecompaper reports. Around 60% of the blocked calls came from foreign numbers.",
+        "riff": "A drop in blocked calls could mean fewer scams or scammers changing tactics and moving to messaging. I wouldn't celebrate until we know which.",
+        "hook": "Telia Sweden blocked 34.3 million suspected scam calls last year, far fewer than in 2025.",
+        "energy": 2,
+        "confirm": "Only the free opening of this Telecompaper article was readable."
+      }
+    ],
+    "networking": [
+      {
+        "id": "broadband-2027-outlook",
+        "title": "Broadband panel flags workforce training, bankruptcy deals and copper retirement for 2027",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-30",
+        "url": "https://broadbandbreakfast.com/for-2027-workforce-training-bankruptcy-bargains-and-the-copper-fiber-transition/",
+        "tldr": "At a Broadband Breakfast town hall, panelists discussed training workers, financing networks and moving from copper to fiber in 2027. The publication reports that every state and territory's BEAD plan is approved, while Starlink's participation remains uncertain in some states.",
+        "riff": "The quote to remember is Tobe Nzewi's: size the debt to the customers you have, not the homes you pass. That applies to fiber and fixed wireless alike.",
+        "hook": "Broadband providers have the construction money; now they need enough trained people to build and run the networks.",
+        "energy": 4
+      },
+      {
+        "id": "optical-transceiver-shortages",
+        "title": "Component shortages raise costs for 1.6T optical transceivers in AI networks",
+        "source": "Communications Today",
+        "published": "2026-12-31",
+        "url": "https://www.communicationstoday.co.in/supply-shortages-drive-up-costs-of-1-6t-optical-transceivers-for-ai-networks/",
+        "tldr": "TrendForce says shortages of indium phosphide, lasers, DSP chips and certain circuit boards are increasing costs for 1.6T optical transceivers used in AI networks. Communications Today reports spot prices for urgent orders in China rose 10% for 800G and 25–30% for 1.6T products.",
+        "riff": "Smaller buyers shopping the spot market take the hit first. If you're budgeting an optics refresh, get quotes and lead times early.",
+        "hook": "Spot prices for 1.6T optical transceivers in China rose as much as 30%, according to reported figures.",
+        "energy": 3
+      },
+      {
+        "id": "linux-bunkerbuster-ipv6-firewall",
+        "title": "BunkerBuster Linux kernel flaw can bypass host IPv6 firewalls; fixes available",
+        "source": "BleepingComputer",
+        "published": "2026-12-30",
+        "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+        "tldr": "BleepingComputer reports that Ikotas Labs found CVE-2026-157642, a 12-year-old Linux kernel flaw that can let remote attackers bypass host IPv6 firewalls under certain conditions. Fixes are available in several kernel versions, with Linux distributions expected to backport them.",
+        "riff": "If you run Linux firewalls, routers or appliances, check for a patched kernel. Don't disable IPv6 blindly, because that can break services that depend on it.",
+        "hook": "A Linux firewall rule can stay in place and still fail to block some IPv6 traffic.",
+        "energy": 4
+      },
+      {
+        "id": "merkle-tree-certificates-pqc-tls",
+        "title": "Merkle Tree Certificates aim to shrink post-quantum TLS handshakes",
+        "source": "Network World",
+        "published": "2026-12-30",
+        "url": "https://www.networkworld.com/article/4262750/how-merkle-tree-certificates-could-reduce-the-network-cost-of-quantum-safe-tls.html",
+        "tldr": "Network World explains that post-quantum signatures are roughly 40 times the size of classical ones by Cloudflare's estimate, adding data to secure TLS connections. Browsers, certificate authorities and network providers are working on Merkle Tree Certificates to replace several large signatures with shorter sequences of hashes.",
+        "riff": "A good networking angle on post-quantum migration: it's not only about CPU, it's about how many bytes fly before a connection even starts.",
+        "hook": "Post-quantum security could make website security certificates much bigger, slowing connections.",
+        "energy": 3
+      },
+      {
+        "id": "fibrus-ogi-uk-fiber-merger",
+        "title": "UK fiber providers Fibrus and Ogi agree to merge",
+        "source": "Telecompaper",
+        "published": "2026-12-30",
+        "url": "https://www.telecompaper.com/news/fibrus-and-ogi-agree-merger-to-create-bigger-altnet-focused-on-uk-regional-markets--1593106",
+        "tldr": "UK fiber altnets Fibrus and Ogi plan to merge, creating a larger regional provider serving Wales, Northern Ireland and Cumbria in England, Telecompaper reports. The merger is subject to approval by the UK regulator. Customers are expected to continue receiving service under the existing brands.",
+        "riff": "More consolidation among alternative fiber builders. Overlapping networks make mergers attractive, but customers will want to know whether prices or investment change later.",
+        "hook": "Two smaller UK fiber providers are combining to cover Wales, Northern Ireland and Cumbria.",
+        "energy": 2,
+        "confirm": "Only the free opening of this Telecompaper article was readable."
+      },
+      {
+        "id": "usf-2026-legal-challenge",
+        "title": "Universal Service Fund heads into 2027 after another legal challenge",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-30",
+        "url": "https://broadbandbreakfast.com/universal-service-faced-another-legal-challenge-in-2026/",
+        "tldr": "Broadband Breakfast reports that the $8 billion-per-year Universal Service Fund faced a legal setback in October 2026. A federal appeals court found that the program's nonprofit administrator violated a 1945 law, while the FCC and Congress worked to modernize the fund. The FCC is trying to reverse the decision or at least avoid short-term disruption.",
+        "riff": "USF money helps keep rural broadband and phone service going. If the funding mechanism stays unresolved, rural providers are the ones planning around that uncertainty.",
+        "hook": "An $8 billion-a-year fund for universal communications service enters 2027 under a legal cloud.",
+        "energy": 3,
+        "confirm": "The rest of this Broadband Breakfast article is behind a paywall; only the freely readable opening was reviewed."
+      }
+    ],
+    "tech": [
+      {
+        "id": "new-state-tech-laws-2027",
+        "title": "New state tech laws on AI, social media and data centers take effect",
+        "source": "The Verge",
+        "published": "2027-01-01",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "tldr": "The Verge reports that state laws covering AI transparency, chatbots, social media and data centers took effect January 1; New York's algorithmic social media feed rules begin January 25. California has additional requirements for labeling AI content and for data centers' energy and water use.",
+        "riff": "Data center operators should pay attention to California's requirement that they bear the cost of electricity infrastructure upgrades. Other states will watch how that plays out.",
+        "hook": "Jan. 1 brought new state rules for AI labels, social media and data centers.",
+        "energy": 4
+      },
+      {
+        "id": "ces-2027-preview",
+        "title": "CES 2027 preview: laptops, TVs, home robots and health tech",
+        "source": "The Verge",
+        "published": "2027-01-01",
+        "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+        "tldr": "CES 2027 begins next week in Las Vegas, with the first event Monday night, press conferences Tuesday and the show floor opening Wednesday, The Verge reports. The publication expects laptops, TVs, smart home gadgets, wearables, robots and a major push in health technology. It expects a stronger focus on affordable laptops after high memory prices affected the PC market.",
+        "riff": "Watch the smart home and router announcements for Wi-Fi 8. We'll be sorting the real shipping products from the concept demos.",
+        "hook": "CES 2027 starts in Las Vegas next week, with smart homes and robots back on the floor.",
+        "energy": 3
+      },
+      {
+        "id": "vail-resorts-breach-8-9-million",
+        "title": "Leaked Vail Resorts data includes 8.9 million unique email addresses",
+        "source": "BleepingComputer",
+        "published": "2026-12-31",
+        "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+        "tldr": "Have I Been Pwned found 8.9 million unique email addresses in data published by the Inception extortion group after a breach at Vail Resorts, BleepingComputer reports. Some records also included names, contact details, dates of birth, pass purchases and partial credit card details. Vail Resorts said critical systems were not affected and mountain and business operations were not disrupted.",
+        "riff": "Customers should expect convincing phishing that mentions ski trips or pass purchases. The leaked data dates to early December; what's new is the analysis of how large it is.",
+        "hook": "Analysis of a ski resort breach found 8.9 million unique email addresses in leaked data.",
+        "energy": 3
+      },
+      {
+        "id": "alternative-ai-accelerators-2027",
+        "title": "The Register looks at whether alternative AI chipmakers can establish niches in 2027",
+        "source": "The Register",
+        "published": "2027-01-01",
+        "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+        "tldr": "The Register argues that alternative AI accelerator companies are targeting narrower workloads rather than replacing Nvidia and AMD GPUs across the board. It highlights Cerebras, whose wafer-scale chips have gained commercial traction, and NextSilicon, whose reconfigurable accelerators run at Los Alamos.",
+        "riff": "Specialized chips change traffic patterns inside data centers too. The networking question is how these accelerators connect to everything else.",
+        "hook": "AI chip challengers are picking specific jobs instead of trying to replace Nvidia everywhere.",
+        "energy": 2
+      }
+    ],
+    "community": [
+      {
+        "id": "latest-episode-20340737",
+        "title": "Latest episode: AI-Driven Tools For Busy Builders, eero Enterprise and OpenWiFi Gets a New Home!",
+        "source": "Waves with Wireless Nerd (Buzzsprout)",
+        "published": "2026-12-29",
+        "url": "https://www.buzzsprout.com/2274478/episodes/20340737",
+        "tldr": "The newest Waves episode, published Dec. 29, 2026, covers TelePost and other AI tools, eero Enterprise, satellite and airline Wi-Fi, and 6 GHz Wi-Fi. It also discusses CBRS, private 5G, OpenLAN's move from TIP to the Wireless Broadband Alliance, and wireless security.",
+        "riff": "Latest episode to plug; no newer episode has been published since Dec. 29. On-air disclosure: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs TelePost, WirelessNerd, Wifistand and SignalRoam.",
+        "hook": "Catch up on the latest Waves episode: AI tools, eero Enterprise, and OpenWiFi's new home.",
+        "energy": 3
+      }
+    ]
+  },
+  "rundown": [
+    {
+      "block": "A",
+      "title": "Cold open + lead",
+      "minutes": 4,
+      "stories": [
+        "wifi-now-2027-predictions"
+      ],
+      "notes": "Wi-Fi outlook for 2027.",
+      "letter": "A",
+      "color": "#15171A"
+    },
+    {
+      "block": "B",
+      "title": "Carriers and spectrum",
+      "minutes": 5,
+      "stories": [
+        "verizon-older-plans-price-increase",
+        "fcc-spectrum-auctions-2026-review",
+        "peru-osiptel-el-nino",
+        "telia-sweden-scam-calls",
+        "nyc-transit-teltronic-tetra"
+      ],
+      "notes": "Verizon pricing, FCC auctions, emergency communications.",
+      "letter": "B",
+      "color": "#B01010"
+    },
+    {
+      "block": "C",
+      "title": "Satellites and wireless security",
+      "minutes": 5,
+      "stories": [
+        "fcc-approves-starcloud-88000",
+        "eu-iris2-quantum-communicator",
+        "coreweave-bastille-wireless-detection",
+        "huawei-record-2026-sales-forecast"
+      ],
+      "notes": "Orbital data centers, IRIS², wireless intrusion detection, Huawei.",
+      "letter": "C",
+      "color": "#8C0C0C"
+    },
+    {
+      "block": "D",
+      "title": "Networking",
+      "minutes": 5,
+      "stories": [
+        "broadband-2027-outlook",
+        "optical-transceiver-shortages",
+        "linux-bunkerbuster-ipv6-firewall",
+        "merkle-tree-certificates-pqc-tls",
+        "fibrus-ogi-uk-fiber-merger",
+        "usf-2026-legal-challenge"
+      ],
+      "notes": "Broadband outlook, optics, firewall flaw, post-quantum TLS, fiber merger, USF.",
+      "letter": "D",
+      "color": "#17544F"
+    },
+    {
+      "block": "E",
+      "title": "Overall tech",
+      "minutes": 3,
+      "stories": [
+        "new-state-tech-laws-2027",
+        "ces-2027-preview",
+        "vail-resorts-breach-8-9-million",
+        "alternative-ai-accelerators-2027"
+      ],
+      "notes": "New tech laws, CES, Vail Resorts, AI chips.",
+      "letter": "E",
+      "color": "#4A4E8C"
+    },
+    {
+      "block": "F",
+      "title": "Analyst watch + wrap",
+      "minutes": 3,
+      "stories": [
+        "latest-episode-20340737"
+      ],
+      "notes": "Dean Bubley's 10 telecoms surprises for 2027; latest Waves episode.",
+      "letter": "F",
+      "color": "#5c6b7a"
+    }
+  ],
+  "gaps": [
+    "Format gap: packet/waves.py does not support a custom Analyst section (sections are limited to wireless, networking, tech and community). The Analyst section with Dean Bubley's Dec 31 LinkedIn article is included in the Google Drive doc and briefing email.",
+    "Analyst Watch (72-hour window): new from Dean Bubley; nothing new on the tracked topics from Dell'Oro Group, Gartner wired/wireless LAN, or Adlane Fellah (Maravedis). Direct box requests to Dean Bubley's and Adlane Fellah's LinkedIn profiles returned HTTP 999; Bubley's profile was readable through another public fetch, while Fellah's personal profile also failed there.",
+    "Direct box requests to FCC pages returned HTTP 403; FCC news was gathered through search and trade coverage."
+  ],
+  "linkCheck": {
+    "date": "2027-01-01",
+    "ok": 21,
+    "blocked": 0,
+    "dead": 0,
+    "unreachable": 0
+  },
+  "generatedAt": "2027-01-01T07:31:19-06:00",
+  "sources": [
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "WiFi NOW predicts Wi-Fi 8 client devices, more shared 6 GHz spectrum and self-running networks in 2027",
+      "url": "https://wifinowglobal.com/news-blog/ten-predictions-for-2027-wi-fi-8-arrives-uwb-brings-gps-indoors-and-networks-start-to-run-themselves/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FCC approves Starcloud constellation of up to 88,000 orbital data center satellites",
+      "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Verizon raises prices on 11 older wireless plans starting Jan. 7",
+      "url": "https://nypost.com/2026/12/31/business/verizon-hiking-prices-on-11-cellphone-plans-starting-next-week-some-families-could-pay-240-more-a-year/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "FCC returned to spectrum auctions in 2026 and plans four more",
+      "url": "https://broadbandbreakfast.com/fcc-got-back-into-its-spectrum-auction-groove-in-2026/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "European Commission awards €25 million contract for IRIS² quantum communications satellite",
+      "url": "https://satnews.com/2026/12/31/european-commission-awards-e25-million-contract-for-iris%c2%b2-quantum-communications-demonstrator/"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "CoreWeave deploys Bastille wireless intrusion detection at select AI data centers",
+      "url": "https://www.datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Peru's telecom regulator orders special measures in 279 districts for El Niño",
+      "url": "https://developingtelecoms.com/telecom-business/telecom-regulation/21356-perus-comms-regulator-prepares-for-el-nino.html"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Huawei expects record 2026 revenue above CNY 1 trillion",
+      "url": "https://www.telecompaper.com/news/huawei-expects-record-sales-of-over-cny-1-trillion-in-2026--1593145"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "New York City Transit renews $30.5 million contract for its TETRA communications network",
+      "url": "https://www.telecompaper.com/news/teltronic-renews-contract-to-maintain-new-york-city-transit-communications-network--1593203"
+    },
+    {
+      "section": "Wireless & Wi-Fi",
+      "title": "Telia Sweden says blocked suspected fraudulent calls fell nearly 63% in 2026",
+      "url": "https://www.telecompaper.com/news/telia-sweden-blocks-63-fewer-scam-calls-in-2026--1593199"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Broadband panel flags workforce training, bankruptcy deals and copper retirement for 2027",
+      "url": "https://broadbandbreakfast.com/for-2027-workforce-training-bankruptcy-bargains-and-the-copper-fiber-transition/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Component shortages raise costs for 1.6T optical transceivers in AI networks",
+      "url": "https://www.communicationstoday.co.in/supply-shortages-drive-up-costs-of-1-6t-optical-transceivers-for-ai-networks/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "BunkerBuster Linux kernel flaw can bypass host IPv6 firewalls; fixes available",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Merkle Tree Certificates aim to shrink post-quantum TLS handshakes",
+      "url": "https://www.networkworld.com/article/4262750/how-merkle-tree-certificates-could-reduce-the-network-cost-of-quantum-safe-tls.html"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "UK fiber providers Fibrus and Ogi agree to merge",
+      "url": "https://www.telecompaper.com/news/fibrus-and-ogi-agree-merger-to-create-bigger-altnet-focused-on-uk-regional-markets--1593106"
+    },
+    {
+      "section": "Networking Tech",
+      "title": "Universal Service Fund heads into 2027 after another legal challenge",
+      "url": "https://broadbandbreakfast.com/universal-service-faced-another-legal-challenge-in-2026/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "New state tech laws on AI, social media and data centers take effect",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "CES 2027 preview: laptops, TVs, home robots and health tech",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "Leaked Vail Resorts data includes 8.9 million unique email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+    },
+    {
+      "section": "Overall Tech",
+      "title": "The Register looks at whether alternative AI chipmakers can establish niches in 2027",
+      "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280"
+    },
+    {
+      "section": "Listener & Community",
+      "title": "Latest episode: AI-Driven Tools For Busy Builders, eero Enterprise and OpenWiFi Gets a New Home!",
+      "url": "https://www.buzzsprout.com/2274478/episodes/20340737"
+    }
+  ],
+  "_leadItem": {
+    "id": "wifi-now-2027-predictions",
+    "title": "WiFi NOW predicts Wi-Fi 8 client devices, more shared 6 GHz spectrum and self-running networks in 2027",
+    "source": "WiFi NOW Global",
+    "published": "2026-12-31",
+    "url": "https://wifinowglobal.com/news-blog/ten-predictions-for-2027-wi-fi-8-arrives-uwb-brings-gps-indoors-and-networks-start-to-run-themselves/",
+    "tldr": "WiFi NOW predicts more Wi-Fi 8 phones and other client devices in 2027, and cites Dell'Oro as expecting the first enterprise access points late in the year. WiFi NOW says certification isn't due until early 2028; its tracker counts 108 internet providers offering Wi-Fi 7, at least 56 with 6 GHz.",
+    "riff": "The useful point for listeners is that Wi-Fi 8 is about reliability, and early boxes will arrive before certification. Ask what's actually supported before buying. On-air disclosure: Drew was on the eero team until May 2026 and runs Wifistand and SignalRoam, which relate to Wi-Fi and wireless service coverage.",
+    "hook": "Wi-Fi 8 products are already shipping, but certification isn't due until early 2028.",
+    "energy": 5,
+    "_desk": "wireless",
+    "_packet_date": "2027-01-01",
+    "_when": 1798696800,
+    "_rmid": "r-faaebee15cdacdd3",
+    "_date_tag": "Dec 31"
+  },
+  "_week": {
+    "found": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26"
+    ],
+    "missing": [],
+    "counts": {
+      "wireless": 53,
+      "networking": 30,
+      "tech": 26,
+      "community": 1
+    }
+  }
+}
