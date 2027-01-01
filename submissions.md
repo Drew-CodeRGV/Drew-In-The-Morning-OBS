@@ -123,3 +123,7 @@ Format: date · name or handle · channel · topic · status
 
 ## 2026-12-31
 - Checked read-only: drew@drewlentz.com incl. to:ditm@drewlentz.com and social notification emails, and drew@politiquera.com. No new listener call-in requests or topic submissions. Nothing replied to.
+
+## 2027-01-01
+- 2026-12-31 | monguwashacked (Instagram notification also displays Monica Guerra) | Instagram DM (notification email to drewinthemorning / ditm@drewlentz.com, received Dec. 31, 10:50 AM CT) | Topic unknown; notification only, same sender as previously logged DMs | new
+- Checked read-only: drew@drewlentz.com incl. ditm@drewlentz.com and social notification emails, and drew@politiquera.com. No other new listener call-in requests or topic submissions. Nothing replied to.
