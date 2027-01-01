@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T14:08:43+00:00",
+ "generatedAt": "2027-01-01T06:02:17+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
   "alert": 2,
-  "watch": 7,
-  "stories": 148,
-  "new": 133
+  "watch": 8,
+  "stories": 154,
+  "new": 112
  },
  "feeds": {
   "ok": 15,
@@ -33,7 +33,7 @@
    ],
    "published": "2026-12-31T00:58:29+00:00",
    "firstSeen": "2026-12-31T14:08:43+00:00",
-   "score": 15,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
@@ -41,7 +41,7 @@
     "Harlingen",
     "shooting"
    ],
-   "why": "Score 15: 1 outlet 6 + recency 9.3 (13h old)"
+   "why": "Score 10: 1 outlet 6 + recency 3.7 (29h old)"
   },
   {
    "id": "e6567ecaaf36",
@@ -67,27 +67,48 @@
    "why": "Score 13: 1 outlet 6 + recency 6.6 (19h old)"
   },
   {
-   "id": "38ff0347d030",
-   "title": "How to keep your pets safe ahead of New Year's Eve fireworks",
-   "url": "https://www.valleycentral.com/news/local-news/how-to-keep-your-pets-safe-ahead-of-new-years-eve-fireworks/",
-   "source": "ValleyCentral (KVEO)",
+   "id": "c751cc19414d",
+   "title": "Granbury officials targeted for recall after data center vote to resign",
+   "url": "https://feeds.texastribune.org/link/16799/17579638/granbury-city-council-mayor-resignations-recall-data-center",
+   "source": "Texas Tribune",
    "sources": [
     {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/how-to-keep-your-pets-safe-ahead-of-new-years-eve-fireworks/"
+     "name": "Texas Tribune",
+     "url": "https://feeds.texastribune.org/link/16799/17579638/granbury-city-council-mayor-resignations-recall-data-center"
     }
    ],
-   "published": "2026-12-30T21:59:02+00:00",
-   "firstSeen": "2026-12-31T14:08:43+00:00",
-   "score": 34,
-   "label": "Trending",
+   "published": "2027-01-01T01:23:00+00:00",
+   "firstSeen": "2027-01-01T06:02:17+00:00",
+   "score": 21,
+   "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
-    "Edinburg",
-    "Harlingen"
+    "data center"
    ],
-   "why": "Score 34: 1 outlet 6 + recency 7.9 (16h old) + Trends TX 'new year's eve' 20"
+   "why": "Score 21: 1 outlet 6 + recency 15.3 (5h old)"
+  },
+  {
+   "id": "fc7030b0970d",
+   "title": "Nearly 26 million views: Here are the 10 Rio Grande Valley stories you read most in 2026",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3Z6UDh4dDUtLXJnNlV2SEs1bDRKaHhVQmYzVWVvaUczbkUxWkV1a2o0Vzh0ZkR1NjcyMk01MEc0c052TGJLVjVtYjlZY3ZnaUhrQmplRkNrb05oRVBqS2hNclpEOXpzU1k4Vm5NVkpHRXdvTWJEYWxXVmt6Z01GNDZqX215MHpBV0I4aEUtT1Frajg3Q1lGYmZqc21HTXBoS25RbDRQWFhpRWU5NGFuYW5xOG8?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3Z6UDh4dDUtLXJnNlV2SEs1bDRKaHhVQmYzVWVvaUczbkUxWkV1a2o0Vzh0ZkR1NjcyMk01MEc0c052TGJLVjVtYjlZY3ZnaUhrQmplRkNrb05oRVBqS2hNclpEOXpzU1k4Vm5NVkpHRXdvTWJEYWxXVmt6Z01GNDZqX215MHpBV0I4aEUtT1Frajg3Q1lGYmZqc21HTXBoS25RbDRQWFhpRWU5NGFuYW5xOG8?oc=5"
+    }
+   ],
+   "published": "2026-12-31T23:54:55+00:00",
+   "firstSeen": "2027-01-01T06:02:17+00:00",
+   "score": 20,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Rio Grande Valley"
+   ],
+   "why": "Score 20: 1 outlet 6 + recency 14 (6h old)"
   },
   {
    "id": "d36e4e90dc01",
@@ -102,7 +123,7 @@
    ],
    "published": "2026-12-31T02:36:39+00:00",
    "firstSeen": "2026-12-31T14:08:43+00:00",
-   "score": 16,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -110,7 +131,7 @@
     "Brownsville",
     "Rio Grande Valley"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 10.3 (12h old)"
+   "why": "Score 10: 1 outlet 6 + recency 4.1 (27h old)"
   },
   {
    "id": "c6d065837b4b",
@@ -125,14 +146,14 @@
    ],
    "published": "2026-12-31T02:19:08+00:00",
    "firstSeen": "2026-12-31T14:08:43+00:00",
-   "score": 16,
+   "score": 10,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "Rio Grande Valley"
    ],
-   "why": "Score 16: 1 outlet 6 + recency 10.1 (12h old)"
+   "why": "Score 10: 1 outlet 6 + recency 4 (28h old)"
   },
   {
    "id": "3de3dab57d16",
