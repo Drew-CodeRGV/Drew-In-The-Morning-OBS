@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "date": "2026-12-31",
+    "sample": false,
+    "kicker": "Daily tech briefing",
+    "researchedBy": "Waves daily refresh (Grok Bot, 2026-12-31)",
+    "note": "Stories are Dec 29 to Dec 31, 2026; every included article was opened and its date and facts verified. No new stories repeat earlier briefings; the PLAN for Broadband Act item reports the law's signing, following the Dec 16 coverage of the House vote. Disclosure: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs WirelessNerd (@wirelessnerd), TelePost, Wifistand, and SignalRoam."
+  },
+  "lead": "tmobile-satellite-winter-storm",
+  "sections": {
+    "wireless": [
+      {
+        "id": "tmobile-satellite-winter-storm",
+        "title": "T-Mobile opens Starlink satellite service to all customers in eastern storm areas",
+        "source": "The Verge",
+        "published": "2026-12-30",
+        "url": "https://www.theverge.com/tech/1063502/t-mobile-starlink-t-satellite-service-eastern-us-winter-storms",
+        "tldr": "After severe winter weather caused widespread power outages in the eastern US, T-Mobile made its Starlink-powered T-Satellite service available to all customers in parts of Virginia, West Virginia and Washington, DC, where cellular service was disrupted. The service is otherwise included in some T-Mobile plans or sold as a $10-a-month add-on. DroidFeats reports that T-Mobile had not said when the expanded access would end.",
+        "riff": "This is the clearest everyday case for direct-to-phone satellite service: the towers are down, and people still need to tell their families they're okay.",
+        "hook": "When winter storms knocked out cell service, T-Mobile opened its Starlink satellite service to affected customers.",
+        "energy": 5
+      },
+      {
+        "id": "dlink-dap-e7240-wifi7",
+        "title": "D-Link launches dual-band DAP-E7240 Wi-Fi 7 access point with 10GbE uplink",
+        "source": "D-Link",
+        "published": "2026-12-30",
+        "url": "https://www.dlink.com/en/press-centre/press-releases/2026/december/30/d-link-introduces-dap-e7240-wi-fi-7-access-point",
+        "tldr": "D-Link announced the DAP-E7240, a BE7200 Wi-Fi 7 ceiling-mount access point for offices, retailers and schools. It uses 4×4 radios on 2.4 GHz and 5 GHz, supports 160 MHz channels on 5 GHz, and connects through a 10GbE PoE+ uplink. Security features include WPA3, 802.1X and separate VLANs for staff, guest and IoT networks.",
+        "riff": "Another Wi-Fi 7 access point that stays on 2.4 and 5 GHz. It's pitched as an upgrade for existing Wi-Fi 6 deployments, but buyers should notice that this one doesn't bring 6 GHz. Disclosure: Drew Lentz was on the eero team until May 2026. eero also sells Wi-Fi equipment.",
+        "hook": "D-Link's new Wi-Fi 7 access point has a 10-gig uplink, but no 6 GHz radio.",
+        "energy": 4
+      },
+      {
+        "id": "kt-app-slicing",
+        "title": "KT launches App Slicing to separate work and personal traffic on 5G phones",
+        "source": "Telecompaper",
+        "published": "2026-12-30",
+        "url": "https://www.telecompaper.com/news/kt-introduces-app-slicing-to-keep-work-apps-safe--1593104",
+        "tldr": "KT announced App Slicing for business customers on Dec. 28. The service uses 5G standalone network slicing to connect work apps to a dedicated corporate network while personal apps use the regular internet. It starts on 30 Samsung Galaxy models, and Businesskorea reports that KT will also offer an Enterprise 5G Security Pack with website blocking, device management and geofencing.",
+        "riff": "This is a concrete use of network slicing that businesses can understand: one phone, with work traffic and personal traffic taking separate paths.",
+        "hook": "KT wants one business phone to keep work apps and personal apps on separate 5G network slices.",
+        "energy": 4
+      },
+      {
+        "id": "nokia-india-ai-ran",
+        "title": "Nokia says it is talking with nearly all Indian telecom operators about AI-RAN",
+        "source": "Outlook Business",
+        "published": "2026-12-30",
+        "url": "https://www.outlookbusiness.com/corporate/nokia-in-talks-with-indian-telecom-operators-for-ai-ran-says-samar-mittal",
+        "tldr": "Nokia's India Country Business Leader Samar Mittal said the company is discussing AI-RAN deployments with almost all Indian telecom operators. Nokia, which developed the technology using Nvidia GPUs and launched it in July 2026, says early trials in the US and Europe showed double-digit gains in spectral efficiency. Nokia aims to improve spectral efficiency by 50% by the end of 2027, and Mittal said operators can start in dense urban areas without waiting for 6G.",
+        "riff": "These are still talks, not deployments. Watch whether an Indian operator actually signs, and whether the promised efficiency gains hold up outside trials. Disclosure: Drew Lentz worked on OpenWiFi at Meta Connectivity.",
+        "hook": "Nokia is pitching AI-powered radio networks to almost every Indian telecom operator.",
+        "energy": 3
+      },
+      {
+        "id": "verizon-ai-agent-plans",
+        "title": "Verizon CEO predicts carriers will need separate plans for AI agents",
+        "source": "Business Insider",
+        "published": "2026-12-30",
+        "url": "https://www.businessinsider.com/verizon-ceo-dan-schulman-ai-agents-own-plans-2026-12",
+        "tldr": "In a podcast released Dec. 30, Verizon CEO Dan Schulman said he expects five to 10 times more AI agents than humans on the network. He said Verizon could offer sandboxed environments for agents along with identification and security services, and that carriers will need plans for agents alongside voice and data plans. Schulman said Verizon does not currently offer separate agent plans.",
+        "riff": "Carriers are already thinking about how to bill the machines that will use their networks. The question is how you meter an AI agent that never goes to sleep.",
+        "hook": "Verizon's CEO thinks your next phone bill could include a separate plan for your AI agent.",
+        "energy": 4
+      },
+      {
+        "id": "calgary-rogers-free-wifi-ends",
+        "title": "Rogers ends free public Wi-Fi at Calgary city facilities on Dec. 31",
+        "source": "iPhone in Canada",
+        "published": "2026-12-30",
+        "url": "https://www.iphoneincanada.ca/2026/12/30/rogers-ending-free-wifi-calgary-ctrain/",
+        "tldr": "Rogers is ending its free public Wi-Fi service at Calgary city facilities on Dec. 31, so users will lose access starting Jan. 1, 2027. The City of Calgary says it ran a competitive procurement process but found no viable replacement at no cost to the city. Rogers told the Calgary Herald that it had offered to continue the service temporarily and that those offers were not pursued.",
+        "riff": "A free municipal Wi-Fi network dating back to 2013 is going away. It's a reminder that carrier-sponsored public Wi-Fi lasts only as long as the carrier sees a business case for it. Disclosure: Drew Lentz worked on OpenWiFi at Meta Connectivity.",
+        "hook": "Starting New Year's Day, Calgarians lose the free Wi-Fi Rogers provided at transit stations and city facilities.",
+        "energy": 3
+      },
+      {
+        "id": "fcc-space-licensing-industry-concerns",
+        "title": "Verizon and CTIA raise concerns over FCC satellite licensing reform proposals",
+        "source": "Communications Daily",
+        "published": "2026-12-30",
+        "url": "https://communicationsdaily.com/article/2026/12/30/wireless-industry-airs-concerns-about-fccs-ideas-for-space-licensing-reforms-2612290016",
+        "tldr": "Verizon and CTIA warned that some of the FCC's proposed changes to satellite and earth station licensing could affect terrestrial wireless services in shared spectrum. Both urged the FCC to keep requiring technical showings in applications. SpaceX, the Satellite Industry Association and Lockheed Martin backed a simpler framework for experimental space licenses.",
+        "riff": "Terrestrial carriers and satellite companies keep running into each other wherever spectrum is shared. Experimental licenses are where most of them seem to agree.",
+        "hook": "Wireless carriers are warning the FCC that its satellite licensing overhaul could hurt terrestrial networks.",
+        "energy": 3
+      },
+      {
+        "id": "airtel-nigeria-ntel-spectrum",
+        "title": "Airtel Nigeria wins approval to acquire 20 MHz of former NTEL spectrum",
+        "source": "Nairametrics",
+        "published": "2026-12-30",
+        "url": "https://nairametrics.com/2026/12/30/airtel-secures-ncc-approval-for-20mhz-ntel-spectrum/",
+        "tldr": "Nigeria's communications regulator gave final approval for Airtel Nigeria to acquire 20 MHz of spectrum previously assigned to NATCOM, the operator of NTEL: 5 MHz at 900 MHz and 15 MHz at 1800 MHz. The spectrum transfers after existing lease periods expire. Airtel also received provisional approval to extend its 3500 MHz license, which supports its 5G network.",
+        "riff": "The low-band 900 MHz piece is the interesting part for coverage inside buildings, while 1800 MHz should help in crowded areas.",
+        "hook": "Airtel Nigeria gets the go-ahead to pick up 20 MHz of spectrum and extend its 5G license.",
+        "energy": 2
+      },
+      {
+        "id": "claro-colombia-leo-backhaul",
+        "title": "Colombia authorizes Claro to test Eutelsat OneWeb backhaul at an Amazon 4G site",
+        "source": "BNamericas",
+        "published": "2026-12-30",
+        "url": "https://www.bnamericas.com/en/news/claro-to-test-leo-satellites-in-the-colombian-amazon",
+        "tldr": "Colombia's communications regulator, the CRC, authorized Claro to test low Earth orbit satellites at its 4G station in La Chorrera, in the Amazon. For two months, the site's geostationary satellite backhaul will be replaced by a link from Eutelsat OneWeb, with a nominal shared capacity of 100 Mbps down and 20 Mbps up. Users will keep using their existing phones and the same 4G infrastructure.",
+        "riff": "This is a practical satellite test: change only the backhaul and see whether latency improves for video calls, online school and telemedicine.",
+        "hook": "A remote 4G tower in the Colombian Amazon is swapping its satellite backhaul for a low Earth orbit link.",
+        "energy": 2
+      },
+      {
+        "id": "eero-cto-security-2027",
+        "title": "eero CTO says the company is working to cut security response times from days to hours",
+        "source": "eero Blog",
+        "published": "2026-12-29",
+        "url": "https://eero.com/blog/articles/eeros-approach-to-product-security",
+        "tldr": "In a year-end post, eero CTO Ryan Thompson said security vulnerability reports have increased, accelerated by the cyber capabilities of advanced AI models. He said eero wants to reduce response times from days to hours and move toward more frequent automatic updates. He also said eero built thousands of new physical test beds in 2026, including at a new facility in Boise, Idaho.",
+        "riff": "Pair this with today's router and encryption stories: home network gear now lives or dies by how fast it can ship a fix. On-air disclosure: Drew Lentz was on the eero team until May 2026.",
+        "hook": "eero's CTO says AI is speeding up security threats, and eero wants to respond in hours instead of days.",
+        "energy": 3
+      },
+      {
+        "id": "ntia-exportable-ai-6g-funding",
+        "title": "NTIA previews funding opportunity for an exportable AI-native 6G stack",
+        "source": "Inside AI Policy",
+        "published": "2026-12-31",
+        "url": "https://insideaipolicy.com/ai-daily-news/ntia-s-roth-previews-funding-opportunity-exportable-ai-native-6g-stack",
+        "tldr": "NTIA will soon announce a funding opportunity related to exports of next-generation 6G telecom technology, NTIA Director Arielle Roth said. The effort supports the Trump administration's American AI stack initiative and AI action plan. Roth said widespread adoption of a trusted 6G stack is foundational to the US vision of a free and decentralized internet.",
+        "riff": "The US wants other countries to buy its version of 6G. Watch for who qualifies and whether open wireless systems get a share. Disclosure: Drew Lentz worked on OpenWiFi at Meta Connectivity.",
+        "hook": "NTIA is preparing to fund exports of US-backed, AI-native 6G technology.",
+        "energy": 3,
+        "confirm": "Only the short opening of this paywalled Inside AI Policy article was available, and NTIA has not yet announced the funding opportunity."
+      }
+    ],
+    "networking": [
+      {
+        "id": "ubiquiti-unifi-os-patches",
+        "title": "Ubiquiti patches 10 UniFi OS flaws, three of them critical",
+        "source": "Network World",
+        "published": "2026-12-30",
+        "url": "https://www.networkworld.com/article/4265768/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways-2.html",
+        "tldr": "Ubiquiti released patches for 10 bugs in UniFi OS, used by its routers, firewalls and gateways, with severity scores from 5.4 to 9.6. Network World reports that three are rated 9.0 or higher, including a session isolation flaw that could let an attacker with network access bypass authentication. Ubiquiti said updating is the only fix and offered no workarounds.",
+        "riff": "If you're running UniFi, put this at the top of the holiday maintenance list. There's no workaround to fall back on. Disclosure: Drew Lentz was on the eero team until May 2026. eero competes with Ubiquiti in networking.",
+        "hook": "Ubiquiti just patched ten UniFi flaws, and installing the update is the only fix.",
+        "energy": 4
+      },
+      {
+        "id": "nsa-accelerated-crypto-replacement",
+        "title": "Five US agencies call for faster replacement of encryption threatened by AI findings",
+        "source": "BleepingComputer",
+        "published": "2026-12-30",
+        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "tldr": "Five US federal agencies, including NSA, CISA and NIST, said on Dec. 30 that AI labs had shared findings that put some traditional public-key cryptography at risk. They called for an accelerated transition to post-quantum cryptography and named specific algorithms for faster replacement, including deprecated Diffie-Hellman groups. Converge Digest notes that the affected technology spans VPNs, TLS authentication, SSH and signed firmware.",
+        "riff": "Network teams should start by inventorying what their VPNs, certificates and network logins actually use. Firmware signing is especially important because it's hard to change on equipment already deployed.",
+        "hook": "Five federal agencies are telling network operators to replace some commonly used encryption sooner.",
+        "energy": 4
+      },
+      {
+        "id": "liberty-global-ardian-wyre",
+        "title": "Liberty Global agrees to sell controlling stake in Belgian fiber operator Wyre to Ardian",
+        "source": "Converge Digest",
+        "published": "2026-12-29",
+        "url": "https://convergedigest.com/liberty-global-telenet-ardian-wyre-belgium-fiber/",
+        "tldr": "Liberty Global agreed to sell a controlling 56.8% stake in Wyre, which carries broadband traffic for retail operators in Flanders and Brussels, to infrastructure investor Ardian for €711 million. After closing, expected in mid-2027, Ardian would hold 56.8%, Fluvius 33.2% and Liberty Global 10%. Liberty Global said proceeds are intended to help reduce debt at Ziggo Group.",
+        "riff": "Infrastructure investors keep taking over fiber networks from telecom companies. Converge Digest points out that the seller hasn't announced any new budget for Wyre's fiber rollout.",
+        "hook": "Ardian is paying €711 million for control of a major Belgian fiber network.",
+        "energy": 3
+      },
+      {
+        "id": "plan-for-broadband-act-signed",
+        "title": "Update: President signs PLAN for Broadband Act into law",
+        "source": "Office of Rep. Tim Walberg",
+        "published": "2026-12-30",
+        "url": "https://walberg.house.gov/media/press-releases/walberg-and-peters-legislation-close-digital-divide-signed-law",
+        "tldr": "President Trump signed the bipartisan PLAN for Broadband Act, which passed both the House and Senate unanimously, Rep. Tim Walberg's office said Dec. 30. The law requires the administration to develop and implement a national strategy to close the digital divide. It is based on a Government Accountability Office report that found federal broadband efforts are often fragmented and duplicative.",
+        "riff": "We covered the House vote on Dec. 16; now it's law. The real test will be whether one national strategy actually stops federal broadband programs from overlapping.",
+        "hook": "The US now has a law requiring a single national strategy for closing the digital divide.",
+        "energy": 3
+      },
+      {
+        "id": "cable-one-retention-bonuses",
+        "title": "Cable One awards CEO $8.5 million retention bonus amid possible bankruptcy",
+        "source": "Broadband Breakfast",
+        "published": "2026-12-29",
+        "url": "https://broadbandbreakfast.com/cable-one-awards-ceo-holanda-an-8-5-million-cash-retention-bonus-as-possible-bankruptcy-looms/",
+        "tldr": "Cable One's board awarded CEO Jim Holanda an $8.5 million cash retention bonus on Dec. 18, part of $13.3 million awarded to four top executives, according to an SEC filing reported by Broadband Breakfast. The broadband provider faces possible Chapter 11 bankruptcy. The bonuses are payable within 30 days after signing, even though executives generally must stay through Dec. 15, 2027, or an earlier bankruptcy emergence or change of control.",
+        "riff": "The timing is what stands out: executives could get paid well before they meet the conditions for staying.",
+        "hook": "As Cable One faces possible bankruptcy, its CEO is getting an $8.5 million bonus to stay.",
+        "energy": 3,
+        "confirm": "The rest of the Broadband Breakfast article is behind a paywall; only the freely readable portion, which cites Cable One's Dec. 28 SEC filing, was reviewed."
+      },
+      {
+        "id": "chad-libya-fiber",
+        "title": "Chad and Libya start building a 1,028 km cross-border fiber network",
+        "source": "Developing Telecoms",
+        "published": "2026-12-29",
+        "url": "https://developingtelecoms.com/telecom-technology/optical-fixed-networks/21351-chad-and-libya-start-work-on-cross-border-fibre-network.html",
+        "tldr": "Chad and Libya began a project to build a 1,028 km fiber network between Amdjarass in northern Chad and Koufra in southern Libya. The project is meant to give Chad a new international route to the Mediterranean through Libya's submarine cable landing stations. It could also make Chad's network more resilient and lower the cost of international bandwidth.",
+        "riff": "For a landlocked country, having another route to undersea cables matters for both price and resilience.",
+        "hook": "Landlocked Chad is building a 1,000-plus kilometer fiber route through Libya toward the Mediterranean.",
+        "energy": 2
+      }
+    ],
+    "tech": [
+      {
+        "id": "verge-ai-data-center-energy-2026",
+        "title": "The Verge reviews how AI data centers reshaped the US energy system in 2026",
+        "source": "The Verge",
+        "published": "2026-12-31",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "tldr": "The Verge reports that generative AI made tech companies a major force in US energy during 2026. As one example, Meta's Louisiana data center grew into a $50 billion project, and local utility Entergy went from planning three new gas plants to planning 10. The Verge says tech companies are driving both renewable and nuclear projects while also deepening reliance on fossil fuels.",
+        "riff": "Every wireless and data network eventually depends on power. This is the bigger picture behind all the data center stories we've covered this year. Disclosure: Drew Lentz previously worked on OpenWiFi at Meta Connectivity.",
+        "hook": "One Meta data center went from needing three planned gas plants to ten, showing how AI changed America's power plans.",
+        "energy": 3
+      },
+      {
+        "id": "apache-foundation-breach",
+        "title": "Apache Software Foundation discloses breach and replaces exposed credentials",
+        "source": "BleepingComputer",
+        "published": "2026-12-30",
+        "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+        "tldr": "The Apache Software Foundation said attackers exploited a high-severity flaw in a public online demo of Apache Syncope and gained access to internal systems, backups and credentials. The breach was discovered Dec. 8; the foundation took the demo offline and replaced credentials that may have been exposed. It has not found evidence that the source code or releases of any Apache project were exposed.",
+        "riff": "A forgotten demo server is all it takes. It's a good year-end excuse to look for test systems that are still reachable from the internet.",
+        "hook": "Attackers got into the Apache Software Foundation's internal systems through a public demo server.",
+        "energy": 3
+      },
+      {
+        "id": "ruby-4-1-memory",
+        "title": "Ruby 4.1 cuts memory use and expands post-quantum cryptography support",
+        "source": "The Register",
+        "published": "2026-12-31",
+        "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+        "tldr": "Ruby 4.1.0 reduced memory use by 16% compared with Ruby 4.0 in railsbench tests, amid memory shortages and rising prices driven by the AI boom. The release also adds per-Ractor garbage collection and makes the ZJIT compiler ready for production. It expands support for post-quantum cryptography as well.",
+        "riff": "When memory gets expensive, even a 30-year-old programming language goes on a diet.",
+        "hook": "High memory prices pushed Ruby's maintainers to make the language use 16% less memory.",
+        "energy": 2
+      },
+      {
+        "id": "ars-smart-gadget-failures-2026",
+        "title": "Ars Technica recounts 2026 smart-device failures caused by updates, outages and bugs",
+        "source": "Ars Technica",
+        "published": "2026-12-30",
+        "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+        "tldr": "Ars Technica reviewed several 2026 incidents in which smart devices failed their owners. A bad firmware update left some Samsung Bespoke AI refrigerators in Korea without power, and a cloud outage stopped some Petlibro Wi-Fi pet feeders from dispensing scheduled food. A bug also caused some Ray-Ban Meta glasses to record conversations without the user knowing.",
+        "riff": "Connected devices need to keep doing their basic job when the cloud or the Wi-Fi goes away. A fridge should stay cold and a pet feeder should still feed. On-air disclosure: Drew Lentz was on the eero team until May 2026; eero, owned by Amazon, sells home networking products that connect smart devices.",
+        "hook": "In 2026, smart gadgets failed at the basics: fridges stopped cooling, and pet feeders skipped meals.",
+        "energy": 3
+      }
+    ],
+    "community": [
+      {
+        "id": "latest-episode-20340737",
+        "title": "Latest episode: AI-Driven Tools For Busy Builders, eero Enterprise and OpenWiFi Gets a New Home!",
+        "source": "Waves with Wireless Nerd (Buzzsprout)",
+        "published": "2026-12-29",
+        "url": "https://www.buzzsprout.com/2274478/episodes/20340737",
+        "tldr": "The newest Waves episode, published Dec. 29, 2026, covers TelePost and other AI tools, eero Enterprise, satellite and airline Wi-Fi, and 6 GHz Wi-Fi. It also discusses CBRS, private 5G, OpenLAN's move from TIP to the Wireless Broadband Alliance, and wireless security.",
+        "riff": "New episode to plug today. On-air disclosure: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs TelePost, WirelessNerd, Wifistand and SignalRoam.",
+        "hook": "New Waves episode: AI tools for busy builders, eero Enterprise, and OpenWiFi's new home.",
+        "energy": 3
+      }
+    ]
+  },
+  "rundown": [
+    {
+      "block": "A",
+      "title": "Cold open + lead",
+      "minutes": 4,
+      "stories": [
+        "fcc-device-testing-fast-track-jan1",
+        "fcc-upper-cband-final-cost-catalog"
+      ],
+      "notes": "FCC device testing and Upper C-Band."
+    },
+    {
+      "block": "B",
+      "title": "Satellites",
+      "minutes": 5,
+      "stories": [
+        "india-satellite-licences-starlink-jio-oneweb",
+        "spacex-withdraws-telesat-delay-request",
+        "spacex-lunarlink-fcc-605-satellites"
+      ],
+      "notes": "India, Telesat, Lunarlink."
+    },
+    {
+      "block": "C",
+      "title": "Mobile and Wi-Fi",
+      "minutes": 5,
+      "stories": [
+        "mtn-nigeria-mafab-spectrum",
+        "halowrouter-open-source-firmware",
+        "zain-syria-launch-january-2027",
+        "upper-6ghz-fixed-wireless"
+      ],
+      "notes": "MTN, Wi-Fi HaLow, Zain Syria, upper 6 GHz."
+    },
+    {
+      "block": "D",
+      "title": "Networking",
+      "minutes": 5,
+      "stories": [
+        "prysmian-acquires-tkh-optical-fiber",
+        "bead-cleanup-555000-locations",
+        "dlink-data-center-switches-800g",
+        "google-alisios-subsea-panama",
+        "fcc-submarine-cable-terminal-data",
+        "lambda-nvidia-copackaged-optics"
+      ],
+      "notes": "Fiber, BEAD, data center switching, subsea cables."
+    },
+    {
+      "block": "E",
+      "title": "Overall tech",
+      "minutes": 4,
+      "stories": [
+        "google-gemini-test-environment-breach",
+        "google-pixel-camera-coach-removal",
+        "hpe-neri-ai-demand-capital",
+        "samsung-galaxy-buds-hearing-aid"
+      ],
+      "notes": "Google, HPE, Samsung."
+    },
+    {
+      "block": "F",
+      "title": "Analyst watch + wrap",
+      "minutes": 3,
+      "stories": [
+        "latest-episode-20340737"
+      ],
+      "notes": "Dean Bubley's recent LinkedIn posts; new Waves episode."
+    }
+  ],
+  "gaps": [
+    "Analyst Watch (72-hour window): nothing new from Dean Bubley, Dell'Oro Group (WLAN, campus switching, RAN, mobile core, broadband access), Gartner wired/wireless LAN, or Adlane Fellah (Maravedis). Dean Bubley's three LinkedIn posts from Dec 27–30 were covered Dec 30. Direct box requests to Dean Bubley's and Adlane Fellah's LinkedIn profiles returned HTTP 999; Bubley's profile was readable through another public fetch. Adlane Fellah's personal LinkedIn profile also timed out there."
+  ]
+}
