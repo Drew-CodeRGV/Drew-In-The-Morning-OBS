@@ -1561,7 +1561,7 @@
     "caption": "We want YOUR voice on Monday's show. Got a topic, a story, or the hard parenting question you're afraid to ask? DM us, email, or ask for a live guest link. Anonymous is fine. #RGV #McAllen #DrewInTheMorning"
   },
   "schemaNotes": "v4 (Nov 18): 12 blocks A-L (new B = What I've Been Up To, family & kids woven into H, Starbase/Zoho/trending folded into other blocks). Segments carry offsetMinutes from the planned 8:00 start. coldOpen, jingle and upTo are filled by packet/build_packet.py on every build.",
-  "coldOpen": "Good morning, Rio Grande Valley! It's Friday, January 1st, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with the six sea turtles released at South Padre Island, plus the farewell to a longtime McAllen taco spot. On the National Desk, U.S. raises tariffs on Canadian autos to 35%. In Trending, Dracula and Frankenstein enter public domain. And in How We'd Talk to Our Kids, Jess and I take on the \"Is it deep?\" monkey-and-giraffe meme, Fortnite's Lord of the Rings event and \"lion behavior\". It's 68 and  outside, the coffee's hot, so stick around, this is Drew in the Morning.",
+  "coldOpen": "Good morning, Rio Grande Valley! It's Saturday, January 2nd, and this is your Drew in the Morning daily briefing. Today: the local stories everyone's talking about, starting with McAllen Memorial's basketball sweep of McHi, plus Valley hospitals welcome first babies of 2027. On the National Desk, California storm brings floods and blizzards. In Trending, Zendaya and Tom Holland top 2026 box office. And in How We'd Talk to Our Kids, Jess and I take on the \"yellow guy\" of the 2020s debate, the new Ahsoka trailer and California's teen social media. It's 68 and cloudy outside, the coffee's hot, so stick around, this is Drew in the Morning.",
   "jingle": {
     "primary": "Drew in the Morning. Your Valley, your news, your morning.",
     "alternates": [
@@ -1573,7 +1573,7 @@
     "banner": "2 from the week",
     "script": "Here's our week at the Lentz house: hip hop class on Tuesday and tap class on Wednesday. Jess, what was your favorite part of the week? Okay, let's get into the Valley.",
     "calendar": "Family calendar (iCloud, published feed)",
-    "window": "Dec 26 – Jan 1, 2027",
+    "window": "Dec 27 – Jan 2, 2027",
     "comingWindow": "",
     "source": "family calendar (tools/family_calendar.py), generic wording",
     "events": [
@@ -1593,10 +1593,10 @@
     "coming": []
   },
   "coldOpenMeta": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "template": "daily",
     "confirm": [],
-    "builtFrom": "DITM-briefing-2027-01-01",
+    "builtFrom": "DITM-briefing-2027-01-02",
     "sample": false
   }
 }
