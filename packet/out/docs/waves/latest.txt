@@ -1,166 +1,168 @@
-Waves: Daily tech briefing, Friday, January 1, 2027
-===================================================
+Waves: Daily tech briefing, Saturday, January 2, 2027
+=====================================================
 Dashboard: https://ros.drewinthemorning.com/waves/
 
 LEAD WITH THIS
-* WiFi NOW predicts Wi-Fi 8 client devices, more shared 6 GHz spectrum and self-running networks in 2027
-  WiFi NOW Global · 2026-12-31 · energy 5
-  https://wifinowglobal.com/news-blog/ten-predictions-for-2027-wi-fi-8-arrives-uwb-brings-gps-indoors-and-networks-start-to-run-themselves/
-  Hook: Wi-Fi 8 products are already shipping, but certification isn't due until early 2028.
-  TL;DR: WiFi NOW predicts more Wi-Fi 8 phones and other client devices in 2027, and cites Dell'Oro as expecting the first enterprise access points late in the year. WiFi NOW says certification isn't due until early 2028; its tracker counts 108 internet providers offering Wi-Fi 7, at least 56 with 6 GHz.
-  Take: The useful point for listeners is that Wi-Fi 8 is about reliability, and early boxes will arrive before certification. Ask what's actually supported before buying. On-air disclosure: Drew was on the eero team until May 2026 and runs Wifistand and SignalRoam, which relate to Wi-Fi and wireless service coverage.
+* XDA writer's router switched Wi-Fi channels five times in a week, dropping devices each time
+  XDA Developers · 2027-01-01 · energy 5
+  https://www.xda-developers.com/router-auto-wi-fi-channel-week-test/
+  Hook: Your router may be moving your Wi-Fi off a channel because it thinks it hears radar.
+  TL;DR: An XDA Developers writer turned automatic channel selection back on for a week on an ASUS TUF Gaming AX4200. He reported that the router changed 5 GHz channels five times, disconnecting all of his 5 GHz devices each time, including once when it detected radar.
+  Take: DFS channels can be wonderfully quiet until the access point hears radar and has to leave. Check your router logs before blaming the ISP for those brief dropouts. On-air disclosure: Drew was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs Wifistand.
+  CONFIRM BEFORE AIR: This is one writer's test with a single home router, not a general measurement of automatic channel selection.
 
 WIRELESS & WI-FI
-* WiFi NOW predicts Wi-Fi 8 client devices, more shared 6 GHz spectrum and self-running networks in 2027
-  WiFi NOW Global · 2026-12-31 · energy 5
-  https://wifinowglobal.com/news-blog/ten-predictions-for-2027-wi-fi-8-arrives-uwb-brings-gps-indoors-and-networks-start-to-run-themselves/
-  Hook: Wi-Fi 8 products are already shipping, but certification isn't due until early 2028.
-  TL;DR: WiFi NOW predicts more Wi-Fi 8 phones and other client devices in 2027, and cites Dell'Oro as expecting the first enterprise access points late in the year. WiFi NOW says certification isn't due until early 2028; its tracker counts 108 internet providers offering Wi-Fi 7, at least 56 with 6 GHz.
-  Take: The useful point for listeners is that Wi-Fi 8 is about reliability, and early boxes will arrive before certification. Ask what's actually supported before buying. On-air disclosure: Drew was on the eero team until May 2026 and runs Wifistand and SignalRoam, which relate to Wi-Fi and wireless service coverage.
-* FCC approves Starcloud constellation of up to 88,000 orbital data center satellites
-  GeekWire · 2026-12-31 · energy 5
-  https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/
-  Hook: The FCC just cleared a second orbital data center constellation, this one up to 88,000 satellites.
-  TL;DR: The FCC authorized Washington-based Starcloud to deploy up to 88,000 satellites for computing in orbit, a month after approving SpaceX's proposed Starmind constellation. GeekWire reports deployment and operation must begin by December 30, 2033 and finish by December 30, 2040; Starcloud-2 is due to launch this month.
-  Take: This is an authorization, not a launch schedule. I'd ask how tens of thousands of computing satellites get their data back to Earth and what that means for spectrum and ground stations.
-* Verizon raises prices on 11 older wireless plans starting Jan. 7
-  New York Post · 2026-12-31 · energy 4
-  https://nypost.com/2026/12/31/business/verizon-hiking-prices-on-11-cellphone-plans-starting-next-week-some-families-could-pay-240-more-a-year/
-  Hook: Verizon customers on 11 older plans will pay $1 or $5 more per line starting Jan. 7.
-  TL;DR: Verizon will raise monthly prices on 11 older wireless plans by $1 or $5 per phone line, plus taxes and fees, beginning Jan. 7, according to the New York Post. Verizon told the Post that entertainment perks bundled with those plans have become more expensive; affected customers will get more high-speed hotspot data. The Post says current Unlimited and Simplicity plans are not affected.
-  Take: A practical one for listeners: check which plan you're on before switching, because the streaming perks may not come with you. On-air disclosure: Drew runs SignalRoam, which covers wireless service.
-* FCC returned to spectrum auctions in 2026 and plans four more
-  Broadband Breakfast · 2026-12-31 · energy 3
-  https://broadbandbreakfast.com/fcc-got-back-into-its-spectrum-auction-groove-in-2026/
-  Hook: The FCC held its first spectrum auction in four years in 2026.
-  TL;DR: Broadband Breakfast reports that the FCC held its first spectrum auction in four years during 2026 and outlined four more before the end of the Trump administration. It says demand for direct-to-device spectrum grew, and NTIA is helping identify government airwaves that could be cleared and sold.
-  Take: Every new block assigned to mobile or satellite reopens the question of what's left for unlicensed use. Worth pairing with the Wi-Fi 2027 outlook.
-  CONFIRM BEFORE AIR: The rest of this Broadband Breakfast article is behind a paywall; only the freely readable opening was reviewed.
-* European Commission awards €25 million contract for IRIS² quantum communications satellite
-  SatNews · 2026-12-31 · energy 3
-  https://satnews.com/2026/12/31/european-commission-awards-e25-million-contract-for-iris%c2%b2-quantum-communications-demonstrator/
-  Hook: Europe is funding a satellite to test quantum key distribution in orbit.
-  TL;DR: The European Commission awarded a €25 million contract to develop, launch and operate a quantum communications demonstrator microsatellite for its IRIS² secure connectivity program, SatNews reports. A consortium led by Thales Alenia Space España will run the 42-month pilot, which is meant to validate quantum key distribution in orbit. Initial IRIS² launches are targeted for 2029.
-  Take: Another sign that satellite programs are being designed around security from the start. This is a pilot, so don't read it as quantum-secured service arriving tomorrow.
-* CoreWeave deploys Bastille wireless intrusion detection at select AI data centers
-  Data Center Knowledge · 2026-12-29 · energy 3
-  https://www.datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers
-  Hook: An unauthorized wireless device doesn't have to join your network to be a threat.
-  TL;DR: CoreWeave is working with Bastille to deploy wireless intrusion detection at select data centers, monitoring cellular, Wi-Fi, Bluetooth and IoT signals to locate unauthorized devices. CoreWeave security head Matt Bellingeri told Data Center Knowledge the effort, first announced December 22, is proactive and began after a customer asked about it.
-  Take: Your firewall can't see a radio that never associates. Anyone running a sensitive site should think about what devices are transmitting in the building, not just what's on the LAN. On-air disclosure: Drew was on the eero team until May 2026 and worked on OpenWiFi at Meta Connectivity.
-* Peru's telecom regulator orders special measures in 279 districts for El Niño
-  Developing Telecoms · 2026-12-31 · energy 3
-  https://developingtelecoms.com/telecom-business/telecom-regulation/21356-perus-comms-regulator-prepares-for-el-nino.html
-  Hook: Peru is letting carriers share networks and deploy temporary cell sites ahead of El Niño.
-  TL;DR: Peru's telecommunications regulator, Osiptel, announced temporary measures for 279 districts ahead of El Niño, which can damage towers and fiber. Operators may install temporary infrastructure such as portable antennas and mobile stations and coordinate network sharing to maintain coverage. They must also report incidents promptly and prioritize restoring damaged infrastructure.
-  Take: Setting up temporary sites and sharing rules before the storm is the lesson here. Carriers competing every other day still need to share a cell on wheels when the fiber gets cut.
-* Huawei expects record 2026 revenue above CNY 1 trillion
-  Telecompaper · 2026-12-30 · energy 3
-  https://www.telecompaper.com/news/huawei-expects-record-sales-of-over-cny-1-trillion-in-2026--1593145
-  Hook: Huawei's chairman says the company expects its first year above CNY 1 trillion in revenue.
-  TL;DR: Huawei expects record 2026 revenue of more than CNY 1 trillion, according to a New Year's address by its executive chairman Eric Xu reported by Telecompaper. Telecompaper says that would be growth of at least 12% over CNY 880.9 billion in 2025. It attributes the growth to 5G network equipment and expansion into servers and power systems.
-  Take: This is management's expectation, not audited results. The interesting shift is how much of the growth story now includes servers and power alongside 5G.
-  CONFIRM BEFORE AIR: Only the free opening of this Telecompaper article was readable. The figure is Huawei's own forecast.
-* New York City Transit renews $30.5 million contract for its TETRA communications network
+* XDA writer's router switched Wi-Fi channels five times in a week, dropping devices each time
+  XDA Developers · 2027-01-01 · energy 5
+  https://www.xda-developers.com/router-auto-wi-fi-channel-week-test/
+  Hook: Your router may be moving your Wi-Fi off a channel because it thinks it hears radar.
+  TL;DR: An XDA Developers writer turned automatic channel selection back on for a week on an ASUS TUF Gaming AX4200. He reported that the router changed 5 GHz channels five times, disconnecting all of his 5 GHz devices each time, including once when it detected radar.
+  Take: DFS channels can be wonderfully quiet until the access point hears radar and has to leave. Check your router logs before blaming the ISP for those brief dropouts. On-air disclosure: Drew was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs Wifistand.
+  CONFIRM BEFORE AIR: This is one writer's test with a single home router, not a general measurement of automatic channel selection.
+* Security concerns add momentum to Wi-Fi 7 upgrades, lifting Taiwanese chip designers
+  Taiwan News · 2027-01-01 · energy 4
+  https://www.taiwannews.com.tw/news/6495428
+  Hook: Security, not just speed, is pushing people toward Wi-Fi 7.
+  TL;DR: Taiwan News reports that cybersecurity concerns are joining speed as a reason to upgrade to Wi-Fi 7 and stronger encryption. According to figures cited by Taiwan News, RichWave's Wi-Fi 7 front-end modules cost more than 20% more than its Wi-Fi 6 versions, and its Wi-Fi 7 revenue rose 126% year over year in the first three quarters of 2026.
+  Take: The security angle matters for anyone still running older access points. Ask how long the vendor will support a device, not just what speed is printed on the box. On-air disclosure: Drew was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs Wifistand.
+  CONFIRM BEFORE AIR: The RichWave figures are secondhand: Taiwan News cites CTEE, Stockfeel and Anue.
+* Verizon CEO says satellites alone cannot compete with terrestrial wireless networks
+  24/7 Wall St. · 2027-01-01 · energy 4
+  https://247wallst.com/investing/2027/01/01/you-cant-compete-against-a-terrestrial-network-with-satellite-verizons-ceo-on-spacex/
+  Hook: Verizon's CEO says Elon Musk still has to build towers on the ground.
+  TL;DR: On a podcast published on December 30, Verizon CEO Dan Schulman said SpaceX must build a terrestrial network to compete with Verizon. He said he does not expect a satellite competitor for probably four years or more; 24/7 Wall St. reports SpaceX is targeting early 2028 for next-generation Starlink Mobile with satellites and small ground cells.
+  Take: Satellites are great for the places towers don't reach, but indoor capacity in a city is a different problem. Keep in mind that Verizon's CEO is talking about a competitor. On-air disclosure: Drew runs SignalRoam, which covers wireless service.
+* Two Japanese hospitals add Starlink backup and private LTE for resilient communications
+  Drive Tesla · 2027-01-01 · energy 4
+  https://driveteslacanada.ca/news/softbank-starlink-japan-hospitals/
+  Hook: If public networks go down, these two Japanese hospitals can fall back to Starlink.
+  TL;DR: SoftBank built a communications system for two Japanese hospitals that was scheduled to start operating on January 1, Drive Tesla reports. Starlink Business and cloud phones provide backup if public networks fail, while a private LTE network replaces the hospitals' older PHS handsets.
+  Take: This is a nice example of layering networks: private cellular inside the building and satellite for the path out. On-air disclosure: Drew was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs Wifistand.
+* Philippines passes 3G shutdown deadline, but 2G networks remain
+  REVU Philippines · 2027-01-01 · energy 3
+  https://www.revu.com.ph/2027/01/philippines-3g-shutdown-2027/
+  Hook: The Philippines has passed its 3G shutdown deadline, yet the older 2G network is still around.
+  TL;DR: The Philippines' regulator set a December 31, 2026 deadline for shutting down 3G networks nationwide, REVU Philippines reports. Neither Smart nor Globe has set a definitive nationwide date to end 2G, which still serves older ATMs and business machines.
+  Take: Shutting down an old generation is easy to announce and hard to finish. The devices nobody remembers installing are usually the ones that keep the old network alive. On-air disclosure: Drew runs SignalRoam, which covers wireless service.
+* MTN Ghana begins nationwide 5G trials ahead of commercial launch
+  Ghana News Agency · 2027-01-01 · energy 3
+  https://gna.org.gh/2027/01/mtn-ghana-begins-nationwide-5g-network-trials/
+  Hook: MTN Ghana customers with 5G phones can now try the network before its commercial launch.
+  TL;DR: MTN Ghana has started nationwide 5G trials authorized by the National Communications Authority, the Ghana News Agency reports. Customers with compatible phones keep using their existing data bundles, and MTN says the trials are not a commercial launch and that availability may vary.
+  Take: Letting existing customers try the network before launch gives the operator real-world performance data. The question for later is pricing.
+* Indian minister says national security must be considered before Starlink starts commercial service
+  The News Mill · 2027-01-02 · energy 3
+  https://thenewsmill.com/2027/01/ashwini-vaishnaw-on-starlink-approval-national-security-is-key/
+  Hook: Starlink's launch in India still depends on addressing national security concerns, a minister says.
+  TL;DR: Indian IT minister Ashwini Vaishnaw told ANI that national security must be considered as Starlink seeks approval for commercial operations in India. He noted that telecommunications is outside his portfolio and, when asked about user data, referred to India's data protection law.
+  Take: Getting a license and actually launching service are two different steps. Watch for any specific conditions on where Indian user data is stored. On-air disclosure: Drew runs SignalRoam, which covers wireless service.
+* Developer says Google's Gemini diagnosed and fixed a faulty 5G modem in his router
+  OfficeChai · 2027-01-02 · energy 4
+  https://officechai.com/ai/gemini-4-carbon-fixes-broken-5g-router-by-writing-its-own-diagnostic-tool-reverse-engineering-a-crystal-calibration-file-and-using-a-cell-tower-as-a-reference/
+  Hook: An AI model used a nearby cell tower as a reference to recalibrate a broken 5G modem.
+  TL;DR: OfficeChai reports that a developer gave Google's Gemini 4 Carbon access to his OpenWrt portable 5G router, where the model wrote a diagnostic tool for the modem. The developer says it found a frequency error and recalibrated the modem using a nearby 5G cell tower as a reference.
+  Take: That's an impressive radio troubleshooting story, and also a good reason to think twice before giving any AI full access to your router. The hardware here was an engineering sample.
+  CONFIRM BEFORE AIR: Based on one developer's own account, as reported by OfficeChai; not independently verified.
+* Portuguese telecom operators say legal gaps limit their response to call and text spoofing
   Telecompaper · 2026-12-31 · energy 2
-  https://www.telecompaper.com/news/teltronic-renews-contract-to-maintain-new-york-city-transit-communications-network--1593203
-  Hook: New York City's buses still depend on a dedicated TETRA radio network.
-  TL;DR: Grupo Amper said its Teltronic subsidiary and Teltronic's US arm PowerTrunk won a five-year, $30.5 million renewal to maintain New York City Transit's critical communications network. The network uses TETRA technology and interoperates with US P25 public safety systems. Telecompaper reports it serves more than 6,500 buses and 1,500 staff.
-  Take: Everyone talks about 5G replacing land mobile radio, but transit agencies are still signing five-year contracts on TETRA. Reliability and interoperability are hard to displace.
+  https://www.telecompaper.com/news/portuguese-telecom-operators-reject-spoofing-blame-urge-legal-reform--1593176
+  Hook: Portugal's telecom operators and banks are arguing over who should stop spoofed scam calls.
+  TL;DR: Telecompaper reports that Portuguese telecom association Apritel rejected claims that operators passively allow calls and texts with forged sender IDs. The association says gaps in the law prevent stronger action, responding to criticism from the Portuguese Association of Banks.
+  Take: Banks, carriers and regulators are each pointing at someone else. Meanwhile, the person answering a spoofed call is the one who loses money.
   CONFIRM BEFORE AIR: Only the free opening of this Telecompaper article was readable.
-* Telia Sweden says blocked suspected fraudulent calls fell nearly 63% in 2026
+* Oman to get nationwide Teltronic TETRA network for government communications
   Telecompaper · 2026-12-31 · energy 2
-  https://www.telecompaper.com/news/telia-sweden-blocks-63-fewer-scam-calls-in-2026--1593199
-  Hook: Telia Sweden blocked 34.3 million suspected scam calls last year, far fewer than in 2025.
-  TL;DR: Telia says its Swedish operation blocked 34.3 million suspected fraudulent calls in 2026, down almost 63% from 2025. Of those, 13.1 million were spoofed calls and 21.2 million involved other methods such as wangiri and automated scam calls, Telecompaper reports. Around 60% of the blocked calls came from foreign numbers.
-  Take: A drop in blocked calls could mean fewer scams or scammers changing tactics and moving to messaging. I wouldn't celebrate until we know which.
+  https://www.telecompaper.com/news/amper-unit-teltronic-wins-contract-to-modernise-omani-government-communications-network--1593194
+  Hook: Oman is spending €6 million on a new nationwide TETRA network for government agencies.
+  TL;DR: Amper announced a €6 million contract for its Teltronic subsidiary to modernize Oman's national government communications network, Telecompaper reports. Teltronic will replace the existing system with a nationwide TETRA network, with deployment expected to take 18 to 24 months.
+  Take: Yesterday it was New York City Transit renewing TETRA; today it's a new national TETRA build in Oman. Mission-critical radio is taking its time moving to cellular broadband.
   CONFIRM BEFORE AIR: Only the free opening of this Telecompaper article was readable.
 
 NETWORKING TECH
-* Broadband panel flags workforce training, bankruptcy deals and copper retirement for 2027
-  Broadband Breakfast · 2026-12-30 · energy 4
-  https://broadbandbreakfast.com/for-2027-workforce-training-bankruptcy-bargains-and-the-copper-fiber-transition/
-  Hook: Broadband providers have the construction money; now they need enough trained people to build and run the networks.
-  TL;DR: At a Broadband Breakfast town hall, panelists discussed training workers, financing networks and moving from copper to fiber in 2027. The publication reports that every state and territory's BEAD plan is approved, while Starlink's participation remains uncertain in some states.
-  Take: The quote to remember is Tobe Nzewi's: size the debt to the customers you have, not the homes you pass. That applies to fiber and fixed wireless alike.
-* Component shortages raise costs for 1.6T optical transceivers in AI networks
-  Communications Today · 2026-12-31 · energy 3
-  https://www.communicationstoday.co.in/supply-shortages-drive-up-costs-of-1-6t-optical-transceivers-for-ai-networks/
-  Hook: Spot prices for 1.6T optical transceivers in China rose as much as 30%, according to reported figures.
-  TL;DR: TrendForce says shortages of indium phosphide, lasers, DSP chips and certain circuit boards are increasing costs for 1.6T optical transceivers used in AI networks. Communications Today reports spot prices for urgent orders in China rose 10% for 800G and 25–30% for 1.6T products.
-  Take: Smaller buyers shopping the spot market take the hit first. If you're budgeting an optics refresh, get quotes and lead times early.
-* BunkerBuster Linux kernel flaw can bypass host IPv6 firewalls; fixes available
-  BleepingComputer · 2026-12-30 · energy 4
-  https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/
-  Hook: A Linux firewall rule can stay in place and still fail to block some IPv6 traffic.
-  TL;DR: BleepingComputer reports that Ikotas Labs found CVE-2026-157642, a 12-year-old Linux kernel flaw that can let remote attackers bypass host IPv6 firewalls under certain conditions. Fixes are available in several kernel versions, with Linux distributions expected to backport them.
-  Take: If you run Linux firewalls, routers or appliances, check for a patched kernel. Don't disable IPv6 blindly, because that can break services that depend on it.
-* Merkle Tree Certificates aim to shrink post-quantum TLS handshakes
-  Network World · 2026-12-30 · energy 3
-  https://www.networkworld.com/article/4262750/how-merkle-tree-certificates-could-reduce-the-network-cost-of-quantum-safe-tls.html
-  Hook: Post-quantum security could make website security certificates much bigger, slowing connections.
-  TL;DR: Network World explains that post-quantum signatures are roughly 40 times the size of classical ones by Cloudflare's estimate, adding data to secure TLS connections. Browsers, certificate authorities and network providers are working on Merkle Tree Certificates to replace several large signatures with shorter sequences of hashes.
-  Take: A good networking angle on post-quantum migration: it's not only about CPU, it's about how many bytes fly before a connection even starts.
-* UK fiber providers Fibrus and Ogi agree to merge
-  Telecompaper · 2026-12-30 · energy 2
-  https://www.telecompaper.com/news/fibrus-and-ogi-agree-merger-to-create-bigger-altnet-focused-on-uk-regional-markets--1593106
-  Hook: Two smaller UK fiber providers are combining to cover Wales, Northern Ireland and Cumbria.
-  TL;DR: UK fiber altnets Fibrus and Ogi plan to merge, creating a larger regional provider serving Wales, Northern Ireland and Cumbria in England, Telecompaper reports. The merger is subject to approval by the UK regulator. Customers are expected to continue receiving service under the existing brands.
-  Take: More consolidation among alternative fiber builders. Overlapping networks make mergers attractive, but customers will want to know whether prices or investment change later.
-  CONFIRM BEFORE AIR: Only the free opening of this Telecompaper article was readable.
-* Universal Service Fund heads into 2027 after another legal challenge
-  Broadband Breakfast · 2026-12-30 · energy 3
-  https://broadbandbreakfast.com/universal-service-faced-another-legal-challenge-in-2026/
-  Hook: An $8 billion-a-year fund for universal communications service enters 2027 under a legal cloud.
-  TL;DR: Broadband Breakfast reports that the $8 billion-per-year Universal Service Fund faced a legal setback in October 2026. A federal appeals court found that the program's nonprofit administrator violated a 1945 law, while the FCC and Congress worked to modernize the fund. The FCC is trying to reverse the decision or at least avoid short-term disruption.
-  Take: USF money helps keep rural broadband and phone service going. If the funding mechanism stays unresolved, rural providers are the ones planning around that uncertainty.
-  CONFIRM BEFORE AIR: The rest of this Broadband Breakfast article is behind a paywall; only the freely readable opening was reviewed.
+* Spain raises universal fixed broadband minimum from 10 to 100 Mbps
+  Demócrata · 2027-01-01 · energy 4
+  https://www.democrata.es/en/economy/the-universal-telecommunications-service-raises-the-minimum-connection-to-100-mbps-starting-this-friday/
+  Hook: Spain now treats 100 Mbps as the minimum fixed internet speed everyone should be able to get.
+  TL;DR: New Spanish rules that took effect on January 1 raise the universal fixed internet minimum from 10 to 100 Mbps, Demócrata reports. The rules also give recipients of a minimum-income benefit a 25% discount and end Telefónica's exclusive role as the designated universal service operator.
+  Take: Tenfold is a big jump on paper. The real test is whether people in rural areas can request that service and actually get it.
+* Texas releases 2027–2030 broadband plan with tighter grant oversight and fiber for county seats
+  Texas Comptroller of Public Accounts · 2026-12-30 · energy 4
+  https://content.govdelivery.com/accounts/TXCOMPT/bulletins/4380b9c
+  Hook: Texas wants fiber in every county seat and wants broadband providers paid only as they hit milestones.
+  TL;DR: Texas Comptroller Don Huffines released a 2027–2030 state broadband plan centered on bringing fiber to every county seat. His office says it paused federal BEAD payments in August and canceled more than $100 million in grants; the plan calls for vetting applicants and paying grants as projects reach milestones.
+  Take: The direction of the next administration is the thing to watch, since Huffines left office after his election defeat, according to Broadband Breakfast. Providers waiting on payments need to know which rules will stay.
+* InfraNexia and Seagate Networks explore data center links and a sensing-capable subsea cable
+  Developing Telecoms · 2026-12-31 · energy 3
+  https://developingtelecoms.com/telecom-technology/optical-fixed-networks/21358-infranexia-and-seagate-explore-collaboration-on-dci-and-smart-subsea-cable.html
+  Hook: Two Asian fiber companies are exploring a subsea cable that also monitors the ocean.
+  TL;DR: Indonesia's InfraNexia and Malaysia's Seagate Networks reportedly signed a memorandum to explore data center interconnects and a SMART subsea cable, Developing Telecoms reports. No routes or timelines were announced; InfraNexia says it has allocated 25% of its capital spending to data center interconnects.
+  Take: This is an agreement to explore, so don't treat it as a cable under construction. Putting scientific sensors on communications cables is still a fascinating use of the same infrastructure.
+  CONFIRM BEFORE AIR: Developing Telecoms relies on other reports, and the companies have not announced routes or timelines.
+* US imposes 15% tariff on refined copper imports, with an increase planned in a year
+  DatacenterDynamics · 2026-12-31 · energy 3
+  https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/
+  Hook: Imported refined copper now carries a 15% US tariff, a cost that could reach network and data center builds.
+  TL;DR: DatacenterDynamics reports that a 15% US tariff on refined copper imports began on January 1 and is planned to rise to 30% after a year. The outlet says copper prices had already reached a record in September amid trade fears and data center construction.
+  Take: Copper is still everywhere in networking, from Ethernet drops to power cabling in data centers. Watch whether equipment and installation quotes start moving.
+* CISA adds actively exploited HaloPSA authentication bypass to its known exploited vulnerabilities catalog
+  CISA · 2026-12-31 · energy 3
+  https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog
+  Hook: CISA says attackers are actively exploiting an authentication bypass in a tool used for IT service management.
+  TL;DR: CISA added an authentication bypass vulnerability in Halo Service Solutions' HaloPSA, tracked as CVE-2026-160777, to its Known Exploited Vulnerabilities Catalog on December 31. The listing is based on evidence of active exploitation, and CISA's notice points to federal requirements for prioritizing rapid fixes.
+  Take: IT service providers and their management tools often have access across many customer networks. If an outside firm manages your network, it's fair to ask whether this affects them.
+* Broadband Breakfast reviews three major telecom bankruptcies in 2026
+  Broadband Breakfast · 2027-01-01 · energy 3
+  https://broadbandbreakfast.com/three-big-telecom-bankruptcies-in-2026/
+  Hook: Three major US telecom businesses went bankrupt in 2026, including a fiber operator and a cable company.
+  TL;DR: Broadband Breakfast counts three major US telecom bankruptcies in 2026: Dish Wireless in June, followed by Brightspeed and Optimum in December. The outlet says Brightspeed had low customer uptake on its fiber network, while Optimum faced maturing debt it could not repay.
+  Take: Building fiber is only half the business; enough people have to subscribe to pay for it. That's worth remembering whenever a new overbuild is announced.
 
 OVERALL TECH
-* New state tech laws on AI, social media and data centers take effect
+* Google raises Pixel 11 prices by up to $350
   The Verge · 2027-01-01 · energy 4
-  https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
-  Hook: Jan. 1 brought new state rules for AI labels, social media and data centers.
-  TL;DR: The Verge reports that state laws covering AI transparency, chatbots, social media and data centers took effect January 1; New York's algorithmic social media feed rules begin January 25. California has additional requirements for labeling AI content and for data centers' energy and water use.
-  Take: Data center operators should pay attention to California's requirement that they bear the cost of electricity infrastructure upgrades. Other states will watch how that plays out.
-* CES 2027 preview: laptops, TVs, home robots and health tech
+  https://www.theverge.com/tech/1063999/google-pixel-11-price-hike
+  Hook: The same Pixel 11 Pro can now cost $350 more than it did before.
+  TL;DR: Google raised prices across its Pixel 11 lineup, The Verge reports. The 1TB Pixel 11 Pro rose by $350, from $1,449 to $1,799; The Verge links the broader wave of price increases to AI demand straining memory and storage markets.
+  Take: AI data centers are eating memory supply, and now that shows up in the price of a phone. Expect the same pressure on networking gear. On-air disclosure: Drew runs SignalRoam, which covers wireless service.
+* Anthropic says it unintentionally sent Claude chat titles and location data to Sift
   The Verge · 2027-01-01 · energy 3
-  https://www.theverge.com/tech/1063871/ces-2027-what-to-expect
-  Hook: CES 2027 starts in Las Vegas next week, with smart homes and robots back on the floor.
-  TL;DR: CES 2027 begins next week in Las Vegas, with the first event Monday night, press conferences Tuesday and the show floor opening Wednesday, The Verge reports. The publication expects laptops, TVs, smart home gadgets, wearables, robots and a major push in health technology. It expects a stronger focus on affordable laptops after high memory prices affected the PC market.
-  Take: Watch the smart home and router announcements for Wi-Fi 8. We'll be sorting the real shipping products from the concept demos.
-* Leaked Vail Resorts data includes 8.9 million unique email addresses
-  BleepingComputer · 2026-12-31 · energy 3
-  https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/
-  Hook: Analysis of a ski resort breach found 8.9 million unique email addresses in leaked data.
-  TL;DR: Have I Been Pwned found 8.9 million unique email addresses in data published by the Inception extortion group after a breach at Vail Resorts, BleepingComputer reports. Some records also included names, contact details, dates of birth, pass purchases and partial credit card details. Vail Resorts said critical systems were not affected and mountain and business operations were not disrupted.
-  Take: Customers should expect convincing phishing that mentions ski trips or pass purchases. The leaked data dates to early December; what's new is the analysis of how large it is.
-* The Register looks at whether alternative AI chipmakers can establish niches in 2027
-  The Register · 2027-01-01 · energy 2
-  https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280
-  Hook: AI chip challengers are picking specific jobs instead of trying to replace Nvidia everywhere.
-  TL;DR: The Register argues that alternative AI accelerator companies are targeting narrower workloads rather than replacing Nvidia and AMD GPUs across the board. It highlights Cerebras, whose wafer-scale chips have gained commercial traction, and NextSilicon, whose reconfigurable accelerators run at Los Alamos.
-  Take: Specialized chips change traffic patterns inside data centers too. The networking question is how these accelerators connect to everything else.
+  https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+  Hook: Even a chat title can reveal what you asked an AI, and Anthropic says it shared those titles by mistake.
+  TL;DR: Anthropic said it unintentionally sent Claude chat, project and artifact titles to fraud-prevention company Sift from June 2024 to December 2026, The Verge reports. Its mobile app may also have shared location data, and Anthropic says it is working with Sift to delete the information.
+  Take: This is a separate disclosure from the Claude Desktop module we covered on December 29. Auto-generated chat titles can quote a prompt word for word, so titles deserve the same privacy as the chat itself.
+* China releases draft AI law with penalties and controls aimed at extreme risks
+  Broadband Breakfast (AP) · 2027-01-01 · energy 3
+  https://broadbandbreakfast.com/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/
+  Hook: China is drafting a sweeping AI law to keep models under human control.
+  TL;DR: China released a draft comprehensive AI law that would impose legal and financial penalties on AI providers and require them to control their models, the Associated Press reports. The draft went to China's top legislative committee for a first reading and is likely to change before becoming law.
+  Take: The draft tries to do two things at once: require tight control and keep encouraging new models. Watch how it treats foreign providers, since it also covers companies offering AI services in China.
+* Plaud discloses breach exposing some customers' recordings and transcripts
+  The Verge · 2027-01-01 · energy 4
+  https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+  Hook: A breach at an AI recorder company exposed customers' recordings and transcripts.
+  TL;DR: AI recorder maker Plaud says an unauthorized actor accessed some customers' recordings, transcriptions and AI summaries, in an incident it detected on December 15, The Verge reports. Plaud has not said how many customers are affected and says it will contact them directly.
+  Take: The person who wasn't using the recorder may still have been recorded. That's the privacy problem with always-available AI notetakers, at meetings and conferences.
+  CONFIRM BEFORE AIR: Plaud has not disclosed how many customers were affected.
 
 LISTENER & COMMUNITY
 * Latest episode: AI-Driven Tools For Busy Builders, eero Enterprise and OpenWiFi Gets a New Home!
   Waves with Wireless Nerd (Buzzsprout) · 2026-12-29 · energy 3
   https://www.buzzsprout.com/2274478/episodes/20340737
   Hook: Catch up on the latest Waves episode: AI tools, eero Enterprise, and OpenWiFi's new home.
-  TL;DR: The newest Waves episode, published Dec. 29, 2026, covers TelePost and other AI tools, eero Enterprise, satellite and airline Wi-Fi, and 6 GHz Wi-Fi. It also discusses CBRS, private 5G, OpenLAN's move from TIP to the Wireless Broadband Alliance, and wireless security.
+  TL;DR: The newest Waves episode, published on December 29, covers TelePost and other AI tools, eero Enterprise, satellite and airline Wi-Fi, and 6 GHz Wi-Fi. It also discusses CBRS, private 5G, OpenLAN's move to the Wireless Broadband Alliance, and wireless security.
   Take: Latest episode to plug; no newer episode has been published since Dec. 29. On-air disclosure: Drew Lentz was on the eero team until May 2026, worked on OpenWiFi at Meta Connectivity, and runs TelePost, WirelessNerd, Wifistand and SignalRoam.
 
 RUNDOWN
-A. Cold open + lead (4 min): Wi-Fi outlook for 2027.
-B. Carriers and spectrum (5 min): Verizon pricing, FCC auctions, emergency communications.
-C. Satellites and wireless security (5 min): Orbital data centers, IRIS², wireless intrusion detection, Huawei.
-D. Networking (5 min): Broadband outlook, optics, firewall flaw, post-quantum TLS, fiber merger, USF.
-E. Overall tech (3 min): New tech laws, CES, Vail Resorts, AI chips.
-F. Analyst watch + wrap (3 min): Dean Bubley's 10 telecoms surprises for 2027; latest Waves episode.
+A. Cold open + lead (4 min): Automatic Wi-Fi channel changes and Wi-Fi 7 upgrades.
+B. Carriers and mobile networks (5 min): 3G and 2G retirement, 5G trials, AI troubleshooting, spoofing and TETRA.
+C. Satellites (4 min): Verizon on SpaceX, hospital backup and Starlink in India.
+D. Networking (5 min): Spanish and Texas broadband, subsea cables, copper tariffs, CISA and telecom bankruptcies.
+E. Overall tech (3 min): Pixel prices, AI privacy, China's AI law and the Plaud breach.
+F. Analyst watch + wrap (3 min): Dean Bubley on indoor connectivity in India and robot connectivity; latest Waves episode.
 
 GAPS
-- Format gap: packet/waves.py does not support a custom Analyst section (sections are limited to wireless, networking, tech and community). The Analyst section with Dean Bubley's Dec 31 LinkedIn article is included in the Google Drive doc and briefing email.
-- Analyst Watch (72-hour window): new from Dean Bubley; nothing new on the tracked topics from Dell'Oro Group, Gartner wired/wireless LAN, or Adlane Fellah (Maravedis). Direct box requests to Dean Bubley's and Adlane Fellah's LinkedIn profiles returned HTTP 999; Bubley's profile was readable through another public fetch, while Fellah's personal profile also failed there.
+- Format gap: packet/waves.py does not support a custom Analyst section (sections are limited to wireless, networking, tech and community). The Analyst section with two Dean Bubley LinkedIn posts is included in the Google Drive doc and briefing email.
+- Analyst Watch (72-hour window): new from Dean Bubley; nothing new on the tracked topics from Dell'Oro Group, Gartner wired/wireless LAN, or Adlane Fellah (Maravedis). Direct box requests to Dean Bubley's and Adlane Fellah's LinkedIn profiles returned HTTP 999 or 429; both profiles were readable through another public fetch. Individual permalinks for the two new Bubley posts were not found, so both link to his profile.
 - Direct box requests to FCC pages returned HTTP 403; FCC news was gathered through search and trade coverage.
 
-Links checked 2027-01-01: 21 ok, 0 bot-blocked, 0 dead, 0 unreachable.
+Links checked 2027-01-02: 20 ok, 1 bot-blocked, 0 dead, 0 unreachable.
