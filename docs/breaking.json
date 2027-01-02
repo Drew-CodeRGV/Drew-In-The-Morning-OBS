@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T06:02:17+00:00",
+ "generatedAt": "2027-01-01T15:40:50+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
   "alert": 2,
-  "watch": 8,
-  "stories": 154,
-  "new": 112
+  "watch": 6,
+  "stories": 132,
+  "new": 61
  },
  "feeds": {
   "ok": 15,
@@ -21,50 +21,142 @@
  },
  "items": [
   {
-   "id": "87a3f9b87593",
-   "title": "Affidavit: $20 marijuana deal ends in deadly Harlingen shooting",
-   "url": "https://www.valleycentral.com/news/local-news/affidavit-20-marijuana-deal-ends-in-deadly-harlingen-shooting/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/affidavit-20-marijuana-deal-ends-in-deadly-harlingen-shooting/"
-    }
-   ],
-   "published": "2026-12-31T00:58:29+00:00",
-   "firstSeen": "2026-12-31T14:08:43+00:00",
-   "score": 10,
-   "label": "Active",
-   "uncovered": false,
-   "level": "alert",
-   "matches": [
-    "Harlingen",
-    "shooting"
-   ],
-   "why": "Score 10: 1 outlet 6 + recency 3.7 (29h old)"
-  },
-  {
-   "id": "e6567ecaaf36",
-   "title": "'We have to start all over again': Fire destroys McAllen family auto shop",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmlfNjhNTVNYMW5KR25QaTJfMWVCZk0xTVU4bkpqMC1HTVM4cmFwZzZUbmp5RHNWYnQ3TkN2Y01mVElOTEMtSXRGM2FFSUZ1THFBUFJIWWRuLWVhRW5LSHRDVFNKQ1dGS1phNzduQnVtcTh3MnNhR3EydjctYjJIZi1pTWJZRndvZ0t5TjA2NEZCS2ZLODBqZVFWVV9tb2JZ?oc=5",
+   "id": "635a1a031fe7",
+   "title": "Edinburg mayor visits site of mosque that was left 'totally destroyed' in fire",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTRGWXVJTWFvVUFvWmVtRm1oOG9KbFVHTnlETWEwVzlZNjJiaTloandMWU93dkMtblRYdTA4clBmNHlxRnphYlJMd25PTjZKV1F5NXNMY1FVcU9QX2FYVFVKaFlNNUZWUGVacUprNmQwMWNjWVY0c1NfYjdZQ1NjUDRWOEFwQy1XcHM5ZU1kLUFvX2hSSkJHUndDdndDWG02STJHRjdpTDQ?oc=5",
    "source": "KRGV",
    "sources": [
     {
      "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmlfNjhNTVNYMW5KR25QaTJfMWVCZk0xTVU4bkpqMC1HTVM4cmFwZzZUbmp5RHNWYnQ3TkN2Y01mVElOTEMtSXRGM2FFSUZ1THFBUFJIWWRuLWVhRW5LSHRDVFNKQ1dGS1phNzduQnVtcTh3MnNhR3EydjctYjJIZi1pTWJZRndvZ0t5TjA2NEZCS2ZLODBqZVFWVV9tb2JZ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTRGWXVJTWFvVUFvWmVtRm1oOG9KbFVHTnlETWEwVzlZNjJiaTloandMWU93dkMtblRYdTA4clBmNHlxRnphYlJMd25PTjZKV1F5NXNMY1FVcU9QX2FYVFVKaFlNNUZWUGVacUprNmQwMWNjWVY0c1NfYjdZQ1NjUDRWOEFwQy1XcHM5ZU1kLUFvX2hSSkJHUndDdndDWG02STJHRjdpTDQ?oc=5"
     }
    ],
-   "published": "2026-12-30T18:54:43+00:00",
-   "firstSeen": "2026-12-31T14:08:43+00:00",
-   "score": 13,
+   "published": "2027-01-01T10:15:46+00:00",
+   "firstSeen": "2027-01-01T15:40:50+00:00",
+   "score": 21,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
    "matches": [
-    "fire",
-    "McAllen"
+    "Edinburg",
+    "fire"
    ],
-   "why": "Score 13: 1 outlet 6 + recency 6.6 (19h old)"
+   "why": "Score 21: 1 outlet 6 + recency 14.6 (5h old)"
+  },
+  {
+   "id": "09906eae2532",
+   "title": "Bond denied for suspect charged with stabbing Edinburg teen",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2dHR1BDV3JoUWRXY1VMWXF3RlhPV0xXYW1icTFnZVFxSXhiRV9leHJGejVQTkQ0dm1CNVFVbHJtUTY0WXU4bG1rQmVJTXRIb0pwTlpMRktCM2dkeUZ4b1Q0dWtLbnBIXzNOV0MzWkNGbDRQeE1LekVqT0xEYmF0MEgtYlVpV0EyNEtMM1N3NGN6dw?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2dHR1BDV3JoUWRXY1VMWXF3RlhPV0xXYW1icTFnZVFxSXhiRV9leHJGejVQTkQ0dm1CNVFVbHJtUTY0WXU4bG1rQmVJTXRIb0pwTlpMRktCM2dkeUZ4b1Q0dWtLbnBIXzNOV0MzWkNGbDRQeE1LekVqT0xEYmF0MEgtYlVpV0EyNEtMM1N3NGN6dw?oc=5"
+    }
+   ],
+   "published": "2027-01-01T07:31:35+00:00",
+   "firstSeen": "2027-01-01T15:40:50+00:00",
+   "score": 18,
+   "label": "Active",
+   "uncovered": false,
+   "level": "alert",
+   "matches": [
+    "Edinburg",
+    "stabbing"
+   ],
+   "why": "Score 18: 1 outlet 6 + recency 12.5 (8h old)"
+  },
+  {
+   "id": "bb13a16b3c0e",
+   "title": "Alpena STARBASE stays operational amid new budget uncertainty",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONHRkRHRWSmp2VTZDY0JFSXBJWWxwMmhtSkxFTF9VT0hGS09wc1M1Ry1DUHdpX24xek5MRzVfYVlIMU1WUUpaY3lhQzlLbl9mZXAwWUJiSWlrbVh2NVZsTmlnQXA5OVNhVTJDVXIwSzRJVzhLRXBvRkM5TGdVT0ZNeFVOeXBrN2VuRFdIS19RaUJJT1ZVXzJKTGp6YVlqT3FfQVREUDlTNFlkVUJ2a3BhUlp2QQ?oc=5",
+   "source": "WCMU Public Media",
+   "sources": [
+    {
+     "name": "WCMU Public Media",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONHRkRHRWSmp2VTZDY0JFSXBJWWxwMmhtSkxFTF9VT0hGS09wc1M1Ry1DUHdpX24xek5MRzVfYVlIMU1WUUpaY3lhQzlLbl9mZXAwWUJiSWlrbVh2NVZsTmlnQXA5OVNhVTJDVXIwSzRJVzhLRXBvRkM5TGdVT0ZNeFVOeXBrN2VuRFdIS19RaUJJT1ZVXzJKTGp6YVlqT3FfQVREUDlTNFlkVUJ2a3BhUlp2QQ?oc=5"
+    }
+   ],
+   "published": "2027-01-01T11:00:00+00:00",
+   "firstSeen": "2027-01-01T15:40:50+00:00",
+   "score": 21,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Starbase"
+   ],
+   "why": "Score 21: 1 outlet 6 + recency 15.3 (5h old)"
+  },
+  {
+   "id": "845da9f2881c",
+   "title": "Advocates urge Cameron County leaders to reject $24B SpaceX data center and power plant",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGwzWEd3V3ZuRmNnUWRrZ1pRRVo1T1FzRGlfZ25EdXJGSkwzZUh3N2pCaXFnNUN0aTdJekNwcWgzbE15UHg2WlY5eDdXVDBKZGFkQ1lkVXFTdURHcTdMaW9JcWwtVjZQZEcxOGEtTHcxY1FZWENUTHluZEt4YUZsa296WjRJbXIxOWtJNGVRcHlQZzVEbHVreDVlUHlBazJJVklqZjc3RGVTVVdGc0tpaXk1RVNfdw?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGwzWEd3V3ZuRmNnUWRrZ1pRRVo1T1FzRGlfZ25EdXJGSkwzZUh3N2pCaXFnNUN0aTdJekNwcWgzbE15UHg2WlY5eDdXVDBKZGFkQ1lkVXFTdURHcTdMaW9JcWwtVjZQZEcxOGEtTHcxY1FZWENUTHluZEt4YUZsa296WjRJbXIxOWtJNGVRcHlQZzVEbHVreDVlUHlBazJJVklqZjc3RGVTVVdGc0tpaXk1RVNfdw?oc=5"
+    }
+   ],
+   "published": "2027-01-01T10:48:44+00:00",
+   "firstSeen": "2027-01-01T15:40:50+00:00",
+   "score": 21,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Cameron",
+    "Cameron County",
+    "data center",
+    "SpaceX"
+   ],
+   "why": "Score 21: 1 outlet 6 + recency 15.1 (5h old)"
+  },
+  {
+   "id": "4de46e29137f",
+   "title": "SPCX Stock Rises As SpaceX Advances $24B Texas Data Center And Gas Plant Plans",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFdxQzlGckFpQjVJT3Ria212NnQ1RUxCSDhTNzhaMDlVdmtnbFQyemFiM2VxVklmYW0tTy1jaS1oNGpGbFF3M0hyU3ZZYzRBY2tsbmd6M0cxekp4NHp3bkVXM2tIUHhuTEVLOGxJc3B4ckRabk05cjlUUzRWbEtsRU1fT3NfeThFY3lrdzdsNjhIVFJBbWd5Z0lhUlU0b0RNdlRjdW1Cb00wZEJqWGZaeFRZYTFWRktmUlNpYmp3b3NBX2lBRTZlUTQ1Y1JwTmpXOVl0LVRHUWF3T0U?oc=5",
+   "source": "Stocktwits",
+   "sources": [
+    {
+     "name": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFdxQzlGckFpQjVJT3Ria212NnQ1RUxCSDhTNzhaMDlVdmtnbFQyemFiM2VxVklmYW0tTy1jaS1oNGpGbFF3M0hyU3ZZYzRBY2tsbmd6M0cxekp4NHp3bkVXM2tIUHhuTEVLOGxJc3B4ckRabk05cjlUUzRWbEtsRU1fT3NfeThFY3lrdzdsNjhIVFJBbWd5Z0lhUlU0b0RNdlRjdW1Cb00wZEJqWGZaeFRZYTFWRktmUlNpYmp3b3NBX2lBRTZlUTQ1Y1JwTmpXOVl0LVRHUWF3T0U?oc=5"
+    }
+   ],
+   "published": "2027-01-01T07:14:52+00:00",
+   "firstSeen": "2027-01-01T15:40:50+00:00",
+   "score": 18,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "data center",
+    "SpaceX"
+   ],
+   "why": "Score 18: 1 outlet 6 + recency 12.3 (8h old)"
+  },
+  {
+   "id": "fe05023a85ad",
+   "title": "UT Rio Grande Valley vs Texas A&M-CC Women’s College Basketball Odds and Prediction",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXh1Z3hUUUtWOGxUS0tqUm9LSmItZWZJMlJXMzh2aGE1QWItT0FPYnVXWDlLaDhiUFp3M0ZIcTVXcV9nZnlTRTE2WU5RNElXZ2RqUHppVlRMOFI0ay1rS2xCV3N1R1dfaXNKUEpIZlIwYktFcXZtR2pFaXg1bElRSFBFWHNsMU1SWUdhWmFNbzVma3JEUFpuM1puZlVBUXMtOGplSGRBSjRucUpQeUp5VTZhVktMWmNNU2wtWFNDaFZsSDRwSFVfWGZDZTVQRktfLUE?oc=5",
+   "source": "Bleacher Nation",
+   "sources": [
+    {
+     "name": "Bleacher Nation",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXh1Z3hUUUtWOGxUS0tqUm9LSmItZWZJMlJXMzh2aGE1QWItT0FPYnVXWDlLaDhiUFp3M0ZIcTVXcV9nZnlTRTE2WU5RNElXZ2RqUHppVlRMOFI0ay1rS2xCV3N1R1dfaXNKUEpIZlIwYktFcXZtR2pFaXg1bElRSFBFWHNsMU1SWUdhWmFNbzVma3JEUFpuM1puZlVBUXMtOGplSGRBSjRucUpQeUp5VTZhVktMWmNNU2wtWFNDaFZsSDRwSFVfWGZDZTVQRktfLUE?oc=5"
+    }
+   ],
+   "published": "2027-01-01T03:28:10+00:00",
+   "firstSeen": "2027-01-01T15:40:50+00:00",
+   "score": 16,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Rio Grande Valley"
+   ],
+   "why": "Score 16: 1 outlet 6 + recency 9.9 (12h old)"
   },
   {
    "id": "c751cc19414d",
@@ -79,172 +171,36 @@
    ],
    "published": "2027-01-01T01:23:00+00:00",
    "firstSeen": "2027-01-01T06:02:17+00:00",
-   "score": 21,
+   "score": 15,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
     "data center"
    ],
-   "why": "Score 21: 1 outlet 6 + recency 15.3 (5h old)"
+   "why": "Score 15: 1 outlet 6 + recency 8.8 (14h old)"
   },
   {
    "id": "fc7030b0970d",
-   "title": "Nearly 26 million views: Here are the 10 Rio Grande Valley stories you read most in 2026",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3Z6UDh4dDUtLXJnNlV2SEs1bDRKaHhVQmYzVWVvaUczbkUxWkV1a2o0Vzh0ZkR1NjcyMk01MEc0c052TGJLVjVtYjlZY3ZnaUhrQmplRkNrb05oRVBqS2hNclpEOXpzU1k4Vm5NVkpHRXdvTWJEYWxXVmt6Z01GNDZqX215MHpBV0I4aEUtT1Frajg3Q1lGYmZqc21HTXBoS25RbDRQWFhpRWU5NGFuYW5xOG8?oc=5",
+   "title": "Here are the 10 Rio Grande Valley stories you read most in 2026",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOTl6NUswcVpXYnctam93LXBFeU9MV1FtaHVvNEtaOE1ubWkwSVB6YmNLZ0R6RDFyQnkwNTV1NjRRM2FYdWd0YjJSQmtGVGxJcGhrQ3dfbXVNeDVFQlJEZmlLZ1BVUDZiSm5uc29lRWt5SDJfS1p5Z3pwWm5KaFBJcnhUSWhmS1p0THNxeWRCeVNidmFHTHo0?oc=5",
    "source": "KRGV",
    "sources": [
     {
      "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3Z6UDh4dDUtLXJnNlV2SEs1bDRKaHhVQmYzVWVvaUczbkUxWkV1a2o0Vzh0ZkR1NjcyMk01MEc0c052TGJLVjVtYjlZY3ZnaUhrQmplRkNrb05oRVBqS2hNclpEOXpzU1k4Vm5NVkpHRXdvTWJEYWxXVmt6Z01GNDZqX215MHpBV0I4aEUtT1Frajg3Q1lGYmZqc21HTXBoS25RbDRQWFhpRWU5NGFuYW5xOG8?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOTl6NUswcVpXYnctam93LXBFeU9MV1FtaHVvNEtaOE1ubWkwSVB6YmNLZ0R6RDFyQnkwNTV1NjRRM2FYdWd0YjJSQmtGVGxJcGhrQ3dfbXVNeDVFQlJEZmlLZ1BVUDZiSm5uc29lRWt5SDJfS1p5Z3pwWm5KaFBJcnhUSWhmS1p0THNxeWRCeVNidmFHTHo0?oc=5"
     }
    ],
-   "published": "2026-12-31T23:54:55+00:00",
+   "published": "2026-12-31T23:27:39+00:00",
    "firstSeen": "2027-01-01T06:02:17+00:00",
-   "score": 20,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Rio Grande Valley"
-   ],
-   "why": "Score 20: 1 outlet 6 + recency 14 (6h old)"
-  },
-  {
-   "id": "d36e4e90dc01",
-   "title": "Pregnancy Center of South Texas opens its doors in Brownsville",
-   "url": "https://www.valleycentral.com/news/local-news/pregnancy-center-of-south-texas-opens-its-doors-in-brownsville/",
-   "source": "ValleyCentral (KVEO)",
-   "sources": [
-    {
-     "name": "ValleyCentral (KVEO)",
-     "url": "https://www.valleycentral.com/news/local-news/pregnancy-center-of-south-texas-opens-its-doors-in-brownsville/"
-    }
-   ],
-   "published": "2026-12-31T02:36:39+00:00",
-   "firstSeen": "2026-12-31T14:08:43+00:00",
-   "score": 10,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Brownsville",
-    "Rio Grande Valley"
-   ],
-   "why": "Score 10: 1 outlet 6 + recency 4.1 (27h old)"
-  },
-  {
-   "id": "c6d065837b4b",
-   "title": "Incarnate Word vs. UT Rio Grande Valley Women's Basketball: Start Time, Streaming Live, TV Channel, How to Watch",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUmVSNlB4dWlTeUw5UDJ6cVdpeTNoT2JUQWctTDI5YjZJUnducWxrNlIxcDB4WFVqSzhDcnlHamN1WTZ2YnB2c1pVVUoxUl9seHRaRGx3QXlIWWhUQ3dTdWM3cGZLUG9abzV2cVM4UVl6NExPclFEWjNMYXgxM2FmX0J0NmZRNTZSYzItWWN6eXRDUkhjcGdLcGtjVHctWHFkZzRIZDV6NTJkYUpNN3p6SFdsel95YWtkOG5BR0RQWll6VWdSalZQX3Jqb0NhSHVVY3dyTkNYaE5kbGJPYmNnRVhtV3JCZkJuVFVfWW1UeVdkblNxNzZHcA?oc=5",
-   "source": "Bleacher Nation",
-   "sources": [
-    {
-     "name": "Bleacher Nation",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUmVSNlB4dWlTeUw5UDJ6cVdpeTNoT2JUQWctTDI5YjZJUnducWxrNlIxcDB4WFVqSzhDcnlHamN1WTZ2YnB2c1pVVUoxUl9seHRaRGx3QXlIWWhUQ3dTdWM3cGZLUG9abzV2cVM4UVl6NExPclFEWjNMYXgxM2FmX0J0NmZRNTZSYzItWWN6eXRDUkhjcGdLcGtjVHctWHFkZzRIZDV6NTJkYUpNN3p6SFdsel95YWtkOG5BR0RQWll6VWdSalZQX3Jqb0NhSHVVY3dyTkNYaE5kbGJPYmNnRVhtV3JCZkJuVFVfWW1UeVdkblNxNzZHcA?oc=5"
-    }
-   ],
-   "published": "2026-12-31T02:19:08+00:00",
-   "firstSeen": "2026-12-31T14:08:43+00:00",
-   "score": 10,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Rio Grande Valley"
-   ],
-   "why": "Score 10: 1 outlet 6 + recency 4 (28h old)"
-  },
-  {
-   "id": "3de3dab57d16",
-   "title": "SpaceX Booster 25 Enters Cryogenic Testing at Starbase",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeGtkbXJwbzBCU2JQTF9mN3YxaWdfUnM2b1lkd3dOS1Q4c19KQy1xT1gxQmlEU1RJSGV6RTItQjByYVQtNzVMUlFJVWhKODRoZDdDM3RZMERncmRiYmYyTmdiSTQtdlBIQk5EYS1oWF9neVhtZUhQeWRyMWVqLU80czV5T3BINzRCLTJZR3FfNENQR0U?oc=5",
-   "source": "BASENOR",
-   "sources": [
-    {
-     "name": "BASENOR",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeGtkbXJwbzBCU2JQTF9mN3YxaWdfUnM2b1lkd3dOS1Q4c19KQy1xT1gxQmlEU1RJSGV6RTItQjByYVQtNzVMUlFJVWhKODRoZDdDM3RZMERncmRiYmYyTmdiSTQtdlBIQk5EYS1oWF9neVhtZUhQeWRyMWVqLU80czV5T3BINzRCLTJZR3FfNENQR0U?oc=5"
-    }
-   ],
-   "published": "2026-12-30T23:06:24+00:00",
-   "firstSeen": "2026-12-31T14:08:43+00:00",
    "score": 14,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
    "matches": [
-    "SpaceX",
-    "Starbase"
+    "Rio Grande Valley"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 8.4 (15h old)"
-  },
-  {
-   "id": "54ff825a4ac1",
-   "title": "RGV goes from screwworm preparation to infestation in 2026",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbktURzNTa1FGa2dISS1WcWpTU1FpMUJDUEV5X0hTa3lqa2s2R2lnb094b1NsRnZMN2VvUmdDY1ZyRklscjhlQWFZMDJfQy1zN29BbEhERnRscXJLcklDNlcyZnFmdjB4cXBWSmhqaVFFT2RIeUNfN3U5cmtKUHF3RzRFZUUtbzdUQk9zeXhHUlM2Njh2bmEyRDIyQS01cDVk?oc=5",
-   "source": "MyRGV.com",
-   "sources": [
-    {
-     "name": "MyRGV.com",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbktURzNTa1FGa2dISS1WcWpTU1FpMUJDUEV5X0hTa3lqa2s2R2lnb094b1NsRnZMN2VvUmdDY1ZyRklscjhlQWFZMDJfQy1zN29BbEhERnRscXJLcklDNlcyZnFmdjB4cXBWSmhqaVFFT2RIeUNfN3U5cmtKUHF3RzRFZUUtbzdUQk9zeXhHUlM2Njh2bmEyRDIyQS01cDVk?oc=5"
-    }
-   ],
-   "published": "2026-12-30T19:53:00+00:00",
-   "firstSeen": "2026-12-31T14:08:43+00:00",
-   "score": 13,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "RGV",
-    "screwworm"
-   ],
-   "why": "Score 13: 1 outlet 6 + recency 7 (18h old)"
-  },
-  {
-   "id": "e75b8db3369a",
-   "title": "Environmental coalition offers to buy Boca Chica land to keep it a natural public park",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0x1NEY2S2FsWFkyM2VzaWpJREcyR3Y3cWJFdTF5b1hOSGQ3a3ExcHFRUlFSZE02WGd1MnpaLUhZNHlRcERuekdIYzFVUkdmem1feUZ6dVd3YTEwNnZvWDBRTjJLWnBSYmlHYXJVYnJzZXlOcFNyNjh4SXdoU01FRnhUeG1CNzE5d0tzSjdKLV9VN3BXMGhVQmYyTHhuT09BWXY4Z0FvelRtWnRrcjBSaDZ5MExxQQ?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0x1NEY2S2FsWFkyM2VzaWpJREcyR3Y3cWJFdTF5b1hOSGQ3a3ExcHFRUlFSZE02WGd1MnpaLUhZNHlRcERuekdIYzFVUkdmem1feUZ6dVd3YTEwNnZvWDBRTjJLWnBSYmlHYXJVYnJzZXlOcFNyNjh4SXdoU01FRnhUeG1CNzE5d0tzSjdKLV9VN3BXMGhVQmYyTHhuT09BWXY4Z0FvelRtWnRrcjBSaDZ5MExxQQ?oc=5"
-    }
-   ],
-   "published": "2026-12-30T16:32:32+00:00",
-   "firstSeen": "2026-12-31T14:08:43+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Boca Chica"
-   ],
-   "why": "Score 12: 1 outlet 6 + recency 5.7 (22h old)"
-  },
-  {
-   "id": "c2850c9e38ac",
-   "title": "New World screwworm cases up in South Texas",
-   "url": "https://www.borderreport.com/news/environment/new-world-screwworm-cases-up-in-south-texas/",
-   "source": "Border Report",
-   "sources": [
-    {
-     "name": "Border Report",
-     "url": "https://www.borderreport.com/news/environment/new-world-screwworm-cases-up-in-south-texas/"
-    }
-   ],
-   "published": "2026-12-30T16:52:40+00:00",
-   "firstSeen": "2026-12-31T14:08:43+00:00",
-   "score": 12,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "screwworm",
-    "Starr County"
-   ],
-   "why": "Score 12: 1 outlet 6 + recency 5.9 (21h old)"
+   "why": "Score 14: 1 outlet 6 + recency 7.8 (16h old)"
   }
  ]
 }
