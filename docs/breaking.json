@@ -1,18 +1,18 @@
 {
  "version": 1,
- "generatedAt": "2027-01-02T13:19:02+00:00",
+ "generatedAt": "2027-01-02T16:42:24+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
-  "alert": 2,
-  "watch": 7,
-  "stories": 23,
-  "new": 17
+  "alert": 1,
+  "watch": 10,
+  "stories": 122,
+  "new": 91
  },
  "feeds": {
-  "ok": 7,
-  "failed": 15,
+  "ok": 15,
+  "failed": 7,
   "total": 22
  },
  "trends": {
@@ -21,50 +21,166 @@
  },
  "items": [
   {
-   "id": "635a1a031fe7",
-   "title": "Edinburg mayor visits site of mosque that was left 'totally destroyed' in fire",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTRGWXVJTWFvVUFvWmVtRm1oOG9KbFVHTnlETWEwVzlZNjJiaTloandMWU93dkMtblRYdTA4clBmNHlxRnphYlJMd25PTjZKV1F5NXNMY1FVcU9QX2FYVFVKaFlNNUZWUGVacUprNmQwMWNjWVY0c1NfYjdZQ1NjUDRWOEFwQy1XcHM5ZU1kLUFvX2hSSkJHUndDdndDWG02STJHRjdpTDQ?oc=5",
+   "id": "ce87b228cb3e",
+   "title": "Palmview family displaced after Christmas Eve fire destroys home",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZVRpSWpLSUhsZkJZakEzLUhzZ0w3T0RUbWY5RlFpTmV4YkFVZkIwV1B6czFROTYwc3BvbDdwT1RGWFVYYVZYWjA2d3UzZlB2anAxcU5IV0gxYlJkeW8xM2VxcW9nTU9MbmlmTHBWazZ4NnFJcFFsTTBlS3VyUDVrQkFiRC03VlhJcWEtTFVWSEVFeFFnOEpZ?oc=5",
    "source": "KRGV",
    "sources": [
     {
      "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTRGWXVJTWFvVUFvWmVtRm1oOG9KbFVHTnlETWEwVzlZNjJiaTloandMWU93dkMtblRYdTA4clBmNHlxRnphYlJMd25PTjZKV1F5NXNMY1FVcU9QX2FYVFVKaFlNNUZWUGVacUprNmQwMWNjWVY0c1NfYjdZQ1NjUDRWOEFwQy1XcHM5ZU1kLUFvX2hSSkJHUndDdndDWG02STJHRjdpTDQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZVRpSWpLSUhsZkJZakEzLUhzZ0w3T0RUbWY5RlFpTmV4YkFVZkIwV1B6czFROTYwc3BvbDdwT1RGWFVYYVZYWjA2d3UzZlB2anAxcU5IV0gxYlJkeW8xM2VxcW9nTU9MbmlmTHBWazZ4NnFJcFFsTTBlS3VyUDVrQkFiRC03VlhJcWEtTFVWSEVFeFFnOEpZ?oc=5"
     }
    ],
-   "published": "2027-01-01T10:15:46+00:00",
-   "firstSeen": "2027-01-01T15:40:50+00:00",
-   "score": 21,
+   "published": "2027-01-01T21:16:07+00:00",
+   "firstSeen": "2027-01-02T16:42:24+00:00",
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "alert",
    "matches": [
-    "Edinburg",
-    "fire"
+    "fire",
+    "Palmview"
    ],
-   "why": "Score 21: 1 outlet 6 + recency 14.6 (5h old)"
+   "why": "Score 13: 1 outlet 6 + recency 6.5 (19h old)"
   },
   {
-   "id": "09906eae2532",
-   "title": "Bond denied for suspect charged with stabbing Edinburg teen",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2dHR1BDV3JoUWRXY1VMWXF3RlhPV0xXYW1icTFnZVFxSXhiRV9leHJGejVQTkQ0dm1CNVFVbHJtUTY0WXU4bG1rQmVJTXRIb0pwTlpMRktCM2dkeUZ4b1Q0dWtLbnBIXzNOV0MzWkNGbDRQeE1LekVqT0xEYmF0MEgtYlVpV0EyNEtMM1N3NGN6dw?oc=5",
-   "source": "KRGV",
+   "id": "9144a35bb791",
+   "title": "Weslaco East Girls Varsity Basketball @ McAllen",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmNjLWtJWVljcE9CYUFMT283Nmd4c2Nka3ZuUmJFN25YUE05Z0lJNlJ6TG5kSFpmbVZNeXVlZkNPS0lIUndCTnEzRlhiN3ptRzNZQ1hKaEJ6Mi1VRHpUeDVndEg3UTNHdGNLNHBVd3MzS2E0TklpRkpwWkZKQXlocFI5ampCeFI4bDc0dzVpcEZIR3EwYTVMazZZaGlvdGF3Xy1oaDZ3MTVUbkVxUUNiMVRydTdkdWhPdU9PNW15NA?oc=5",
+   "source": "MaxPreps",
    "sources": [
     {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2dHR1BDV3JoUWRXY1VMWXF3RlhPV0xXYW1icTFnZVFxSXhiRV9leHJGejVQTkQ0dm1CNVFVbHJtUTY0WXU4bG1rQmVJTXRIb0pwTlpMRktCM2dkeUZ4b1Q0dWtLbnBIXzNOV0MzWkNGbDRQeE1LekVqT0xEYmF0MEgtYlVpV0EyNEtMM1N3NGN6dw?oc=5"
+     "name": "MaxPreps",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmNjLWtJWVljcE9CYUFMT283Nmd4c2Nka3ZuUmJFN25YUE05Z0lJNlJ6TG5kSFpmbVZNeXVlZkNPS0lIUndCTnEzRlhiN3ptRzNZQ1hKaEJ6Mi1VRHpUeDVndEg3UTNHdGNLNHBVd3MzS2E0TklpRkpwWkZKQXlocFI5ampCeFI4bDc0dzVpcEZIR3EwYTVMazZZaGlvdGF3Xy1oaDZ3MTVUbkVxUUNiMVRydTdkdWhPdU9PNW15NA?oc=5"
+    },
+    {
+     "name": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQm1GMkVOd2lQaUVxb1ZGaHNKNVJrN2gzdGpSaEU2WXJUTWxncDc5SVpKS05zNWs5cjFDN3pGWFFlcjZqVmJsWWFHOWxldGhWOExFSE4tNUZBYW1UY01MSXVQazlhQWNrMTh0NlR2NzVLTEJTTFNmZ2ZtYzlDSV9rREVoWnBNZUI4QkxKYjRhbEJ1SXU1MzhUQUt0b3JJdw?oc=5"
     }
    ],
-   "published": "2027-01-01T07:31:35+00:00",
-   "firstSeen": "2027-01-01T15:40:50+00:00",
+   "published": "2027-01-02T14:43:53+00:00",
+   "firstSeen": "2027-01-02T16:42:24+00:00",
+   "score": 30,
+   "label": "Trending",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "McAllen",
+    "Weslaco"
+   ],
+   "why": "Score 30: 2 outlets 12 + recency 17.8 (2h old)"
+  },
+  {
+   "id": "0bf49e86f672",
+   "title": "Treviño Thanks Voters, Touts Commissioners Court Unity as He Steps Down After 16 Years",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0xvM0NMVGl1ZXpWZEJvS1RlcWhiUy1yYzdQcEx2dFZ2RjAtVC1XaVBxVF9yaHUxd3hLZW4wTUdOcm92cGpIWFJyTWlZYzUybEVmSmpOSXgzVFNDbWlRc0xWb1ZERjZWWlVHTWpfaFF4NVdYeFVGMXg2NHNud3FPMXlGM0lYcUloR1NfNC1fSjNvWHhXYUQzUlB4VWJjUVAxb3JXakRJWFlTcnV4Sm9rX0ctVU43MFZiTFFGWjlzOXZMVHl0a05R?oc=5",
+   "source": "Rio Grande Guardian",
+   "sources": [
+    {
+     "name": "Rio Grande Guardian",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0xvM0NMVGl1ZXpWZEJvS1RlcWhiUy1yYzdQcEx2dFZ2RjAtVC1XaVBxVF9yaHUxd3hLZW4wTUdOcm92cGpIWFJyTWlZYzUybEVmSmpOSXgzVFNDbWlRc0xWb1ZERjZWWlVHTWpfaFF4NVdYeFVGMXg2NHNud3FPMXlGM0lYcUloR1NfNC1fSjNvWHhXYUQzUlB4VWJjUVAxb3JXakRJWFlTcnV4Sm9rX0ctVU43MFZiTFFGWjlzOXZMVHl0a05R?oc=5"
+    }
+   ],
+   "published": "2027-01-02T15:23:56+00:00",
+   "firstSeen": "2027-01-02T16:42:24+00:00",
+   "score": 25,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "commissioners court"
+   ],
+   "why": "Score 25: 1 outlet 6 + recency 18.5 (1h old)"
+  },
+  {
+   "id": "05a375f58354",
+   "title": "Tesla Roadster Makes A Surprise Appearance At SpaceX Starbase",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xUWFrMUgzcHd3TGk4aU5yT3pxVmxvbkpSY0FQRTUzOFp2bzBSOEhmQXQ1WnQ4SVNLMXcwSFZyYlF4UWx2eHhhbFY4cDZMaXpSS1Q0d0xENWJSVTRQS2dZcGFoT2hIV1NhcnlXMXZhZ0NTRWFa?oc=5",
+   "source": "Motor1.com",
+   "sources": [
+    {
+     "name": "Motor1.com",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xUWFrMUgzcHd3TGk4aU5yT3pxVmxvbkpSY0FQRTUzOFp2bzBSOEhmQXQ1WnQ4SVNLMXcwSFZyYlF4UWx2eHhhbFY4cDZMaXpSS1Q0d0xENWJSVTRQS2dZcGFoT2hIV1NhcnlXMXZhZ0NTRWFa?oc=5"
+    }
+   ],
+   "published": "2027-01-02T08:24:58+00:00",
+   "firstSeen": "2027-01-02T16:42:24+00:00",
    "score": 18,
    "label": "Active",
    "uncovered": false,
-   "level": "alert",
+   "level": "watch",
    "matches": [
-    "Edinburg",
-    "stabbing"
+    "SpaceX",
+    "Starbase"
    ],
-   "why": "Score 18: 1 outlet 6 + recency 12.5 (8h old)"
+   "why": "Score 18: 1 outlet 6 + recency 12.4 (8h old)"
+  },
+  {
+   "id": "e2f5f6260b53",
+   "title": "Meet the Rio Grande Valley's first babies of 2027",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUTNxbUVMX0JISVZtYlpIekRGVG5WRXRrUXNfRG44SHJzTm1jZk5hZnlNZjVvdVJiaDBpLVFSaGZjNmhLWjNvR19QdXRSNkJvZ0trUHoxaVVmbm1VUUdyVlZNdElENWRPeWMtSS1uRmhUaV82WERWX1pkRk5tdTMway1n?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUTNxbUVMX0JISVZtYlpIekRGVG5WRXRrUXNfRG44SHJzTm1jZk5hZnlNZjVvdVJiaDBpLVFSaGZjNmhLWjNvR19QdXRSNkJvZ0trUHoxaVVmbm1VUUdyVlZNdElENWRPeWMtSS1uRmhUaV82WERWX1pkRk5tdTMway1n?oc=5"
+    }
+   ],
+   "published": "2027-01-01T23:09:46+00:00",
+   "firstSeen": "2027-01-02T16:42:24+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Rio Grande Valley"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 7.3 (18h old)"
+  },
+  {
+   "id": "c8ea09501d37",
+   "title": "Weslaco City Manager Xavier Salinas resigns to lead Weslaco ISD as interim superintendent",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQkVZdWZjYU1RMS1RX09RQ1NrQ2R1UG9CY1VoWTV6TkZ0Y0M1UmV1cU1qNnpOT1hKOHBVbEVWN045WW4yTmtrMUFtY3BYRUMwSUIwR1huUkVqbGhTcno2VXRhT2pUQm1rM1J2eXRmSUtONmtvenUtc1Rwc3RZLXl0RF9QU3RPLUl3WVZJX01EeVJ0c3FVUDhVRjh6Ty0xa2gwUHBtSmpoUzhjeVdQS2N5eWZfWkQ2eDQ?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQkVZdWZjYU1RMS1RX09RQ1NrQ2R1UG9CY1VoWTV6TkZ0Y0M1UmV1cU1qNnpOT1hKOHBVbEVWN045WW4yTmtrMUFtY3BYRUMwSUIwR1huUkVqbGhTcno2VXRhT2pUQm1rM1J2eXRmSUtONmtvenUtc1Rwc3RZLXl0RF9QU3RPLUl3WVZJX01EeVJ0c3FVUDhVRjh6Ty0xa2gwUHBtSmpoUzhjeVdQS2N5eWZfWkQ2eDQ?oc=5"
+    }
+   ],
+   "published": "2027-01-01T19:52:37+00:00",
+   "firstSeen": "2027-01-02T16:42:24+00:00",
+   "score": 12,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "city manager",
+    "Weslaco"
+   ],
+   "why": "Score 12: 1 outlet 6 + recency 6 (21h old)"
+  },
+  {
+   "id": "6565bd2e4585",
+   "title": "Rio Grande Valley doctors urge fireworks safety as hospitals prepare for New Year's injuries",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONzJIT1RVdkZPajN5QWliU0pKTmZKal90dTRMbTJkZEpDdUVQYVhfa3FPOUxCbmJpZnRIeldlNUh6Z2hCUGFqZUFSYjRsQndVc2hmdV9FVUZkT1FUWklFSTlSbXA3NnRzcUVEUTNCZGhzV3YyUkgtUjFwUUFyM0RwbVBPZ0VjWGRnWTRXdXZPSDdVUGRBRDZxODhpSVZTa2pCMjJBeWxTaTJfdDZwUjU5QTc2bWRRMmZxeEhLdHlB?oc=5",
+   "source": "KRGV",
+   "sources": [
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONzJIT1RVdkZPajN5QWliU0pKTmZKal90dTRMbTJkZEpDdUVQYVhfa3FPOUxCbmJpZnRIeldlNUh6Z2hCUGFqZUFSYjRsQndVc2hmdV9FVUZkT1FUWklFSTlSbXA3NnRzcUVEUTNCZGhzV3YyUkgtUjFwUUFyM0RwbVBPZ0VjWGRnWTRXdXZPSDdVUGRBRDZxODhpSVZTa2pCMjJBeWxTaTJfdDZwUjU5QTc2bWRRMmZxeEhLdHlB?oc=5"
+    }
+   ],
+   "published": "2027-01-01T20:52:11+00:00",
+   "firstSeen": "2027-01-02T16:42:24+00:00",
+   "score": 12,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Rio Grande Valley"
+   ],
+   "why": "Score 12: 1 outlet 6 + recency 6.4 (20h old)"
   },
   {
    "id": "081a7badde39",
@@ -79,7 +195,7 @@
    ],
    "published": "2027-01-01T22:05:11+00:00",
    "firstSeen": "2027-01-02T13:19:02+00:00",
-   "score": 14,
+   "score": 13,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -87,7 +203,38 @@
     "Harlingen",
     "Rio Grande Valley"
    ],
-   "why": "Score 14: 1 outlet 6 + recency 8.3 (15h old)"
+   "why": "Score 13: 1 outlet 6 + recency 6.8 (19h old)"
+  },
+  {
+   "id": "71ee4469a280",
+   "title": "DHR Health welcomes Daniel as first baby of 2027",
+   "url": "https://www.valleycentral.com/news/local-news/dhr-health-welcomes-daniel-as-first-baby-of-2027/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/dhr-health-welcomes-daniel-as-first-baby-of-2027/"
+    },
+    {
+     "name": "KRGV",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmZVWWFjMnNlRVJzM0h1RlZvbWVERUcweEMzUmRnTzBNRnZOUGdja2c5YzNWb1VEV3lSbmZwakZNc3gtcXd5cENGZDNJOVRjeDh1Ny1DOEZaRGl4S1FRX3VtcFZ5U3J5OW0teVlRVG5GakdpTkRfVlZrZWYwSEd1ZDhrUlhsRGtz?oc=5"
+    },
+    {
+     "name": "KDBC",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdDhuQlVJX1NFNDlwYkhGd1gybWptWDRMTWtvX2ZrbV9RRHI4cHdWM0V2YmhrV0RTXzJCUWFETmM3UVRlS0YxNklQcjY3bEpRdTRLTW5ral9OdlYyWUVFUG0wYjVSdHRleGxOZmlZSDhmTTFBLWpZcHl1UlBaUkxSbW9GVkJQUHl4M0pfdGwxYndDN2tf?oc=5"
+    }
+   ],
+   "published": "2027-01-02T03:55:38+00:00",
+   "firstSeen": "2027-01-02T13:19:02+00:00",
+   "score": 28,
+   "label": "Trending",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Edinburg",
+    "Harlingen"
+   ],
+   "why": "Score 28: 3 outlets 18 + recency 9.6 (13h old)"
   },
   {
    "id": "0d8676ec9a57",
@@ -102,7 +249,7 @@
    ],
    "published": "2027-01-01T19:30:45+00:00",
    "firstSeen": "2027-01-02T13:19:02+00:00",
-   "score": 13,
+   "score": 12,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -112,7 +259,7 @@
     "Harlingen",
     "Rio Grande Valley"
    ],
-   "why": "Score 13: 1 outlet 6 + recency 7.2 (18h old)"
+   "why": "Score 12: 1 outlet 6 + recency 5.9 (21h old)"
   },
   {
    "id": "e0d234b850b6",
@@ -127,7 +274,7 @@
    ],
    "published": "2027-01-01T18:31:02+00:00",
    "firstSeen": "2027-01-02T13:19:02+00:00",
-   "score": 13,
+   "score": 12,
    "label": "Active",
    "uncovered": false,
    "level": "watch",
@@ -137,99 +284,7 @@
     "Harlingen",
     "Weslaco"
    ],
-   "why": "Score 13: 1 outlet 6 + recency 6.8 (19h old)"
-  },
-  {
-   "id": "bb13a16b3c0e",
-   "title": "Alpena STARBASE stays operational amid new budget uncertainty",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONHRkRHRWSmp2VTZDY0JFSXBJWWxwMmhtSkxFTF9VT0hGS09wc1M1Ry1DUHdpX24xek5MRzVfYVlIMU1WUUpaY3lhQzlLbl9mZXAwWUJiSWlrbVh2NVZsTmlnQXA5OVNhVTJDVXIwSzRJVzhLRXBvRkM5TGdVT0ZNeFVOeXBrN2VuRFdIS19RaUJJT1ZVXzJKTGp6YVlqT3FfQVREUDlTNFlkVUJ2a3BhUlp2QQ?oc=5",
-   "source": "WCMU Public Media",
-   "sources": [
-    {
-     "name": "WCMU Public Media",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONHRkRHRWSmp2VTZDY0JFSXBJWWxwMmhtSkxFTF9VT0hGS09wc1M1Ry1DUHdpX24xek5MRzVfYVlIMU1WUUpaY3lhQzlLbl9mZXAwWUJiSWlrbVh2NVZsTmlnQXA5OVNhVTJDVXIwSzRJVzhLRXBvRkM5TGdVT0ZNeFVOeXBrN2VuRFdIS19RaUJJT1ZVXzJKTGp6YVlqT3FfQVREUDlTNFlkVUJ2a3BhUlp2QQ?oc=5"
-    }
-   ],
-   "published": "2027-01-01T11:00:00+00:00",
-   "firstSeen": "2027-01-01T15:40:50+00:00",
-   "score": 21,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Starbase"
-   ],
-   "why": "Score 21: 1 outlet 6 + recency 15.3 (5h old)"
-  },
-  {
-   "id": "845da9f2881c",
-   "title": "Advocates urge Cameron County leaders to reject $24B SpaceX data center and power plant",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGwzWEd3V3ZuRmNnUWRrZ1pRRVo1T1FzRGlfZ25EdXJGSkwzZUh3N2pCaXFnNUN0aTdJekNwcWgzbE15UHg2WlY5eDdXVDBKZGFkQ1lkVXFTdURHcTdMaW9JcWwtVjZQZEcxOGEtTHcxY1FZWENUTHluZEt4YUZsa296WjRJbXIxOWtJNGVRcHlQZzVEbHVreDVlUHlBazJJVklqZjc3RGVTVVdGc0tpaXk1RVNfdw?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGwzWEd3V3ZuRmNnUWRrZ1pRRVo1T1FzRGlfZ25EdXJGSkwzZUh3N2pCaXFnNUN0aTdJekNwcWgzbE15UHg2WlY5eDdXVDBKZGFkQ1lkVXFTdURHcTdMaW9JcWwtVjZQZEcxOGEtTHcxY1FZWENUTHluZEt4YUZsa296WjRJbXIxOWtJNGVRcHlQZzVEbHVreDVlUHlBazJJVklqZjc3RGVTVVdGc0tpaXk1RVNfdw?oc=5"
-    }
-   ],
-   "published": "2027-01-01T10:48:44+00:00",
-   "firstSeen": "2027-01-01T15:40:50+00:00",
-   "score": 21,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Cameron",
-    "Cameron County",
-    "data center",
-    "SpaceX"
-   ],
-   "why": "Score 21: 1 outlet 6 + recency 15.1 (5h old)"
-  },
-  {
-   "id": "4de46e29137f",
-   "title": "SPCX Stock Rises As SpaceX Advances $24B Texas Data Center And Gas Plant Plans",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFdxQzlGckFpQjVJT3Ria212NnQ1RUxCSDhTNzhaMDlVdmtnbFQyemFiM2VxVklmYW0tTy1jaS1oNGpGbFF3M0hyU3ZZYzRBY2tsbmd6M0cxekp4NHp3bkVXM2tIUHhuTEVLOGxJc3B4ckRabk05cjlUUzRWbEtsRU1fT3NfeThFY3lrdzdsNjhIVFJBbWd5Z0lhUlU0b0RNdlRjdW1Cb00wZEJqWGZaeFRZYTFWRktmUlNpYmp3b3NBX2lBRTZlUTQ1Y1JwTmpXOVl0LVRHUWF3T0U?oc=5",
-   "source": "Stocktwits",
-   "sources": [
-    {
-     "name": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFdxQzlGckFpQjVJT3Ria212NnQ1RUxCSDhTNzhaMDlVdmtnbFQyemFiM2VxVklmYW0tTy1jaS1oNGpGbFF3M0hyU3ZZYzRBY2tsbmd6M0cxekp4NHp3bkVXM2tIUHhuTEVLOGxJc3B4ckRabk05cjlUUzRWbEtsRU1fT3NfeThFY3lrdzdsNjhIVFJBbWd5Z0lhUlU0b0RNdlRjdW1Cb00wZEJqWGZaeFRZYTFWRktmUlNpYmp3b3NBX2lBRTZlUTQ1Y1JwTmpXOVl0LVRHUWF3T0U?oc=5"
-    }
-   ],
-   "published": "2027-01-01T07:14:52+00:00",
-   "firstSeen": "2027-01-01T15:40:50+00:00",
-   "score": 18,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center",
-    "SpaceX"
-   ],
-   "why": "Score 18: 1 outlet 6 + recency 12.3 (8h old)"
-  },
-  {
-   "id": "fe05023a85ad",
-   "title": "UT Rio Grande Valley vs Texas A&M-CC Women’s College Basketball Odds and Prediction",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXh1Z3hUUUtWOGxUS0tqUm9LSmItZWZJMlJXMzh2aGE1QWItT0FPYnVXWDlLaDhiUFp3M0ZIcTVXcV9nZnlTRTE2WU5RNElXZ2RqUHppVlRMOFI0ay1rS2xCV3N1R1dfaXNKUEpIZlIwYktFcXZtR2pFaXg1bElRSFBFWHNsMU1SWUdhWmFNbzVma3JEUFpuM1puZlVBUXMtOGplSGRBSjRucUpQeUp5VTZhVktMWmNNU2wtWFNDaFZsSDRwSFVfWGZDZTVQRktfLUE?oc=5",
-   "source": "Bleacher Nation",
-   "sources": [
-    {
-     "name": "Bleacher Nation",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXh1Z3hUUUtWOGxUS0tqUm9LSmItZWZJMlJXMzh2aGE1QWItT0FPYnVXWDlLaDhiUFp3M0ZIcTVXcV9nZnlTRTE2WU5RNElXZ2RqUHppVlRMOFI0ay1rS2xCV3N1R1dfaXNKUEpIZlIwYktFcXZtR2pFaXg1bElRSFBFWHNsMU1SWUdhWmFNbzVma3JEUFpuM1puZlVBUXMtOGplSGRBSjRucUpQeUp5VTZhVktMWmNNU2wtWFNDaFZsSDRwSFVfWGZDZTVQRktfLUE?oc=5"
-    }
-   ],
-   "published": "2027-01-01T03:28:10+00:00",
-   "firstSeen": "2027-01-01T15:40:50+00:00",
-   "score": 16,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Rio Grande Valley"
-   ],
-   "why": "Score 16: 1 outlet 6 + recency 9.9 (12h old)"
+   "why": "Score 12: 1 outlet 6 + recency 5.6 (22h old)"
   }
  ]
 }
