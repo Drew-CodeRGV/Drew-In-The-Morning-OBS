@@ -1,18 +1,18 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T15:40:50+00:00",
+ "generatedAt": "2027-01-02T13:19:02+00:00",
  "window_hours": 24,
  "bootstrap": false,
  "note": "Public headlines and links only. Everything here is a lead: CONFIRM BEFORE AIR.",
  "counts": {
   "alert": 2,
-  "watch": 6,
-  "stories": 132,
-  "new": 61
+  "watch": 7,
+  "stories": 23,
+  "new": 17
  },
  "feeds": {
-  "ok": 15,
-  "failed": 7,
+  "ok": 7,
+  "failed": 15,
   "total": 22
  },
  "trends": {
@@ -65,6 +65,79 @@
     "stabbing"
    ],
    "why": "Score 18: 1 outlet 6 + recency 12.5 (8h old)"
+  },
+  {
+   "id": "081a7badde39",
+   "title": "JoJo Cerda of FM 100 KTEX dies, radio station announces",
+   "url": "https://www.valleycentral.com/news/local-news/jojo-cerda-of-fm-100-ktex-dies/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/jojo-cerda-of-fm-100-ktex-dies/"
+    }
+   ],
+   "published": "2027-01-01T22:05:11+00:00",
+   "firstSeen": "2027-01-02T13:19:02+00:00",
+   "score": 14,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Harlingen",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 14: 1 outlet 6 + recency 8.3 (15h old)"
+  },
+  {
+   "id": "0d8676ec9a57",
+   "title": "Rio Grande Valley elected officials sworn in on New Year's Day",
+   "url": "https://www.valleycentral.com/news/local-news/cameron-county-judge-steve-guerra-sworn-in-by-gov-elect-gina-hinojosa-in-brownsville/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/cameron-county-judge-steve-guerra-sworn-in-by-gov-elect-gina-hinojosa-in-brownsville/"
+    }
+   ],
+   "published": "2027-01-01T19:30:45+00:00",
+   "firstSeen": "2027-01-02T13:19:02+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "Cameron",
+    "Cameron County",
+    "Harlingen",
+    "Rio Grande Valley"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 7.2 (18h old)"
+  },
+  {
+   "id": "e0d234b850b6",
+   "title": "Weslaco city manager resigns",
+   "url": "https://www.valleycentral.com/news/local-news/weslaco-city-manager-resigns/",
+   "source": "ValleyCentral (KVEO)",
+   "sources": [
+    {
+     "name": "ValleyCentral (KVEO)",
+     "url": "https://www.valleycentral.com/news/local-news/weslaco-city-manager-resigns/"
+    }
+   ],
+   "published": "2027-01-01T18:31:02+00:00",
+   "firstSeen": "2027-01-02T13:19:02+00:00",
+   "score": 13,
+   "label": "Active",
+   "uncovered": false,
+   "level": "watch",
+   "matches": [
+    "city commission",
+    "city manager",
+    "Harlingen",
+    "Weslaco"
+   ],
+   "why": "Score 13: 1 outlet 6 + recency 6.8 (19h old)"
   },
   {
    "id": "bb13a16b3c0e",
@@ -157,50 +230,6 @@
     "Rio Grande Valley"
    ],
    "why": "Score 16: 1 outlet 6 + recency 9.9 (12h old)"
-  },
-  {
-   "id": "c751cc19414d",
-   "title": "Granbury officials targeted for recall after data center vote to resign",
-   "url": "https://feeds.texastribune.org/link/16799/17579638/granbury-city-council-mayor-resignations-recall-data-center",
-   "source": "Texas Tribune",
-   "sources": [
-    {
-     "name": "Texas Tribune",
-     "url": "https://feeds.texastribune.org/link/16799/17579638/granbury-city-council-mayor-resignations-recall-data-center"
-    }
-   ],
-   "published": "2027-01-01T01:23:00+00:00",
-   "firstSeen": "2027-01-01T06:02:17+00:00",
-   "score": 15,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "data center"
-   ],
-   "why": "Score 15: 1 outlet 6 + recency 8.8 (14h old)"
-  },
-  {
-   "id": "fc7030b0970d",
-   "title": "Here are the 10 Rio Grande Valley stories you read most in 2026",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOTl6NUswcVpXYnctam93LXBFeU9MV1FtaHVvNEtaOE1ubWkwSVB6YmNLZ0R6RDFyQnkwNTV1NjRRM2FYdWd0YjJSQmtGVGxJcGhrQ3dfbXVNeDVFQlJEZmlLZ1BVUDZiSm5uc29lRWt5SDJfS1p5Z3pwWm5KaFBJcnhUSWhmS1p0THNxeWRCeVNidmFHTHo0?oc=5",
-   "source": "KRGV",
-   "sources": [
-    {
-     "name": "KRGV",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOTl6NUswcVpXYnctam93LXBFeU9MV1FtaHVvNEtaOE1ubWkwSVB6YmNLZ0R6RDFyQnkwNTV1NjRRM2FYdWd0YjJSQmtGVGxJcGhrQ3dfbXVNeDVFQlJEZmlLZ1BVUDZiSm5uc29lRWt5SDJfS1p5Z3pwWm5KaFBJcnhUSWhmS1p0THNxeWRCeVNidmFHTHo0?oc=5"
-    }
-   ],
-   "published": "2026-12-31T23:27:39+00:00",
-   "firstSeen": "2027-01-01T06:02:17+00:00",
-   "score": 14,
-   "label": "Active",
-   "uncovered": false,
-   "level": "watch",
-   "matches": [
-    "Rio Grande Valley"
-   ],
-   "why": "Score 14: 1 outlet 6 + recency 7.8 (16h old)"
   }
  ]
 }
